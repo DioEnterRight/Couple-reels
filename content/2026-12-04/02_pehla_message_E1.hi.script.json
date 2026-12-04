@@ -1,0 +1,152 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:pehla_message",
+  "post_date": "2026-12-04",
+  "video_id": "2026-12-04-pehla_message-E1",
+  "title": "Pehla message kisne kiya?",
+  "beats": [
+    {
+      "line": "अभिषेक, सच बताओ। पहला मैसेज किसने किया था?",
+      "caption": "Abhishek, sach batao. Pehla message kisne kiya tha?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Pehla message kisne kiya?",
+      "set": "restaurant",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "line": "तुमने। ऑब्वियसली।",
+      "caption": "Tumne. Obviously.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैंने सिर्फ़ हाय लिखा था!",
+      "caption": "Maine sirf 'Hi' likha tha!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "playful"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "और मैंने तीन घंटे सोच के हेलो लिखा।",
+      "caption": "Aur maine teen ghante soch ke 'Hello' likha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "think",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तीन घंटे? एक हेलो के लिए?",
+      "caption": "Teen ghante? Ek Hello ke liye?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "laugh_bounce",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "हाँ। और देखो… अब हम साथ हैं।",
+      "caption": "Haan. Aur dekho… ab hum saath hain.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft"
+    },
+    {
+      "line": "तुम्हारी जोड़ी में पहला मैसेज किसने किया? कमेंट करो!",
+      "caption": "Tumhari jodi mein pehla message kisne kiya? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Comment: pehla message kisne?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ]
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C1"
+}

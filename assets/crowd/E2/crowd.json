@@ -1,0 +1,116 @@
+{
+  "people": [
+    {
+      "file": "crowd_01.png",
+      "height_m": 1.672,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_lehenga"
+    },
+    {
+      "file": "crowd_02.png",
+      "height_m": 1.876,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_kurta"
+    },
+    {
+      "file": "crowd_03.png",
+      "height_m": 1.656,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_kurta"
+    },
+    {
+      "file": "crowd_04.png",
+      "height_m": 1.755,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_suit"
+    },
+    {
+      "file": "crowd_05.png",
+      "height_m": 1.624,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_lehenga"
+    },
+    {
+      "file": "crowd_06.png",
+      "height_m": 1.802,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_kurta"
+    },
+    {
+      "file": "crowd_07.png",
+      "height_m": 1.634,
+      "tags": [
+        "adult",
+        "woman",
+        "elder"
+      ],
+      "outfit": "f_saree"
+    },
+    {
+      "file": "crowd_08.png",
+      "height_m": 1.703,
+      "tags": [
+        "adult",
+        "man",
+        "elder"
+      ],
+      "outfit": "m_kurta"
+    },
+    {
+      "file": "crowd_09.png",
+      "height_m": 1.682,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_kurta"
+    },
+    {
+      "file": "crowd_10.png",
+      "height_m": 1.834,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_suit"
+    },
+    {
+      "file": "crowd_11.png",
+      "height_m": 1.661,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_lehenga"
+    },
+    {
+      "file": "crowd_12.png",
+      "height_m": 1.802,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_kurta"
+    }
+  ],
+  "no_animals_checked": true,
+  "_doc": "made by art/chibi/crowd.py; every card looked at: people only, no animals, no animal prints"
+}

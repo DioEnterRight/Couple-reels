@@ -1,0 +1,145 @@
+{
+  "outfit": "E4",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:shopping_bags",
+  "post_date": "2026-12-11",
+  "video_id": "2026-12-11-shopping_bags-E4",
+  "title": "Ek shaadi, gyarah bags",
+  "beats": [
+    {
+      "line": "विधि, ये कितने शॉपिंग बैग्स हैं?",
+      "caption": "Vidhi, ye kitne shopping bags hain?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "proud"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ek shaadi, gyarah bags",
+      "set": "boutique",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "line": "सिर्फ़ ज़रूरी चीज़ें।",
+      "caption": "Sirf zaroori cheezein.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "ग्यारह बैग्स?",
+      "caption": "Gyarah bags?",
+      "speaker": "abhishek",
+      "shot": "insert",
+      "seconds": 2.0,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "insert": "bags",
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "एक शादी, तीन फंक्शन। हिसाब लगाओ।",
+      "caption": "Ek shaadi, teen function. Hisaab lagao.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "और मेरे लिए?",
+      "caption": "Aur mere liye?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "wink"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "तुम्हारे लिए… ये एक बैग।",
+      "caption": "Tumhare liye… ye ek bag.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "facepalm"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "एक शादी के लिए तुम कितने आउटफ़िट्स लेते हो? कमेंट करो!",
+      "caption": "Ek shaadi ke liye tum kitne outfits lete ho? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 6.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kitne outfits?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ]
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

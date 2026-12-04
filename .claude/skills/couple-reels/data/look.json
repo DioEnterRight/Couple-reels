@@ -1,0 +1,278 @@
+{
+  "_doc": "Per-event / per-set visual kit applied by tools/fx.py after rendering: colour grade, glow, vignette, light decor that floats in front of the 3D set (beams, bokeh), ambient particles. The sets themselves carry the props (garlands, bunting, lights). Casual sets use the 'sets' looks. Scripts add one-off cues per beat with \"fx\": [confetti | fireworks | petal_shower | sparkle_burst | light_sweep | hearts]. No animals anywhere (no butterflies, birds, feathers).",
+  "sets": {
+    "restaurant": {
+      "grade": {
+        "contrast": 1.08,
+        "saturation": 1.08,
+        "warmth": 0.07,
+        "shadow_tint": [
+          14,
+          4,
+          0
+        ],
+        "lift": 2
+      },
+      "glow": 0.5,
+      "vignette": 0.42,
+      "decor": [],
+      "particles": [
+        [
+          "bokeh_gold",
+          12
+        ]
+      ],
+      "palette": [
+        "#FFB238",
+        "#C8102E",
+        "#FF8FC4",
+        "#FFE29A"
+      ]
+    },
+    "cinema": {
+      "grade": {
+        "contrast": 1.12,
+        "saturation": 1.05,
+        "warmth": -0.02,
+        "shadow_tint": [
+          4,
+          0,
+          16
+        ],
+        "lift": 0
+      },
+      "glow": 0.45,
+      "vignette": 0.5,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          6
+        ]
+      ],
+      "palette": [
+        "#B0173A",
+        "#FFD86B",
+        "#8A7BFF",
+        "#FFFFFF"
+      ]
+    },
+    "cinema_screen": {
+      "grade": {
+        "contrast": 1.12,
+        "saturation": 1.08,
+        "warmth": 0.0,
+        "shadow_tint": [
+          4,
+          0,
+          16
+        ],
+        "lift": 0
+      },
+      "glow": 0.6,
+      "vignette": 0.45,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          8
+        ]
+      ],
+      "palette": [
+        "#B0173A",
+        "#FFD86B",
+        "#8A7BFF",
+        "#FFFFFF"
+      ]
+    },
+    "boutique": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.08,
+        "warmth": 0.03,
+        "shadow_tint": [
+          8,
+          0,
+          6
+        ],
+        "lift": 8
+      },
+      "glow": 0.35,
+      "vignette": 0.16,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          10
+        ]
+      ],
+      "palette": [
+        "#F28DB2",
+        "#E8B64C",
+        "#FFFFFF",
+        "#BDE6CF"
+      ]
+    }
+  },
+  "outfits": {
+    "E1": {
+      "grade": {
+        "contrast": 1.1,
+        "saturation": 1.14,
+        "warmth": 0.02,
+        "shadow_tint": [
+          0,
+          8,
+          18
+        ],
+        "lift": 4
+      },
+      "glow": 0.35,
+      "vignette": 0.32,
+      "decor": [
+        "spot_beams"
+      ],
+      "particles": [
+        [
+          "confetti_drift",
+          18
+        ],
+        [
+          "sparkles",
+          14
+        ]
+      ],
+      "palette": [
+        "#2C3E75",
+        "#B7A3D9",
+        "#FFFFFF",
+        "#FF7A3D"
+      ]
+    },
+    "E2": {
+      "grade": {
+        "contrast": 1.05,
+        "saturation": 1.16,
+        "warmth": 0.03,
+        "shadow_tint": [
+          6,
+          0,
+          10
+        ],
+        "lift": 8
+      },
+      "glow": 0.25,
+      "vignette": 0.18,
+      "decor": [],
+      "particles": [
+        [
+          "petals_color",
+          26
+        ]
+      ],
+      "palette": [
+        "#BDE6CF",
+        "#E8467C",
+        "#FFC93C",
+        "#2BB3A5",
+        "#F4C4D0"
+      ]
+    },
+    "E3": {
+      "grade": {
+        "contrast": 1.12,
+        "saturation": 1.08,
+        "warmth": 0.06,
+        "shadow_tint": [
+          10,
+          4,
+          0
+        ],
+        "lift": 2
+      },
+      "glow": 0.55,
+      "vignette": 0.38,
+      "decor": [
+        "spot_beams"
+      ],
+      "particles": [
+        [
+          "sparkles_gold",
+          34
+        ],
+        [
+          "bokeh_gold",
+          10
+        ]
+      ],
+      "palette": [
+        "#D8B65A",
+        "#1E1B1E",
+        "#E6D3A3",
+        "#8B1E3F"
+      ]
+    },
+    "E4": {
+      "grade": {
+        "contrast": 1.02,
+        "saturation": 1.06,
+        "warmth": 0.03,
+        "shadow_tint": [
+          8,
+          4,
+          10
+        ],
+        "lift": 12
+      },
+      "glow": 0.35,
+      "vignette": 0.14,
+      "decor": [],
+      "particles": [
+        [
+          "petals_rose",
+          30
+        ]
+      ],
+      "palette": [
+        "#D2E3BE",
+        "#FBF6E8",
+        "#D9B65C",
+        "#F7C6CE"
+      ]
+    },
+    "E5": {
+      "grade": {
+        "contrast": 1.12,
+        "saturation": 1.1,
+        "warmth": 0.05,
+        "shadow_tint": [
+          12,
+          0,
+          6
+        ],
+        "lift": 0
+      },
+      "glow": 0.6,
+      "vignette": 0.4,
+      "decor": [
+        "chandelier_bokeh"
+      ],
+      "particles": [
+        [
+          "bokeh_gold",
+          14
+        ],
+        [
+          "sparkles_gold",
+          26
+        ]
+      ],
+      "palette": [
+        "#A8132B",
+        "#D8A93B",
+        "#141214",
+        "#F1CE6A"
+      ]
+    }
+  }
+}

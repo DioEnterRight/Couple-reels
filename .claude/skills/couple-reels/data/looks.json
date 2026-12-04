@@ -1,0 +1,204 @@
+{
+  "_doc": "Wardrobe presets (the dressed-up looks) for Abhishek and Vidhi - NOT events, no dates, no venue. One outfit per character per preset, drawn in assets/characters/<who>/outfits/<E#>/; a script names only `outfit` (E1-E5) and code looks the clothes up here, so a model can never mix them. Casual looks C1/C2 live in data/sets.json. Use: E1 game day (sporty), E2-E4 as wedding GUESTS (mehendi / sangeet / day wedding - the gossip-at-a-shaadi episodes), E5 = their imagined future wedding (dream sequences only: Vidhi's red saree reads bridal, so never put E5 on them as guests).",
+  "couple": {
+    "girl": "vidhi",
+    "boy": "abhishek"
+  },
+  "looks": {
+    "E1": {
+      "name": "Game Day",
+      "name_hi": "गेम डे",
+      "style": "Sporty Chic",
+      "style_hi": "स्पोर्टी शिक",
+      "slug": "game-day",
+      "time_of_day": "night",
+      "theme": "Fun, Games, Friendly Competition",
+      "mood": "playful rivalry, high energy, cheeky challenge",
+      "music_mood": "upbeat_sport",
+      "bpm": 118,
+      "outfits": {
+        "vidhi": {
+          "locked": "athleisure tracksuit co-ord with comfortable sneakers",
+          "options": [
+            "athleisure tracksuit co-ord with comfortable sneakers"
+          ],
+          "confirmed": true,
+          "design": "dusty-lilac zip jacket + joggers co-ord, white side stripes, white tee, white canvas sneakers (no leather), small gold hoops"
+        },
+        "abhishek": {
+          "locked": "athleisure tracksuit co-ord with sneakers",
+          "options": [
+            "athleisure tracksuit co-ord with sneakers"
+          ],
+          "confirmed": true,
+          "design": "navy zip jacket + joggers co-ord with lilac and white stripes (matches Vidhi's lilac), white canvas sneakers"
+        }
+      },
+      "crowd_wardrobe": "sporty casual: tracksuits, hoodies, tees, sneakers, caps",
+      "suggested_motions": [
+        "challenge_point",
+        "fist_pump",
+        "high_five",
+        "victory_jump",
+        "bhangra_shoulders",
+        "clap"
+      ]
+    },
+    "E2": {
+      "name": "Mehendi Day",
+      "name_hi": "मेहंदी डे",
+      "style": "Floral Fusion",
+      "style_hi": "फ्लोरल फ्यूज़न",
+      "slug": "mehendi-day",
+      "time_of_day": "day",
+      "theme": "Celebrate colours of the world, Vibrant Prints, Pastel Colours, Playful Silhouettes, Carnival full of Colour and Character",
+      "mood": "joyful carnival, bright, colourful",
+      "music_mood": "carnival_fusion",
+      "bpm": 112,
+      "outfits": {
+        "vidhi": {
+          "locked": "pastel green lehenga, vibrant floral printed blouse, colourful tassel dupatta",
+          "options": [
+            "pastel green lehenga, vibrant floral printed blouse, colourful tassel dupatta"
+          ],
+          "confirmed": true,
+          "design": "mint lehenga with rainbow gota border, fuchsia blouse with big yellow/orange/teal flowers and puff sleeves, sheer dupatta with multicolour tassels, beaded tassel jhumkas, embroidered fabric juttis"
+        },
+        "abhishek": {
+          "locked": "pastel pink suit with vibrant floral print, white shirt",
+          "options": [
+            "pastel pink suit with vibrant floral print, white shirt"
+          ],
+          "confirmed": true,
+          "design": "pastel pink suit with big vibrant flowers on the jacket, white open-collar shirt, plain pink trousers, cream loafers, yellow pocket square"
+        }
+      },
+      "crowd_wardrobe": "global fusion: vibrant prints, pastels, carnival colours",
+      "suggested_motions": [
+        "twirl",
+        "sway",
+        "wave",
+        "hand_heart",
+        "clap",
+        "thumka"
+      ]
+    },
+    "E3": {
+      "name": "Sangeet Night",
+      "name_hi": "संगीत नाइट",
+      "style": "Retro Glam",
+      "style_hi": "रेट्रो ग्लैम",
+      "slug": "sangeet-night",
+      "time_of_day": "night",
+      "theme": "Music & Dance, Timeless Style",
+      "mood": "golden-era glamour, dance floor, sparkle",
+      "music_mood": "retro_dance",
+      "bpm": 124,
+      "outfits": {
+        "vidhi": {
+          "locked": "vintage-inspired lehenga, golden-era glamour",
+          "options": [
+            "vintage-inspired lehenga, golden-era glamour"
+          ],
+          "confirmed": true,
+          "design": "champagne-gold sequined lehenga with black velvet-look border and gold zari, black sequinned sweetheart blouse with 3/4 sleeves, sheer gold net dupatta, gold chandbalis, pearl choker, gold heels"
+        },
+        "abhishek": {
+          "locked": "retro-chic suit",
+          "options": [
+            "retro-chic suit"
+          ],
+          "confirmed": true,
+          "design": "golden-era look: champagne jacket with wide black satin lapels, black bow tie, white shirt, black flared trousers, gold pocket square and watch chain (pairs with Vidhi's black and gold)"
+        }
+      },
+      "crowd_wardrobe": "retro glam: sequins, satin, bow ties, classic suits",
+      "suggested_motions": [
+        "retro_twist",
+        "couple_sway",
+        "thumka",
+        "point_cam",
+        "twirl",
+        "shoulder_shimmy"
+      ]
+    },
+    "E4": {
+      "name": "Day Wedding",
+      "name_hi": "डे वेडिंग",
+      "style": "Pastel Elegance",
+      "style_hi": "पेस्टल एलिगेंस",
+      "slug": "day-wedding",
+      "time_of_day": "day",
+      "theme": "Day of Timeless Elegance",
+      "mood": "graceful, soft light, emotional, royal",
+      "music_mood": "shehnai_soft",
+      "bpm": 96,
+      "outfits": {
+        "vidhi": {
+          "locked": "soft pastel powder-blue flowing lehenga, lightly embellished",
+          "options": [
+            "soft pastel powder-blue flowing lehenga, lightly embellished"
+          ],
+          "confirmed": true,
+          "design": "powder-blue lehenga (changed from pistachio on the couple's request, Dec 2026) with ivory + silver buttis and a scalloped silver border, matching blouse with sheer elbow sleeves, ivory dupatta with silver edge, silver jhumkas + maang tikka, polki necklace, low bun with gajra, mehendi"
+        },
+        "abhishek": {
+          "locked": "refined jodhpuri bandhgala in soft pastel",
+          "options": [
+            "refined jodhpuri bandhgala in soft pastel"
+          ],
+          "confirmed": true,
+          "design": "powder-blue bandhgala with ivory buttis and silver buttons (matches Vidhi), ivory jodhpurs, ivory-silver mojaris, pearl kanthi mala, powder-blue safa with jewelled brooch (no feather)"
+        }
+      },
+      "crowd_wardrobe": "ethereal elegance: soft pastels, light embellishment, safas for some men",
+      "suggested_motions": [
+        "namaste",
+        "shy_smile",
+        "sway",
+        "bow",
+        "hand_heart",
+        "clap"
+      ]
+    },
+    "E5": {
+      "name": "Shaadi Night",
+      "name_hi": "शादी नाइट",
+      "style": "Festive Grandeur",
+      "style_hi": "फ़ेस्टिव ग्रैंड्योर",
+      "slug": "shaadi-night",
+      "time_of_day": "night",
+      "theme": "Evening of Sophistication, Night of Grandeur",
+      "mood": "grand, romantic, candle-lit, sophisticated",
+      "music_mood": "grand_romantic",
+      "bpm": 84,
+      "outfits": {
+        "vidhi": {
+          "locked": "statement saree",
+          "options": [
+            "statement saree"
+          ],
+          "confirmed": true,
+          "design": "crimson-red bridal saree with wide gold zari border and buttis, seedha (front) pallu, red-and-gold elbow-sleeve blouse, kundan choker and long rani haar, matha patti, kundan jhumkas, mehendi, red-gold bangles"
+        },
+        "abhishek": {
+          "locked": "classic tuxedo",
+          "options": [
+            "classic tuxedo"
+          ],
+          "confirmed": true,
+          "design": "black tuxedo, satin peak lapels and trouser stripe, white shirt, black bow tie, red pocket square (matches Vidhi's saree), black shoes"
+        }
+      },
+      "crowd_wardrobe": "black-tie grandeur: gowns, tuxedos, regal sarees, bandhgalas",
+      "suggested_motions": [
+        "couple_sway",
+        "slow_twirl",
+        "hand_heart",
+        "bow",
+        "toast",
+        "look_at_partner"
+      ]
+    }
+  }
+}

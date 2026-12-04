@@ -1,0 +1,80 @@
+# Every morning at 6:01 AM India time: render that day's reels (content/<date>/, Hindi/Hinglish) and publish
+# them as a GitHub Release "reels-<date>", so the MP4s download straight to your phone from the Releases page.
+# Manual run: Actions -> daily reels -> Run workflow (any date, e.g. to render tomorrow's in advance).
+# Voices: add the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions) for Gemini Flash TTS.
+# Cost: ~10-15 runner minutes per reel (2 a day) (3D sets, 4 cores). Public repo = free; private = 2,000 free min/month
+# covers about 3-4 reels a day for a few weeks - make the repo public or add minutes for 4-5 a day.
+name: daily reels
+on:
+  schedule:
+    - cron: "31 0 * * *"            # 00:31 UTC = 06:01 IST
+  workflow_dispatch:
+    inputs:
+      date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
+permissions:
+  contents: write
+env:
+  T: .claude/skills/couple-reels/tools
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      day: ${{ steps.d.outputs.day }}
+      matrix: ${{ steps.d.outputs.matrix }}
+      count: ${{ steps.d.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: d
+        run: |
+          DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(python3 -c "import glob,json,os;print(json.dumps({'reel':sorted({os.path.basename(f)[:-15] for f in glob.glob('content/$DAY/*.hi.script.json')})}))")" >> "$GITHUB_OUTPUT"
+          echo "count=$(ls content/$DAY/*.hi.script.json 2>/dev/null | wc -l)" >> "$GITHUB_OUTPUT"
+          ls content/$DAY || echo "no reels planned for $DAY"
+  reel:
+    needs: list
+    if: needs.list.outputs.count != '0'
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.list.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 && pip install pillow numpy edge-tts kokoro-onnx soundfile
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/kokoro, key: kokoro-v1.0}
+      - name: Offline voice model (fallback when edge-tts is unreachable)
+        run: |
+          mkdir -p ~/.cache/kokoro && cd ~/.cache/kokoro
+          U=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -s kokoro-v1.0.onnx ] || curl -sSL -o kokoro-v1.0.onnx $U/kokoro-v1.0.onnx
+          [ -s voices-v1.0.bin ] || curl -sSL -o voices-v1.0.bin $U/voices-v1.0.bin
+      - uses: actions/cache@v4                     # Gemini takes already paid for (same line + voice + direction)
+        with: {path: out/cache/gemini, key: "gemini-tts-${{ matrix.reel }}-${{ github.run_id }}", restore-keys: "gemini-tts-"}
+      - name: Render ${{ matrix.reel }}
+        env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}     # Gemini Flash TTS voices; without it: edge-tts / Kokoro
+        run: |
+          python3 $T/reel.py content/${{ needs.list.outputs.day }}/${{ matrix.reel }} --out out/reels --jobs 4
+          python3 $T/cover.py --auto out/work/${{ needs.list.outputs.day }}/${{ matrix.reel }}/hi/plan.json out/reels/${{ needs.list.outputs.day }}/${{ matrix.reel }}_cover.png || true
+      - uses: actions/upload-artifact@v4
+        with: {name: "reel-${{ matrix.reel }}", path: "out/reels/*/*"}
+  publish:
+    needs: [list, reel]
+    if: always() && needs.list.outputs.count != '0'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "reel-*", merge-multiple: true, path: reels/}
+      - name: Release reels-${{ needs.list.outputs.day }}
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          DAY=${{ needs.list.outputs.day }}
+          { echo "Reels for $DAY (Hinglish) + covers. Captions: content/$DAY/captions.json"; echo; grep "^| $DAY " content/CALENDAR.md || true; } > notes.md
+          if gh release view "reels-$DAY" >/dev/null 2>&1; then     # re-run: replace the videos, keep posted-NN.json marks
+            gh release upload "reels-$DAY" reels/$DAY/* --clobber
+          else
+            gh release create "reels-$DAY" reels/$DAY/* --title "Reels $DAY" --notes-file notes.md
+          fi

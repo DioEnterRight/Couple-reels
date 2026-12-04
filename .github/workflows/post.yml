@@ -1,0 +1,64 @@
+# Instagram auto-post for @FlatFrameDocs: 2 reels a day (India time 13:01 -> reel 01, 20:01 -> reel 02). Takes the MP4
+# from the Release "reels-<date>" that daily.yml made at 06:01, the caption from content/<date>/captions.json, posts it
+# with tools/post_instagram.py, and marks it posted (asset posted-NN.json on the release) so nothing posts twice.
+# Needs repo secrets IG_ACCESS_TOKEN + IG_USER_ID (INSTAGRAM_SETUP.md). Turn off: repo variable IG_AUTOPOST = off.
+# Manual: Actions -> post to instagram -> Run workflow (date + slot, or "dry run" to test without posting).
+name: post to instagram
+on:
+  schedule:
+    - cron: "31 7 * * *"            # 13:01 IST -> 01
+    - cron: "31 14 * * *"           # 20:01 IST -> 02
+  workflow_dispatch:
+    inputs:
+      date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
+      slot: {description: "01 or 02 (blank = by the clock)", required: false, default: ""}
+      dry: {description: "dry run (no post)", type: boolean, default: false}
+permissions:
+  contents: write
+concurrency: {group: instagram-post, cancel-in-progress: false}
+env:
+  T: .claude/skills/couple-reels/tools
+jobs:
+  post:
+    if: vars.IG_AUTOPOST != 'off'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - id: pick
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
+          SLOT="${{ inputs.slot }}"
+          if [ -z "$SLOT" ]; then
+            H=$(date -u +%H); H=$((10#$H))
+            if [ $H -lt 12 ]; then SLOT=01; else SLOT=02; fi
+          fi
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+          if gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "posted-$SLOT.json"; then
+            echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "reel $SLOT of $DAY is already posted"
+          fi
+      - name: Get reel ${{ steps.pick.outputs.slot }} of ${{ steps.pick.outputs.day }}
+        if: steps.pick.outputs.skip != 'yes'
+        id: get
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          DAY=${{ steps.pick.outputs.day }}; SLOT=${{ steps.pick.outputs.slot }}
+          mkdir -p reel
+          gh release download "reels-$DAY" --pattern "${SLOT}_*.mp4" -D reel || { echo "::error::reel $SLOT of $DAY is not rendered yet (daily reels job)"; exit 1; }
+          F=$(ls reel/*.mp4 | head -1); NAME=$(basename "$F" .mp4)
+          python3 -c "import json,sys; print(json.load(open('content/$DAY/captions.json', encoding='utf-8'))['$NAME'])" > caption.txt
+          echo "file=$F" >> "$GITHUB_OUTPUT"; echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "url=https://github.com/${{ github.repository }}/releases/download/reels-$DAY/$NAME.mp4" >> "$GITHUB_OUTPUT"
+      - name: Post to Instagram
+        if: steps.pick.outputs.skip != 'yes'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DAY=${{ steps.pick.outputs.day }}; SLOT=${{ steps.pick.outputs.slot }}
+          ARGS="${{ steps.get.outputs.file }} --caption-file caption.txt --out posted-$SLOT.json"
+          case "$IG_ACCESS_TOKEN" in IG*) ARGS="$ARGS --video-url ${{ steps.get.outputs.url }}";; esac
+          if [ "${{ inputs.dry }}" = "true" ]; then python3 $T/post_instagram.py $ARGS --dry-run; exit 0; fi
+          python3 $T/post_instagram.py $ARGS
+          gh release upload "reels-$DAY" "posted-$SLOT.json" --clobber

@@ -1,0 +1,164 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:contact_name",
+  "post_date": "2026-12-07",
+  "video_id": "2026-12-07-contact_name-E1",
+  "title": "Phone mein mera naam kya hai?",
+  "beats": [
+    {
+      "line": "तुम्हारे फ़ोन में मेरा नाम क्या सेव है?",
+      "caption": "Tumhare phone mein mera naam kya save hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Phone mein naam kya hai?",
+      "set": "boutique",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "line": "कुछ नहीं… बस विधि।",
+      "caption": "Kuch nahi… bas Vidhi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "फ़ोन दिखाओ।",
+      "caption": "Phone dikhao.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.6,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "अच्छा ठीक है… बॉस।",
+      "caption": "Achha theek hai… Boss.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "proud"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "बिल्कुल सही सेव किया है।",
+      "caption": "Bilkul sahi save kiya hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "और तुम्हारे फ़ोन में मेरा?",
+      "caption": "Aur tumhare phone mein mera?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "वो… सीक्रेट है।",
+      "caption": "Wo… secret hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "whisper",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft"
+    },
+    {
+      "line": "कमेंट करो, तुम्हारे फ़ोन में उनका नाम क्या है!",
+      "caption": "Comment karo, tumhare phone mein unka naam kya hai!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Unka naam kya save hai?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ]
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C2"
+}

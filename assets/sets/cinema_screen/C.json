@@ -1,0 +1,202 @@
+{
+ "name": "cinema_screen",
+ "variant": "C",
+ "time_of_day": "night",
+ "kind": "casual",
+ "clear": "#0b0508",
+ "planes": [
+  {
+   "img": "assets/sets/tex/screen_trailer.png",
+   "p00": [
+    -4.6,
+    10,
+    5.4
+   ],
+   "p10": [
+    4.6,
+    10,
+    5.4
+   ],
+   "p01": [
+    -4.6,
+    10,
+    1.4
+   ],
+   "order": 10
+  },
+  {
+   "img": "assets/sets/tex/cinema_screen_wall.png",
+   "p00": [
+    -8,
+    10.2,
+    7.0
+   ],
+   "p10": [
+    8,
+    10.2,
+    7.0
+   ],
+   "p01": [
+    -8,
+    10.2,
+    0
+   ],
+   "order": 10.2
+  },
+  {
+   "img": "assets/sets/tex/cinema_side.png",
+   "p00": [
+    -8,
+    -4,
+    7.0
+   ],
+   "p10": [
+    -8,
+    10.5,
+    7.0
+   ],
+   "p01": [
+    -8,
+    -4,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/cinema_side.png",
+   "p00": [
+    8,
+    10.5,
+    7.0
+   ],
+   "p10": [
+    8,
+    -4,
+    7.0
+   ],
+   "p01": [
+    8,
+    10.5,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/dark_ceiling.png",
+   "p00": [
+    -8,
+    -4,
+    7.0
+   ],
+   "p10": [
+    8,
+    -4,
+    7.0
+   ],
+   "p01": [
+    -8,
+    10.5,
+    7.0
+   ],
+   "order": 0.4,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/cinema_carpet.png",
+   "p00": [
+    -8,
+    10.5,
+    0.0
+   ],
+   "p10": [
+    8,
+    10.5,
+    0.0
+   ],
+   "p01": [
+    -8,
+    -4,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/seat_backs_behind.png",
+   "x": 0,
+   "y": 1.0,
+   "h": 1.5,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/seat_backs_behind.png",
+   "x": 0,
+   "y": 2.25,
+   "h": 1.5,
+   "z": -0.3,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/seat_backs_behind.png",
+   "x": 0,
+   "y": 3.5,
+   "h": 1.5,
+   "z": -0.6,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/seat_backs_behind.png",
+   "x": 0,
+   "y": 4.75,
+   "h": 1.5,
+   "z": -0.8999999999999999,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/seat_backs_behind.png",
+   "x": 0,
+   "y": 6.0,
+   "h": 1.5,
+   "z": -1.2,
+   "anchor": "bottom",
+   "shadow": false
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    0,
+    9.9,
+    3.4
+   ],
+   "r": 1.2,
+   "color": "#8A7BFF",
+   "k": 0.12,
+   "flicker": 0.0
+  }
+ ],
+ "crowd_zones": [],
+ "foreground": [],
+ "couple": {
+  "hidden": true
+ },
+ "view": {
+  "look": [
+   0.0,
+   10.0,
+   3.3
+  ],
+  "dist": 12.5,
+  "h": 2.4,
+  "lens": 24.0
+ }
+}

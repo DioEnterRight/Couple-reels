@@ -1,0 +1,8 @@
+out/
+__pycache__/
+*.pyc
+assets/characters/*/build/
+*.blend1
+.DS_Store
+.env
+*.key

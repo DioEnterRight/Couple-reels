@@ -1,0 +1,151 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:sorry",
+  "post_date": "2026-12-10",
+  "video_id": "2026-12-10-sorry-E1",
+  "title": "Sorry kaun bolta hai?",
+  "beats": [
+    {
+      "line": "लड़ाई के बाद सॉरी हमेशा कौन बोलता है?",
+      "caption": "Ladai ke baad sorry hamesha kaun bolta hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Sorry kaun bolta hai?",
+      "set": "cinema",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "line": "मैं।",
+      "caption": "Main.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.6,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "और गलती किसकी होती है?",
+      "caption": "Aur galti kiski hoti hai?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "वो भी… मेरी।",
+      "caption": "Wo bhi… meri.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.0,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "इसीलिए तो तुमसे प्यार है।",
+      "caption": "Isiliye toh tumse pyaar hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.2,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft"
+    },
+    {
+      "line": "ये कॉम्प्लिमेंट था ना?",
+      "caption": "Ye compliment tha na?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "तुम्हारी जोड़ी में सॉरी कौन बोलता है? कमेंट करो!",
+      "caption": "Tumhari jodi mein sorry kaun bolta hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.7,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Comment: sorry kaun bolta hai?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ]
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C1"
+}

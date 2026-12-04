@@ -1,0 +1,17 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pillow numpy
+      - name: Build rigs, test, validate every script
+        run: |
+          T=.claude/skills/couple-reels/tools
+          python3 $T/prep_assets.py
+          python3 .claude/skills/couple-reels/tests/test_skill.py
+          python3 $T/validate.py data
+          for f in scripts/*.hi.script.json content/*/*.hi.script.json; do python3 $T/validate.py script "$f"; done

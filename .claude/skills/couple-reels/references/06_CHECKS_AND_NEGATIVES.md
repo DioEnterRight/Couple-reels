@@ -1,0 +1,51 @@
+# Checks, negatives and mistakes — read first
+
+## Hard rules (code-enforced; a single ERROR means the work is not done)
+| rule | checked by |
+|---|---|
+| exactly Vidhi + Abhishek as characters; crowd only from the outfit's crowd folder (casual sets: crowd/C) | validate.py plan |
+| casual looks C1/C2 only in casual sets; palace sets always show the script's outfit (per shot) | validate.py script / plan |
+| face/hair/body from base/ only; no per-video face generation; art never mirrored | prep_assets.py, motions.mirror_pose |
+| one outfit per look, no clothes field in a script, no other look's clothes named | validate.py script / plan |
+| no animal words (en / hi / Hinglish), crowd names, overlays; sets, props + crowd eyeballed | validate.py, check_assets.py |
+| Hindi/Hinglish only. Voice line: Devanagari only, numbers in words. Screen (title, captions, cards): Roman Hinglish; every spoken line subtitled | validate.py script |
+| names spelled Vidhi / विधि, Abhishek / अभिषेक | validate.py script |
+| 1080x1920, 30 fps, 25-45 s (incl. 3.5 s end card) | validate.py plan, finish.py (ffprobe) |
+| overlays inside the safe zone (x 8-92 %, y 12-80 %), never on faces | finish.py |
+| Subtitle shows every name the voice says (Vidhi / Abhishek) | validate.py script |
+
+## Negative prompt (for ANY image tool used while designing art; data/banned.json)
+face change, different face, face morphing, morph, warped face, extra fingers, missing fingers, fused fingers,
+extra limbs, extra arms, extra legs, deformed hands, asymmetric eyes, inconsistent hairstyle, different hairstyle,
+different outfit, outfit from another look, mixed outfits, body shape change, animal, pet, horse, elephant, bird,
+peacock motif, text artifacts, watermark, logo.
+The render itself needs no negative prompt: it draws only your layers, so faces cannot morph and fingers cannot multiply.
+
+## Mistakes list (add one line each time a mistake happens; never repeat one)
+- M01 Outfit of one look shown in another → outfits come only from data/looks.json by outfit.
+- M02 A face redrawn or generated per video drifts → identity lives in base/ and is never regenerated.
+- M03 An animal slipped in (baraat ghodi, peacock décor, pet in the crowd) → banned words + set/prop/crowd eyeball checks.
+- M04 Mirroring the art flipped the hair parting → mirror the motion, never the art.
+- M05 Hindi TTS spelled English words letter by letter → Hindi voice lines in Devanagari only (डांस, म्यूज़िक).
+- M06 A model typed a wrong date → dates/times/venue on screen come from data only; spoken dates are checked.
+- M07 End card covered the couple's faces → end card on the wide shot, above their heads.
+- M08 Thumka hand crossed the face → arm curves above the head (motions.py).
+- M09 Crowd too sharp on wide lenses, read as extra cast → crowd 3-9 m back, f/0.8-1.1 (make_plan.py SHOTS).
+- M10 Blender 4.4+ ignored batch keyframes (unbound action slot) → bake() binds the slot.
+- M11 English and Hindi timed differently, two full renders → shared beat seconds (`--fixed-timing`), render once.
+- M12 Stick-figure / pipe-hand characters looked cheap → chibi kit with real hands, tapered limbs (art/chibi/kit.py).
+- M13 cairosvg merged clip-path children with opposite winding → unshaded discs at joints; limb() winds clockwise.
+- M14 Floor decals (petal runner, rangoli, light pools) drawn UNDER the floor → decal `order` must be below the floor's.
+- M15 Seated close-ups shot through the mocktail glasses → table props sit at the table ends; seated framings.
+- M16 ^^ closed "happy" eyes on happy/love/proud kept the eyes shut for whole reels (user: "eyes closed every time") →
+  eyes OPEN in every expression except a short `laugh`; natural blinks (2-5 s, sometimes double) + glances at the
+  partner while listening (animatic.py eyes_at).
+- M17 Three wide shots in a row at the end of a reel felt flat → date on a two-shot drift, CTA on a medium pull-out.
+- M18 Photo plates did not match the drawn characters → every set is drawn in the characters' own style.
+
+## Judge (after code checks pass): prompts/judge.md
+- M19 Trousers drawn with a V outline at the crotch looked like a diaper → pelvis_layer: hip strokes, fly seam, folds.
+- M20 English TTS said "Vidhi"/"Abhishek" wrong → Hindi/Hinglish only; names in Devanagari for the voice.
+- M21 Scripts translated from English sounded stiff → write the Hinglish dialogue first (setup, push-back, punchline).
+- M22 Every reel pitched an event → pure couple episodes (bf/gf + shaadi gossip), end card = the page.
+- M23 Listener faces got overwritten by look_at_partner gazes → listeners idle/react; the eyes find the speaker by themselves.

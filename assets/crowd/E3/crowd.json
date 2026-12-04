@@ -1,0 +1,116 @@
+{
+  "people": [
+    {
+      "file": "crowd_01.png",
+      "height_m": 1.572,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_saree"
+    },
+    {
+      "file": "crowd_02.png",
+      "height_m": 1.889,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_suit"
+    },
+    {
+      "file": "crowd_03.png",
+      "height_m": 1.661,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_saree"
+    },
+    {
+      "file": "crowd_04.png",
+      "height_m": 1.878,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_suit"
+    },
+    {
+      "file": "crowd_05.png",
+      "height_m": 1.686,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_gown"
+    },
+    {
+      "file": "crowd_06.png",
+      "height_m": 1.808,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_suit"
+    },
+    {
+      "file": "crowd_07.png",
+      "height_m": 1.686,
+      "tags": [
+        "adult",
+        "woman",
+        "elder"
+      ],
+      "outfit": "f_saree"
+    },
+    {
+      "file": "crowd_08.png",
+      "height_m": 1.781,
+      "tags": [
+        "adult",
+        "man",
+        "elder"
+      ],
+      "outfit": "m_suit"
+    },
+    {
+      "file": "crowd_09.png",
+      "height_m": 1.661,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_gown"
+    },
+    {
+      "file": "crowd_10.png",
+      "height_m": 1.855,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_suit"
+    },
+    {
+      "file": "crowd_11.png",
+      "height_m": 1.665,
+      "tags": [
+        "adult",
+        "woman"
+      ],
+      "outfit": "f_lehenga"
+    },
+    {
+      "file": "crowd_12.png",
+      "height_m": 1.813,
+      "tags": [
+        "adult",
+        "man"
+      ],
+      "outfit": "m_suit"
+    }
+  ],
+  "no_animals_checked": true,
+  "_doc": "made by art/chibi/crowd.py; every card looked at: people only, no animals, no animal prints"
+}

@@ -1,0 +1,48 @@
+# Abhishek & Vidhi — couple reels for @FlatFrameDocs
+
+9:16 (1080x1920, 30 fps, 25-45 s) animated Hinglish reels about a fictional couple, **Abhishek & Vidhi**: bf/gf banter
+on dates and gossip at the weddings they go to as guests. Their own chibi character cards (same face and body in
+every reel, one locked outfit per look) act and dance in 3D drawn sets — a restaurant, a cinema and a boutique for
+date life, a storybook wedding palace with well-dressed guests for the shaadi episodes. Voice = Hinglish (Gemini Flash
+TTS), every spoken line subtitled in Roman Hinglish, page end card. Voice only (add music in Instagram). No animals.
+
+| file | what |
+|---|---|
+| `CHECKLIST.md` | what is built, what needs you |
+| `INSTAGRAM_SETUP.md` | Gemini + Meta keys for auto-posting (one time, ~20 min) |
+| `ASSET_GUIDE.md` | how the characters, expressions, dances, crowd and sets are made |
+| `.claude/skills/couple-reels/` | the skill: rules, data, tools, prompts, tests |
+| `content/` | **the posting plan**: 24 reels (4-15 Dec, 2 a day), `CALENDAR.md`, `SCRIPTS.md` (all dialogue), captions |
+| `scripts/` | two example scripts (`shaadi.hi.script.json`, `bfgf.hi.script.json`) |
+| `assets/` | art: Abhishek + Vidhi (7 looks each), guests, 3D sets + props, motions, fonts |
+| `art/` | the code that draws it all: `art/chibi/` (people), `art/sets/` (sets and props) |
+
+## The show
+Every day two reels: one **shaadi gossip** episode (the aunty's question, "khana kab khulega?", the same-lehenga
+emergency, the uncle's one dance step, the late dulha, the photographer...) and one **bf/gf** episode (first message,
+late replies, "ek bite doge?", who says sorry, rapid fire, pahaad ya beach...). Every reel: a hook card in 2 s, a
+punchline, a sweet beat or a dance/reveal, a question for the comments, and the end card
+"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". Episodes live in `tools/content.py`
+(`python3 $T/content.py list`); the page and hashtags in `data/brand.json`.
+
+## Daily, automatic
+**Actions -> daily reels** renders the day's reels + covers at 6:01 AM India time (Releases -> reels-<date>) and
+**Actions -> post to instagram** posts them at 13:01 and 20:01 with their captions (`content/<date>/captions.json`).
+Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`). Pause posting: repo variable
+`IG_AUTOPOST=off`. Run either workflow by hand for any date.
+
+## By hand
+```bash
+pip install -r requirements.txt                       # + ffmpeg
+T=.claude/skills/couple-reels/tools
+export GEMINI_API_KEY=...                             # optional: Gemini voices (else edge-tts, else offline Kokoro)
+python3 $T/reel.py content/2026-12-04/01_aunty_sawaal_E4      # one reel -> out/reels/2026-12-04/01_aunty_sawaal_E4.mp4
+python3 $T/reel.py content/2026-12-04                         # that day's reels
+python3 $T/cover.py --auto out/work/2026-12-04/01_aunty_sawaal_E4/hi/plan.json cover.png   # 1080x1920 cover
+python3 $T/content.py calendar 2026-12-16 2026-12-31 --per-day 2   # plan more days (episodes repeat in ORDER)
+python3 art/chibi/build_all.py && python3 art/sets/build_sets.py  # redraw people and sets (needs cairosvg)
+python3 .claude/skills/couple-reels/tests/test_skill.py
+```
+Director vocabulary per beat: `set`, `shot` (10 framings), `move` (17 camera moves), `trans` (whip/flash/zoom/spin/
+blur), `duet` (14 couple dances), skit motions (talk, shrug, facepalm, think, whisper, eat_popcorn...), `slowmo`,
+`fx` (confetti, fireworks, petal_shower, sparkle_burst, light_sweep, hearts, speed_lines), cards `hook question reveal cta`.

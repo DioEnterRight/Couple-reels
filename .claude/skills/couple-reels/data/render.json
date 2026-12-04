@@ -1,0 +1,30 @@
+{
+  "_doc": "Locked delivery spec. validate.py and finish.py enforce it.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "aspect": "9:16",
+  "min_seconds": 25,
+  "max_seconds": 45,
+  "safe_zone": {
+    "x": [
+      0.08,
+      0.92
+    ],
+    "y": [
+      0.12,
+      0.8
+    ],
+    "_doc": "titles and captions stay inside; the bottom 20 % is covered by Reels/Shorts UI"
+  },
+  "loudness_lufs": -14,
+  "music_duck_db": 18,
+  "engine": "CYCLES",
+  "samples": 12,
+  "denoise": true,
+  "preview": {
+    "width": 540,
+    "height": 960,
+    "samples": 8
+  }
+}

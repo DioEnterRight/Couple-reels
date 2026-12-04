@@ -1,0 +1,276 @@
+"""script.json (written by a model, one language) -> plan.json (everything the renderers need). Code decides here.
+
+  python3 tools/make_plan.py script.json out/<id>/plan.json [--words out/<id>/words.json --voice out/<id>/voice.mp3]
+         [--music assets/music/<file>] [--screen-script devanagari|roman] [--no-captions]
+
+WARDROBE LOCK: the script names only `outfit` (E1-E5, data/looks.json) and, for the casual sets, `look` (C1/C2); the
+outfit folders come from data here, never from the model. The end card is the page's (data/brand.json).
+"""
+import argparse
+import math
+import os
+import random
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import camera  # noqa: E402
+import visemes  # noqa: E402
+from common import ASSETS, REPO, load, read_json, write_json  # noqa: E402
+
+D = 4.2                 # camera -> couple (m)
+X = {"vidhi": 0.42, "abhishek": -0.42}      # bride on the groom's left = viewer's right
+# Crowd focus is a per-scene choice, not "always blurred": the f-stop above is multiplied by this.
+#   sharp   - guests' faces and outfits read clearly (group dance, everyone celebrating, wide reveals)
+#   natural - default: crisp in wide shots, softer as the lens closes in on the couple
+#   soft    - portrait look, crowd melts away (emotional close-ups, vows)
+CROWD_FOCUS = {"sharp": 2.5, "natural": 1.0, "soft": 0.25}
+# motions that are directional: which way they point when not mirrored (+1 viewer-right, -1 viewer-left)
+TOWARD = {"couple_sway": +1, "high_five": +1, "look_at_partner": -1}
+GAZE = {"vidhi": "look_right", "abhishek": "look_left"}     # eyes toward the partner (character's right/left)
+END_CARD_S = 3.5
+
+
+class PlanError(Exception):
+    pass
+
+
+def beat_times(script, words, fixed=False):
+    """[(start, end)] per beat. Default: real word timings win over the model's estimates. fixed=True keeps every beat
+    at its script `seconds` (the voice is placed inside its beat) so the English and Hindi versions share ONE picture:
+    render once, finish twice (finish.py checks the frame count)."""
+    out, t = [], 0.0
+    if fixed:
+        for i, b in enumerate(script["beats"]):
+            ws = [w for w in (words or []) if w.get("beat") == i]
+            dur = float(b.get("seconds", 3.0))
+            if ws and ws[-1]["end"] - ws[0]["start"] > dur - 0.2:
+                raise PlanError("beat %d voice runs %.2f s but the shared beat is %.2f s: shorten the line or lengthen "
+                                "the beat in BOTH language scripts" % (i + 1, ws[-1]["end"] - ws[0]["start"], dur))
+            out.append((t, t + dur))
+            t += dur
+        return out
+    for i, b in enumerate(script["beats"]):
+        ws = [w for w in (words or []) if w.get("beat") == i]
+        if ws:
+            s, e = ws[0]["start"], ws[-1]["end"] + 0.25
+            s = min(s, t) if out else 0.0
+            out.append((s, max(e, s + 0.8)))
+            t = out[-1][1]
+        else:
+            out.append((t, t + float(b.get("seconds", 3.0))))
+            t = out[-1][1]
+    return out
+
+
+def set_path(name, variant):
+    return os.path.join("assets", "sets", name, variant + ".json")
+
+
+def resolve_set(name, eid):
+    """set name + event -> (key "name/variant", json path, kind)"""
+    sets = load("sets")
+    if name in sets["casual_sets"]:
+        v = sets["casual_sets"][name]["variant"]
+        return "%s/%s" % (name, v), set_path(name, v), "casual"
+    if name not in sets["look_sets"][eid]:
+        raise PlanError("set %r is not an %s set %s (or a casual set %s)" % (name, eid, sets["look_sets"][eid], sorted(sets["casual_sets"])))
+    v = sets["variants"][name][eid]
+    return "%s/%s" % (name, v), set_path(name, v), "palace"
+
+
+def crowd_people(folder_id, set_json, seed, count):
+    """guests for one set: standing in its crowd zones (faces clear of the couple), or sitting in its seats"""
+    folder = os.path.join(ASSETS, "crowd", folder_id)
+    if not os.path.exists(os.path.join(folder, "crowd.json")):
+        return []
+    meta = read_json(os.path.join(folder, "crowd.json"))["people"]
+    st = read_json(os.path.join(REPO, set_json))
+    if not meta:
+        return []
+    rnd = random.Random(seed)
+    pool = meta[:]
+    rnd.shuffle(pool)
+    people = []
+    spots = st.get("crowd_spots") or []
+    if spots:
+        sp = spots[:]
+        rnd.shuffle(sp)
+        for i, (x, y, z) in enumerate(sp[:max(count, 8)]):
+            m = pool[i % len(pool)]
+            people.append({"file": os.path.relpath(os.path.join(folder, m["file"]), REPO), "height_m": m.get("height_m", 1.6),
+                           "x": x, "y": y, "z": z, "mirror": rnd.random() < 0.5})
+        return people
+    zones = st.get("crowd_zones") or []
+    if not zones:
+        return []
+    for i in range(count):
+        m = pool[i % len(pool)]
+        z = zones[i % len(zones)]
+        for _ in range(60):
+            x, y = rnd.uniform(*z["x"]), rnd.uniform(*z["y"])
+            if all(math.hypot(x - p["x"], y - p["y"]) > 0.75 for p in people):
+                break
+        people.append({"file": os.path.relpath(os.path.join(folder, m["file"]), REPO), "height_m": m.get("height_m", 1.7),
+                       "x": round(x, 3), "y": round(y, 3), "z": 0.0, "mirror": rnd.random() < 0.5})
+    return people
+
+
+def build(script, words=None, voice=None, music=None, screen_script=None, captions=True, seed=7, fixed=False):
+    ev_all = load("looks")
+    ev = ev_all["looks"].get(script.get("outfit"))
+    if ev is None:
+        raise PlanError("unknown outfit %r" % script.get("outfit"))
+    eid, lang = script["outfit"], script["lang"]
+    render = load("render")
+    times = beat_times(script, words, fixed)
+    seconds = round(times[-1][1] + END_CARD_S, 3)
+    tod = ev["time_of_day"]
+    setsdata = load("sets")
+    look = script.get("look")                                   # casual look (C1 / C2) for the casual sets
+    if look and look not in setsdata["looks"]:
+        raise PlanError("look %r is not one of %s" % (look, sorted(setsdata["looks"])))
+    cur = script["beats"][0].get("set") or setsdata["look_sets"][eid][0]
+    beat_sets, plan_sets = [], {}
+    for b in script["beats"]:
+        cur = b.get("set") or cur
+        key, path, kind = resolve_set(cur, eid)
+        if kind == "casual" and not look:
+            raise PlanError("set %r is a casual set: the script needs a casual look (\"look\": \"C1\" or \"C2\")" % cur)
+        beat_sets.append((key, kind))
+        plan_sets[key] = {"json": path, "kind": kind}
+    location = {"sets": sorted(plan_sets), "time_of_day": tod}
+
+    chars = []
+    for who in ("abhishek", "vidhi"):
+        rig = os.path.join("assets", "characters", who, "build", eid, "rig.json")      # <- the wardrobe lock
+        rigs = {eid: rig}
+        if look:
+            rigs[look] = os.path.join("assets", "characters", who, "build", look, "rig.json")
+        track, expr, speaking, vis = [], [], [], []
+        side = -1 if X[who] > 0 else +1            # where the partner stands (viewer side)
+        for i, b in enumerate(script["beats"]):
+            s, e = times[i]
+            mo = (b.get("motion") or {}).get(who) or ("duet_%s@%s" % (b["duet"], who) if b.get("duet") else "idle")
+            seg = {"start": round(s, 3), "motion": mo}
+            if mo in TOWARD and TOWARD[mo] != side:
+                seg["mirror"] = True
+            track.append(seg)
+            ex = (b.get("expr") or {}).get(who, "smile")
+            if mo == "look_at_partner":
+                ex = GAZE[who]
+            expr.append({"start": round(s, 3), "expr": ex})
+            if b.get("speaker") == who:
+                speaking.append([round(s, 3), round(e, 3)])
+                ws = [w for w in (words or []) if w.get("beat") == i]
+                vis += visemes.track(ws, render["fps"])
+        last = times[-1][1]
+        track.append({"start": round(last, 3), "motion": script.get("end_motion", {}).get(who, "sway")})
+        expr.append({"start": round(last, 3), "expr": "smile"})
+        warp = [[round(times[i][0], 3), round(times[i][1], 3), float(b["slowmo"])]
+                for i, b in enumerate(script["beats"]) if b.get("slowmo")]
+        chars.append({"who": who, "rig": rig, "rigs": rigs, "x": X[who], "y": 0.0, "track": track, "expr": expr,
+                      "speaking": speaking, "visemes": vis, "seed": 1.3 if who == "vidhi" else 0.4, "timewarp": warp})
+
+    inserts = setsdata.get("inserts", {})
+    shots = []
+    for i, b in enumerate(script["beats"]):
+        key, kind = beat_sets[i]
+        stj = read_json(os.path.join(REPO, plan_sets[key]["json"]))
+        name = b.get("shot", "two_shot")
+        focus = b.get("crowd_focus") or script.get("crowd", {}).get("focus", "natural")
+        f0 = camera.FRAMES.get(name, camera.FRAMES["two_shot"])
+        sh = {"name": name, "set": key, "look": look if kind == "casual" else eid,
+              "fstop": round(f0["fstop"] * CROWD_FOCUS[focus], 3), "lens": f0["lens"],
+              "start": round(times[i][0], 3), "end": round(times[i][1], 3), "crowd_focus": focus,
+              "move": b.get("move", "slow_push"), "trans": b.get("trans", "cut")}
+        if stj.get("couple", {}).get("seated"):
+            sh["seated_dz"] = camera.SEATED_DZ
+        if b.get("side"):
+            sh["frame"] = {"side": float(b["side"])}
+        if name == "insert":
+            tgt = inserts.get(key, {}).get(b.get("insert", ""))
+            if tgt is None:
+                raise PlanError("beat %d insert %r: %s has inserts %s" % (i + 1, b.get("insert"), key, sorted(inserts.get(key, {}))))
+            sh["frame"] = {"look": tgt["look"], "dist": tgt["dist"], "h": tgt["look"][2] + tgt.get("rise", 0.25), "lens": tgt["lens"]}
+            sh["lens"] = tgt["lens"]
+        if stj.get("couple", {}).get("hidden") and name != "insert":
+            v = stj.get("view", {"look": [0, 6, 3.2], "dist": 10.0, "h": 2.0, "lens": 22.0})
+            sh["frame"] = dict(v)
+            sh["name"] = "set_view"
+        shots.append(sh)
+    lk, lkind = beat_sets[-1]
+    end = {"name": "wide", "set": lk, "look": look if lkind == "casual" else eid, "lens": camera.FRAMES["wide"]["lens"],
+           "fstop": camera.FRAMES["wide"]["fstop"], "start": round(times[-1][1], 3), "end": seconds, "push": 0.03,
+           "move": "pull_out", "trans": "flash"}
+    if read_json(os.path.join(REPO, plan_sets[lk]["json"])).get("couple", {}).get("hidden"):
+        end["set"], end["look"] = beat_sets[0][0], (look if beat_sets[0][1] == "casual" else eid)
+    if read_json(os.path.join(REPO, plan_sets[end["set"]]["json"])).get("couple", {}).get("seated"):
+        end["seated_dz"] = camera.SEATED_DZ
+    shots.append(end)
+
+    scr = screen_script or script.get("screen_script") or ("roman" if lang == "hi" else "latin")   # Hindi reels: Roman Hinglish on screen
+    dev = lang == "hi" and scr == "devanagari"
+    brand = load("brand")
+    first_card = script["beats"][0].get("card")
+    overlays = [] if first_card in ("hook", "question") else \
+        [{"kind": "title", "start": 0.2, "end": min(3.0, times[0][1]), "text": script["title"]}]
+    for i, b in enumerate(script["beats"]):
+        k = b.get("card")
+        st, en_ = round(times[i][0] + (0.05 if k == "hook" else 0.2), 3), round(times[i][1], 3)
+        if k in ("hook", "question", "cta", "reveal"):
+            overlays.append({"kind": k, "start": st, "end": en_, "text": b.get("card_text") or script["title"]})
+        elif k not in (None, "none"):
+            raise PlanError("beat %d card %r: cards are hook / question / reveal / cta" % (i + 1, k))
+        if captions and b.get("caption"):
+            overlays.append({"kind": "caption", "start": round(times[i][0], 3), "end": round(times[i][1], 3),
+                             "text": b["caption"]})
+    overlays.append({"kind": "end_card", "start": round(times[-1][1] + 0.2, 3), "end": seconds,
+                     "lines": brand["end_card_hi" if dev else "end_card"]})
+
+    crowd = script.get("crowd", {})
+    for k, (key, kind) in enumerate(dict.fromkeys(beat_sets)):
+        plan_sets[key]["people"] = crowd_people("C" if kind == "casual" else eid, plan_sets[key]["json"], seed + k,
+                                                int(crowd.get("count", 12)))
+    return {
+        "video_id": script.get("video_id") or "%s-%s-%s" % (eid, ev["slug"], lang),
+        "outfit": eid, "lang": lang, "screen_script": scr, "seconds": seconds, "bpm": ev["bpm"],
+        "render": {k: render[k] for k in ("width", "height", "fps", "engine", "samples", "denoise")} | {"preview_samples": render["preview"]["samples"]},
+        "location": location,
+        "sets": plan_sets,
+        "look": look,
+        "characters": chars,
+        "fx_cues": [{"start": round(times[i][0] + 0.05, 3), "kind": k} for i, b in enumerate(script["beats"]) for k in b.get("fx", [])]
+        + [{"start": round(times[-1][1], 3), "kind": k} for k in script.get("end_fx", [])],
+        "crowd": {"seed": seed, "focus": crowd.get("focus", "natural")},
+        "shots": shots,
+        "overlays": overlays,
+        "audio": {"voice": voice, "music": music, "duck_db": render["music_duck_db"], "lufs": render["loudness_lufs"]},
+        "fixed_timing": fixed,
+        "beats": [[round(s, 3), round(e, 3)] for s, e in times],
+        "wardrobe": {who: ev["outfits"][who]["locked"] for who in ("vidhi", "abhishek")},
+        "wardrobe_casual": setsdata["looks"][look] if look else None,
+    }
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("script")
+    ap.add_argument("out")
+    ap.add_argument("--words")
+    ap.add_argument("--voice")
+    ap.add_argument("--music")
+    ap.add_argument("--screen-script", choices=["devanagari", "roman"])
+    ap.add_argument("--no-captions", action="store_true")
+    ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--fixed-timing", action="store_true", help="beats keep their script seconds (shared EN/HI picture)")
+    a = ap.parse_args()
+    script = read_json(a.script)
+    words = read_json(a.words) if a.words else None
+    plan = build(script, words, a.voice, a.music, a.screen_script, not a.no_captions, a.seed, a.fixed_timing)
+    write_json(a.out, plan)
+    print("plan %s: %.1f s, %d shots, %d crowd -> %s" % (plan["video_id"], plan["seconds"], len(plan["shots"]),
+                                                        sum(len(v.get("people", [])) for v in plan["sets"].values()), a.out))
+
+
+if __name__ == "__main__":
+    main()

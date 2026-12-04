@@ -1,0 +1,150 @@
+"""Publish one finished reel to Instagram (Meta Instagram Graph API, Content Publishing).
+
+  IG_ACCESS_TOKEN=... IG_USER_ID=... python3 tools/post_instagram.py out/reels/2026-12-05/02_talk_pehla_message_E2.mp4 \
+      --caption-file caption.txt [--video-url https://.../reel.mp4] [--dry-run]
+
+Two kinds of token, picked from the token itself:
+  * Facebook Login for Business (Page / user token, starts "EA"): graph.facebook.com. The MP4 is uploaded straight from
+    this machine (resumable upload to rupload.facebook.com) - works with a PRIVATE GitHub repo.
+  * Instagram Login (token starts "IG"): graph.instagram.com. Meta fetches the video from a PUBLIC URL (--video-url,
+    e.g. the GitHub Release asset of a public repo).
+Steps: create a REELS container (caption, share_to_feed, cover frame) -> upload -> wait until the container is FINISHED
+-> media_publish -> print the permalink. Exit 0 = posted, 2 = failed (the message says why).
+Setup: INSTAGRAM_SETUP.md (repo root).
+"""
+import argparse
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+VERSION = os.environ.get("IG_API_VERSION", "v25.0")
+GRAPH_FB = os.environ.get("IG_GRAPH_BASE", "https://graph.facebook.com")
+GRAPH_IG = os.environ.get("IG_GRAPH_BASE_IG", "https://graph.instagram.com")
+RUPLOAD = os.environ.get("IG_RUPLOAD_BASE", "https://rupload.facebook.com")
+
+
+class PostError(Exception):
+    pass
+
+
+def call(method, url, token, params=None, data=None, headers=None, auth="Bearer", tries=4):
+    h = {"Authorization": "%s %s" % (auth, token)}
+    h.update(headers or {})
+    body = data
+    if params is not None and method == "POST" and data is None:
+        body = urllib.parse.urlencode(params).encode("utf-8")
+        h["Content-Type"] = "application/x-www-form-urlencoded"
+    elif params:
+        url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+    for n in range(tries):
+        req = urllib.request.Request(url, data=body, method=method, headers=h)
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return json.loads(r.read().decode("utf-8") or "{}")
+        except urllib.error.HTTPError as e:
+            txt = e.read().decode("utf-8", "replace")
+            try:
+                err = json.loads(txt).get("error", {})
+            except ValueError:
+                err = {"message": txt[:300]}
+            transient = e.code >= 500 or err.get("is_transient") or err.get("code") in (1, 2, 4, 17, 32, 613)
+            if transient and n < tries - 1:
+                wait = 15 * (n + 1)
+                print("  meta %d (%s), retry in %d s" % (e.code, err.get("message", "")[:80], wait))
+                time.sleep(wait)
+                continue
+            raise PostError("HTTP %d %s: %s" % (e.code, url.split("?")[0], err.get("error_user_msg") or err.get("message") or txt[:300]))
+        except (urllib.error.URLError, TimeoutError) as e:
+            if n < tries - 1:
+                time.sleep(10 * (n + 1))
+                continue
+            raise PostError("network: %s" % e)
+    raise PostError("no answer")
+
+
+def wait_ready(base, cid, token, timeout=900):
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        st = call("GET", "%s/%s/%s" % (base, VERSION, cid), token, params={"fields": "status_code,status"})
+        code = st.get("status_code")
+        print("  container %s: %s" % (cid, code))
+        if code in ("FINISHED", "PUBLISHED"):
+            return
+        if code in ("ERROR", "EXPIRED"):
+            raise PostError("Meta could not process the video: %s" % st.get("status"))
+        time.sleep(10)
+    raise PostError("the video was still processing after %d s" % timeout)
+
+
+def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False):
+    ig_login = token.startswith("IG")
+    base = GRAPH_IG if ig_login else GRAPH_FB
+    fields = {"media_type": "REELS", "caption": caption, "share_to_feed": "true", "thumb_offset": str(thumb_ms)}
+    size = os.path.getsize(mp4)
+    if ig_login and not video_url:
+        raise PostError("an Instagram-Login token needs --video-url (a public link to the MP4, e.g. a public repo's release "
+                        "asset). With a private repo use a Facebook-Login (Page) token instead - see INSTAGRAM_SETUP.md")
+    if dry:
+        print("dry run: would post %s (%.1f MB) via %s as %s" % (os.path.basename(mp4), size / 1e6, base, ig_user))
+        print("caption:\n" + caption)
+        return {"dry_run": True}
+    if video_url:                                                      # Meta downloads it
+        c = call("POST", "%s/%s/%s/media" % (base, VERSION, ig_user), token, params=dict(fields, video_url=video_url))
+        cid = c["id"]
+    else:                                                              # resumable upload of the local file
+        c = call("POST", "%s/%s/%s/media" % (base, VERSION, ig_user), token, params=dict(fields, upload_type="resumable"))
+        cid = c["id"]
+        uri = c.get("uri") or "%s/ig-api-upload/%s/%s" % (RUPLOAD, VERSION, cid)
+        if uri.startswith("/") or not uri.startswith("http"):
+            uri = "%s/ig-api-upload/%s" % (RUPLOAD, uri.lstrip("/"))
+        with open(mp4, "rb") as f:
+            up = call("POST", uri, token, data=f.read(), auth="OAuth",
+                      headers={"offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"})
+        if up.get("success") is False:
+            raise PostError("upload refused: %s" % up)
+        print("  uploaded %.1f MB" % (size / 1e6))
+    wait_ready(base, cid, token)
+    pub = call("POST", "%s/%s/%s/media_publish" % (base, VERSION, ig_user), token, params={"creation_id": cid})
+    mid = pub["id"]
+    link = ""
+    try:
+        link = call("GET", "%s/%s/%s" % (base, VERSION, mid), token, params={"fields": "permalink"}).get("permalink", "")
+    except PostError:
+        pass
+    print("posted: %s %s" % (mid, link))
+    return {"media_id": mid, "permalink": link, "file": os.path.basename(mp4), "time": int(time.time())}
+
+
+def main(argv):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("mp4")
+    g = ap.add_mutually_exclusive_group(required=True)
+    g.add_argument("--caption")
+    g.add_argument("--caption-file")
+    ap.add_argument("--video-url", help="public URL of the same MP4 (needed with an Instagram-Login token)")
+    ap.add_argument("--thumb-ms", type=int, default=1000, help="cover frame, ms into the reel (the hook card)")
+    ap.add_argument("--out", help="write the result JSON here")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args(argv)
+    caption = a.caption if a.caption is not None else open(a.caption_file, encoding="utf-8").read().strip()
+    token, ig_user = os.environ.get("IG_ACCESS_TOKEN", ""), os.environ.get("IG_USER_ID", "")
+    if not a.dry_run and not (token and ig_user):
+        print("IG_ACCESS_TOKEN and IG_USER_ID are not set (GitHub: Settings -> Secrets and variables -> Actions)")
+        return 2
+    try:
+        res = post(a.mp4, caption[:2200], token or "EA-dry", ig_user or "IG_USER_ID", a.video_url, a.thumb_ms, a.dry_run)
+    except PostError as e:
+        print("instagram: %s" % e)
+        return 2
+    if a.out:
+        with open(a.out, "w", encoding="utf-8") as f:
+            json.dump(res, f, ensure_ascii=False)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

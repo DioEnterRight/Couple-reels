@@ -1,0 +1,345 @@
+{
+ "name": "palace_lawn",
+ "variant": "E4",
+ "time_of_day": "day",
+ "kind": "palace",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/sky_day.png",
+   "p00": [
+    -150,
+    160,
+    125
+   ],
+   "p10": [
+    150,
+    160,
+    125
+   ],
+   "p01": [
+    -150,
+    160,
+    -10
+   ],
+   "order": 1000
+  },
+  {
+   "img": "assets/sets/tex/facade_day.png",
+   "p00": [
+    -32.0,
+    40,
+    26
+   ],
+   "p10": [
+    32.0,
+    40,
+    26
+   ],
+   "p01": [
+    -32.0,
+    40,
+    0
+   ],
+   "order": 40
+  },
+  {
+   "img": "assets/sets/tex/lawn_day.png",
+   "p00": [
+    -30,
+    40,
+    0.0
+   ],
+   "p10": [
+    30,
+    40,
+    0.0
+   ],
+   "p01": [
+    -30,
+    -18,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/petal_runner.png",
+   "p00": [
+    -1.0,
+    18,
+    0.004
+   ],
+   "p10": [
+    1.0,
+    18,
+    0.004
+   ],
+   "p01": [
+    -1.0,
+    -6,
+    0.004
+   ],
+   "order": -1.5,
+   "strips": 3
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": -24,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": -18,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": -12,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": -6,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": 6,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": 12,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": 18,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": 24,
+   "y": 37.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -4.6,
+   "y": 1.2,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 4.6,
+   "y": 1.2,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -7.5,
+   "y": 9,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 7.5,
+   "y": 9,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -10,
+   "y": 18,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 10,
+   "y": 18,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/drape_canopy.png",
+   "x": 0,
+   "y": 4.0,
+   "h": 2.2,
+   "z": 4.6,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/drape_canopy.png",
+   "x": 0,
+   "y": 10.0,
+   "h": 2.2,
+   "z": 4.6,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/drape_canopy.png",
+   "x": 0,
+   "y": 16.0,
+   "h": 2.2,
+   "z": 4.6,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/floral_hoop.png",
+   "x": -3.4,
+   "y": 5.0,
+   "h": 2.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/floral_hoop.png",
+   "x": 3.4,
+   "y": 5.0,
+   "h": 2.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/floral_hoop.png",
+   "x": -6.5,
+   "y": 12.0,
+   "h": 2.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/floral_hoop.png",
+   "x": 6.5,
+   "y": 12.0,
+   "h": 2.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/floral_arch.png",
+   "x": 0,
+   "y": 6.0,
+   "h": 4.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/floral_arch.png",
+   "x": 0,
+   "y": 12.0,
+   "h": 4.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -1.6,
+   "y": 2.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 1.6,
+   "y": 2.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -1.6,
+   "y": 8.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 1.6,
+   "y": 8.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -9,
+    -1.6
+   ],
+   "y": [
+    1.5,
+    14
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    1.6,
+    9
+   ],
+   "y": [
+    1.5,
+    14
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    -3,
+    3
+   ],
+   "y": [
+    7,
+    14
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

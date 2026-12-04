@@ -1,0 +1,182 @@
+{
+ "name": "varmala_stage",
+ "variant": "E4",
+ "time_of_day": "day",
+ "kind": "palace",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/sky_day.png",
+   "p00": [
+    -150,
+    160,
+    125
+   ],
+   "p10": [
+    150,
+    160,
+    125
+   ],
+   "p01": [
+    -150,
+    160,
+    -10
+   ],
+   "order": 1000
+  },
+  {
+   "img": "assets/sets/tex/facade_day.png",
+   "p00": [
+    -32.0,
+    42,
+    26
+   ],
+   "p10": [
+    32.0,
+    42,
+    26
+   ],
+   "p01": [
+    -32.0,
+    42,
+    0
+   ],
+   "order": 42
+  },
+  {
+   "img": "assets/sets/tex/lawn_day.png",
+   "p00": [
+    -30,
+    42,
+    0.0
+   ],
+   "p10": [
+    30,
+    42,
+    0.0
+   ],
+   "p01": [
+    -30,
+    -18,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/stage_floor.png",
+   "p00": [
+    -5,
+    4.5,
+    0.005
+   ],
+   "p10": [
+    5,
+    4.5,
+    0.005
+   ],
+   "p01": [
+    -5,
+    -2.5,
+    0.005
+   ],
+   "order": -1.5,
+   "strips": 2
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/floral_wall.png",
+   "x": 0,
+   "y": 3.6,
+   "h": 4.6,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/palace_pillar_day.png",
+   "x": -4.6,
+   "y": 3.4,
+   "h": 4.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/palace_pillar_day.png",
+   "x": 4.6,
+   "y": 3.4,
+   "h": 4.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/drape_canopy.png",
+   "x": 0,
+   "y": 3.2,
+   "h": 1.6,
+   "z": 5.0,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -3.6,
+   "y": 1.6,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 3.6,
+   "y": 1.6,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -3.0,
+   "y": -1.6,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 3.0,
+   "y": -1.6,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -10,
+    -5.2
+   ],
+   "y": [
+    1.0,
+    14
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    5.2,
+    10
+   ],
+   "y": [
+    1.0,
+    14
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

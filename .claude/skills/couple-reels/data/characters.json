@@ -1,0 +1,280 @@
+{
+  "_doc": "Identity lock. Face, body shape and proportions live in assets/characters/<id>/base/ and joints.json and are SHARED by every event: drawn once, never redrawn per event. Hairstyle is set PER EVENT with the outfit (owner's choice, Dec 2026): outfits/<outfit>/hair_front.png + hair_back.png override base/ hair for that event only; base/ hair is the natural everyday look. Only assets/characters/<id>/outfits/<outfit>/ changes between events.",
+  "canvas": {
+    "width": 2048,
+    "height": 4096,
+    "pose": "relaxed A-pose, front view, arms ~15-20 deg out from the body (chibi doll style, art/chibi/)"
+  },
+  "characters": {
+    "vidhi": {
+      "display_en": "Vidhi",
+      "display_hi": "विधि",
+      "gender": "female",
+      "height_m": 1.63,
+      "identity": {
+        "fictional": true,
+        "height_m": 1.63,
+        "skin_hex": "#EDBD9C",
+        "skin_shadow_hex": "#D09D7E",
+        "hair_hex": "#2A1B16",
+        "eye_hex": "#6A4426",
+        "lip_hex": "#cf6f7c",
+        "hairstyle": "glossy chin-length bob with bangs (base, C1 pink clip, C2, E1 lilac headband, E2 flower clip); E3 retro bouffant, E4 low bun, E5 bridal bun",
+        "face_notes": "round face, big light-brown eyes with lashes, small nose, rosy cheeks, small gold hoops; no marks",
+        "body_notes": "chibi doll style: ~3.8 heads tall, slim (art/chibi/vidhi.py)"
+      }
+    },
+    "abhishek": {
+      "display_en": "Abhishek",
+      "display_hi": "अभिषेक",
+      "gender": "male",
+      "height_m": 1.69,
+      "identity": {
+        "fictional": true,
+        "height_m": 1.69,
+        "skin_hex": "#C99070",
+        "skin_shadow_hex": "#AA7457",
+        "hair_hex": "#16110F",
+        "eye_hex": "#3B2618",
+        "lip_hex": "#a8665f",
+        "hairstyle": "short textured quiff (base, E1, E2, C1, C2); E3 pompadour, E4 safa, E5 neat side part",
+        "face_notes": "round face, clean-shaven, rounded rectangular dark glasses, easy closed smile, fabric-strap watch on the left wrist",
+        "body_notes": "chibi doll style: ~3.8 heads tall, broader shoulders and thicker limbs than Vidhi (art/chibi/abhishek.py)"
+      }
+    }
+  },
+  "parts": {
+    "_doc": "Layer names = PNG file names (without .png). base/ = identity (shared). outfits/<outfit>/ = clothes for that event only. Every PNG is exported at the FULL canvas size (2048x4096) in the A-pose, so all layers line up; prep_assets.py crops them.",
+    "base_required": [
+      "head",
+      "hair_front",
+      "hair_back",
+      "hand_l",
+      "hand_r"
+    ],
+    "face_slots": {
+      "eyes": [
+        "open",
+        "half",
+        "closed",
+        "happy",
+        "wide",
+        "look_l",
+        "look_r",
+        "wink"
+      ],
+      "brows": [
+        "neutral",
+        "up",
+        "sad",
+        "angry",
+        "playful"
+      ],
+      "mouth": [
+        "X",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "smile",
+        "grin",
+        "laugh",
+        "o",
+        "pout",
+        "smirk"
+      ]
+    },
+    "base_optional": [
+      "blush",
+      "hand_l_fist",
+      "hand_r_fist",
+      "hand_l_point",
+      "hand_r_point",
+      "hand_l_namaste",
+      "hand_r_namaste"
+    ],
+    "outfit_required": [
+      "torso",
+      "pelvis",
+      "upper_arm_l",
+      "upper_arm_r",
+      "forearm_l",
+      "forearm_r",
+      "thigh_l",
+      "thigh_r",
+      "shin_l",
+      "shin_r",
+      "foot_l",
+      "foot_r"
+    ],
+    "outfit_optional": [
+      "hair_front",
+      "hair_back",
+      "skirt",
+      "dupatta",
+      "jewellery_head",
+      "jewellery_neck",
+      "hand_l",
+      "hand_r",
+      "back_view",
+      "three_quarter"
+    ],
+    "_hide_doc": "An outfit may list parts that are fully covered (e.g. thighs under a lehenga) in outfits/<outfit>/outfit.json {\"hide\": [\"thigh_l\", ...]}; covered parts may then be omitted."
+  },
+  "joints": {
+    "_doc": "joints.json per character: pixel coordinates (x right, y DOWN, canvas origin top-left) of these joints in the A-pose canvas. Same for every outfit (body shape is locked).",
+    "required": [
+      "pelvis",
+      "neck",
+      "head_top",
+      "shoulder_l",
+      "elbow_l",
+      "wrist_l",
+      "shoulder_r",
+      "elbow_r",
+      "wrist_r",
+      "hip_l",
+      "knee_l",
+      "ankle_l",
+      "hip_r",
+      "knee_r",
+      "ankle_r",
+      "toe_l",
+      "toe_r"
+    ],
+    "side_note": "_l / _r = the CHARACTER's left / right (her left arm is on the viewer's right in a front view)."
+  },
+  "rig": {
+    "_doc": "Which joint each part turns around and which rig bone carries it.",
+    "bones": {
+      "root": {
+        "parent": null,
+        "pivot": "pelvis"
+      },
+      "hips": {
+        "parent": "root",
+        "pivot": "pelvis"
+      },
+      "torso": {
+        "parent": "root",
+        "pivot": "pelvis"
+      },
+      "head": {
+        "parent": "torso",
+        "pivot": "neck"
+      },
+      "upper_arm_l": {
+        "parent": "torso",
+        "pivot": "shoulder_l"
+      },
+      "forearm_l": {
+        "parent": "upper_arm_l",
+        "pivot": "elbow_l"
+      },
+      "hand_l": {
+        "parent": "forearm_l",
+        "pivot": "wrist_l"
+      },
+      "upper_arm_r": {
+        "parent": "torso",
+        "pivot": "shoulder_r"
+      },
+      "forearm_r": {
+        "parent": "upper_arm_r",
+        "pivot": "elbow_r"
+      },
+      "hand_r": {
+        "parent": "forearm_r",
+        "pivot": "wrist_r"
+      },
+      "thigh_l": {
+        "parent": "hips",
+        "pivot": "hip_l"
+      },
+      "shin_l": {
+        "parent": "thigh_l",
+        "pivot": "knee_l"
+      },
+      "foot_l": {
+        "parent": "shin_l",
+        "pivot": "ankle_l"
+      },
+      "thigh_r": {
+        "parent": "hips",
+        "pivot": "hip_r"
+      },
+      "shin_r": {
+        "parent": "thigh_r",
+        "pivot": "knee_r"
+      },
+      "foot_r": {
+        "parent": "shin_r",
+        "pivot": "ankle_r"
+      },
+      "skirt": {
+        "parent": "hips",
+        "pivot": "pelvis"
+      },
+      "dupatta": {
+        "parent": "torso",
+        "pivot": "neck"
+      }
+    },
+    "part_bone": {
+      "torso": "torso",
+      "pelvis": "hips",
+      "skirt": "skirt",
+      "dupatta": "dupatta",
+      "head": "head",
+      "hair_front": "head",
+      "hair_back": "head",
+      "blush": "head",
+      "jewellery_head": "head",
+      "jewellery_neck": "torso",
+      "upper_arm_l": "upper_arm_l",
+      "forearm_l": "forearm_l",
+      "hand_l": "hand_l",
+      "upper_arm_r": "upper_arm_r",
+      "forearm_r": "forearm_r",
+      "hand_r": "hand_r",
+      "thigh_l": "thigh_l",
+      "shin_l": "shin_l",
+      "foot_l": "foot_l",
+      "thigh_r": "thigh_r",
+      "shin_r": "shin_r",
+      "foot_r": "foot_r"
+    },
+    "z_order": [
+      "hair_back",
+      "thigh_r",
+      "shin_r",
+      "foot_r",
+      "thigh_l",
+      "shin_l",
+      "foot_l",
+      "pelvis",
+      "skirt",
+      "torso",
+      "jewellery_neck",
+      "dupatta",
+      "head",
+      "eyes",
+      "brows",
+      "mouth",
+      "blush",
+      "hair_front",
+      "jewellery_head",
+      "upper_arm_r",
+      "forearm_r",
+      "hand_r",
+      "upper_arm_l",
+      "forearm_l",
+      "hand_l"
+    ],
+    "_z_doc": "Back to front. Both arms draw in front of the torso and face so claps, namaste, hand-heart and shy-hand-to-face read; legs sit behind the pelvis/skirt so hip joints never show."
+  }
+}

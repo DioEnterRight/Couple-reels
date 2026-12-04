@@ -1,0 +1,335 @@
+"""Offline tests (no network, no Blender): python3 .claude/skills/couple-reels/tests/test_skill.py"""
+import datetime
+import json
+import math
+import os
+import sys
+import tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+import make_plan  # noqa: E402
+import motions  # noqa: E402
+import pose_to_motion  # noqa: E402
+import validate  # noqa: E402
+import visemes  # noqa: E402
+from common import REPO, SKILL, load, read_json  # noqa: E402
+
+EX = os.path.join(SKILL, "examples")
+FAILS = []
+
+
+def test(fn):
+    try:
+        fn()
+        print("ok  ", fn.__name__)
+    except Exception as e:                      # noqa: BLE001
+        FAILS.append(fn.__name__)
+        print("FAIL", fn.__name__, "-", repr(e))
+    return fn
+
+
+def script_rc(obj):
+    with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False)
+    import io
+    import contextlib
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        rc = validate.check_script(f.name)
+    return rc, buf.getvalue()
+
+
+def hi():
+    return read_json(os.path.join(EX, "shaadi.hi.script.json"))
+
+
+@test
+def looks_locked_and_no_wedding_data():
+    looks = load("looks")
+    for eid, ev in looks["looks"].items():
+        assert not ({"date", "weekday", "venue", "display_en", "sub_events"} & set(ev)), eid
+        for who, o in ev["outfits"].items():
+            assert o["locked"] in o["options"], (eid, who)
+    assert "venue" not in looks and load("brand")["page"].startswith("@")
+
+
+@test
+def examples_pass():
+    for name in ("shaadi.hi.script.json", "bfgf.hi.script.json"):
+        rc, out = script_rc(read_json(os.path.join(EX, name)))
+        assert rc == 0, out
+
+
+@test
+def hindi_only():
+    s = hi()
+    s["lang"] = "en"
+    rc, out = script_rc(s)
+    assert rc == 2 and "Hindi/Hinglish only" in out, out
+
+
+@test
+def blocks_animals_all_scripts():
+    for line, cap in (("घोड़ी पर दूल्हा", "Dulha aayega"), ("दूल्हा आएगा", "dulha ghodi pe aayega"),
+                      ("दूल्हा आएगा", "The groom arrives on a horse"), ("दूल्हा आएगा", "A peacock dance")):
+        s = hi()
+        s["beats"][0]["line"], s["beats"][0]["caption"] = line, cap
+        rc, out = script_rc(s)
+        assert rc == 2 and "animals" in out, cap
+
+
+@test
+def no_false_animal_on_everyday_hindi():
+    s = hi()
+    s["beats"][0]["line"] = "शादी की तैयारी शुरू हो गई है।"
+    s["beats"][0]["caption"] = "Shaadi ki taiyaari shuru ho gayi hai."
+    rc, out = script_rc(s)
+    assert "animals" not in out, out
+
+
+@test
+def blocks_outfit_mixing():
+    s = hi()
+    s["beats"][1]["caption"] = "Aaj uski sequined saree dekhna."
+    rc, out = script_rc(s)
+    assert rc == 2 and "never mix" in out, out
+    s = hi()
+    s["beats"][1]["outfit"] = {"vidhi": "gown"}
+    rc, out = script_rc(s)
+    assert rc == 2 and "LOCKED" in out, out
+
+
+@test
+def allows_own_outfit_words():
+    s = hi()
+    s["beats"][1]["caption"] = "Vintage lehenga aur classic suit. Best moves ready rakho."
+    rc, out = script_rc(s)
+    assert rc == 0, out
+
+
+@test
+def hindi_voice_devanagari_only():
+    s = hi()
+    s["beats"][1]["line"] = "अपने best dance moves तैयार रखिए 18 को।"
+    rc, out = script_rc(s)
+    assert rc == 2 and "Devanagari only" in out, out
+
+
+@test
+def screen_text_is_roman_hinglish():
+    s = hi()
+    s["beats"][1]["caption"] = "हर शादी में एक ही स्टेप।"
+    rc, out = script_rc(s)
+    assert rc == 2 and "Roman Hinglish" in out, out
+    s = hi()
+    del s["beats"][2]["caption"]
+    rc, out = script_rc(s)
+    assert rc == 2 and "subtitle" in out, out
+    s = hi()
+    s["beats"][1]["line"] = "विधि, हर शादी में एक ही स्टेप करते हैं।"
+    rc, out = script_rc(s)
+    assert rc == 2 and "does not show Vidhi" in out, out
+
+
+@test
+def wrong_name_spelling():
+    s = hi()
+    s["beats"][0]["caption"] = "Vidhee aur Abhisek ki request hai."
+    rc, out = script_rc(s)
+    assert rc == 2 and "spells" in out, out
+
+
+@test
+def length_window():
+    s = hi()
+    for b in s["beats"]:
+        b["seconds"] = 7.0
+    rc, out = script_rc(s)
+    assert rc == 2 and "25-45" in out, out
+
+
+@test
+def plan_locks_wardrobe_per_event():
+    for eid in ("E1", "E5"):
+        s = hi()
+        s["outfit"] = eid
+        s["beats"][0]["set"] = load("sets")["look_sets"][eid][0]
+        p = make_plan.build(s)
+        for c in p["characters"]:
+            assert c["rig"].endswith("/build/%s/rig.json" % eid), c["rig"]
+        assert p["wardrobe"]["vidhi"] == load("looks")["looks"][eid]["outfits"]["vidhi"]["locked"]
+        assert all("/crowd/%s/" % eid in x["file"] for st in p["sets"].values() for x in st.get("people", []))
+
+
+@test
+def casual_look_only_in_casual_sets():
+    s = hi()
+    s["look"] = "C1"
+    s["beats"][0]["set"] = "restaurant"
+    s["beats"][3]["set"] = "banquet_hall"
+    p = make_plan.build(s)
+    for sh in p["shots"]:
+        kind = p["sets"][sh["set"]]["kind"]
+        assert sh["look"] == ("C1" if kind == "casual" else "E3"), (sh["set"], sh["look"])
+    s2 = hi()
+    s2["beats"][0]["set"] = "cinema"
+    try:
+        make_plan.build(s2)
+        raise AssertionError("casual set without a casual look must fail")
+    except make_plan.PlanError:
+        pass
+
+
+@test
+def plan_shows_roman_hinglish():
+    p = make_plan.build(hi(), fixed=True)
+    assert p["screen_script"] == "roman" and 25 <= p["seconds"] <= 45
+    caps = [o for o in p["overlays"] if o["kind"] == "caption"]
+    assert len(caps) == len(hi()["beats"]), len(caps)
+    for o in p["overlays"]:
+        txt = " ".join([o.get("text", "")] + o.get("lines", []) + o.get("wear", []) + o.get("avoid", []))
+        assert not validate.DEV.search(txt), (o["kind"], txt)
+    end = [o for o in p["overlays"] if o["kind"] == "end_card"][0]
+    assert end["lines"] == load("brand")["end_card"], end
+
+
+@test
+def content_calendar_is_hindi_and_valid():
+    import content
+    day = datetime.date(2026, 12, 9)
+    for k in content.ORDER:
+        s = content.build(k, day, 1)
+        assert s["lang"] == "hi" and all(b.get("caption") for b in s["beats"]), k
+        rc, out = script_rc(s)
+        assert rc == 0, (k, out)
+    assert len(set(content.plan_day(day, 2))) == 2
+
+
+@test
+def gemini_audio_both_api_shapes():
+    import base64 as b64
+    import io
+    import wave
+    import numpy as np
+    import voice_gemini as vg
+    pcm = (np.sin(np.arange(2400) / 5.0) * 8000).astype("<i2").tobytes()
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(24000)
+        w.writeframes(pcm)
+    new = {"steps": [{"type": "model_output", "content": [{"type": "audio", "data": b64.b64encode(buf.getvalue()).decode()}]}]}
+    old = {"candidates": [{"content": {"parts": [{"inlineData": {"mimeType": "audio/L16;codec=pcm;rate=24000",
+                                                                 "data": b64.b64encode(pcm).decode()}}]}}]}
+    for ans in (new, old):
+        a, sr = vg.decode(*vg.find_audio(ans))
+        assert sr == 24000 and len(a) == 2400 and abs(float(a.max()) - 8000 / 32768) < 1e-3
+    cfg = load("voices")["gemini"]
+    st = vg.direction(cfg, "abhishek", "teasing", "quick")
+    assert "man" in st and "teasing" in st and st.endswith("quick")
+    assert cfg["voices"]["vidhi"] != cfg["voices"]["abhishek"]
+
+
+@test
+def instagram_post_guards():
+    import post_instagram as pi
+    mp4 = os.path.join(EX, "shaadi.hi.script.json")              # any file: nothing is sent in these checks
+    try:
+        pi.post(mp4, "x", "IGQtoken", "1", video_url=None)
+        raise AssertionError("an Instagram-Login token without a public URL must fail")
+    except pi.PostError as e:
+        assert "video-url" in str(e)
+    assert pi.post(mp4, "x", "EAAtoken", "1", dry=True) == {"dry_run": True}
+    import content
+    s = content.build("aunty_sawaal", datetime.date(2026, 12, 4), 1)
+    cap = content.post_caption(s)
+    assert cap.startswith("Har shaadi mein woh ek aunty") and "@FlatFrameDocs" in cap and len(cap) < 2200
+
+
+@test
+def partner_motion_mirrors_motion_not_art():
+    s = hi()
+    s["beats"][1].pop("duet", None)
+    s["beats"][1]["motion"] = {"vidhi": "couple_sway", "abhishek": "couple_sway"}
+    p = make_plan.build(s, fixed=True)
+    pr = [c for c in p["characters"] if c["who"] == "vidhi"][0]
+    seg = [x for x in pr["track"] if x["motion"] == "couple_sway"][0]
+    assert seg.get("mirror") is True
+    assert all(abs(motions.pose_at(pr["track"], t / 10)["flip"]) <= 1.0 for t in range(0, 290, 7))
+
+
+@test
+def motions_finite_and_mirror_involution():
+    for name in motions.PROCEDURAL:
+        for t in (0.0, 0.37, 1.9):
+            p = motions.motion_pose(name, t, 120)
+            r = motions.resolve(p)
+            assert all(math.isfinite(v) for v in r.values()), name
+            m2 = motions.mirror_pose(motions.mirror_pose(p))
+            assert motions.resolve(m2) == r, name
+
+
+@test
+def resolve_symmetric():
+    r = motions.resolve(motions.motion_pose("clap", 0.0, 120))
+    assert abs(r["upper_arm_l"] + r["upper_arm_r"]) < 1e-6 and abs(r["forearm_l"] + r["forearm_r"]) < 1e-6
+
+
+@test
+def lipsync_closes_in_pauses():
+    k = visemes.track([{"word": "Vidhi", "start": 0.1, "end": 0.6}, {"word": "अभिषेक", "start": 0.9, "end": 1.4}])
+    assert ["X"] == [s for f, s in k if 16 <= f <= 20], k
+    assert k[-1][1] == "X"
+
+
+@test
+def pose_to_motion_recovers_arm_raise():
+    def frame(raise_deg):
+        pts = [[0.5, 0.5, 1.0] for _ in range(33)]
+        def put(i, x, y):
+            pts[i] = [x, y, 1.0]
+        put(7, 0.53, 0.12); put(8, 0.47, 0.12)
+        put(11, 0.56, 0.22); put(12, 0.44, 0.22); put(23, 0.54, 0.5); put(24, 0.46, 0.5)
+        put(25, 0.545, 0.7); put(26, 0.455, 0.7); put(27, 0.55, 0.9); put(28, 0.45, 0.9)
+        a = math.radians(-90 + raise_deg)          # left arm in the person's own frame
+        put(13, 0.56 + 0.12 * math.cos(a), 0.22 - 0.12 * math.sin(a)); put(15, 0.56 + 0.24 * math.cos(a), 0.22 - 0.24 * math.sin(a))
+        put(14, 0.44, 0.34); put(16, 0.44, 0.46)
+        return pts
+    clip = pose_to_motion.convert({"width": 1, "height": 1, "fps": 30, "frames": [frame(d) for d in range(0, 181, 10)]})
+    ups = [f["abs"]["arm_l"][0] for f in clip["frames"]]
+    assert abs(ups[0] + 90) < 3 and ups[-1] > 60, ups
+    assert abs(clip["frames"][0]["abs"]["arm_r"][0] + 90) < 3
+
+
+@test
+def preview_composes_on_assets():
+    rig_path = os.path.join(REPO, "assets", "characters", "vidhi", "build", "E3", "rig.json")
+    if not os.path.exists(rig_path):
+        print("     (skipped: run tools/prep_assets.py first)")
+        return
+    import preview2d
+    rig = read_json(rig_path)
+    img = preview2d.compose(rig, motions.resolve(motions.motion_pose("namaste", 1.0, 120), motions.rest_angles(rig)),
+                            preview2d.face_choice("happy"), ppm=200, size=(500, 500))
+    assert img.getchannel("A").getbbox() is not None
+
+
+@test
+def every_set_renders_in_3d():
+    import glob as _g
+    import stage3d as _s
+    for f in sorted(_g.glob(os.path.join(REPO, "assets", "sets", "*", "*.json"))):
+        st = _s.Stage(f)
+        assert st.s["planes"], f
+        cam = _s.Cam.look((0.0, -3.5, 1.0), (0.0, 0.0, 0.9), 26.0, 54, 96)
+        img, depth = st.render_background(cam, 3.5, 4.0)
+        assert img.size == (54, 96) and img.getbbox(), f
+        for sp in st.sprites():
+            assert os.path.exists(os.path.join(REPO, sp["img"])), sp["img"]
+
+
+if __name__ == "__main__":
+    print("%d failed" % len(FAILS) if FAILS else "all passed")
+    sys.exit(1 if FAILS else 0)

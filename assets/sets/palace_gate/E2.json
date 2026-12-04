@@ -1,0 +1,259 @@
+{
+ "name": "palace_gate",
+ "variant": "E2",
+ "time_of_day": "day",
+ "kind": "palace",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/sky_day.png",
+   "p00": [
+    -150,
+    160,
+    125
+   ],
+   "p10": [
+    150,
+    160,
+    125
+   ],
+   "p01": [
+    -150,
+    160,
+    -10
+   ],
+   "order": 1000
+  },
+  {
+   "img": "assets/sets/tex/facade_day.png",
+   "p00": [
+    -32,
+    46,
+    26
+   ],
+   "p10": [
+    32,
+    46,
+    26
+   ],
+   "p01": [
+    -32,
+    46,
+    0
+   ],
+   "order": 46
+  },
+  {
+   "img": "assets/sets/tex/beyond_day.png",
+   "p00": [
+    -6,
+    15,
+    9
+   ],
+   "p10": [
+    6,
+    15,
+    9
+   ],
+   "p01": [
+    -6,
+    15,
+    0
+   ],
+   "order": 15
+  },
+  {
+   "img": "assets/sets/tex/gate_day.png",
+   "p00": [
+    -8,
+    9,
+    13
+   ],
+   "p10": [
+    8,
+    9,
+    13
+   ],
+   "p01": [
+    -8,
+    9,
+    0
+   ],
+   "order": 9
+  },
+  {
+   "img": "assets/sets/tex/courtyard_day.png",
+   "p00": [
+    -25,
+    20.5,
+    0.0
+   ],
+   "p10": [
+    25,
+    20.5,
+    0.0
+   ],
+   "p01": [
+    -25,
+    -18,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/runner_E2.png",
+   "p00": [
+    -1.1,
+    12,
+    0.004
+   ],
+   "p10": [
+    1.1,
+    12,
+    0.004
+   ],
+   "p01": [
+    -1.1,
+    -10,
+    0.004
+   ],
+   "order": -1.5,
+   "strips": 3
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -1.7,
+   "y": 1.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 1.7,
+   "y": 1.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -1.7,
+   "y": 4.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 1.7,
+   "y": 4.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -1.7,
+   "y": 7.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 1.7,
+   "y": 7.5,
+   "h": 1.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -3.4,
+   "y": 0.5,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 3.4,
+   "y": 0.5,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -4.5,
+   "y": 6.5,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 4.5,
+   "y": 6.5,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flag_bunting.png",
+   "x": 0,
+   "y": 4.0,
+   "h": 1.4,
+   "z": 3.6,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/parasol_y.png",
+   "x": -4.2,
+   "y": 3.0,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/parasol_t.png",
+   "x": 4.4,
+   "y": 3.5,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -7,
+    -2.2
+   ],
+   "y": [
+    1.0,
+    8
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    2.2,
+    7
+   ],
+   "y": [
+    1.0,
+    8
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

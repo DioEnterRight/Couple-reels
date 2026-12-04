@@ -1,0 +1,135 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:zyada_pyaar",
+  "post_date": "2026-12-15",
+  "video_id": "2026-12-15-zyada_pyaar-E1",
+  "title": "Zyada pyaar kaun karta hai?",
+  "beats": [
+    {
+      "line": "सच बताओ, ज़्यादा प्यार कौन करता है?",
+      "caption": "Sach batao, zyada pyaar kaun karta hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Zyada pyaar kaun karta hai?",
+      "set": "restaurant",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "line": "मैं। सबूत है।",
+      "caption": "Main. Saboot hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "क्या सबूत?",
+      "caption": "Kya saboot?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.6,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तुम्हारे साथ सैंतालीस आउटफ़िट ट्रायल देखे। बिना सोए।",
+      "caption": "Tumhare saath saintaalis outfit trial dekhe. Bina soye.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.1,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "ठीक है… जीत गए।",
+      "caption": "Theek hai… jeet gaye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.2,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft"
+    },
+    {
+      "line": "टैग करो जो तुमसे ज़्यादा प्यार करता है!",
+      "caption": "Tag karo jo tumse zyada pyaar karta hai!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.5,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "sway"
+      },
+      "card": "cta",
+      "card_text": "Unhe tag karo",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ]
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C2"
+}

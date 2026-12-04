@@ -1,0 +1,382 @@
+{
+ "name": "banquet_hall",
+ "variant": "E5",
+ "time_of_day": "night",
+ "kind": "palace",
+ "clear": "#1a1018",
+ "planes": [
+  {
+   "img": "assets/sets/tex/hall_back.png",
+   "p00": [
+    -9,
+    14,
+    7.5
+   ],
+   "p10": [
+    9,
+    14,
+    7.5
+   ],
+   "p01": [
+    -9,
+    14,
+    0
+   ],
+   "order": 14
+  },
+  {
+   "img": "assets/sets/tex/hall_side.png",
+   "p00": [
+    -9,
+    -10,
+    7.5
+   ],
+   "p10": [
+    -9,
+    14,
+    7.5
+   ],
+   "p01": [
+    -9,
+    -10,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/hall_side.png",
+   "p00": [
+    9,
+    14,
+    7.5
+   ],
+   "p10": [
+    9,
+    -10,
+    7.5
+   ],
+   "p01": [
+    9,
+    14,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/hall_ceiling.png",
+   "p00": [
+    -9,
+    -10,
+    7.5
+   ],
+   "p10": [
+    9,
+    -10,
+    7.5
+   ],
+   "p01": [
+    -9,
+    14,
+    7.5
+   ],
+   "order": 0.4,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/marble_ivory.png",
+   "p00": [
+    -9,
+    14,
+    0.0
+   ],
+   "p10": [
+    9,
+    14,
+    0.0
+   ],
+   "p01": [
+    -9,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/chandelier.png",
+   "x": -4.5,
+   "y": 3,
+   "h": 1.8,
+   "z": 7.3,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/chandelier.png",
+   "x": 4.5,
+   "y": 3,
+   "h": 1.8,
+   "z": 7.3,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/chandelier.png",
+   "x": 0,
+   "y": 8,
+   "h": 1.8,
+   "z": 7.3,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/chandelier.png",
+   "x": -4.5,
+   "y": 10,
+   "h": 1.8,
+   "z": 7.3,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/chandelier.png",
+   "x": 4.5,
+   "y": 10,
+   "h": 1.8,
+   "z": 7.3,
+   "anchor": "top"
+  },
+  {
+   "img": "assets/sets/props/table_white.png",
+   "x": -6.0,
+   "y": 2.5,
+   "h": 1.15,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/table_white.png",
+   "x": 6.0,
+   "y": 2.5,
+   "h": 1.15,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/table_white.png",
+   "x": -6.5,
+   "y": 7.0,
+   "h": 1.15,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/table_white.png",
+   "x": 6.5,
+   "y": 7.0,
+   "h": 1.15,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/table_white.png",
+   "x": -3.6,
+   "y": 10.5,
+   "h": 1.15,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/table_white.png",
+   "x": 3.6,
+   "y": 10.5,
+   "h": 1.15,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/floral_wall_wide.png",
+   "x": 0,
+   "y": 12.6,
+   "h": 4.8,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/throne_sofa.png",
+   "x": 0,
+   "y": 11.8,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -2.4,
+   "y": 11.6,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 2.4,
+   "y": 11.6,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    -4.5,
+    3,
+    6.4
+   ],
+   "r": 0.6,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.05
+  },
+  {
+   "p": [
+    4.5,
+    3,
+    6.4
+   ],
+   "r": 0.6,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.05
+  },
+  {
+   "p": [
+    0,
+    8,
+    6.4
+   ],
+   "r": 0.6,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.05
+  },
+  {
+   "p": [
+    -4.5,
+    10,
+    6.4
+   ],
+   "r": 0.6,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.05
+  },
+  {
+   "p": [
+    4.5,
+    10,
+    6.4
+   ],
+   "r": 0.6,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.05
+  },
+  {
+   "p": [
+    -6.0,
+    2.5,
+    0.55
+   ],
+   "r": 0.15,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    6.0,
+    2.5,
+    0.55
+   ],
+   "r": 0.15,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    -6.5,
+    7.0,
+    0.55
+   ],
+   "r": 0.15,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    6.5,
+    7.0,
+    0.55
+   ],
+   "r": 0.15,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    -3.6,
+    10.5,
+    0.55
+   ],
+   "r": 0.15,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    3.6,
+    10.5,
+    0.55
+   ],
+   "r": 0.15,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.4
+  }
+ ],
+ "crowd_zones": [
+  {
+   "x": [
+    -7.5,
+    -2.0
+   ],
+   "y": [
+    1.0,
+    11
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    2.0,
+    7.5
+   ],
+   "y": [
+    1.0,
+    11
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": [],
+ "reflect": 0.28
+}

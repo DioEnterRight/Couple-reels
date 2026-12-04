@@ -1,0 +1,68 @@
+{
+  "_doc": "Voices. Reels are Hindi/Hinglish only. Order in reel.py --voice auto: Gemini Flash TTS (needs GEMINI_API_KEY) -> edge-tts (hi-IN Swara / Madhur) -> Kokoro offline. One engine per reel. A beat with speaker vidhi/abhishek uses that character's voice and gets lip-sync. The `en` block is legacy (English versions are retired).",
+  "en": {
+    "narrator": "en-IN-NeerjaNeural",
+    "vidhi": "en-IN-NeerjaNeural",
+    "abhishek": "en-IN-PrabhatNeural",
+    "rate": "+0%"
+  },
+  "hi": {
+    "narrator": "hi-IN-SwaraNeural",
+    "vidhi": "hi-IN-SwaraNeural",
+    "abhishek": "hi-IN-MadhurNeural",
+    "rate": "+8%"
+  },
+  "lead_in_s": 0.15,
+  "local": {
+    "_doc": "tools/voice_local.py (Kokoro, offline)",
+    "en": {
+      "lang": "en-us",
+      "narrator": "af_heart",
+      "vidhi": "af_heart",
+      "abhishek": "am_michael",
+      "speed": 1.0
+    },
+    "hi": {
+      "lang": "hi",
+      "narrator": "hf_alpha",
+      "vidhi": "hf_alpha",
+      "abhishek": "hm_omega",
+      "speed": 1.1
+    }
+  },
+  "gemini": {
+    "_doc": "tools/voice_gemini.py. Voices: 30 prebuilt (Zephyr Bright, Puck Upbeat, Charon Informative, Kore Firm, Fenrir Excitable, Leda Youthful, Orus Firm, Aoede Breezy, Callirrhoe Easy-going, Autonoe Bright, Enceladus Breathy, Iapetus Clear, Umbriel Easy-going, Algieba Smooth, Despina Smooth, Erinome Clear, Algenib Gravelly, Rasalgethi Informative, Laomedeia Upbeat, Achernar Soft, Alnilam Firm, Schedar Even, Gacrux Mature, Pulcherrima Forward, Achird Friendly, Zubenelgenubi Casual, Vindemiatrix Gentle, Sadachbia Lively, Sadaltager Knowledgeable, Sulafat Warm). Try others in aistudio.google.com (Generate speech) and change the names here. Older models: set model gemini-2.5-flash-preview-tts and api generate_content.",
+    "model": "gemini-3.8-flash-tts",
+    "api": "interactions",
+    "voices": {
+      "vidhi": "Leda",
+      "abhishek": "Puck",
+      "narrator": "Leda"
+    },
+    "persona": {
+      "vidhi": "Young Indian woman in her twenties, speaking natural casual Hinglish with an Indian accent, chatting with her boyfriend in a funny Instagram reel",
+      "abhishek": "Young Indian man in his twenties, speaking natural casual Hinglish with an Indian accent, chatting with his girlfriend in a funny Instagram reel",
+      "narrator": "Warm young Indian voice, natural casual Hinglish with an Indian accent"
+    },
+    "styles": {
+      "neutral": "relaxed and natural",
+      "smile": "warm and natural",
+      "happy": "happy and bright",
+      "excited": "excited, high energy",
+      "laugh": "laughing while talking",
+      "shy": "shy and soft, a little embarrassed",
+      "love": "soft, warm and loving",
+      "surprised": "surprised and amused",
+      "playful": "playful and cheeky",
+      "teasing": "teasing, playful, a little smug",
+      "wink": "flirty and cheeky",
+      "determined": "mock-serious and bossy",
+      "pout": "sulky, mock-annoyed",
+      "proud": "proud and confident",
+      "emotional": "tender and emotional",
+      "look_left": "warm and natural",
+      "look_right": "warm and natural"
+    },
+    "cta_style": "talking straight to the viewers, upbeat"
+  }
+}

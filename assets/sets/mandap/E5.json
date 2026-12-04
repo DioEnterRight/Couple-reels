@@ -1,0 +1,439 @@
+{
+ "name": "mandap",
+ "variant": "E5",
+ "time_of_day": "night",
+ "kind": "palace",
+ "clear": "#0E1033",
+ "planes": [
+  {
+   "img": "assets/sets/tex/sky_night.png",
+   "p00": [
+    -150,
+    160,
+    125
+   ],
+   "p10": [
+    150,
+    160,
+    125
+   ],
+   "p01": [
+    -150,
+    160,
+    -10
+   ],
+   "order": 1000
+  },
+  {
+   "img": "assets/sets/tex/facade_night.png",
+   "p00": [
+    -32.0,
+    34,
+    26
+   ],
+   "p10": [
+    32.0,
+    34,
+    26
+   ],
+   "p01": [
+    -32.0,
+    34,
+    0
+   ],
+   "order": 34
+  },
+  {
+   "img": "assets/sets/tex/courtyard_night.png",
+   "p00": [
+    -25,
+    34,
+    0.0
+   ],
+   "p10": [
+    25,
+    34,
+    0.0
+   ],
+   "p01": [
+    -25,
+    -18,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/rangoli_night.png",
+   "p00": [
+    -2.6,
+    3.0,
+    0.004
+   ],
+   "p10": [
+    2.6,
+    3.0,
+    0.004
+   ],
+   "p01": [
+    -2.6,
+    -2.2,
+    0.004
+   ],
+   "order": -1.5,
+   "strips": 2
+  },
+  {
+   "img": "assets/sets/tex/pool_FF9A2E.png",
+   "p00": [
+    -2.0,
+    3.1,
+    0.006
+   ],
+   "p10": [
+    2.0,
+    3.1,
+    0.006
+   ],
+   "p01": [
+    -2.0,
+    -0.8999999999999999,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    -8.4,
+    7.4,
+    0.006
+   ],
+   "p10": [
+    -3.6,
+    7.4,
+    0.006
+   ],
+   "p01": [
+    -8.4,
+    2.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    3.6,
+    7.4,
+    0.006
+   ],
+   "p10": [
+    8.4,
+    7.4,
+    0.006
+   ],
+   "p01": [
+    3.6,
+    2.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    -11.4,
+    14.4,
+    0.006
+   ],
+   "p10": [
+    -6.6,
+    14.4,
+    0.006
+   ],
+   "p01": [
+    -11.4,
+    9.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    6.6,
+    14.4,
+    0.006
+   ],
+   "p10": [
+    11.4,
+    14.4,
+    0.006
+   ],
+   "p01": [
+    6.6,
+    9.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/mandap_pillar.png",
+   "x": -1.9,
+   "y": -1.1,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/mandap_pillar.png",
+   "x": 1.9,
+   "y": -1.1,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/mandap_pillar.png",
+   "x": -1.9,
+   "y": 1.9,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/mandap_pillar.png",
+   "x": 1.9,
+   "y": 1.9,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/mandap_canopy.png",
+   "x": 0,
+   "y": 1.9,
+   "h": 1.6,
+   "z": 3.35,
+   "anchor": "top",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/mandap_canopy.png",
+   "x": 0,
+   "y": -1.1,
+   "h": 1.6,
+   "z": 3.35,
+   "anchor": "top",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/havan_kund.png",
+   "x": 0,
+   "y": 1.1,
+   "h": 1.15,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/diya_stand.png",
+   "x": -3.2,
+   "y": 0.5,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/diya_stand.png",
+   "x": 3.2,
+   "y": 0.5,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/diya_stand.png",
+   "x": -3.2,
+   "y": -2.5,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/diya_stand.png",
+   "x": 3.2,
+   "y": -2.5,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": -6,
+   "y": 5,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": 6,
+   "y": 5,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": -9,
+   "y": 12,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": 9,
+   "y": 12,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    0,
+    1.1,
+    0.75
+   ],
+   "r": 0.28,
+   "color": "#FF9A2E",
+   "k": 0.75,
+   "flicker": 0.6
+  },
+  {
+   "p": [
+    -3.2,
+    0.5,
+    0.78
+   ],
+   "r": 0.12,
+   "color": "#FFB238",
+   "k": 1.0,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    3.2,
+    0.5,
+    0.78
+   ],
+   "r": 0.12,
+   "color": "#FFB238",
+   "k": 1.0,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    -3.2,
+    -2.5,
+    0.78
+   ],
+   "r": 0.12,
+   "color": "#FFB238",
+   "k": 1.0,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    3.2,
+    -2.5,
+    0.78
+   ],
+   "r": 0.12,
+   "color": "#FFB238",
+   "k": 1.0,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    -6,
+    5,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    6,
+    5,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    -9,
+    12,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    9,
+    12,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  }
+ ],
+ "crowd_zones": [
+  {
+   "x": [
+    -10,
+    -3.5
+   ],
+   "y": [
+    2.5,
+    14
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    3.5,
+    10
+   ],
+   "y": [
+    2.5,
+    14
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

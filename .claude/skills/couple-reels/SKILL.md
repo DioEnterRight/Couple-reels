@@ -1,0 +1,75 @@
+---
+name: couple-reels
+description: Makes the 9:16 Hinglish couple reels of Abhishek and Vidhi (fictional couple) for the Instagram page @FlatFrameDocs - their own chibi character cards (locked faces, one locked outfit per look) acting and dancing in 3D drawn sets (restaurant, cinema, boutique for bf/gf date stories; a storybook wedding palace with guests for shaadi-gossip episodes), Hinglish voice + Roman-Hinglish subtitles, 25-45 s, 1080x1920 @ 30 fps, auto-posted to Instagram. Use for ANY work on these reels - new episodes or dialogue, captions and hashtags, dances or expressions, rendering, covers, posting, character art, sets, props, guests - even if the request only says "make today's post", "new couple talk", "shaadi gossip reel" or "more episodes".
+---
+
+# Abhishek & Vidhi couple reels — head skill
+
+Read `references/06_CHECKS_AND_NEGATIVES.md` first (the hard rules and every mistake already made), then the
+reference for your job. Code enforces the rules; a model only writes `script.json`.
+
+## Locks (never broken, all code-checked)
+1. **Identity:** Abhishek's and Vidhi's face and body come from `assets/characters/<who>/base/` + `joints.json`, drawn
+   once (`art/chibi/`). Hairstyle is per look, locked with the outfit. Nothing redraws a face per video. Motions mirror
+   the *movement*, never the art. Fictional people: no real names, dates or venues anywhere.
+2. **Wardrobe:** a script names `outfit` (E1 game day, E2 mehendi, E3 sangeet, E4 day wedding, E5 dream wedding -
+   `data/looks.json`) and, for the casual sets, `look` (C1 / C2 - `data/sets.json`). The outfit always follows the set
+   (code-checked per shot); naming clothes of another outfit fails `validate.py`. E5 (red saree) only in dream scenes.
+3. **No animals** anywhere: words (English, Hindi, Hinglish), crowd cards, props, décor, sets.
+4. **Spec:** 1080x1920, 30 fps, 25-45 s, safe zone, -14 LUFS (`data/render.json`).
+5. **Hindi/Hinglish only.** `line` = what is spoken, Devanagari (English words as said: डांस, आउटफ़िट; numbers in words).
+   `caption` = the same line as a Roman-Hinglish subtitle (every spoken line). Title / card text: Roman Hinglish.
+   Names: Abhishek / अभिषेक, Vidhi / विधि (code-checked, incl. the subtitle showing a name the voice says).
+6. **Branding from data:** end card, page handle and hashtags come from `data/brand.json`.
+
+## Pipeline (one reel)
+```bash
+T=.claude/skills/couple-reels/tools
+python3 $T/reel.py content/2026-12-04/01_aunty_sawaal_E4    # validate -> voice -> plan -> 3D frames -> fx -> mp4
+python3 $T/reel.py content/2026-12-04 --jobs 4              # a whole day
+# step by step (what reel.py does):
+python3 $T/validate.py script X.hi.script.json
+python3 $T/voice_gemini.py X.hi.script.json out/X/     # Gemini Flash TTS (GEMINI_API_KEY); or voice.py / voice_local.py
+python3 $T/make_plan.py X.hi.script.json out/X/plan.json --fixed-timing --words out/X/words.json --voice out/X/voice.wav
+python3 $T/animatic.py out/X/plan.json out/X/raw --scale 1.0          # the 3D stage renderer (stage3d.py)
+python3 $T/fx.py out/X/plan.json out/X/raw out/X/fx                   # grade, glow, particles, transitions
+python3 $T/finish.py out/X/plan.json out/X/fx out/X.mp4               # cards, Hinglish subtitles, voice, end card
+python3 $T/post_instagram.py out/X.mp4 --caption-file c.txt            # IG_ACCESS_TOKEN + IG_USER_ID
+```
+Art: `python3 art/chibi/build_all.py` (characters, looks, guests) and `python3 art/sets/build_sets.py` (sets).
+Tests: `python3 .claude/skills/couple-reels/tests/test_skill.py`. Daily: `.github/workflows/daily.yml` + `post.yml`.
+
+## Episodes (director mode)
+`tools/content.py` holds the episodes, written language-first (Roman subtitle + Devanagari voice line per beat), then
+directed (hook two-shot + crash zoom, shot-reverse-shot close-ups, crash zoom on the punchline, soft two-shot on the
+sweet beat, pull-out CTA). Two kinds alternate daily: **shaadi** (guests at a wedding: aunty's question, khana kab
+khulega, same lehenga, the uncle's step, late dulha, gossip, photographer, sangeet step) and **bfgf** (first message,
+late reply, contact name, ek bite, photo, sorry, movie night, trip, rapid fire, aux war, ziddi...), plus **dream**
+(their own imagined wedding, E5). Add an episode = one function + one EPISODES row + its place in ORDER.
+
+## Where things are
+| need | read / use |
+|---|---|
+| hard rules, negative list, mistakes | `references/06_CHECKS_AND_NEGATIVES.md` |
+| write a script | `prompts/script.md` + `channels/hindi/SKILL.md` (Hinglish rules), schema `schemas/script.schema.json`, examples `examples/` |
+| who Abhishek and Vidhi are | `references/01_CHARACTER_BIBLE.md`, `data/characters.json` |
+| outfits per look | `references/02_WARDROBE_LOCK.md`, `data/looks.json` |
+| the 3D sets (wedding palace + date spots), props, inserts, casual looks | `references/03_SETS.md`, `data/sets.json`, `art/sets/` |
+| dances, expressions, reactions, lip-sync | `references/04_MOTION_DANCE_ACTING.md`, `tools/motions.py`, `data/expressions.json` |
+| camera (framings, moves, angles), light, crowd | `references/05_CAMERA_AND_LOOK.md`, `tools/camera.py` |
+| art layer names, joints, sizes | `references/07_ASSET_SPEC.md`, `ASSET_GUIDE.md` (repo root) |
+| judge a render | `prompts/judge.md` |
+| page, end card, hashtags | `data/brand.json` |
+| posting to Instagram | `INSTAGRAM_SETUP.md` (repo root), `tools/post_instagram.py` |
+
+## Script vocabulary (anything else fails validation)
+shots `establishing wide two_shot medium close_vidhi close_abhishek low_hero high_angle fg_frame insert` (+ `insert` name,
+`side` -40..40 deg) · set = a palace set of the outfit or a casual set (`data/sets.json`; carries over) · look `C1 C2`
+(script level, needed for casual sets) · crowd_focus `sharp natural soft` ·
+cards `hook question reveal cta` (+ `card_text`) ·
+duet = couple dance from `tools/choreo.py` (`hand_sway twirl dip bollywood_hook bhangra garba_clap twist waltz heart
+come_on cheer namaste pose shimmy`) · move `static slow_push push_in pull_out crane_up crane_down pan_right pan_left
+orbit arc_reveal crash_zoom dolly_zoom handheld dutch drift rise rack_focus` · trans `cut whip flash zoom spin blur` ·
+slowmo 0.3-1.0 · fx `confetti fireworks petal_shower sparkle_burst light_sweep hearts speed_lines` ·
+speakers `narrator vidhi abhishek` · motions = `python3 -c "import sys; sys.path.insert(0,'$T'); import motions; print(motions.names())"`
+(incl. talk shrug facepalm think whisper eat_popcorn for skits) · expressions = keys of `data/expressions.json`.

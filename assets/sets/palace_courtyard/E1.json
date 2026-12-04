@@ -1,0 +1,412 @@
+{
+ "name": "palace_courtyard",
+ "variant": "E1",
+ "time_of_day": "night",
+ "kind": "palace",
+ "clear": "#0E1033",
+ "planes": [
+  {
+   "img": "assets/sets/tex/sky_night.png",
+   "p00": [
+    -150,
+    160,
+    125
+   ],
+   "p10": [
+    150,
+    160,
+    125
+   ],
+   "p01": [
+    -150,
+    160,
+    -10
+   ],
+   "order": 1000
+  },
+  {
+   "img": "assets/sets/tex/facade_night.png",
+   "p00": [
+    -32.0,
+    20,
+    26
+   ],
+   "p10": [
+    32.0,
+    20,
+    26
+   ],
+   "p01": [
+    -32.0,
+    20,
+    0
+   ],
+   "order": 20
+  },
+  {
+   "img": "assets/sets/tex/courtyard_night.png",
+   "p00": [
+    -25,
+    20.5,
+    0.0
+   ],
+   "p10": [
+    25,
+    20.5,
+    0.0
+   ],
+   "p01": [
+    -25,
+    -18,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    -6.0,
+    4.4,
+    0.006
+   ],
+   "p10": [
+    -1.2000000000000002,
+    4.4,
+    0.006
+   ],
+   "p01": [
+    -6.0,
+    -0.3999999999999999,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    1.2000000000000002,
+    4.4,
+    0.006
+   ],
+   "p10": [
+    6.0,
+    4.4,
+    0.006
+   ],
+   "p01": [
+    1.2000000000000002,
+    -0.3999999999999999,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    -11.4,
+    8.4,
+    0.006
+   ],
+   "p10": [
+    -6.6,
+    8.4,
+    0.006
+   ],
+   "p01": [
+    -11.4,
+    3.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    6.6,
+    8.4,
+    0.006
+   ],
+   "p10": [
+    11.4,
+    8.4,
+    0.006
+   ],
+   "p01": [
+    6.6,
+    3.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    -14.4,
+    16.4,
+    0.006
+   ],
+   "p10": [
+    -9.6,
+    16.4,
+    0.006
+   ],
+   "p01": [
+    -14.4,
+    11.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    9.6,
+    16.4,
+    0.006
+   ],
+   "p10": [
+    14.4,
+    16.4,
+    0.006
+   ],
+   "p01": [
+    9.6,
+    11.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/fountain_night.png",
+   "x": -6.0,
+   "y": 9.0,
+   "h": 2.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fountain_night.png",
+   "x": 6.0,
+   "y": 9.0,
+   "h": 2.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": -3.6,
+   "y": 2.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": 3.6,
+   "y": 2.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": -9,
+   "y": 6,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": 9,
+   "y": 6,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": -12,
+   "y": 14,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": 12,
+   "y": 14,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": -14,
+   "y": 18.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": -10,
+   "y": 18.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": 10,
+   "y": 18.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/topiary.png",
+   "x": 14,
+   "y": 18.5,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": -3.2,
+   "y": 17.5,
+   "h": 1.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/flower_urn.png",
+   "x": 3.2,
+   "y": 17.5,
+   "h": 1.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/balloon_arch.png",
+   "x": 0.0,
+   "y": 6.0,
+   "h": 4.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/bunting_e1.png",
+   "x": 0,
+   "y": 4,
+   "h": 1.4,
+   "z": 3.2,
+   "anchor": "top"
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    -3.6,
+    2.0,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    3.6,
+    2.0,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    -9,
+    6,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    9,
+    6,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    -12,
+    14,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  },
+  {
+   "p": [
+    12,
+    14,
+    2.58
+   ],
+   "r": 0.35,
+   "color": "#FFC861",
+   "k": 1.0,
+   "flicker": 0.15
+  }
+ ],
+ "crowd_zones": [
+  {
+   "x": [
+    -9,
+    -1.6
+   ],
+   "y": [
+    1.5,
+    12
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    1.6,
+    9
+   ],
+   "y": [
+    1.5,
+    12
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

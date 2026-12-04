@@ -1,0 +1,128 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:planner",
+  "post_date": "2026-12-15",
+  "video_id": "2026-12-15-planner-E1",
+  "title": "Planner vs chill",
+  "beats": [
+    {
+      "line": "कल का प्लान: आठ बजे उठना, नौ बजे जिम, दस बजे ब्रंच…",
+      "caption": "Kal ka plan: aath baje uthna, nau baje gym, das baje brunch…",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.4,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Planner vs chill",
+      "set": "boutique",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ]
+    },
+    {
+      "line": "और मेरा काम?",
+      "caption": "Aur mera kaam?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तुम्हारा? बस टाइम पे आना।",
+      "caption": "Tumhara? Bas time pe aana.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "यही तो सबसे मुश्किल है।",
+      "caption": "Yahi toh sabse mushkil hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "इसीलिए तीन अलार्म लगाए हैं। तुम्हारे फ़ोन में।",
+      "caption": "Isiliye teen alarm lagaye hain. Tumhare phone mein.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "अपने प्लानर दोस्त को टैग करो!",
+      "caption": "Apne planner dost ko tag karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Planner dost ko tag karo",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ]
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Abhishek & Vidhi reel script (Hinglish: Devanagari voice lines, Roman Hinglish on screen)",
+  "type": "object",
+  "required": [
+    "outfit",
+    "lang",
+    "title",
+    "beats"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "outfit": {
+      "enum": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "description": "wardrobe preset E1-E5 (data/looks.json): E1 game day, E2 mehendi, E3 sangeet, E4 day wedding, E5 their dream wedding"
+    },
+    "lang": {
+      "enum": [
+        "en",
+        "hi"
+      ]
+    },
+    "video_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "post_date": {
+      "type": "string",
+      "description": "YYYY-MM-DD the reel goes live"
+    },
+    "series": {
+      "type": "string"
+    },
+    "end_fx": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "confetti",
+          "fireworks",
+          "petal_shower",
+          "sparkle_burst",
+          "light_sweep",
+          "hearts",
+          "speed_lines"
+        ]
+      }
+    },
+    "beats": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 14,
+      "items": {
+        "type": "object",
+        "required": [
+          "line",
+          "shot",
+          "expr",
+          "seconds"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "line": {
+            "type": "string",
+            "minLength": 2,
+            "description": "what is SPOKEN: Devanagari only for Hindi (English words written as said, numbers in words)"
+          },
+          "caption": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "the spoken line as an on-screen subtitle, Roman Hinglish (English letters)"
+          },
+          "visual": {
+            "type": "string"
+          },
+          "crowd_focus": {
+            "enum": [
+              "sharp",
+              "natural",
+              "soft"
+            ]
+          },
+          "shot": {
+            "enum": [
+              "close_abhishek",
+              "close_vidhi",
+              "establishing",
+              "fg_frame",
+              "high_angle",
+              "insert",
+              "low_hero",
+              "medium",
+              "two_shot",
+              "wide"
+            ]
+          },
+          "card": {
+            "enum": [
+              "none",
+              "hook",
+              "question",
+              "reveal",
+              "cta"
+            ]
+          },
+          "card_text": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "duet": {
+            "type": "string",
+            "description": "couple choreography (tools/choreo.py DUETS) - both dance it together"
+          },
+          "move": {
+            "enum": [
+              "arc_reveal",
+              "crane_down",
+              "crane_up",
+              "crash_zoom",
+              "dolly_zoom",
+              "drift",
+              "dutch",
+              "handheld",
+              "orbit",
+              "pan_left",
+              "pan_right",
+              "pull_out",
+              "push_in",
+              "rack_focus",
+              "rise",
+              "slow_push",
+              "static"
+            ]
+          },
+          "trans": {
+            "enum": [
+              "blur",
+              "cut",
+              "flash",
+              "spin",
+              "whip",
+              "zoom"
+            ]
+          },
+          "fx": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "confetti",
+                "fireworks",
+                "petal_shower",
+                "sparkle_burst",
+                "light_sweep",
+                "hearts",
+                "speed_lines"
+              ]
+            }
+          },
+          "slowmo": {
+            "type": "number",
+            "minimum": 0.3,
+            "maximum": 1.0
+          },
+          "speaker": {
+            "enum": [
+              "narrator",
+              "vidhi",
+              "abhishek"
+            ]
+          },
+          "seconds": {
+            "type": "number",
+            "minimum": 1.5,
+            "maximum": 6
+          },
+          "motion": {
+            "type": "object",
+            "properties": {
+              "vidhi": {
+                "type": "string"
+              },
+              "abhishek": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "expr": {
+            "type": "object",
+            "properties": {
+              "vidhi": {
+                "type": "string"
+              },
+              "abhishek": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          },
+          "set": {
+            "type": "string",
+            "description": "a set from data/sets.json: the event's palace sets or a casual set; carries over to the next beats"
+          },
+          "insert": {
+            "type": "string",
+            "description": "with shot 'insert': a detail of the current set (data/sets.json inserts)"
+          },
+          "side": {
+            "type": "number",
+            "minimum": -40,
+            "maximum": 40,
+            "description": "camera off-axis angle (deg) for a 3/4 view"
+          }
+        }
+      }
+    },
+    "end_motion": {
+      "type": "object",
+      "properties": {
+        "vidhi": {
+          "type": "string"
+        },
+        "abhishek": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "crowd": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 16
+        },
+        "focus": {
+          "enum": [
+            "sharp",
+            "natural",
+            "soft"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "look": {
+      "enum": [
+        "C1",
+        "C2"
+      ],
+      "description": "casual look for the casual sets (restaurant, cinema, cinema_screen, boutique); palace sets always use the event's locked outfits"
+    },
+    "screen_script": {
+      "enum": [
+        "roman",
+        "devanagari"
+      ],
+      "description": "Hindi reels: on-screen text script (default roman = Hinglish in English letters)"
+    }
+  }
+}
