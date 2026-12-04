@@ -205,7 +205,7 @@ class Renderer:
                 bl.append(x)
                 x += rnd.uniform(2.2, 5.0) if rnd.random() > 0.15 else 0.35       # sometimes a quick double blink
             self.blinks[who] = bl
-        for b0 in self.blinks[who]:
+        for b0 in ([] if self.plan.get("no_blink") else self.blinks[who]):       # covers: never caught mid-blink
             d = t - b0
             if 0 <= d < 0.1:
                 return "half" if eyes in ("open", "look_l", "look_r", "wide") else eyes

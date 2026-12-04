@@ -4,6 +4,7 @@ Everything that matters sits inside the centre 1080x1440 (what the profile grid 
   python3 tools/cover.py out/work/<day>/<reel>/hi/plan.json 1.2 "Har shaadi mein|woh EK aunty…" out/covers/x.png [top|bottom]
       (time in seconds into the reel; "|" = line break; a word in CAPS is drawn in yellow; title at the top or bottom)
 """
+import json
 import os
 import subprocess
 import sys
@@ -23,6 +24,10 @@ def frame(plan, t):
     p = read_json(plan)
     f = max(1, int(round(t * p["render"]["fps"])))
     with tempfile.TemporaryDirectory() as d:
+        p["no_blink"] = True                                   # a cover never catches a blink
+        plan = os.path.join(d, "plan.json")
+        with open(plan, "w", encoding="utf-8") as fh:
+            json.dump(p, fh, ensure_ascii=False)
         lst = os.path.join(d, "only.txt")
         open(lst, "w").write(str(f))
         for tool, args in (("animatic.py", [plan, os.path.join(d, "raw"), "--scale", "1.0"]),
@@ -48,8 +53,21 @@ def cover(plan, t, title, out, where="top"):
     d = ImageDraw.Draw(im)
     big = ImageFont.truetype(os.path.join(ASSETS, "fonts", "Poppins-ExtraBold.ttf"), 112)
     small = ImageFont.truetype(os.path.join(ASSETS, "fonts", "Poppins-Bold.ttf"), 46)
+    lines = []
+    for seg in title.split("|"):                                # wrap anything wider than the frame
+        cur = ""
+        for w in seg.split():
+            nxt = (cur + " " + w).strip()
+            if cur and d.textlength(nxt, font=big) > W - 110:
+                lines.append(cur)
+                cur = w
+            else:
+                cur = nxt
+        lines.append(cur)
+    if where != "top":
+        y0 = 1480 - 132 * len(lines)
     y = y0
-    for line in title.split("|"):
+    for line in lines:
         words = line.split()
         widths = [d.textlength(w + " ", font=big) for w in words]
         x = (W - sum(widths) + d.textlength(" ", font=big)) / 2
@@ -80,7 +98,7 @@ def auto(plan, out):
     p = read_json(plan)
     hook = next((o["text"] for o in p["overlays"] if o["kind"] in ("hook", "question")), p["overlays"][0].get("text", ""))
     words = hook.split()
-    title = " ".join(words[:(len(words) + 1) // 2]) + "|" + " ".join(words[(len(words) + 1) // 2:]) if len(words) > 3 else hook
+    title = " ".join(words[:(len(words) + 1) // 2]) + "|" + " ".join(words[(len(words) + 1) // 2:]) if len(words) > 2 else hook
     cover(plan, round(p["beats"][0][1] * 0.8, 2), title, out, "bottom")
 
 
