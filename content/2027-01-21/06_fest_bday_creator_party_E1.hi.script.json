@@ -5,14 +5,14 @@
   "series": "festival:fest_bday_creator_party",
   "post_date": "2027-01-21",
   "video_id": "2027-01-21-fest_bday_creator_party-E1",
-  "title": "Creator ke liye party",
+  "title": "Jinesh ke liye party",
   "beats": [
     {
-      "line": "अभिषेक, क्रिएटर के लिए केक। कैंडल्स तुम जलाओ।",
-      "caption": "Abhishek, creator ke liye cake. Candles tum jalao.",
+      "line": "अभिषेक, जिनेश के लिए केक। कैंडल्स तुम जलाओ।",
+      "caption": "Abhishek, Jinesh ke liye cake. Candles tum jalao.",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.9,
+      "seconds": 4.6,
       "expr": {
         "vidhi": "smile",
         "abhishek": "smile"
@@ -22,7 +22,7 @@
         "abhishek": "idle"
       },
       "card": "hook",
-      "card_text": "Creator ki party!",
+      "card_text": "Jinesh ki party!",
       "set": "party_terrace",
       "move": "crash_zoom",
       "fx": [
@@ -149,11 +149,11 @@
       "min_s": 2.6
     },
     {
-      "line": "हैप्पी बर्थडे, क्रिएटर! आप जितना सोचें, उससे ज़्यादा मिलें।",
-      "caption": "Happy birthday, creator! Aap jitna sochein, usse zyada milein.",
+      "line": "हैप्पी बर्थडे, जिनेश! आप जितना सोचें, उससे ज़्यादा मिलें।",
+      "caption": "Happy birthday, Jinesh! Aap jitna sochein, usse zyada milein.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 5.8,
+      "seconds": 5.4,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -167,18 +167,18 @@
       "min_s": 3.0
     },
     {
-      "line": "क्रिएटर को एक विश भेजो। कमेंट करो!",
-      "caption": "Creator ko ek wish bhejo. Comment karo!",
+      "line": "जिनेश को एक विश भेजो। कमेंट करो!",
+      "caption": "Jinesh ko ek wish bhejo. Comment karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 3.8,
+      "seconds": 3.4,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
       },
       "duet": "heart",
       "card": "cta",
-      "card_text": "Happy Birthday @outrichguy",
+      "card_text": "Happy Birthday Jinesh",
       "move": "pull_out",
       "fx": [
         "confetti"

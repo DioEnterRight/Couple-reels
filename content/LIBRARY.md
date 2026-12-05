@@ -306,30 +306,30 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhare ghar Sankranti kaise manate hain? Comment karo! _[Kaise manate ho?]_
 - **Abhishek:** Kal doodh main ubalunga. Shubh ke liye.
 
-### 2027-01-21 - @outrichguy's Birthday 🎂
+### 2027-01-21 - Jinesh's Birthday 🎂
 
-#### slot 1. Hamare creator ka birthday (home, C1)
+#### slot 1. Happy Birthday Jinesh! (home, C1)
 - **Abhishek:** Vidhi, pata hai aaj kiska birthday hai? _[Aaj kiska birthday?]_
 - **Vidhi:** Kiska?
-- **Abhishek:** Jisne humein banaya. Hamare creator ka.
+- **Abhishek:** Jisne humein banaya. Hamare creator, Jinesh ka.
 - **Vidhi:** Sach mein? Jisne mujhe ye bob cut diya?
 - **Abhishek:** Haan. Aur mujhe ye chashma. Bas thoda lamba bana dete.
 - **Vidhi:** Aur mujhe ek aur nayi dress.
 - **Vidhi:** Par sabse pehle, thank you. Humein roz zinda rakhne ke liye.
-- **Abhishek:** Happy birthday, creator! Hamesha khush raho.
-- **Vidhi:** Hamare creator ko birthday wish karo. Comment karo! _[Happy Birthday @outrichguy]_
+- **Abhishek:** Happy birthday, Jinesh! Hamesha khush raho.
+- **Vidhi:** Jinesh ko birthday wish karo. Comment karo! _[Happy Birthday Jinesh]_
 - **Abhishek:** Aur please, mera chashma mat badalna. Mujhe pasand hai.
 
-#### slot 6. Creator ke liye party (party_terrace, N1)
-- **Vidhi:** Abhishek, creator ke liye cake. Candles tum jalao. _[Creator ki party!]_
+#### slot 6. Jinesh ke liye party (party_terrace, N1)
+- **Vidhi:** Abhishek, Jinesh ke liye cake. Candles tum jalao. _[Jinesh ki party!]_
 - **Abhishek:** Kitni candles lagayein?
 - **Vidhi:** Umar nahi poochte. Bas jitni chamak, utni candles.
 - **Abhishek:** Toh poora rooftop jalana padega.
 - **Vidhi:** Creator ne humein ek dusre se milwaya.
 - **Abhishek:** Sach. Varna tum kahin aur, main kahin aur.
 - **Vidhi:** Toh aaj unke liye ek wish.
-- **Abhishek:** Happy birthday, creator! Aap jitna sochein, usse zyada milein.
-- **Abhishek:** Creator ko ek wish bhejo. Comment karo! _[Happy Birthday @outrichguy]_
+- **Abhishek:** Happy birthday, Jinesh! Aap jitna sochein, usse zyada milein.
+- **Abhishek:** Jinesh ko ek wish bhejo. Comment karo! _[Happy Birthday Jinesh]_
 - **Vidhi:** Aur agla episode thoda jaldi bhejna. Fans wait kar rahe hain.
 
 ### 2027-01-26 - Republic Day 🇮🇳

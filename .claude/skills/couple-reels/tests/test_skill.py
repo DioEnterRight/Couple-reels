@@ -533,7 +533,9 @@ def festivals_seven_a_day_and_order_resumes():
     assert s["look"] == "R1" and s.get("music_mood") == "patriotic" and script_rc(s)[0] == 0
     cap = content.post_caption(s)
     assert "Republic Day" in cap.splitlines()[0] and cap.count("#") <= 30
-    assert "@outrichguy" in content.post_caption(content.build("fest_bday_creator_wish", D(2027, 1, 21), 1))
+    cap = content.post_caption(content.build("fest_bday_creator_wish", D(2027, 1, 21), 1))
+    assert cap.startswith("Happy Birthday Jinesh!") and "@outrichguy" in cap.splitlines()[0]
+    assert "@dikshit_bagrecha" in content.post_caption(content.build("fest_bday_dikshit_party", D(2027, 1, 7), 6)).splitlines()[0]
     g = content.build("fest_good_friday", D(2027, 3, 26), 1)
     assert g.get("music_mood") == "reflective" and not any(b.get("react") for b in g["beats"])   # quiet day: no punchlines
 

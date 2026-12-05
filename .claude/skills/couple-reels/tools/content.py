@@ -704,7 +704,8 @@ def post_caption(s):
         norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
         if norm(hook) in norm(occ["greeting"]):                         # hook card = the greeting: say the title instead
             hook = s["title"] if norm(s["title"]) not in norm(occ["greeting"]) else ""
-        head = "%s %s\n\n" % (occ["greeting"], occ["icon"]) + ("%s %s\n\n" % (hook, emo) if hook else "")
+        head = "%s %s%s\n\n" % (occ["greeting"], occ["icon"], " " + occ["mention"] if occ.get("mention") else "")   # tags them
+        head += "%s %s\n\n" % (hook, emo) if hook else ""
         return "%s%s 👇\n\nAbhishek & Vidhi - %s. Follow %s 🎬\n\n%s" % (head, last, line, brand["page"], " ".join(tags))
     return "%s %s\n\n%s 👇\n\nAbhishek & Vidhi - roz ek nayi kahani. Follow %s for more 🎬\n\n%s" % (
         hook, emo, last, brand["page"], " ".join(tags))

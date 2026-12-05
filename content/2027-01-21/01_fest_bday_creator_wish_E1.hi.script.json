@@ -5,7 +5,7 @@
   "series": "festival:fest_bday_creator_wish",
   "post_date": "2027-01-21",
   "video_id": "2027-01-21-fest_bday_creator_wish-E1",
-  "title": "Hamare creator ka birthday",
+  "title": "Happy Birthday Jinesh!",
   "beats": [
     {
       "line": "विधि, पता है आज किसका बर्थडे है?",
@@ -47,11 +47,11 @@
       "move": "push_in"
     },
     {
-      "line": "जिसने हमें बनाया। हमारे क्रिएटर का।",
-      "caption": "Jisne humein banaya. Hamare creator ka.",
+      "line": "जिसने हमें बनाया। हमारे क्रिएटर, जिनेश का।",
+      "caption": "Jisne humein banaya. Hamare creator, Jinesh ka.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
-      "seconds": 3.8,
+      "seconds": 4.4,
       "expr": {
         "abhishek": "proud",
         "vidhi": "laugh"
@@ -140,11 +140,11 @@
       "min_s": 2.6
     },
     {
-      "line": "हैप्पी बर्थडे, क्रिएटर! हमेशा ख़ुश रहो।",
-      "caption": "Happy birthday, creator! Hamesha khush raho.",
+      "line": "हैप्पी बर्थडे, जिनेश! हमेशा ख़ुश रहो।",
+      "caption": "Happy birthday, Jinesh! Hamesha khush raho.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 4.3,
+      "seconds": 3.9,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -158,18 +158,18 @@
       "min_s": 3.0
     },
     {
-      "line": "हमारे क्रिएटर को बर्थडे विश करो। कमेंट करो!",
-      "caption": "Hamare creator ko birthday wish karo. Comment karo!",
+      "line": "जिनेश को बर्थडे विश करो। कमेंट करो!",
+      "caption": "Jinesh ko birthday wish karo. Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.6,
+      "seconds": 3.8,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
       },
       "duet": "heart",
       "card": "cta",
-      "card_text": "Happy Birthday @outrichguy",
+      "card_text": "Happy Birthday Jinesh",
       "move": "pull_out",
       "fx": [
         "sparkle_burst"

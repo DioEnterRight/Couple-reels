@@ -330,12 +330,12 @@ Rendered by .github/workflows/daily.yml at 06:01, posted by post.yml (09:01, 10:
 | 2027-01-20 | 5 | shaadi:mix_relatives_photo | Har aunty ke saath photo | Aunty photo session |
 | 2027-01-20 | 6 | bfgf:talk_sleep_schedule | Raat teen baje | Raat teen baje |
 | 2027-01-20 | 7 | shaadi:mix2_kursi_dance | Kursi pe naach | Nana ji ka dance |
-| 2027-01-21 | 1 | festival:fest_bday_creator_wish | Hamare creator ka birthday | Aaj kiska birthday? |
+| 2027-01-21 | 1 | festival:fest_bday_creator_wish | Happy Birthday Jinesh! | Aaj kiska birthday? |
 | 2027-01-21 | 2 | bfgf:mixb_reservation | Table booked nahi | Booking kahan hai? |
 | 2027-01-21 | 3 | shaadi:mix3_jaimala_fail | Varmala gir gayi | Varmala gir gayi |
 | 2027-01-21 | 4 | bfgf:rest_chef_special | Chef special | Chef special |
 | 2027-01-21 | 5 | shaadi:mehendi_dance_practice | Dance practice | Kal sangeet hai! |
-| 2027-01-21 | 6 | festival:fest_bday_creator_party | Creator ke liye party | Creator ki party! |
+| 2027-01-21 | 6 | festival:fest_bday_creator_party | Jinesh ke liye party | Jinesh ki party! |
 | 2027-01-21 | 7 | bfgf:cin_sleep | Movie mein neend | Kisne movie dekhi? |
 | 2027-01-22 | 1 | shaadi:sangeet_proposal_vibe | Proposal ka mahaul | Sangeet pe proposal? |
 | 2027-01-22 | 2 | bfgf:bout_dress_wedding | Shaadi ke liye dress | Teen shaadiyan, teen look |

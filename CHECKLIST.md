@@ -18,7 +18,7 @@
   ring box, chocolates, teddy, giant teddy, balloon, letters...), side hug / cheek kiss / pinky promise / propose duets,
   heart burst / rose rain / kiss pop / love frame effects, two Valentine music moods, "Happy Rose Day!" captions
 - ✅ Festival pack 24 Dec 2026 - 19 Apr 2027: 51 episodes (`data/episodes/f01..f09`, keys `fest_*`) on 24 days -
-  Christmas Eve + Christmas, New Year's Eve + New Year, birthdays (Dikshit Jain 7 Jan, creator @outrichguy 21 Jan),
+  Christmas Eve + Christmas, New Year's Eve + New Year, birthdays (Dikshit Jain @dikshit_bagrecha 7 Jan, creator Jinesh @outrichguy 21 Jan),
   Lohri, Uttarayan, Makar Sankranti + Pongal, Republic Day, Ramzan, an iftar, Maha Shivratri, Women's Day, Chand Raat,
   Eid, Holika Dahan, Holi, Good Friday, Easter, Gudi Padwa + Ugadi, Baisakhi, Ram Navami, Mahavir Jayanti. Dates and
   posting slots in `data/festivals.json` (the regular order fills the other slots, 7 a day always); 6 sets (home,

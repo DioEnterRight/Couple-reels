@@ -1,4 +1,5 @@
-# Festivals - BIRTHDAYS the page owner asked for: Dikshit Jain (7 Jan 2027) and the creator @outrichguy (21 Jan 2027).
+# Festivals - BIRTHDAYS the page owner asked for: Dikshit Jain (@dikshit_bagrecha, 7 Jan 2027) and the creator
+# Jinesh (@outrichguy, 21 Jan 2027). The @handles go in the caption (data/festivals.json "mention").
 # Real people by the owner's request only: say their name and wish them - never invent facts about them.
 
 = fest_bday_dikshit_wish | Happy Birthday Dikshit! | home | C1
@@ -26,26 +27,26 @@ V s happy/love d=cheer fx=confetti lo=3.0: Happy birthday, Dikshit Jain! Ye saal
 A cta: Dikshit ko ek wish bhejo. Comment karo! | Happy Birthday Dikshit
 V btn: Waise candles bujhane ka kaam bhi Abhishek ne kar diya.
 
-= fest_bday_creator_wish | Hamare creator ka birthday | home | C1
+= fest_bday_creator_wish | Happy Birthday Jinesh! | home | C1
 A hook: Vidhi, pata hai aaj kiska birthday hai? | Aaj kiska birthday?
 V surprised/teasing: Kiska?
-A p proud/laugh: Jisne humein banaya. Hamare creator ka.
+A p proud/laugh: Jisne humein banaya. Hamare creator, Jinesh ka.
 V p surprised/excited: Sach mein? Jisne mujhe ye bob cut diya?
 A p wink/laugh: Haan. Aur mujhe ye chashma. Bas thoda lamba bana dete.
 V p laugh/teasing: Aur mujhe ek aur nayi dress.
 V s love/smile: Par sabse pehle, thank you. Humein roz zinda rakhne ke liye.
-A s happy/love d=cheer fx=confetti lo=3.0: Happy birthday, creator! Hamesha khush raho.
-V cta: Hamare creator ko birthday wish karo. Comment karo! | Happy Birthday @outrichguy
+A s happy/love d=cheer fx=confetti lo=3.0: Happy birthday, Jinesh! Hamesha khush raho.
+V cta: Jinesh ko birthday wish karo. Comment karo! | Happy Birthday Jinesh
 A btn: Aur please, mera chashma mat badalna. Mujhe pasand hai.
 
-= fest_bday_creator_party | Creator ke liye party | party_terrace | N1
-V hook h=bday_cake: Abhishek, creator ke liye cake. Candles tum jalao. | Creator ki party!
+= fest_bday_creator_party | Jinesh ke liye party | party_terrace | N1
+V hook h=bday_cake: Abhishek, Jinesh ke liye cake. Candles tum jalao. | Jinesh ki party!
 A excited/happy: Kitni candles lagayein?
 V p teasing/laugh: Umar nahi poochte. Bas jitni chamak, utni candles.
 A p proud/laugh: Toh poora rooftop jalana padega.
 V s love/smile: Creator ne humein ek dusre se milwaya.
 A s love/shy: Sach. Varna tum kahin aur, main kahin aur.
 V s love/shy: Toh aaj unke liye ek wish.
-A s happy/love d=heart fx=fireworks lo=3.0: Happy birthday, creator! Aap jitna sochein, usse zyada milein.
-A cta: Creator ko ek wish bhejo. Comment karo! | Happy Birthday @outrichguy
+A s happy/love d=heart fx=fireworks lo=3.0: Happy birthday, Jinesh! Aap jitna sochein, usse zyada milein.
+A cta: Jinesh ko ek wish bhejo. Comment karo! | Happy Birthday Jinesh
 V btn: Aur agla episode thoda jaldi bhejna. Fans wait kar rahe hain.

@@ -3268,16 +3268,16 @@
 - **Vidhi:** Couple seat ya normal seat? Comment karo! _[cta: Couple seat?]_
 - **Vidhi:** Popcorn beech mein. Haath bhi beech mein.
 
-## 2027-01-21 01_fest_bday_creator_wish_E1 - Hamare creator ka birthday
+## 2027-01-21 01_fest_bday_creator_wish_E1 - Happy Birthday Jinesh!
 - **Abhishek:** Vidhi, pata hai aaj kiska birthday hai? _[hook: Aaj kiska birthday?]_
 - **Vidhi:** Kiska?
-- **Abhishek:** Jisne humein banaya. Hamare creator ka.
+- **Abhishek:** Jisne humein banaya. Hamare creator, Jinesh ka.
 - **Vidhi:** Sach mein? Jisne mujhe ye bob cut diya?
 - **Abhishek:** Haan. Aur mujhe ye chashma. Bas thoda lamba bana dete.
 - **Vidhi:** Aur mujhe ek aur nayi dress.
 - **Vidhi:** Par sabse pehle, thank you. Humein roz zinda rakhne ke liye.
-- **Abhishek:** Happy birthday, creator! Hamesha khush raho.
-- **Vidhi:** Hamare creator ko birthday wish karo. Comment karo! _[cta: Happy Birthday @outrichguy]_
+- **Abhishek:** Happy birthday, Jinesh! Hamesha khush raho.
+- **Vidhi:** Jinesh ko birthday wish karo. Comment karo! _[cta: Happy Birthday Jinesh]_
 - **Abhishek:** Aur please, mera chashma mat badalna. Mujhe pasand hai.
 
 ## 2027-01-21 02_mixb_reservation_E1 - Table booked nahi
@@ -3325,16 +3325,16 @@
 - **Vidhi:** Tumhara signature dance step kaunsa hai? Comment karo! _[cta: Signature step?]_
 - **Abhishek:** Traffic wala step. Copyright mera.
 
-## 2027-01-21 06_fest_bday_creator_party_E1 - Creator ke liye party
-- **Vidhi:** Abhishek, creator ke liye cake. Candles tum jalao. _[hook: Creator ki party!]_
+## 2027-01-21 06_fest_bday_creator_party_E1 - Jinesh ke liye party
+- **Vidhi:** Abhishek, Jinesh ke liye cake. Candles tum jalao. _[hook: Jinesh ki party!]_
 - **Abhishek:** Kitni candles lagayein?
 - **Vidhi:** Umar nahi poochte. Bas jitni chamak, utni candles.
 - **Abhishek:** Toh poora rooftop jalana padega.
 - **Vidhi:** Creator ne humein ek dusre se milwaya.
 - **Abhishek:** Sach. Varna tum kahin aur, main kahin aur.
 - **Vidhi:** Toh aaj unke liye ek wish.
-- **Abhishek:** Happy birthday, creator! Aap jitna sochein, usse zyada milein.
-- **Abhishek:** Creator ko ek wish bhejo. Comment karo! _[cta: Happy Birthday @outrichguy]_
+- **Abhishek:** Happy birthday, Jinesh! Aap jitna sochein, usse zyada milein.
+- **Abhishek:** Jinesh ko ek wish bhejo. Comment karo! _[cta: Happy Birthday Jinesh]_
 - **Vidhi:** Aur agla episode thoda jaldi bhejna. Fans wait kar rahe hain.
 
 ## 2027-01-21 07_cin_sleep_E1 - Movie mein neend

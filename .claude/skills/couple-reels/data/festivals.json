@@ -112,7 +112,8 @@
         6
       ],
       "music": "party_night",
-      "note": "owner-requested birthday wish (a real person, by name, on the owner's request)"
+      "note": "owner-requested birthday wish (a real person, by name, on the owner's request)",
+      "mention": "@dikshit_bagrecha"
     },
     {
       "id": "lohri",
@@ -187,8 +188,8 @@
     {
       "id": "bday_creator",
       "date": "2027-01-21",
-      "name": "@outrichguy's Birthday",
-      "greeting": "Happy Birthday @outrichguy!",
+      "name": "Jinesh's Birthday",
+      "greeting": "Happy Birthday Jinesh!",
       "icon": "🎂",
       "tags": [
         "#HappyBirthday",
@@ -203,7 +204,8 @@
         6
       ],
       "music": "party_night",
-      "note": "the page owner's birthday (owner-requested)"
+      "note": "the creator's birthday - Jinesh, @outrichguy (owner-requested)",
+      "mention": "@outrichguy"
     },
     {
       "id": "republic_day",
