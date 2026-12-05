@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "सिंपल। छोटी सी।",
@@ -76,14 +77,15 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "और मैं ऐसी दिखूँगी।",
       "caption": "Aur main aisi dikhungi.",
       "speaker": "vidhi",
       "shot": "low_hero",
-      "seconds": 4.6,
+      "seconds": 4.8,
       "expr": {
         "vidhi": "love",
         "abhishek": "surprised"
@@ -98,14 +100,15 @@
         "sparkle_burst"
       ],
       "slowmo": 0.6,
-      "crowd_focus": "sharp"
+      "crowd_focus": "sharp",
+      "min_s": 3.6
     },
     {
       "line": "…तीन सौ कम हैं।",
       "caption": "…Teen sau kam hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 3.6,
+      "seconds": 3.8,
       "expr": {
         "abhishek": "love",
         "vidhi": "shy"
@@ -118,14 +121,15 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "तुम्हारी ड्रीम शादी में कितने लोग? कमेंट करो!",
       "caption": "Tumhari dream shaadi mein kitne log? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 5.3,
+      "seconds": 5.5,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -136,7 +140,8 @@
       "move": "pull_out",
       "fx": [
         "fireworks"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

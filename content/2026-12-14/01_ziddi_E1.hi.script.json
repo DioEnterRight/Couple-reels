@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "तुम।",
@@ -76,14 +77,15 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "ठीक है… मैं।",
       "caption": "Theek hai… main.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
-      "seconds": 1.8,
+      "seconds": 2.4,
       "expr": {
         "abhishek": "shy",
         "vidhi": "proud"
@@ -99,7 +101,7 @@
       "caption": "Dekha? Main jeet gayi. Kyunki main ziddi hoon.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 3.6,
+      "seconds": 3.7,
       "expr": {
         "vidhi": "laugh",
         "abhishek": "laugh"
@@ -109,7 +111,8 @@
         "abhishek": "facepalm"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "तुम्हारी जोड़ी में ज़िद्दी कौन? कमेंट करो!",
@@ -127,7 +130,8 @@
       "move": "pull_out",
       "fx": [
         "confetti"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

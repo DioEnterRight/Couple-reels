@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "कौन? जो हर शादी में एक ही सवाल पूछती हैं?",
@@ -60,7 +61,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "प्लान रेडी है। मैं बोलूँगा, आंटी, पहले खाना तो खुलवा दो।",
@@ -109,7 +111,8 @@
       "fx": [
         "speed_lines"
       ],
-      "crowd_focus": "sharp"
+      "crowd_focus": "sharp",
+      "min_s": 3.4
     },
     {
       "line": "तुम्हारी शादी वाली आंटी का फ़ेवरेट सवाल? कमेंट करो!",
@@ -127,7 +130,8 @@
       "move": "pull_out",
       "fx": [
         "confetti"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

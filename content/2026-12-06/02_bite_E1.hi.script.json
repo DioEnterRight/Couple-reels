@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "तुमने तो कहा था भूख नहीं है।",
@@ -92,7 +93,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "अगली बार दो ऑर्डर करूँगा।",
@@ -125,7 +127,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "टैग करो जो तुम्हारा खाना खा जाता है!",
@@ -146,7 +149,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

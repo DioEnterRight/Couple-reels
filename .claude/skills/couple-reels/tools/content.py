@@ -55,6 +55,13 @@ def A(rom, dev, ex="smile", ox="smile", **kw):
     return S("abhishek", rom, dev, ex, ox, **kw)
 
 
+def btn(who, rom, dev, ex="laugh", ox="smile", **kw):
+    """the button: one tiny gag AFTER the CTA (the end card rides on top of it) - the laugh that makes people replay"""
+    kw.setdefault("m", "talk")
+    kw.setdefault("o", "laugh_bounce")
+    return S(who, rom, dev, ex, ox, tag="button", button=True, lo=1.8, **kw)
+
+
 def ev_set(e, k=0):
     sets = load("sets")["look_sets"][e]
     return sets[k % len(sets)]
@@ -156,23 +163,34 @@ def ep_photographer(e, seated):
     return [A("Photographer sirf dulha-dulhan ki photo le raha hai.", "फ़ोटोग्राफ़र सिर्फ़ दूल्हा-दुल्हन की फ़ोटो ले रहा है।", "pout", "smile",
               card="hook", card_text="Photo chahiye? Plan B"),
             V("Toh? Hum mehmaan hain.", "तो? हम मेहमान हैं।", "smile", "pout"),
+            A("Vidhi, mehmaan ki bhi feelings hoti hain. Aur outfit bhi.", "विधि, मेहमान की भी फ़ीलिंग्स होती हैं। और आउटफ़िट भी।",
+              "pout", "laugh", m="shrug"),
+            V("Phir kya plan hai, Abhishek?", "फिर क्या प्लान है, अभिषेक?", "teasing", "proud"),
             A("Hum bhi pose kar lete hain. Kya pata galti se aa jaayein.", "हम भी पोज़ कर लेते हैं। क्या पता गलती से आ जाएँ।", "playful", "laugh"),
             V("Ye kaun sa pose hai?", "ये कौन सा पोज़ है?", "laugh", "proud", duet="pose", shot="two_shot", move="push_in", lo=2.6),
             A("Album ke cover wala.", "एल्बम के कवर वाला।", "proud", "laugh", tag="punch"),
+            V("Photographer ne camera neeche kar diya.", "फ़ोटोग्राफ़र ने कैमरा नीचे कर दिया।", "surprised", "proud", m="point_cam"),
+            A("Matlab photo ho gayi!", "मतलब फ़ोटो हो गई!", "excited", "laugh", o="facepalm", tag="punch"),
             cta("vidhi", "Shaadi mein photo-bomb kiya hai kabhi? Comment karo!", "शादी में फ़ोटो-बॉम्ब किया है कभी? कमेंट करो!",
-                "Photo-bomb kiya hai?", ["confetti"])]
+                "Photo-bomb kiya hai?", ["confetti"]),
+            btn("abhishek", "Cover pe milte hain!", "कवर पे मिलते हैं!", "wink", "laugh")]
 
 
 def ep_shopping_bags(e, seated):
     return [A("Vidhi, ye kitne shopping bags hain?", "विधि, ये कितने शॉपिंग बैग्स हैं?", "surprised", "proud",
               card="hook", card_text="Ek shaadi, gyarah bags"),
-            V("Sirf zaroori cheezein.", "सिर्फ़ ज़रूरी चीज़ें।", "proud", "surprised"),
+            V("Sirf zaroori cheezein, Abhishek.", "सिर्फ़ ज़रूरी चीज़ें, अभिषेक।", "proud", "surprised"),
             A("Gyarah bags?", "ग्यारह बैग्स?", "surprised", "smile", shot="insert", insert="bags", tag="punch", lo=2.0),
             V("Ek shaadi, teen function. Hisaab lagao.", "एक शादी, तीन फंक्शन। हिसाब लगाओ।", "teasing", "shy"),
+            A("Teen function mein gyarah kaise?", "तीन फंक्शन में ग्यारह कैसे?", "surprised", "teasing", m="think"),
+            V("Mehendi ke do, sangeet ke teen, shaadi ke chaar.", "मेहंदी के दो, संगीत के तीन, शादी के चार।", "proud", "surprised"),
+            A("Aur baaki do?", "और बाक़ी दो?", "teasing", "proud", lo=1.6),
+            V("Agar mood badal gaya toh.", "अगर मूड बदल गया तो।", "wink", "surprised", tag="punch"),
             A("Aur mere liye?", "और मेरे लिए?", "pout", "wink", lo=1.6),
-            V("Tumhare liye… ye ek bag.", "तुम्हारे लिए… ये एक बैग।", "wink", "shy", o="facepalm"),
+            V("Tumhare liye… ye ek bag.", "तुम्हारे लिए… ये एक बैग।", "wink", "shy", o="facepalm", tag="punch"),
             cta("abhishek", "Ek shaadi ke liye tum kitne outfits lete ho? Comment karo!", "एक शादी के लिए तुम कितने आउटफ़िट्स लेते हो? कमेंट करो!",
-                "Kitne outfits?", ["hearts"], seated)]
+                "Kitne outfits?", ["hearts"], seated),
+            btn("vidhi", "Aur haan, bill tumhare naam pe hai.", "और हाँ, बिल तुम्हारे नाम पे है।", "wink", "surprised", o="facepalm")]
 
 
 def ep_sangeet_step(e, seated):
@@ -181,11 +199,16 @@ def ep_sangeet_step(e, seated):
             A("Haan! Maine ek step seekh liya.", "हाँ! मैंने एक स्टेप सीख लिया।", "proud", "surprised"),
             V("Sirf ek?", "सिर्फ़ एक?", "surprised", "proud", lo=1.6, tag="punch"),
             A("Ek hi. Par full confidence ke saath.", "एक ही। पर फुल कॉन्फिडेंस के साथ।", "determined", "pout"),
+            V("Gaana teen minute ka hai.", "गाना तीन मिनट का है।", "surprised", "determined"),
+            A("Toh step teen minute chalega.", "तो स्टेप तीन मिनट चलेगा।", "proud", "laugh", tag="punch"),
             A("Dekho!", "देखो!", "excited", "laugh", m="bhangra_shoulders", o="laugh_bounce", shot="wide", move="orbit",
               fx=["speed_lines"], lo=3.2),
             V("Okay… ye toh chalega!", "ओके… ये तो चलेगा!", "laugh", "proud", m="clap"),
+            A("Ab tumhara step dikhao, Vidhi.", "अब तुम्हारा स्टेप दिखाओ, विधि।", "teasing", "proud"),
+            V("Mera? Main toh choreographer hoon.", "मेरा? मैं तो कोरियोग्राफ़र हूँ।", "proud", "surprised", tag="punch"),
             cta("vidhi", "Apne dance partner ko tag karo!", "अपने डांस पार्टनर को टैग करो!", "Dance partner ko tag karo",
-                ["sparkle_burst"], duet="bollywood_hook")]
+                ["sparkle_burst"], duet="bollywood_hook"),
+            btn("abhishek", "Update: doosra step bhi aa gaya!", "अपडेट: दूसरा स्टेप भी आ गया!", "excited", "laugh", m="thumka")]
 
 
 def ep_dream_shaadi(e, seated):
@@ -268,10 +291,15 @@ def ep_sorry(e, seated):
             A("Main.", "मैं।", "shy", "teasing", lo=1.6),
             V("Aur galti kiski hoti hai?", "और गलती किसकी होती है?", "teasing", "shy"),
             A("Wo bhi… meri.", "वो भी… मेरी।", "shy", "laugh", m="facepalm", tag="punch", lo=2.0),
+            V("Kal wali ladai yaad hai, Abhishek?", "कल वाली लड़ाई याद है, अभिषेक?", "teasing", "shy"),
+            A("Haan, Vidhi. Tumne mera popcorn khaya tha.", "हाँ, विधि। तुमने मेरा पॉपकॉर्न खाया था।", "pout", "teasing", o="eat_popcorn"),
+            V("Toh sorry kisne bola?", "तो सॉरी किसने बोला?", "teasing", "pout"),
+            A("Maine. Popcorn bhi maine hi dilaya.", "मैंने। पॉपकॉर्न भी मैंने ही दिलाया।", "shy", "laugh", m="shrug", tag="punch"),
             V("Isiliye toh tumse pyaar hai.", "इसीलिए तो तुमसे प्यार है।", "love", "surprised", tag="sweet"),
             A("Ye compliment tha na?", "ये कॉम्प्लिमेंट था ना?", "surprised", "laugh", o="laugh_bounce"),
             cta("vidhi", "Tumhari jodi mein sorry kaun bolta hai? Comment karo!", "तुम्हारी जोड़ी में सॉरी कौन बोलता है? कमेंट करो!",
-                "Comment: sorry kaun bolta hai?", ["hearts"], seated)]
+                "Comment: sorry kaun bolta hai?", ["hearts"], seated),
+            btn("vidhi", "Popcorn khatam. Sorry bolo!", "पॉपकॉर्न ख़त्म। सॉरी बोलो!", "teasing", "surprised", o="facepalm")]
 
 
 def ep_movie_night(e, seated):
@@ -343,12 +371,17 @@ def ep_zyada_pyaar(e, seated):
 def ep_aux_war(e, seated):
     return [V("Wapas jaate waqt car mein gaana main chalaungi.", "वापस जाते वक़्त कार में गाना मैं चलाऊँगी।", "determined", "surprised",
               card="hook", card_text="Car mein aux kiske paas?"),
-            A("Rule hai. Driver gaana chunta hai.", "रूल है। ड्राइवर गाना चुनता है।", "proud", "pout"),
+            A("Rule hai, Vidhi. Driver gaana chunta hai.", "रूल है, विधि। ड्राइवर गाना चुनता है।", "proud", "pout"),
+            V("Tumhari playlist sunke neend aati hai.", "तुम्हारी प्लेलिस्ट सुनके नींद आती है।", "teasing", "pout"),
+            A("Wo lo-fi hai. Relaxing hai.", "वो लो-फ़ाई है। रिलैक्सिंग है।", "proud", "teasing", m="shrug"),
             V("Theek hai. Toh aaj main drive karungi.", "ठीक है। तो आज मैं ड्राइव करूँगी।", "teasing", "surprised"),
             A("…Tum hi gaana chala lo.", "…तुम ही गाना चला लो।", "shy", "laugh", tag="punch"),
-            V("Dekha? Rule bhi mera.", "देखा? रूल भी मेरा।", "wink", "shy"),
+            V("Dekha, Abhishek? Rule bhi mera.", "देखा, अभिषेक? रूल भी मेरा।", "wink", "shy"),
+            A("Bas ek gaana mera?", "बस एक गाना मेरा?", "pout", "teasing", lo=1.6),
+            V("Haan. Agle saal.", "हाँ। अगले साल।", "laugh", "pout", tag="punch"),
             cta("abhishek", "Tumhari car mein aux kiske paas rehta hai? Comment karo!", "तुम्हारी कार में ऑक्स किसके पास रहता है? कमेंट करो!",
-                "Aux kiske paas?", ["hearts"], seated)]
+                "Aux kiske paas?", ["hearts"], seated),
+            btn("abhishek", "Waise… car meri hai.", "वैसे… कार मेरी है।", "playful", "pout", o="idle")]
 
 
 def ep_ziddi(e, seated):
@@ -447,6 +480,9 @@ def direct(raw, first_set):
             b.setdefault("crowd_focus", "soft")
             b.setdefault("fx", ["hearts"])
             lo = max(lo, 2.6)
+        elif tag == "button":
+            b.setdefault("shot", "two_shot")
+            b.setdefault("move", "slow_push")
         elif tag in ("cta", "info", "reveal"):
             b.setdefault("shot", "two_shot")
             b.setdefault("move", "pull_out" if tag == "cta" else "drift")
@@ -463,6 +499,10 @@ def direct(raw, first_set):
         if seated and b.get("duet"):
             raise ValueError("beat %d: no couple dance while seated in %s" % (i + 1, cur_set))
         b["seconds"] = secs(dev, lo)
+        if tag == "punch" and b.get("shot") != "insert" and not b.get("duet"):
+            b.setdefault("react", True)               # cut to the listener as the punchline lands
+        if lo > 1.8 or i == 0 or tag in ("sweet", "reveal") or b.get("duet"):
+            b["min_s"] = lo                           # retime keeps this much room (hook card, dance, reveal)
         b["line"], b["caption"], b["_tag"] = dev, rom, tag or ("dance" if b.get("duet") else None)
         prev = who
         out.append(b)
@@ -470,20 +510,22 @@ def direct(raw, first_set):
 
 
 def finalize(beats):
+    """the voice-fit window (retime.py cuts the dead air after the voice exists): 25 s minimum incl. the end card"""
     total = sum(b["seconds"] for b in beats)
+    lo_total = 25.2 - (1.2 if any(b.get("button") for b in beats) else 2.5)
     if total > 41.5:
         raise ValueError("%.1f s of beats: too long for a 45 s reel - cut a line" % total)
-    if total < 22.0:          # 25 s minimum incl. the 3.5 s end card: give the time to the sweet / reveal / dance / CTA
-        need = 22.0 - total   # beats (room to breathe), not to the jokes (punchlines stay tight)
+    if total < lo_total:      # give the time to the sweet / reveal / dance / CTA beats, not to the jokes
+        need = lo_total - total
         slow = [b for b in beats if b.get("_tag") in ("sweet", "reveal", "dance", "cta", "info")] or beats
         for b in slow:
             add = min(need / len(slow), 6.5 - b["seconds"])
             b["seconds"] = round(b["seconds"] + max(0.0, add), 1)
         total = sum(b["seconds"] for b in beats)
         for b in beats:                                             # still short: spread the rest over every beat
-            if total >= 22.0:
+            if total >= lo_total:
                 break
-            add = min(22.0 - total, 0.6, 6.5 - b["seconds"])
+            add = min(lo_total - total, 0.6, 6.5 - b["seconds"])
             b["seconds"] = round(b["seconds"] + max(0.0, add) + 0.04, 1)
             total = sum(x["seconds"] for x in beats)
     return beats
@@ -496,7 +538,7 @@ def expr_fill(beats, rnd):
 
 def script(series, e, day, k, title, beats, look=None, end_fx=None, seated_end=False):
     order = ["line", "caption", "speaker", "shot", "seconds", "expr", "motion", "duet", "card", "card_text", "set", "insert",
-             "move", "trans", "side", "fx", "slowmo", "crowd_focus"]
+             "move", "trans", "side", "fx", "slowmo", "crowd_focus", "react", "button", "min_s"]
     bl = [{key: b[key] for key in order if b.get(key) is not None} for b in beats]
     s = {"outfit": e, "lang": "hi", "screen_script": "roman", "series": series, "post_date": day.isoformat(),
          "video_id": "%s-%s-%s" % (day.isoformat(), series, e), "title": title, "beats": bl,
@@ -523,7 +565,7 @@ def build(key, day, k=1):
     for b in beats:
         last = b.get("set") or last
     expr_fill(beats, random.Random("ep-%s-%s" % (key, day)))
-    s = script(key, outfit, day, k, title, beats, look=look, end_fx=raw[-1].get("fx"), seated_end=seated_set(last))
+    s = script(key, outfit, day, k, title, beats, look=look, end_fx=next((r.get("fx") for r in raw if r.get("card") == "cta"), raw[-1].get("fx")), seated_end=seated_set(last))
     s["series"] = "%s:%s" % (kind, key)
     return s
 
@@ -538,7 +580,8 @@ def post_caption(s):
     """the Instagram caption: hook, the question / CTA, the page line, hashtags"""
     brand = load("brand")
     kind = s["series"].split(":")[0]
-    b0, last = s["beats"][0], s["beats"][-1].get("caption", "")
+    b0 = s["beats"][0]
+    last = next((b.get("caption", "") for b in s["beats"] if b.get("card") == "cta"), s["beats"][-1].get("caption", ""))
     hook = b0.get("card_text") or s["title"]
     tags = brand["hashtags"][:9] + EXTRA_TAGS.get(kind, [])
     emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍"}.get(kind, "😂")

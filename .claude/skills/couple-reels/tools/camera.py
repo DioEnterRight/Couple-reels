@@ -52,8 +52,8 @@ FRAMES = {   # dist (m from the couple), cam height (m), look-at (x, y, z), lens
     "wide":         {"dist": 6.8, "h": 1.5, "look": (0.0, 0.0, 1.05), "lens": 20.0, "fstop": 8.0},
     "two_shot":     {"dist": 3.5, "h": 1.0, "look": (0.0, 0.0, 0.86), "lens": 26.0, "fstop": 4.0},
     "medium":       {"dist": 2.8, "h": 1.2, "look": (0.0, 0.0, 1.05), "lens": 26.0, "fstop": 2.8},
-    "close_vidhi": {"dist": 2.3, "h": 1.36, "look": (0.42, 0.0, 1.33), "lens": 55.0, "fstop": 2.0},
-    "close_abhishek":  {"dist": 2.3, "h": 1.38, "look": (-0.42, 0.0, 1.35), "lens": 55.0, "fstop": 2.0},
+    "close_vidhi": {"dist": 2.9, "h": 1.36, "look": (0.42, 0.0, 1.30), "lens": 55.0, "fstop": 2.0},      # head + shoulders,
+    "close_abhishek":  {"dist": 2.9, "h": 1.38, "look": (-0.42, 0.0, 1.32), "lens": 55.0, "fstop": 2.0},  # headroom kept
     "low_hero":     {"dist": 2.9, "h": 0.32, "look": (0.0, 0.0, 1.05), "lens": 22.0, "fstop": 4.0},
     "high_angle":   {"dist": 3.0, "h": 3.4, "look": (0.0, 0.0, 0.55), "lens": 24.0, "fstop": 4.0},
     "fg_frame":     {"dist": 4.2, "h": 1.05, "look": (0.0, 0.0, 0.9), "lens": 30.0, "fstop": 2.4},
@@ -63,8 +63,8 @@ SEATED_DZ = 0.40          # seated couple (restaurant booth, cinema seats): thei
 SEATED = {
     "two_shot":     {"dist": 3.4, "h": 1.3, "look": (0.0, 0.0, 0.74), "lens": 26.0},
     "medium":       {"dist": 2.7, "h": 1.95, "look": (0.0, -0.2, 0.72), "lens": 26.0},     # over the table, looking down
-    "close_vidhi": {"dist": 2.3, "h": 1.2, "look": (0.42, 0.0, 0.98), "lens": 50.0},
-    "close_abhishek":  {"dist": 2.3, "h": 1.22, "look": (-0.42, 0.0, 1.0), "lens": 50.0},
+    "close_vidhi": {"dist": 2.8, "h": 1.2, "look": (0.42, 0.0, 0.96), "lens": 50.0},
+    "close_abhishek":  {"dist": 2.8, "h": 1.22, "look": (-0.42, 0.0, 0.98), "lens": 50.0},
     "low_hero":     {"dist": 2.7, "h": 0.95, "look": (0.0, 0.0, 0.9), "lens": 24.0},
     "high_angle":   {"dist": 2.8, "h": 2.6, "look": (0.0, 0.0, 0.6), "lens": 26.0},
     "fg_frame":     {"dist": 3.6, "h": 1.25, "look": (0.0, 0.0, 0.8), "lens": 30.0},

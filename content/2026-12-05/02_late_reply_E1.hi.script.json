@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "मैं रिप्लाई ही तो लिख रहा था!",
@@ -92,7 +93,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "वो हम्म बहुत सोच-समझ के था!",
@@ -115,7 +117,7 @@
       "caption": "Us dost ko tag karo jo sirf 'Hmm' bhejta hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.3,
+      "seconds": 4.8,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -129,7 +131,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

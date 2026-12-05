@@ -34,6 +34,7 @@ python3 $T/make_plan.py X.hi.script.json out/X/plan.json --fixed-timing --words 
 python3 $T/animatic.py out/X/plan.json out/X/raw --scale 1.0          # the 3D stage renderer (stage3d.py)
 python3 $T/fx.py out/X/plan.json out/X/raw out/X/fx                   # grade, glow, particles, transitions
 python3 $T/finish.py out/X/plan.json out/X/fx out/X.mp4               # cards, Hinglish subtitles, voice, end card
+# (reel.py runs voice -> retime.py (cuts dead air, rewrites out/X/script.json) -> make_plan on the retimed script)
 python3 $T/post_instagram.py out/X.mp4 --caption-file c.txt            # IG_ACCESS_TOKEN + IG_USER_ID
 ```
 Art: `python3 art/chibi/build_all.py` (characters, looks, guests) and `python3 art/sets/build_sets.py` (sets).

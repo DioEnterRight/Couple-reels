@@ -12,7 +12,7 @@
       "caption": "Agla trip? Pahaad. Thand, chai, sukoon.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 4.4,
+      "seconds": 4.7,
       "expr": {
         "abhishek": "happy",
         "vidhi": "pout"
@@ -27,14 +27,15 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "बीच। धूप, समंदर, फ़ोटोज़।",
       "caption": "Beach. Dhoop, samundar, photos.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 3.1,
+      "seconds": 3.5,
       "expr": {
         "vidhi": "determined",
         "abhishek": "surprised"
@@ -76,7 +77,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "देखा? इसको कहते हैं रिलेशनशिप।",
@@ -113,7 +115,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

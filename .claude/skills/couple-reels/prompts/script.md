@@ -12,7 +12,7 @@ dance / reveal, and a call to action aimed at a person ("tag the friend who...",
 Rules
 - 5-8 beats. Each beat: `line` (spoken, Devanagari), `caption` (the same line, Roman Hinglish), `speaker` vidhi/abhishek,
   `shot`, `motion` and `expr` for both, optional `card` (+ Roman `card_text`), `seconds` ~ 0.17 s per akshara + 0.75 s
-  (tools/content.py secs()). Total seconds 22-41 (+3.5 s end card).
+  (tools/content.py secs()). Total seconds 22-41 (+2.5 s end card, 1.2 s with a button). After the voice, retime.py cuts each beat to speech + a breath, so write 10-12 lines, not long pauses. Punchlines get `react` (cut to the listener); end with the CTA then a one-line `button` gag.
 - `outfit`: E2 mehendi / E3 sangeet / E4 day wedding for shaadi episodes, E1 for date episodes (+ `look` C1/C2 in the
   casual sets), E5 only for dream scenes. NO clothes fields, no clothes words of another outfit. NO animals.
 - No real people, dates or venues. Gossip stays kind (no body-shaming, no caste/religion jokes).

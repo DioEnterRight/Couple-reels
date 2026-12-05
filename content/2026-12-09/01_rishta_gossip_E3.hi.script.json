@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "कौन दोनों?",
@@ -76,7 +77,8 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "और हम? हम तो बस गॉसिप करेंगे।",
@@ -126,7 +128,8 @@
       "move": "pull_out",
       "fx": [
         "sparkle_burst"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

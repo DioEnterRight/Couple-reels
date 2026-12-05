@@ -12,7 +12,7 @@
       "caption": "Wapas jaate waqt car mein gaana main chalaungi.",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.4,
+      "seconds": 3.8,
       "expr": {
         "vidhi": "determined",
         "abhishek": "surprised"
@@ -27,14 +27,15 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
-      "line": "रूल है। ड्राइवर गाना चुनता है।",
-      "caption": "Rule hai. Driver gaana chunta hai.",
+      "line": "रूल है, विधि। ड्राइवर गाना चुनता है।",
+      "caption": "Rule hai, Vidhi. Driver gaana chunta hai.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
-      "seconds": 3.4,
+      "seconds": 3.8,
       "expr": {
         "abhishek": "proud",
         "vidhi": "pout"
@@ -44,6 +45,38 @@
         "vidhi": "idle"
       },
       "move": "push_in"
+    },
+    {
+      "line": "तुम्हारी प्लेलिस्ट सुनके नींद आती है।",
+      "caption": "Tumhari playlist sunke neend aati hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "वो लो-फ़ाई है। रिलैक्सिंग है।",
+      "caption": "Wo lo-fi hai. Relaxing hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
     },
     {
       "line": "ठीक है। तो आज मैं ड्राइव करूँगी।",
@@ -59,7 +92,7 @@
         "vidhi": "talk",
         "abhishek": "idle"
       },
-      "move": "slow_push"
+      "move": "drift"
     },
     {
       "line": "…तुम ही गाना चला लो।",
@@ -76,14 +109,15 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
-      "line": "देखा? रूल भी मेरा।",
-      "caption": "Dekha? Rule bhi mera.",
+      "line": "देखा, अभिषेक? रूल भी मेरा।",
+      "caption": "Dekha, Abhishek? Rule bhi mera.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 2.1,
+      "seconds": 2.9,
       "expr": {
         "vidhi": "wink",
         "abhishek": "shy"
@@ -92,14 +126,48 @@
         "vidhi": "talk",
         "abhishek": "idle"
       },
-      "move": "handheld"
+      "move": "push_in"
+    },
+    {
+      "line": "बस एक गाना मेरा?",
+      "caption": "Bas ek gaana mera?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "हाँ। अगले साल।",
+      "caption": "Haan. Agle saal.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "तुम्हारी कार में ऑक्स किसके पास रहता है? कमेंट करो!",
       "caption": "Tumhari car mein aux kiske paas rehta hai? Comment karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 6.5,
+      "seconds": 4.9,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -113,7 +181,25 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वैसे… कार मेरी है।",
+      "caption": "Waise… car meri hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "button": true
     }
   ],
   "crowd": {

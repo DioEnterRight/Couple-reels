@@ -10,7 +10,7 @@
 | no animal words (en / hi / Hinglish), crowd names, overlays; sets, props + crowd eyeballed | validate.py, check_assets.py |
 | Hindi/Hinglish only. Voice line: Devanagari only, numbers in words. Screen (title, captions, cards): Roman Hinglish; every spoken line subtitled | validate.py script |
 | names spelled Vidhi / विधि, Abhishek / अभिषेक | validate.py script |
-| 1080x1920, 30 fps, 25-45 s (incl. 3.5 s end card) | validate.py plan, finish.py (ffprobe) |
+| 1080x1920, 30 fps, 25-45 s (incl. end card: 2.5 s, or 1.2 s after a `button` gag) | validate.py plan, finish.py (ffprobe) |
 | overlays inside the safe zone (x 8-92 %, y 12-80 %), never on faces | finish.py |
 | Subtitle shows every name the voice says (Vidhi / Abhishek) | validate.py script |
 
@@ -49,3 +49,10 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
 - M21 Scripts translated from English sounded stiff → write the Hinglish dialogue first (setup, push-back, punchline).
 - M22 Every reel pitched an event → pure couple episodes (bf/gf + shaadi gossip), end card = the page.
 - M23 Listener faces got overwritten by look_at_partner gazes → listeners idle/react; the eyes find the speaker by themselves.
+- M23 Dead air: 0.6-1.2 s between lines, 3-5 s holes on padded beats, a 5 s tail → `retime.py` cuts every beat to
+  lead-in + speech + 0.3 s after the voice exists; reels reach 25 s with MORE lines, not with silence.
+- M24 Punchlines on the speaker only → `react: true` beats cut to the LISTENER's close-up as the line lands.
+- M25 Reel died after the CTA (3.5 s of card) → a `button` gag beat after the CTA carries the end card; 1.2 s tail.
+- M26 Abhishek in a safa at the day wedding read as the groom → guests never wear a safa.
+- M27 Laugh eyes (^^) held for whole beats → happy-eyes open again after 1.1 s; close-ups framed looser.
+

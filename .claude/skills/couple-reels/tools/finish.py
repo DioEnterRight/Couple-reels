@@ -94,8 +94,8 @@ def draw_overlay(plan, o, W, H):
         f1, f2 = font(plan, 60), font(plan, 40, False)
         text_block(img, [(o["lines"][0], f1)] + [(t, f2) for t in o["lines"][1:]], cx, y0 + 10, max_w,
                    fill=(255, 255, 255), stroke=5, gap=16, panel=((20, 12, 18, 170), GOLD + (255,)))
-    elif k in ("hook", "question"):          # the scroll-stopper: big, bold, top third
-        text_block(img, [(o["text"], font(plan, 96))], cx, y0 + 120, max_w, fill=(255, 214, 63) if k == "hook" else (255, 255, 255), stroke=10, gap=10)
+    elif k in ("hook", "question"):          # the scroll-stopper: big, bold, at the very top of the safe zone (above the heads)
+        text_block(img, [(o["text"], font(plan, 90))], cx, y0 + 10, max_w, fill=(255, 214, 63) if k == "hook" else (255, 255, 255), stroke=10, gap=8)
     elif k == "reveal":
         text_block(img, [(o["text"], font(plan, 64))], cx, y0 + 60, max_w, fill=(255, 255, 255), stroke=7,
                    panel=((180, 20, 60, 200), (255, 214, 63, 255)))

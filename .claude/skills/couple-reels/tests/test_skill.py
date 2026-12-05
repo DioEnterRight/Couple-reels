@@ -330,6 +330,35 @@ def every_set_renders_in_3d():
             assert os.path.exists(os.path.join(REPO, sp["img"])), sp["img"]
 
 
+@test
+def retime_button_and_reaction_cut():
+    """dead air is cut after the voice, punchlines cut to the listener, the end card rides on the button gag"""
+    import numpy as np
+    import content
+    import retime
+    s = content.build("sorry", datetime.date(2026, 12, 10), 2)
+    assert s["beats"][-1].get("button") and s["beats"][-2].get("card") == "cta"
+    assert any(b.get("react") for b in s["beats"])
+    sr, words, t = 8000, [], 0.0
+    for i, b in enumerate(s["beats"]):           # fake voice: every line is 60% of its generous beat
+        words.append({"word": "x", "start": t + 0.15, "end": t + 0.15 + 0.6 * (b["seconds"] - 0.15), "beat": i})
+        t += b["seconds"]
+    audio = np.zeros((int(t * sr), 2))
+    s2, w2, a2, before, after, _ = retime.retime(s, words, audio, sr)
+    assert sum(after) < sum(before)
+    for i, b in enumerate(s2["beats"]):          # a breath after each line; react beats keep room for the listener
+        st = sum(after[:i])
+        gap = st + after[i] - w2[i]["end"]
+        assert gap >= 0.29 and (gap <= 1.1 or b.get("min_s") or b.get("react") or b.get("card") == "cta"), (i, gap)
+    assert abs(len(a2) / sr - (sum(after) + make_plan.end_card_s(s2))) < 0.01
+    p = make_plan.build(s2, w2, fixed=True)
+    assert any(sh.get("react") for sh in p["shots"])
+    for a_, b_ in zip(p["shots"], p["shots"][1:]):
+        assert abs(a_["end"] - b_["start"]) < 1e-6
+    end = [o for o in p["overlays"] if o["kind"] == "end_card"][0]
+    assert end["start"] < sum(after) - after[-1] + 0.5 and 25 <= p["seconds"] <= 45
+
+
 if __name__ == "__main__":
     print("%d failed" % len(FAILS) if FAILS else "all passed")
     sys.exit(1 if FAILS else 0)

@@ -12,7 +12,7 @@
       "caption": "Rapid fire! Chai ya coffee?",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 2.8,
+      "seconds": 2.9,
       "expr": {
         "vidhi": "excited",
         "abhishek": "smile"
@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "दोनों, अगर तुम बनाओ।",
@@ -98,7 +99,7 @@
       "caption": "Jo abhi chal rahi hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 3.8,
+      "seconds": 4.1,
       "expr": {
         "abhishek": "love",
         "vidhi": "shy"
@@ -111,7 +112,8 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "बहुत स्मार्ट हो रहे हो।",
@@ -134,7 +136,7 @@
       "caption": "Tum kya chunoge? Comment karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 4.2,
+      "seconds": 4.5,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -148,7 +150,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

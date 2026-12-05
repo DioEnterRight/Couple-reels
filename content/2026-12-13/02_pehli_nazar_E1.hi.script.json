@@ -12,7 +12,7 @@
       "caption": "Pehli baar mujhe dekha, toh kya socha tha?",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 3.4,
+      "seconds": 3.5,
       "expr": {
         "vidhi": "smile",
         "abhishek": "shy"
@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "सोचा… ये बहुत सीरियस लगती है।",
@@ -66,7 +67,7 @@
       "caption": "Ab pata hai. Serious hai… par meri hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 5.7,
+      "seconds": 6.0,
       "expr": {
         "abhishek": "love",
         "vidhi": "shy"
@@ -79,7 +80,8 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "बस बस। कैमरा चल रहा है।",
@@ -102,7 +104,7 @@
       "caption": "Jodi goals? Save karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 5.1,
+      "seconds": 5.4,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -116,7 +118,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

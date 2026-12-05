@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "और मेरा काम?",
@@ -76,7 +77,8 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "इसीलिए तीन अलार्म लगाए हैं। तुम्हारे फ़ोन में।",
@@ -99,7 +101,7 @@
       "caption": "Apne planner dost ko tag karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 4.9,
+      "seconds": 5.6,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -110,7 +112,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

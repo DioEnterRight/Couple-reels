@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "अभी तो मेहंदी शुरू हुई है!",
@@ -93,7 +94,8 @@
         "vidhi": "laugh_bounce"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "ठीक है… मेरे लिए भी एक प्लेट।",
@@ -116,7 +118,7 @@
       "caption": "Shaadi mein tum kis liye jaate ho? Comment karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 4.4,
+      "seconds": 5.1,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -127,7 +129,8 @@
       "move": "pull_out",
       "fx": [
         "confetti"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

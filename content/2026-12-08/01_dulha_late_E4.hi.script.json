@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "बारात वाले गेट पे ही नाच रहे हैं।",
@@ -92,7 +93,8 @@
         "abhishek": "facepalm"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "वो… ट्रैफ़िक था।",
@@ -108,14 +110,15 @@
         "abhishek": "shrug",
         "vidhi": "laugh_bounce"
       },
-      "move": "drift"
+      "move": "drift",
+      "min_s": 2.0
     },
     {
       "line": "तुम्हारा पार्टनर कितना लेट आता है? कमेंट करो!",
       "caption": "Tumhara partner kitna late aata hai? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.6,
+      "seconds": 5.1,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -126,7 +129,8 @@
       "move": "pull_out",
       "fx": [
         "petal_shower"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

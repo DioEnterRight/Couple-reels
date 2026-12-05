@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "तुमने। ऑब्वियसली।",
@@ -60,7 +61,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "और मैंने तीन घंटे सोच के हेलो लिखा।",
@@ -93,7 +95,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "हाँ। और देखो… अब हम साथ हैं।",
@@ -113,7 +116,8 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "तुम्हारी जोड़ी में पहला मैसेज किसने किया? कमेंट करो!",
@@ -134,7 +138,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

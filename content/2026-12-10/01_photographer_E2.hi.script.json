@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "तो? हम मेहमान हैं।",
@@ -46,6 +47,38 @@
       "move": "push_in"
     },
     {
+      "line": "विधि, मेहमान की भी फ़ीलिंग्स होती हैं। और आउटफ़िट भी।",
+      "caption": "Vidhi, mehmaan ki bhi feelings hoti hain. Aur outfit bhi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "फिर क्या प्लान है, अभिषेक?",
+      "caption": "Phir kya plan hai, Abhishek?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
       "line": "हम भी पोज़ कर लेते हैं। क्या पता गलती से आ जाएँ।",
       "caption": "Hum bhi pose kar lete hain. Kya pata galti se aa jaayein.",
       "speaker": "abhishek",
@@ -59,20 +92,21 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "slow_push"
+      "move": "drift"
     },
     {
       "line": "ये कौन सा पोज़ है?",
       "caption": "Ye kaun sa pose hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 3.5,
+      "seconds": 2.6,
       "expr": {
         "vidhi": "laugh",
         "abhishek": "proud"
       },
       "duet": "pose",
-      "move": "push_in"
+      "move": "push_in",
+      "min_s": 2.6
     },
     {
       "line": "एल्बम के कवर वाला।",
@@ -89,14 +123,49 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "फ़ोटोग्राफ़र ने कैमरा नीचे कर दिया।",
+      "caption": "Photographer ne camera neeche kar diya.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मतलब फ़ोटो हो गई!",
+      "caption": "Matlab photo ho gayi!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "facepalm"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "शादी में फ़ोटो-बॉम्ब किया है कभी? कमेंट करो!",
       "caption": "Shaadi mein photo-bomb kiya hai kabhi? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.8,
+      "seconds": 3.9,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -107,7 +176,25 @@
       "move": "pull_out",
       "fx": [
         "confetti"
-      ]
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "कवर पे मिलते हैं!",
+      "caption": "Cover pe milte hain!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "wink",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
     }
   ],
   "crowd": {

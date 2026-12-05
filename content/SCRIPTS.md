@@ -113,45 +113,70 @@
 ## 2026-12-10 01_photographer_E2 - Shaadi ka photographer
 - **Abhishek:** Photographer sirf dulha-dulhan ki photo le raha hai. _[hook: Photo chahiye? Plan B]_
 - **Vidhi:** Toh? Hum mehmaan hain.
+- **Abhishek:** Vidhi, mehmaan ki bhi feelings hoti hain. Aur outfit bhi.
+- **Vidhi:** Phir kya plan hai, Abhishek?
 - **Abhishek:** Hum bhi pose kar lete hain. Kya pata galti se aa jaayein.
 - **Vidhi:** Ye kaun sa pose hai?
 - **Abhishek:** Album ke cover wala.
+- **Vidhi:** Photographer ne camera neeche kar diya.
+- **Abhishek:** Matlab photo ho gayi!
 - **Vidhi:** Shaadi mein photo-bomb kiya hai kabhi? Comment karo! _[cta: Photo-bomb kiya hai?]_
+- **Abhishek:** Cover pe milte hain!
 
 ## 2026-12-10 02_sorry_E1 - Sorry kaun bolta hai?
 - **Vidhi:** Ladai ke baad sorry hamesha kaun bolta hai? _[hook: Sorry kaun bolta hai?]_
 - **Abhishek:** Main.
 - **Vidhi:** Aur galti kiski hoti hai?
 - **Abhishek:** Wo bhi… meri.
+- **Vidhi:** Kal wali ladai yaad hai, Abhishek?
+- **Abhishek:** Haan, Vidhi. Tumne mera popcorn khaya tha.
+- **Vidhi:** Toh sorry kisne bola?
+- **Abhishek:** Maine. Popcorn bhi maine hi dilaya.
 - **Vidhi:** Isiliye toh tumse pyaar hai.
 - **Abhishek:** Ye compliment tha na?
 - **Vidhi:** Tumhari jodi mein sorry kaun bolta hai? Comment karo! _[cta: Comment: sorry kaun bolta hai?]_
+- **Vidhi:** Popcorn khatam. Sorry bolo!
 
 ## 2026-12-11 01_shopping_bags_E4 - Ek shaadi, gyarah bags
 - **Abhishek:** Vidhi, ye kitne shopping bags hain? _[hook: Ek shaadi, gyarah bags]_
-- **Vidhi:** Sirf zaroori cheezein.
+- **Vidhi:** Sirf zaroori cheezein, Abhishek.
 - **Abhishek:** Gyarah bags?
 - **Vidhi:** Ek shaadi, teen function. Hisaab lagao.
+- **Abhishek:** Teen function mein gyarah kaise?
+- **Vidhi:** Mehendi ke do, sangeet ke teen, shaadi ke chaar.
+- **Abhishek:** Aur baaki do?
+- **Vidhi:** Agar mood badal gaya toh.
 - **Abhishek:** Aur mere liye?
 - **Vidhi:** Tumhare liye… ye ek bag.
 - **Abhishek:** Ek shaadi ke liye tum kitne outfits lete ho? Comment karo! _[cta: Kitne outfits?]_
+- **Vidhi:** Aur haan, bill tumhare naam pe hai.
 
 ## 2026-12-11 02_aux_war_E1 - Car mein aux kiske paas?
 - **Vidhi:** Wapas jaate waqt car mein gaana main chalaungi. _[hook: Car mein aux kiske paas?]_
-- **Abhishek:** Rule hai. Driver gaana chunta hai.
+- **Abhishek:** Rule hai, Vidhi. Driver gaana chunta hai.
+- **Vidhi:** Tumhari playlist sunke neend aati hai.
+- **Abhishek:** Wo lo-fi hai. Relaxing hai.
 - **Vidhi:** Theek hai. Toh aaj main drive karungi.
 - **Abhishek:** …Tum hi gaana chala lo.
-- **Vidhi:** Dekha? Rule bhi mera.
+- **Vidhi:** Dekha, Abhishek? Rule bhi mera.
+- **Abhishek:** Bas ek gaana mera?
+- **Vidhi:** Haan. Agle saal.
 - **Abhishek:** Tumhari car mein aux kiske paas rehta hai? Comment karo! _[cta: Aux kiske paas?]_
+- **Abhishek:** Waise… car meri hai.
 
 ## 2026-12-12 01_sangeet_step_E3 - Ek step, full confidence
 - **Vidhi:** Abhishek, sangeet mein hamara couple dance hai. _[hook: Couple dance update]_
 - **Abhishek:** Haan! Maine ek step seekh liya.
 - **Vidhi:** Sirf ek?
 - **Abhishek:** Ek hi. Par full confidence ke saath.
+- **Vidhi:** Gaana teen minute ka hai.
+- **Abhishek:** Toh step teen minute chalega.
 - **Abhishek:** Dekho!
 - **Vidhi:** Okay… ye toh chalega!
+- **Abhishek:** Ab tumhara step dikhao, Vidhi.
+- **Vidhi:** Mera? Main toh choreographer hoon.
 - **Vidhi:** Apne dance partner ko tag karo! _[cta: Dance partner ko tag karo]_
+- **Abhishek:** Update: doosra step bhi aa gaya!
 
 ## 2026-12-12 02_trip_E1 - Pahaad ya beach?
 - **Abhishek:** Agla trip? Pahaad. Thand, chai, sukoon. _[hook: Pahaad ya beach?]_

@@ -1,6 +1,6 @@
 """Abhishek in the chibi doll style (kit.py) - a fictional character: 172 cm, warm tan skin, round face, clean-shaven,
 short textured quiff (black), rounded rectangular glasses, a fabric-strap watch on his left wrist, easy closed smile.
-Hair styling (and the E4 safa) per outfit preset; face and body never change.
+Hair styling per outfit preset (no safa: they are guests); face and body never change.
 
   python3 art/chibi/abhishek.py      # -> assets/characters/abhishek/{joints.json, base/, outfits/E1..E5, C1, C2/}
 """
@@ -129,7 +129,7 @@ def E4():
     L.update(K.leg_layers(B, ivory, r_th=(178, 140), r_sh=(116, 84)))     # jodhpurs: full thigh, slim calf
     L.update(K.shoe_layers(B, (ivory, gold)))
     L["jewellery_neck"] = K.necklace(B, "mala", sc=1.1)
-    L.update(with_moustache(K.safa(B, "#DCEAF7", "#B9C3CF", "#A9C6E3")))
+    L.update(with_moustache(K.hair_short_m(B, "neat")))          # a GUEST at the day wedding: no safa (that reads as the groom)
     return L, []
 
 

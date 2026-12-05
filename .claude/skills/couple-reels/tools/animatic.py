@@ -110,6 +110,15 @@ def expr_at(c, t):
     return ex
 
 
+def expr_since(c, t):
+    """seconds since the current expression started"""
+    st = 0.0
+    for s in c["expr"]:
+        if s["start"] <= t:
+            st = s["start"]
+    return t - st
+
+
 class Renderer:
     def __init__(self, plan, scale):
         self.plan = plan
@@ -235,6 +244,8 @@ class Renderer:
         ex = expr_at(c, t)
         mouth = mouth_at(c, f - 1)
         face = face_choice(ex, mouth_override=mouth)
+        if face["eyes"] == "happy" and expr_since(c, t) > 1.1:      # a laugh closes the eyes only for its burst,
+            face["eyes"] = "open"                                    # then the eyes open again (no long shut eyes)
         face["eyes"] = self.eyes_at(c, t, face["eyes"])
         u, v, d = cam.project((it["x"], it["y"], it["z"]))
         if d <= 0.3:

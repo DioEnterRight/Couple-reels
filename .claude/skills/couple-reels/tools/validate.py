@@ -207,9 +207,13 @@ def check_script(path):
         r.warn("Vidhi is never named")
     if not any(w in (s.get("title", "") + " ".join(b.get("line", "") for b in beats)).lower() for w in ("abhishek", "अभिषेक")):
         r.warn("Abhishek is never named")
-    est = total + 3.5
+    btn = [i for i, b in enumerate(beats, 1) if b.get("button")]
+    if btn and (btn != [len(beats)] or len(beats) < 2 or beats[-2].get("card") != "cta"):
+        r.err("a button beat must be the LAST beat, right after the CTA beat")
+    end_s = 1.2 if btn else 2.5
+    est = total + end_s
     if not 25 <= est <= 45:
-        r.err("estimated length %.1f s (beats %.1f + 3.5 s end card) is outside 25-45 s" % (est, total))
+        r.err("estimated length %.1f s (beats %.1f + %.1f s end card) is outside 25-45 s" % (est, total, end_s))
     return r.done("script")
 
 

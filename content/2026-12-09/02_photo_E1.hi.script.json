@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "ले ली! देखो।",
@@ -60,7 +61,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "आर्टिस्टिक है। क्लोज़-अप।",
@@ -115,7 +117,7 @@
       "caption": "Us dost ko bhejo jo aisi photo kheenchta hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.4,
+      "seconds": 5.1,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -126,7 +128,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

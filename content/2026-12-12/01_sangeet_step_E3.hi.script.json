@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "हाँ! मैंने एक स्टेप सीख लिया।",
@@ -60,7 +61,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "एक ही। पर फुल कॉन्फिडेंस के साथ।",
@@ -77,6 +79,40 @@
         "vidhi": "idle"
       },
       "move": "slow_push"
+    },
+    {
+      "line": "गाना तीन मिनट का है।",
+      "caption": "Gaana teen minute ka hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "determined"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "तो स्टेप तीन मिनट चलेगा।",
+      "caption": "Toh step teen minute chalega.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "देखो!",
@@ -96,7 +132,8 @@
       "side": -16,
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 3.2
     },
     {
       "line": "ओके… ये तो चलेगा!",
@@ -112,14 +149,48 @@
         "vidhi": "clap",
         "abhishek": "idle"
       },
-      "move": "drift"
+      "move": "push_in"
+    },
+    {
+      "line": "अब तुम्हारा स्टेप दिखाओ, विधि।",
+      "caption": "Ab tumhara step dikhao, Vidhi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "proud"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मेरा? मैं तो कोरियोग्राफ़र हूँ।",
+      "caption": "Mera? Main toh choreographer hoon.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "अपने डांस पार्टनर को टैग करो!",
       "caption": "Apne dance partner ko tag karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 5.0,
+      "seconds": 3.3,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -130,7 +201,25 @@
       "move": "pull_out",
       "fx": [
         "sparkle_burst"
-      ]
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अपडेट: दूसरा स्टेप भी आ गया!",
+      "caption": "Update: doosra step bhi aa gaya!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "thumka",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
     }
   ],
   "crowd": {

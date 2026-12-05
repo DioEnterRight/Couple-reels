@@ -27,7 +27,22 @@ CROWD_FOCUS = {"sharp": 2.5, "natural": 1.0, "soft": 0.25}
 # motions that are directional: which way they point when not mirrored (+1 viewer-right, -1 viewer-left)
 TOWARD = {"couple_sway": +1, "high_five": +1, "look_at_partner": -1}
 GAZE = {"vidhi": "look_right", "abhishek": "look_left"}     # eyes toward the partner (character's right/left)
-END_CARD_S = 3.5
+END_CARD_S = 2.5          # trailing end card (wide pull-out); 1.2 s when a `button` gag already carries the card
+END_CARD_BUTTON_S = 1.2
+OTHER = {"vidhi": "abhishek", "abhishek": "vidhi"}
+
+
+def end_card_s(script):
+    return END_CARD_BUTTON_S if any(b.get("button") for b in script["beats"]) else END_CARD_S
+
+
+def react_cut(i, b, times, words):
+    """punchline beat -> the moment to cut to the listener: just before the last word lands (or 55% into the beat)"""
+    s, e = times[i]
+    ws = [w for w in (words or []) if w.get("beat") == i]
+    cut = ws[-1]["end"] - 0.15 if ws else s + 0.55 * (e - s)
+    cut = max(s + 0.7, min(cut, e - 0.6))
+    return round(cut, 3) if e - cut >= 0.5 and cut - s >= 0.7 else None
 
 
 class PlanError(Exception):
@@ -123,7 +138,7 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
     eid, lang = script["outfit"], script["lang"]
     render = load("render")
     times = beat_times(script, words, fixed)
-    seconds = round(times[-1][1] + END_CARD_S, 3)
+    seconds = round(times[-1][1] + end_card_s(script), 3)
     tod = ev["time_of_day"]
     setsdata = load("sets")
     look = script.get("look")                                   # casual look (C1 / C2) for the casual sets
@@ -197,6 +212,17 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
             v = stj.get("view", {"look": [0, 6, 3.2], "dist": 10.0, "h": 2.0, "lens": 22.0})
             sh["frame"] = dict(v)
             sh["name"] = "set_view"
+        cut = react_cut(i, b, times, words) if (b.get("react") and b.get("speaker") in OTHER and sh["name"] not in
+                                                ("insert", "set_view") and not b.get("duet")) else None
+        if cut:                                   # reaction shot: the listener's face sells the punchline
+            fr = camera.FRAMES["close_" + OTHER[b["speaker"]]]
+            sh["end"] = cut
+            shots.append(sh)
+            sh = {"name": "close_" + OTHER[b["speaker"]], "set": key, "look": sh["look"], "lens": fr["lens"],
+                  "fstop": round(fr["fstop"] * CROWD_FOCUS[focus], 3), "start": cut, "end": round(times[i][1], 3),
+                  "crowd_focus": focus, "move": "push_in", "trans": "cut", "react": True}
+            if stj.get("couple", {}).get("seated"):
+                sh["seated_dz"] = camera.SEATED_DZ
         shots.append(sh)
     lk, lkind = beat_sets[-1]
     end = {"name": "wide", "set": lk, "look": look if lkind == "casual" else eid, "lens": camera.FRAMES["wide"]["lens"],
@@ -224,7 +250,8 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         if captions and b.get("caption"):
             overlays.append({"kind": "caption", "start": round(times[i][0], 3), "end": round(times[i][1], 3),
                              "text": b["caption"]})
-    overlays.append({"kind": "end_card", "start": round(times[-1][1] + 0.2, 3), "end": seconds,
+    bi = next((i for i, b in enumerate(script["beats"]) if b.get("button")), None)
+    overlays.append({"kind": "end_card", "start": round((times[bi][0] + 0.3) if bi is not None else (times[-1][1] + 0.2), 3), "end": seconds,
                      "lines": brand["end_card_hi" if dev else "end_card"]})
 
     crowd = script.get("crowd", {})

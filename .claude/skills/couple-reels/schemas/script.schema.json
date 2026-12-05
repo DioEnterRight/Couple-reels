@@ -218,6 +218,20 @@
             "minimum": -40,
             "maximum": 40,
             "description": "camera off-axis angle (deg) for a 3/4 view"
+          },
+          "react": {
+            "type": "boolean",
+            "description": "punchline: cut to the LISTENER's close-up as the line lands (their reaction sells the joke)"
+          },
+          "button": {
+            "type": "boolean",
+            "description": "last beat only, after the CTA: a tiny closing gag; the end card rides on top of it"
+          },
+          "min_s": {
+            "type": "number",
+            "minimum": 0.8,
+            "maximum": 8,
+            "description": "retime never shortens this beat below min_s (dance / reveal / hook beats that need room)"
           }
         }
       }

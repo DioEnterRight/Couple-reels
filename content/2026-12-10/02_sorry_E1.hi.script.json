@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "मैं।",
@@ -76,14 +77,82 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true,
+      "min_s": 2.0
+    },
+    {
+      "line": "कल वाली लड़ाई याद है, अभिषेक?",
+      "caption": "Kal wali ladai yaad hai, Abhishek?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "हाँ, विधि। तुमने मेरा पॉपकॉर्न खाया था।",
+      "caption": "Haan, Vidhi. Tumne mera popcorn khaya tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "eat_popcorn"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "तो सॉरी किसने बोला?",
+      "caption": "Toh sorry kisne bola?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैंने। पॉपकॉर्न भी मैंने ही दिलाया।",
+      "caption": "Maine. Popcorn bhi maine hi dilaya.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "इसीलिए तो तुमसे प्यार है।",
       "caption": "Isiliye toh tumse pyaar hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.2,
+      "seconds": 2.8,
       "expr": {
         "vidhi": "love",
         "abhishek": "surprised"
@@ -96,7 +165,8 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "ये कॉम्प्लिमेंट था ना?",
@@ -112,14 +182,14 @@
         "abhishek": "talk",
         "vidhi": "laugh_bounce"
       },
-      "move": "handheld"
+      "move": "slow_push"
     },
     {
       "line": "तुम्हारी जोड़ी में सॉरी कौन बोलता है? कमेंट करो!",
       "caption": "Tumhari jodi mein sorry kaun bolta hai? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 5.7,
+      "seconds": 4.3,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -133,7 +203,25 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पॉपकॉर्न ख़त्म। सॉरी बोलो!",
+      "caption": "Popcorn khatam. Sorry bolo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "facepalm"
+      },
+      "move": "slow_push",
+      "button": true
     }
   ],
   "crowd": {

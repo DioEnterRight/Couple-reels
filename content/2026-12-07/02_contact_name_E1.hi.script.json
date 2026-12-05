@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "कुछ नहीं… बस विधि।",
@@ -60,7 +61,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "अच्छा ठीक है… बॉस।",
@@ -115,7 +117,7 @@
       "caption": "Wo… secret hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 2.8,
+      "seconds": 3.1,
       "expr": {
         "vidhi": "wink",
         "abhishek": "pout"
@@ -128,14 +130,15 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "कमेंट करो, तुम्हारे फ़ोन में उनका नाम क्या है!",
       "caption": "Comment karo, tumhare phone mein unka naam kya hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.5,
+      "seconds": 4.8,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -146,7 +149,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

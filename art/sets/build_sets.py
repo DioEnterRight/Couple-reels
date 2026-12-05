@@ -380,7 +380,7 @@ def cinema(variant="C", tod="night"):
             S.planes.append({"img": tex(CA.carpet, "cinema_carpet"), "p00": [-8, y + 0.62, z], "p10": [8, y + 0.62, z], "p01": [-8, y - 0.62, z], "order": -1.1 - r * 0.01})
         for k in range(-8, 8):
             x = 0.42 + k * 0.84
-            if abs(x) > 7 or (r == 0 and abs(x) < 1):
+            if abs(x) > 7 or (r <= 2 and abs(x) < 1):        # nobody sits right behind the couple (heads in the close-ups)
                 continue
             if rnd_pat[(k + r * 3) % len(rnd_pat)]:
                 spots.append([x, y, z - 0.42])

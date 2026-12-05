@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "कौन सी? मुझे तो सिर्फ़ तुम दिख रही हो।",
@@ -47,7 +48,8 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "बहुत स्मार्ट। पर सच बताओ।",
@@ -96,7 +98,8 @@
         "abhishek": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "इंस्टाग्राम रील्स से।",
@@ -130,7 +133,8 @@
       "move": "pull_out",
       "fx": [
         "petal_shower"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

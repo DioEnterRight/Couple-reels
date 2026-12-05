@@ -27,14 +27,15 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
-      "line": "सिर्फ़ ज़रूरी चीज़ें।",
-      "caption": "Sirf zaroori cheezein.",
+      "line": "सिर्फ़ ज़रूरी चीज़ें, अभिषेक।",
+      "caption": "Sirf zaroori cheezein, Abhishek.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 2.1,
+      "seconds": 2.9,
       "expr": {
         "vidhi": "proud",
         "abhishek": "surprised"
@@ -61,7 +62,8 @@
       },
       "insert": "bags",
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "min_s": 2.0
     },
     {
       "line": "एक शादी, तीन फंक्शन। हिसाब लगाओ।",
@@ -80,6 +82,72 @@
       "move": "slow_push"
     },
     {
+      "line": "तीन फंक्शन में ग्यारह कैसे?",
+      "caption": "Teen function mein gyarah kaise?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "think",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "मेहंदी के दो, संगीत के तीन, शादी के चार।",
+      "caption": "Mehendi ke do, sangeet ke teen, shaadi ke chaar.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "और बाक़ी दो?",
+      "caption": "Aur baaki do?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.6,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "proud"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "अगर मूड बदल गया तो।",
+      "caption": "Agar mood badal gaya toh.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
       "line": "और मेरे लिए?",
       "caption": "Aur mere liye?",
       "speaker": "abhishek",
@@ -93,7 +161,7 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "handheld"
+      "move": "slow_push"
     },
     {
       "line": "तुम्हारे लिए… ये एक बैग।",
@@ -109,14 +177,16 @@
         "vidhi": "talk",
         "abhishek": "facepalm"
       },
-      "move": "drift"
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "एक शादी के लिए तुम कितने आउटफ़िट्स लेते हो? कमेंट करो!",
       "caption": "Ek shaadi ke liye tum kitne outfits lete ho? Comment karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 6.4,
+      "seconds": 5.3,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -127,7 +197,25 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "और हाँ, बिल तुम्हारे नाम पे है।",
+      "caption": "Aur haan, bill tumhare naam pe hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "facepalm"
+      },
+      "move": "slow_push",
+      "button": true
     }
   ],
   "crowd": {

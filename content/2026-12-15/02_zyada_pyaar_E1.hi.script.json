@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "मैं। सबूत है।",
@@ -76,14 +77,15 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "ठीक है… जीत गए।",
       "caption": "Theek hai… jeet gaye.",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.2,
+      "seconds": 4.6,
       "expr": {
         "vidhi": "love",
         "abhishek": "proud"
@@ -96,14 +98,15 @@
       "fx": [
         "hearts"
       ],
-      "crowd_focus": "soft"
+      "crowd_focus": "soft",
+      "min_s": 2.6
     },
     {
       "line": "टैग करो जो तुमसे ज़्यादा प्यार करता है!",
       "caption": "Tag karo jo tumse zyada pyaar karta hai!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 5.5,
+      "seconds": 5.8,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -117,7 +120,8 @@
       "move": "pull_out",
       "fx": [
         "hearts"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

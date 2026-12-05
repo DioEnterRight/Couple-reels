@@ -12,7 +12,7 @@
       "caption": "Dekho, woh uncle phir dance floor pe aa gaye.",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 3.9,
+      "seconds": 3.8,
       "expr": {
         "vidhi": "teasing",
         "abhishek": "surprised"
@@ -27,7 +27,8 @@
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
-      ]
+      ],
+      "min_s": 2.6
     },
     {
       "line": "हर शादी में एक ही स्टेप करते हैं।",
@@ -59,7 +60,8 @@
         "vidhi": "retro_twist",
         "abhishek": "laugh_bounce"
       },
-      "move": "slow_push"
+      "move": "slow_push",
+      "min_s": 2.6
     },
     {
       "line": "रुको… ये तो मेरा भी स्टेप है।",
@@ -76,7 +78,8 @@
         "vidhi": "idle"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "मतलब तुम भी अंकल हो?",
@@ -93,14 +96,15 @@
         "abhishek": "facepalm"
       },
       "move": "crash_zoom",
-      "trans": "whip"
+      "trans": "whip",
+      "react": true
     },
     {
       "line": "चलो, दोनों अंकल-आंटी डांस करते हैं!",
       "caption": "Chalo, dono uncle-aunty dance karte hain!",
       "speaker": "abhishek",
       "shot": "wide",
-      "seconds": 3.6,
+      "seconds": 4.0,
       "expr": {
         "abhishek": "excited",
         "vidhi": "laugh"
@@ -110,14 +114,15 @@
       "fx": [
         "sparkle_burst"
       ],
-      "crowd_focus": "sharp"
+      "crowd_focus": "sharp",
+      "min_s": 3.4
     },
     {
       "line": "उस अंकल को टैग करो!",
       "caption": "Us uncle ko tag karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 3.2,
+      "seconds": 3.6,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -128,7 +133,8 @@
       "move": "pull_out",
       "fx": [
         "sparkle_burst"
-      ]
+      ],
+      "min_s": 3.0
     }
   ],
   "crowd": {

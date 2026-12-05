@@ -6,7 +6,7 @@
 
 Hindi only (no English versions). Voice = the Devanagari `line` (Hinglish as spoken); on screen = Roman Hinglish
 captions/cards. Steps: validate -> voice (Gemini Flash TTS with GEMINI_API_KEY, else edge-tts Indian voices, else offline
-Kokoro; a line that does not fit its beat also falls back) -> plan -> frames (3D stage renderer, split across --jobs processes) -> fx look pass ->
+Kokoro; a line that does not fit its beat also falls back) -> retime (cut the dead air) -> plan -> frames (3D stage renderer, split across --jobs processes) -> fx look pass ->
 finish.py (cards, Hinglish subtitles, voice). Stops on the first failed check.
 """
 import argparse
@@ -50,7 +50,8 @@ def voice_and_plan(script, work, mode):
         soft = n < len(order) - 1                     # a failed first try just falls back to the next voice
         try:
             run([os.path.join(T, tool), script, work], quiet=True, silent_fail=soft)
-            run([os.path.join(T, "make_plan.py"), script, os.path.join(work, "plan.json"), "--fixed-timing",
+            run([os.path.join(T, "retime.py"), script, work], quiet=True)          # tight pace: a breath after each line
+            run([os.path.join(T, "make_plan.py"), os.path.join(work, "script.json"), os.path.join(work, "plan.json"), "--fixed-timing",
                  "--words", os.path.join(work, "words.json"), "--voice", os.path.join(work, "voice.wav")], quiet=True, silent_fail=soft)
             run([os.path.join(T, "validate.py"), "plan", os.path.join(work, "plan.json")], quiet=True)
             print("    voice: %s" % {"voice_gemini.py": "Gemini Flash TTS", "voice.py": "edge-tts",
