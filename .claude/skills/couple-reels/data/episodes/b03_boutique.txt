@@ -1,0 +1,283 @@
+# Date life - boutique / shopping (casual look). Format: tools/episodes.py
+
+= bout_kaisa_lag | Ye kaisa lag raha hai? | boutique | E1
+V hook: Abhishek, ye kaisa lag raha hai? | Sabse khatarnak sawaal
+A: Achha.
+V: Sirf achha?
+A: Bahut achha.
+V teasing/pout: Pichhla wala bhi bahut achha tha.
+A p shy/laugh m=shrug: Dono bahut achhe hain.
+V p proud/surprised: Toh kaunsa zyada?
+A s love/shy: Jo tum pehen ke muskurao. Wahi.
+V cta: Ye kaisa lag raha hai, ka sahi jawab kya hai? Comment karo! | Sahi jawab kya?
+V btn wink/laugh: Toh dono le lete hain.
+
+= bout_colour_names | Peach ya coral? | boutique | E1
+A hook: Vidhi, ye dono same colour hain. | Peach vs coral
+V surprised/teasing: Same? Ye peach hai, wo coral.
+A: Dono orange hain.
+V p laugh/pout: Ye blush hai, wo apricot hai.
+A p shy/laugh m=facepalm: Mujhe sirf laal, peela, neela pata hai.
+V s love/smile: Isiliye toh main tumhare kapde chunti hoon.
+V cta: Tumhara partner colours ke naam jaanta hai? Comment karo! | Colour expert?
+A btn: Mere liye sab orange hai. Aur tum sundar.
+
+= bout_trial_room | Trial room ki line | boutique | E1
+V hook: Abhishek, trial room mein main das kapde le ja rahi hoon. | Trial room marathon
+A surprised/teasing: Das? Toh main kitni der rukun?
+V: Bas thodi der.
+A: Tumhari thodi der ek ghanta hoti hai.
+V p wink/laugh: Isiliye tumhare liye kursi rakhi hai.
+A p shy/laugh m=shrug: Aur mujhe kya karna hai?
+V s love/smile: Har baar wow bolna hai. Dil se.
+V cta: Trial room ke bahar kaun wait karta hai tumhari jodi mein? Comment karo! | Trial room wait
+A btn: Wow. Wow. Wow. Saatwa wow.
+
+= bout_sale_rush | Sale ka chakkar | boutique | E1
+A hook: Vidhi, ye sab sale mein le rahi ho? | Sale ka jaadu
+V: Haan. Pachaas pratishat off.
+A: Par tumhe ye chahiye tha?
+V teasing/surprised: Chahiye nahi tha. Par sasta hai.
+A p proud/laugh: Toh hum paise bacha rahe hain ya uda rahe hain?
+V p wink/laugh: Bacha rahe hain. Jitna zyada lenge, utna zyada bachega.
+A shy/laugh m=facepalm: Ye maths mujhe samajh nahi aaya.
+V s love/smile: Tumhe samajhne ki zaroorat nahi. Bas bag uthao.
+V cta: Sale mein tum kitna fizool shopping karte ho? Comment karo! | Sale addict?
+A btn: Bag uthaya. Ab mujhe bhi sale pe kharid lo.
+
+= bout_his_kurta | Abhishek ka kurta | boutique | E1
+V hook: Abhishek, aaj tumhare liye kurta lete hain. | Abhishek ki shopping
+A: Mere paas teen hain.
+V: Teeno ek jaise hain.
+A proud/smile: Wahi toh mera style hai.
+V p teasing/laugh: Tumhara style nahi. Tumhari aadat.
+A p shy/laugh m=shrug: Toh ek aur safed le leta hoon.
+V s love/pout: Nahi. Is baar rang. Mere liye.
+A shy/love: Theek hai. Halka sa rang.
+V cta: Tumhare partner ke saare kapde ek jaise hain? Comment karo! | Ek jaise kapde?
+V btn laugh/proud: Halka rang matlab gulabi. Done.
+
+= bout_mirror_selfie | Trial room selfie | boutique | E1
+A hook: Vidhi, trial room mein tum itni der se kya kar rahi ho? | Trial room mein kya?
+V: Photo le rahi hoon.
+A: Kapdon ki?
+V wink/smile: Kapdon ki, apni, mirror ki.
+A p teasing/laugh: Kitni?
+V p proud/laugh: Abhi tak chaalis.
+A s shy/love: Ek mere saath bhi lo. Main bhi sundar hoon aaj.
+V cta: Trial room mein selfie kaun leta hai? Comment karo! | Trial room selfie?
+V btn laugh/teasing: Ikkaliswi photo. Tumhare saath.
+
+= bout_mom_gift | Mummy ke liye gift | boutique | E1
+V hook: Abhishek, tumhari mummy ke liye ek sundar sa purse lete hain. | Mummy ka gift
+A surprised/shy: Mere ghar walon ke liye?
+V: Haan. Unhe impress karna hai.
+A p teasing/laugh: Wo pehle se impressed hain.
+V surprised/shy: Sach mein?
+A p proud/laugh: Haan. Tum unki baatein sunti ho. Main nahi sunta.
+V s love/smile: Toh purse bhi meri taraf se. Tum sirf de dena.
+V cta: Partner ki family ke liye tumne kya gift liya? Comment karo! | Family gift?
+A btn: Mummy ne pucha, Vidhi ki pasand hai na?
+
+= bout_budget | Budget kitna hai? | boutique | E1
+A hook: Vidhi, budget do hazaar tha na? | Budget ka sach
+V: Haan.
+A: Ye outfit das hazaar ka hai.
+V teasing/pout: Budget flexible hai.
+A surprised/laugh: Kitna flexible?
+V p wink/laugh: Jitna mera dil.
+A p shy/laugh m=facepalm: Tumhara dil bahut bada hai.
+V s love/smile: Aur tumhara wallet bhi. Isiliye toh tum mere ho.
+V cta: Shopping mein budget kaun todta hai? Comment karo! | Budget tod kaun?
+A btn: Wallet ne resign kar diya.
+
+= bout_pehle_wala | Pehle wala hi theek | boutique | E1
+V hook: Abhishek, chalo, pehle wali dukaan wapas chalte hain. | Pehle wala hi theek tha
+A surprised/pout: Kyun? Humne das dukaan dekhi.
+V: Pehle wala kurta sabse achha tha.
+A: Maine tab bhi yahi bola tha.
+V p teasing/surprised: Haan. Par tab mujhe pata nahi tha.
+A p shy/laugh m=shrug: Toh das dukaan kyun ghoome?
+V s love/smile: Taaki pata chale tum sahi the.
+V cta: Shopping mein wapas pehli dukaan kaun jaata hai? Tag karo! | Pehli dukaan?
+A btn: Pehli dukaan band ho gayi.
+
+= bout_shoes | Sandal kaunsi? | boutique | E1
+A hook: Vidhi, tumhare paas kitni sandal hain? | Sandal count
+V: Gin ke batau?
+A: Haan.
+V: Bees.
+A surprised/teasing: Aur ye ikkiswi kyun?
+V p proud/laugh: Kyunki iska rang kisi ke paas nahi.
+A p shy/laugh: Ye toh beige hai. Wo bhi beige thi.
+V s wink/love: Wo light beige thi. Ye dark beige hai. Farak hai.
+V cta: Tumhare paas kitne joote ya sandal hain? Comment karo! | Kitni sandal?
+A btn: Light aur dark beige. Mujhe dono same dikhte hain.
+
+= bout_mannequin | Mannequin wala look | boutique | E1
+V hook: Abhishek, mannequin ne jo pehna hai, mujhe wahi chahiye. | Mannequin wala look
+A: Uspe toh bahut achha lag raha hai.
+V surprised/pout: Mujh pe achha nahi lagega?
+A shy/teasing: Lagega. Par mannequin hilta nahi hai.
+V teasing/surprised: Matlab?
+A p proud/laugh: Tum hilti ho, isiliye aur sundar lagogi.
+V s love/shy: Tum baat sambhal lete ho.
+V cta: Mannequin wala look kabhi liya hai? Comment karo! | Mannequin look?
+A btn: Mannequin bhi muskura raha hai.
+
+= bout_shopkeeper | Bhaiya se bargain | boutique | E1
+A hook: Vidhi, bhaiya ne kurta paanch hazaar bola. | Bargain queen
+V: Main bargain karti hoon.
+A: Kitna bologi?
+V determined/proud: Ek hazaar.
+A surprised/laugh: Ek hazaar? Wo gussa ho jayenge.
+V p proud/laugh: Bhaiya, ek hazaar final. Nahi toh hum jaa rahe hain.
+A p shy/laugh m=facepalm: Wo hum ko bula rahe hain. Pandrah sau mein de diya.
+V s love/smile: Dekha? Main tumhari bachat ka khazana hoon.
+V cta: Tumhari jodi mein bargain kaun karta hai? Comment karo! | Bargain expert?
+A btn: Bhaiya ne mujhse bola, isse shaadi kar lo.
+
+= bout_matching_outfit | Matching kapde | boutique | E1
+V hook: Abhishek, hum matching kapde lete hain. | Couple matching
+A: Bilkul same?
+V: Same colour. Same design.
+A shy/teasing: Log hansenge nahi?
+V p proud/laugh: Log jalenge. Hasenge nahi.
+A p teasing/surprised: Aur agar dost hasenge?
+V s love/shy: Toh unko bolna, tum ladki ke saath match ho. Tumhe pasand hai.
+V cta: Couple matching kapde pasand hain ya cringe? Comment karo! | Matching ya cringe?
+A btn: Le liye. Dost pehle se has rahe hain.
+
+= bout_bag_carrier | Bag uthane wala | boutique | E1
+A hook: Vidhi, mere haath mein kitne bag hain? | Bag ka pahad
+V: Saat.
+A: Aur tumhare haath mein?
+V proud/smile: Phone.
+A p teasing/laugh: Main boyfriend hoon ya delivery wala?
+V p wink/laugh: Dono. Par delivery wale ko main chai nahi pilati.
+A s shy/love: Chai mil jayegi?
+V cta: Shopping mein bag kaun uthata hai? Comment karo! | Bag kaun uthata?
+V btn love/smile: Chai bhi aur samosa bhi. Bonus.
+
+= bout_dress_wedding | Shaadi ke liye dress | boutique | E1
+V hook: Abhishek, agle mahine teen shaadiyan hain. Teen outfit chahiye. | Teen shaadiyan, teen look
+A: Pichhle saal wale pehen lo.
+V surprised/pout: Wahi log hain! Unhone dekhe hue hain.
+A teasing/surprised: Kisi ko yaad hoga?
+V p proud/laugh: Aunties ko sab yaad hota hai. Photo ke saath.
+A p shy/laugh m=shrug: Toh mere bhi naye chahiye?
+V s laugh/love: Nahi. Tumhe koi nahi dekhta. Sab mujhe dekhte hain.
+V cta: Ek outfit kitni shaadiyon mein pehente ho? Comment karo! | Outfit repeat?
+A btn: Mera ek kurta. Teen shaadi. Teen photo.
+
+= bout_size_issue | Size ka panga | boutique | E1
+A hook: Vidhi, trial room se awaaz kyun aa rahi hai? | Size ka panga
+V: Zip nahi lag rahi.
+A: Size badal lo.
+V pout/surprised: Nahi. Main yahi size hoon.
+A p shy/teasing: Shayad kurta chhota ho gaya.
+V p proud/laugh: Haan. Kurta chhota hai. Main nahi.
+A s love/smile: Kurta ki galti hai. Tum perfect ho.
+V cta: Shopping mein size ka panga kisne jhela hai? Comment karo! | Size panga?
+V btn laugh/proud: Bada size laao. Kurta sudhar jayega.
+
+= bout_window_shopping | Sirf dekhna hai | boutique | E1
+V hook: Abhishek, aaj sirf window shopping hai. Kuch lenge nahi. | Sirf dekhna hai
+A excited/smile: Bahut achha. Mera wallet khush hai.
+V: Ye dekho, kitna sundar.
+A: Haan. Dekh liya. Chalo.
+V teasing/pout: Bas ek baar try kar loon?
+A p shy/laugh m=facepalm: Try karna kharidne ka pehla kadam hai.
+V p wink/laugh: Haan. Aur second kadam tumhara card.
+V cta: Window shopping mein tumne kitni baar kuch kharida? Comment karo! | Sirf dekhna tha?
+A btn: Wallet ab ro raha hai.
+
+= bout_jewellery | Jhumke ki pasand | boutique | E1
+A hook: Vidhi, ye jhumke tumpe achhe lagenge. | Abhishek ki pasand
+V surprised/shy: Tumhe jhumke ki samajh hai?
+A proud/smile: Haan. Bade wale. Jaise ghanti.
+V p laugh/teasing: Ghanti?
+A p shy/laugh m=shrug: Matlab... jab tum hasti ho, wo bhi bajte hain.
+V s love/shy: Ye sabse cute reason hai.
+V cta: Tumhare partner ne tumhare liye kya chuna tha? Comment karo! | Partner ki pasand?
+A btn: Ghanti wale jhumke le liye. Ab tumhari hasi do baar.
+
+= bout_birthday_gift | Gift kya loon? | boutique | E1
+V hook: Abhishek, tumhare birthday pe kya chahiye? | Birthday gift
+A: Kuch nahi.
+V: Sach bolo.
+A: Sach mein kuch nahi.
+V teasing/surprised: Phir pichhle saal naraz kyun hue the?
+A p shy/laugh: Kyunki tumne sach mein kuch nahi diya tha.
+V p laugh/teasing: Tumne hi toh bola tha.
+A s love/shy: Kuch nahi matlab... tum. Aur ek chhota sa cake.
+V cta: Kuch nahi chahiye ka asli matlab kya hai? Comment karo! | Kuch nahi = ?
+V btn proud/laugh: Is baar main bhi aur bada cake bhi.
+
+= bout_lift_stuck | Mall ki lift | boutique | E1
+A hook: Vidhi, mall ki lift mein itni bheed. | Lift ka safar
+V: Seedhi se chalte hain.
+A: Teen floor?
+V teasing/surprised: Exercise ho jayegi.
+A p shy/laugh: Main shopping bags ke saath exercise kar raha hoon. Do ghante se.
+V p wink/laugh: Toh aaj gym ki chhutti.
+A s love/smile: Tumhare saath shopping, gym se zyada mehnat hai.
+V cta: Shopping ke baad tumhe kitni thakan hoti hai? Comment karo! | Shopping thakan?
+V btn laugh/proud: Lift aa gayi. Seedhi chadh gaye. Ab wapas?
+
+= bout_compliment_trap | Mujhe moti dikha raha hai? | boutique | E1
+V hook: Abhishek, ye kurta mujhe moti toh nahi dikha raha? | Khatarnak sawaal
+A shy/surprised: Nahi. Bilkul nahi.
+V: Sach bolo.
+A: Sach mein nahi.
+V p teasing/surprised: Toh patli dikha raha hai?
+A p shy/laugh m=facepalm: Ye sawaal ka koi sahi jawab hai?
+V s wink/love: Hai. Tum bas bolo, tum sundar ho.
+A love/shy: Tum sundar ho. Har kurte mein.
+V cta: Is sawaal ka safe jawab kya hai? Comment karo! | Safe jawab?
+A btn: Ye jawab maine yaad kar liya hai.
+
+= bout_rain_umbrella | Mall mein baarish | boutique | E1
+V hook: Abhishek, bahar baarish ho rahi hai. Chhata nahi hai. | Baarish aur shopping
+A: Toh ruk jaate hain.
+V wink/smile: Haan. Ruk ke shopping karte hain.
+A p surprised/laugh m=facepalm: Baarish ko bhi tumhari team mein kar liya?
+V p proud/laugh: Baarish meri dost hai.
+A s love/shy: Aur main? Main kis team mein?
+V love/shy: Tum meri sabse pyari team.
+V cta: Baarish ki wajah se tumne kitni extra shopping ki hai? Comment karo! | Baarish shopping?
+A btn: Baarish ruk gayi. Shopping nahi.
+
+= bout_old_vs_new | Purana ya naya? | boutique | E1
+A hook: Vidhi, tumhari almari mein jagah hai? | Almari full
+V: Nahi.
+A: Toh naye kapde kahan rakhogi?
+V wink/smile: Tumhari almari mein.
+A surprised/pout: Meri almari mein? Mere kapde?
+V p proud/laugh: Tumhare teen kurte hain. Ek kone mein aa jayenge.
+A p shy/laugh m=shrug: Ab main kone mein rahunga.
+V s love/smile: Kone mein bhi tum sabse khaas ho.
+V cta: Kiski almari pe kabza hai tumhari jodi mein? Comment karo! | Almari kiski?
+A btn: Ek kurta aur bacha. Usko bhi chhutti.
+
+= bout_tag_check | Price tag dekh ke | boutique | E1
+V hook: Abhishek, tum har kapde ka price tag kyun dekh rahe ho? | Price tag inspector
+A: Bas aise hi.
+V teasing/surprised: Phir tumhara chehra kyun utar raha hai?
+A p shy/laugh: Ye tag dekh ke dil baith gaya.
+V p laugh/teasing: Kitne ka hai?
+A shy/pout: Itne mein do mahine ki chai aa jaati.
+V s love/smile: Accha. Chhod do. Chai zaroori hai.
+V cta: Price tag dekh ke kaun dar jaata hai? Tag karo! | Price tag shock
+A btn: Do mahine ki chai bachayi. Ek kurta mujhe chahiye.
+
+= bout_final_choice | Final kaunsa? | boutique | E1
+A hook: Vidhi, final kaunsa? Hum teen ghante se yahan hain. | Final answer?
+V: Ye wala.
+A excited/smile: Shukar hai. Chalo billing.
+V: Ruko. Ek baar wo bhi try kar loon?
+A p shy/laugh m=facepalm: Wo toh tumne do baar try kiya.
+V p wink/laugh: Teesri baar mein hi pata chalta hai.
+A s love/smile: Theek hai. Teesri baar. Main kursi pe so jaata hoon.
+V cta: Shopping mein final decision lene mein kitna time lagta hai? Comment karo! | Final decision?
+V btn proud/laugh: Final. Pehla wala.

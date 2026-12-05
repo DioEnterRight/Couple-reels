@@ -1,0 +1,293 @@
+# Shaadi gossip - Mehendi day (E2). Abhishek & Vidhi are GUESTS. Format: tools/episodes.py
+
+= mehendi_naam | Mehendi mein naam | palace | E2
+V hook: Abhishek, dulhan ne mehendi mein dulhe ka naam chhupaya hai. | Naam dhoondo challenge
+A: Main dhoondh lunga. Do second.
+V: Bees minute ho gaye.
+A think/pout m=think: Ye naam hai ya bhool-bhulaiya?
+V teasing/shy: Meri mehendi mein tumhara naam dhoondhoge?
+A shy/love: Tumhari mehendi mein toh sirf mera naam hoga na?
+V p wink/surprised: Haan. Aur saath mein mera phone number bhi.
+A s love/shy: Toh dhoondhne ki zaroorat hi nahi.
+V cta: Tumne kabhi mehendi mein naam dhoondha hai? Comment karo! | Naam mila kya?
+A btn laugh/pout: Abhi tak nahi mila.
+
+= mehendi_rang | Rang kitna gehra? | palace | E2
+V hook: Kehte hain mehendi ka rang jitna gehra, pyaar utna zyada. | Mehendi ka rang = pyaar?
+A: Toh tumhara rang dekhte hain.
+V proud/surprised: Dekho. Ekdum gehra.
+A teasing/proud: Ye toh halka hai.
+V surprised/teasing: Halka? Ye maroon hai, Abhishek!
+A p playful/pout: Main toh colour blind hoon. Mujhe sab halka lagta hai.
+V pout/shy m=facepalm: Toh pyaar kaise naapoge?
+A s love/shy: Tumhari smile se. Wo hamesha gehri hoti hai.
+V cta: Tumhari mehendi ka rang kitna aaya? Comment karo! | Rang kitna aaya?
+A btn: Waise mera rang bhi gehra hai. Chai ka.
+
+= mehendi_dry | Mehendi sukhne tak | palace | E2
+V hook: Abhishek, mehendi sukh rahi hai. Main kuch nahi chhu sakti. | Mehendi sukhne tak...
+A proud/smile: Koi baat nahi. Main hoon na.
+V: Toh pehle pani pilao.
+A: Ye lo.
+V: Ab baal theek karo.
+A think/teasing: Ye lo.
+V: Ab meri photo lo. Achhi wali.
+A p shy/laugh m=shrug: Mehendi ek ghante mein sukhegi. Main kab sukhunga?
+V s love/shy: Jab tum mere naam ki mehendi lagaoge.
+V cta: Mehendi ke baad kaun sab kaam karta hai? Tag karo! | Tag your helper
+A btn pout/laugh: Mehendi wale bhaiya ko bhi tag karo. Unhone shuru kiya.
+
+= mehendi_queue | Mehendi wali line | palace | E2
+A hook: Vidhi, mehendi ki line mein hum kab se khade hain? | Mehendi ki line
+V: Bas paanch log aur.
+A: Yahi tumne ek ghanta pehle bola tha.
+V teasing/pout: Tab das log the. Progress hai.
+A: Main bhi laga loon mehendi?
+V surprised/proud: Tum? Kya likhwaoge?
+A p proud/laugh: Vidhi. Bada sa. Taaki sabko pata chale main booked hoon.
+V s shy/love: Toh do hath pe likhwao.
+V cta: Mehendi ki line mein sabse zyada kitna wait kiya? Comment karo! | Kitna wait kiya?
+A btn: Ab mehendi wale bhaiya ka break chal raha hai.
+
+= mehendi_design | Kaunsa design? | palace_lawn | E2
+V hook: Abhishek, ye design accha hai ya wo? | Design choose karo
+A: Pehla wala.
+V: Pakka? Doosra zyada sundar nahi?
+A: Accha, doosra wala.
+V surprised/think: Matlab pehla bura tha?
+A pout/teasing m=facepalm: Dono acche hain.
+V p teasing/surprised: Toh choose kyun nahi kar rahe?
+A p shy/laugh m=shrug: Kyunki last mein tum teesra hi chunogi.
+V cta: Design choose karte waqt tumhara partner kya karta hai? Comment karo! | Design pe ladai?
+V btn wink/surprised: Teesra hi chunungi. Sahi bola.
+
+= mehendi_chhupi | Chhupi hui photo | palace | E2
+V hook: Abhishek, tum meri mehendi ki photo kyun le rahe ho? | Ye photo kyun?
+A shy/surprised: Bas aise hi. Yaadgaar ke liye.
+V teasing/shy: Sach bolo.
+A: Mummy ko bhejni hai.
+V surprised/shy: Tumhari mummy ko?
+A s love/shy: Unhone kaha tha, ladki ke hath dekh ke batana. Kaam karti hai ya nahi.
+V p pout/laugh: Unko bolo, hath kaam karte hain. Par zubaan zyada chalti hai.
+A laugh/proud: Ye toh wo jaanti hain.
+V cta: Tumhare ghar wale tumhare partner ke baare mein kya poochte hain? Comment karo! | Ghar walon ka sawaal
+A btn: Mummy ne reply kiya. Thumbs up.
+
+= mehendi_aunty_scan | Aunty ka scanner | palace | E2
+V hook: Abhishek, wo aunty humein kab se dekh rahi hain. | Aunty scanner on
+A: Shayad tumhari mehendi dekh rahi hain.
+V: Nahi. Wo hum dono ko dekh ke kuch likh rahi hain.
+A surprised/teasing: Likh rahi hain? Kya?
+V: Shayad guest list. Agli shaadi ki.
+A p excited/laugh: Agli shaadi kiski?
+V p wink/surprised: Humari. Aunty ne date bhi nikaal li hogi.
+A s shy/love: Toh unse puch lo, mahurat kab ka hai.
+V cta: Shaadi mein aunty wala scanner kisne face kiya hai? Comment karo! | Aunty scanner
+A btn: Aunty ne aankh maari. Pakka date fix hai.
+
+= mehendi_dhol | Dhol wale bhaiya | palace | E2
+A hook: Vidhi, dhol bajte hi tum kahan chali gayi? | Dhol baja, Vidhi gayi
+V excited/smile m=thumka: Dance floor pe! Aao!
+A: Mujhe dance nahi aata.
+V: Bas shoulder hilao. Aise.
+A determined/laugh m=bhangra_shoulders: Aise?
+V p laugh/proud m=clap: Haan! Bilkul fridge uthane jaisa.
+A pout/laugh: Fridge?
+V s love/shy: Par mera favourite fridge.
+V cta d=bhangra: Dhol bajte hi tum kya karte ho? Comment karo! | Dhol baja toh?
+A btn proud/laugh m=bhangra_shoulders: Fridge wala step trending hoga.
+
+= mehendi_cousin | Dulhan ki cousin | palace | E2
+V hook: Abhishek, dulhan ki cousin tumse baat kyun kar rahi thi? | Cousin wali baat
+A shy/teasing: Wo bas pooch rahi thi.
+V: Kya?
+A: Ki main single hoon ya nahi.
+V surprised/shy: Aur tumne kya bola?
+A p proud/laugh: Maine bola, main single hoon. Par meri girlfriend nahi maanti.
+V pout/laugh m=facepalm: Ye kaunsa jawab hai?
+A s love/shy: Sahi jawab. Main tumhara hoon. Single sirf naam ka.
+V cta: Shaadi mein kisne tumhara partner check kiya? Comment karo! | Shaadi wali cousin
+V btn teasing/shy: Uska number main delete kar rahi hoon.
+
+= mehendi_snacks | Snacks counter | palace_lawn | E2
+A hook: Vidhi, mehendi mein khana kab milega? | Bhookh lagi hai
+V: Abhi snacks chal rahe hain.
+A: Main teen baar le aaya.
+V surprised/teasing: Teen baar?
+A proud/surprised: Waiter ab mujhe naam se jaanta hai.
+V p teasing/laugh: Uska naam kya hai?
+A p shy/laugh m=shrug: Pata nahi. Par wo mujhe bhaiya bolta hai.
+V s love/smile: Chalo, meri plate bhi le aao. Waiter tumhara dost hai.
+V cta: Shaadi mein tum kitni baar snacks lete ho? Comment karo! | Kitni plates?
+A btn: Chautha round. For Vidhi.
+
+= mehendi_selfie | Dulhan ke saath selfie | palace | E2
+V hook: Abhishek, dulhan ke saath selfie leni hai. | Selfie mission
+A: Wahan toh lambi line hai.
+V determined/surprised: Main shortcut jaanti hoon.
+A: Kaunsa?
+V wink/surprised: Hum photographer ke peeche khade ho jaate hain.
+A p surprised/laugh: Toh photo mein sirf uska sar aayega.
+V p proud/laugh: Aur hum. Thoda sa.
+A s love/shy: Tumhare saath toh thoda sa bhi perfect hai.
+V cta: Dulhan ke saath selfie mili kya? Comment karo! | Selfie mili?
+V btn laugh/pout: Photo aa gayi. Photographer ka sar bhi cute hai.
+
+= mehendi_song_request | Gaane ki farmaish | palace | E2
+A hook: Vidhi, DJ ko kya bola tum ne? | DJ se kya bola?
+V proud/surprised: Apna gaana lagane ko.
+A: Kaunsa gaana?
+V: Wahi jo hum car mein gaate hain.
+A surprised/shy: Wo toh hum galat gaate hain.
+V p wink/laugh: Isiliye. Sab galat gayenge, toh hum sahi lagenge.
+A laugh/proud m=clap: Ye plan sahi hai.
+V s love/shy: Humara gaana, humare galat lyrics.
+V cta: Shaadi mein tumhara DJ request wala gaana kaunsa hota hai? Comment karo! | Tumhara gaana?
+A btn: DJ ne mana kar diya. Wo bhi humare lyrics jaanta hai.
+
+= mehendi_kurta_match | Kurta match | palace | E2
+V hook: Abhishek, tumhara kurta mere lehenge se match kyun nahi kar raha? | Match nahi hua
+A surprised/pout: Maine pehle hi pucha tha.
+V: Kab?
+A: Kal raat. Tumne bola, kuch bhi pehen lo.
+V teasing/pout: Kuch bhi ka matlab kuch bhi nahi hota.
+A p think/laugh m=think: Toh matlab kya hota hai?
+V p proud/surprised: Matlab, mere jaisa.
+A s shy/love: Agli baar main sirf tumhari photo dekh ke kapde chunuga.
+V cta: Couple matching ke liye kaun zid karta hai? Tag karo! | Matching kaun karta hai?
+A btn: Waise mera kurta fridge ke colour se match karta hai.
+
+= mehendi_gift_lifafa | Shagun ka lifafa | palace | E2
+A hook: Vidhi, shagun ke lifafe mein kitne daalein? | Shagun kitna?
+V: Pichhli baar kitne diye the?
+A: Paanch sau ek.
+V: Toh is baar bhi paanch sau ek.
+A teasing/surprised: Par is baar hum couple hain.
+V surprised/think: Toh?
+A p proud/laugh: Toh do lifafe. Ek tumhara, ek mera.
+V p wink/pout: Aur paise kaun dega?
+A shy/laugh m=shrug: Tum. Tumhara lifafa bada accha hai.
+V cta: Shaadi mein shagun kitna dete ho? Comment karo! | Shagun kitna?
+V btn teasing/shy: Lifafa tumhara, paise mere. Classic.
+
+= mehendi_dance_practice | Dance practice | palace_lawn | E2
+V hook: Abhishek, kal sangeet hai. Aaj practice karni hai. | Kal sangeet hai!
+A: Main ready hoon.
+V: Pehla step dikhao.
+A determined/surprised m=challenge_point: Ye dekho.
+V surprised/teasing: Ye toh traffic police wala step hai.
+A p proud/laugh m=point_cam: Haan. Sab ruk jayenge mujhe dekhne.
+V p laugh/proud: Ruk jayenge, kyunki sab hasenge.
+A s love/shy: Hasenge toh tum bhi muskuraogi. Mera kaam ho gaya.
+V cta d=garba_clap: Tumhara signature dance step kaunsa hai? Comment karo! | Signature step?
+A btn proud/laugh m=challenge_point: Traffic wala step. Copyright mera.
+
+= mehendi_photo_pose | Pose kaise karein? | palace_gate | E2
+V hook: Abhishek, photo ke liye pose karo. | Pose karo please
+A: Kaise?
+V: Natural. Jaise tum hamesha khade hote ho.
+A determined/smile: Aise?
+V surprised/pout: Itne serious kyun ho?
+A: Natural bola tha na.
+V p teasing/laugh: Natural matlab smile, naraz nahi.
+A p excited/laugh m=hand_heart: Theek hai. Smile.
+V s love/shy: Haan. Ye wali. Ye mera favourite chehra hai.
+V cta: Photo mein pose kaun sikhata hai? Tag karo! | Pose teacher kaun?
+A btn: Ab mera chehra thak gaya smile karte karte.
+
+= mehendi_bhabhi | Bhabhi ka sawaal | palace | E2
+A hook: Vidhi, meri bhabhi tumse kya pooch rahi thi? | Bhabhi ka interview
+V: Bas normal baatein.
+A: Jaise?
+V: Khana banana aata hai? Gaana aata hai? Tum kitna ghoomte ho?
+A surprised/teasing: Aur tumne kya bola?
+V p proud/laugh: Maine bola, khana main banati hoon. Bartan Abhishek dhota hai.
+A shy/laugh m=facepalm: Ab ghar pe meri duty fix ho gayi.
+V s love/shy: Aur main tumhari favourite chai banaungi. Deal?
+V cta: Tumhare partner se tumhari family ne kya poocha tha? Comment karo! | Family interview
+A btn: Bhabhi ne bartan ki list bhi bhej di.
+
+= mehendi_lehenga_heavy | Lehenga kitna bhaari? | palace | E2
+V hook: Abhishek, ye lehenga bahut bhaari hai. | Lehenga ka weight
+A: Kitna?
+V: Pata nahi. Par chalna mushkil hai.
+A teasing/pout: Main utha loon?
+V surprised/shy: Mujhe?
+A p proud/laugh: Nahi. Lehenga. Tum toh halki ho.
+V p pout/laugh m=facepalm: Toh mujhe kaun uthayega?
+A s love/shy: Main. Zindagi bhar. Lehenga ke saath.
+V cta: Shaadi ka sabse bhaari outfit kaunsa pehna hai? Comment karo! | Sabse bhaari outfit?
+A btn laugh/smile m=shrug: Gym jaana padega ab.
+
+= mehendi_cone | Mehendi ka cone | palace | E2
+A hook: Vidhi, mehendi wale bhaiya ka cone le aaya. | Mehendi artist Abhishek
+V surprised/teasing: Tum mehendi lagaoge?
+A proud/smile: Haan. Kitna mushkil hoga?
+V: Theek hai. Ek phool banao.
+A determined/surprised m=think: Ban gaya.
+V p surprised/laugh: Ye phool hai ya jalebi?
+A p shy/laugh m=shrug: Jalebi wala phool. Mera style hai.
+V s love/shy: Accha hai. Ye wala main nahi dhoungi.
+V cta: Kisi ne tumhe mehendi lagayi hai kabhi? Comment karo! | Mehendi artist kaun?
+V btn wink/proud: Bhaiya ne pucha, naya artist kahan se laaye.
+
+= mehendi_baarish | Achanak baarish | palace_lawn | E2
+V hook: Abhishek, baarish shuru ho gayi! Meri mehendi! | Baarish aa gayi!
+A excited/surprised: Ruko, main chhata dhoondhta hoon.
+V: Jaldi!
+A: Chhata nahi mila. Ye plate le lo.
+V surprised/teasing: Plate se kya hoga?
+A p proud/laugh: Mehendi bachegi. Aur snacks bhi.
+V pout/laugh m=facepalm: Tum aur tumhare snacks.
+A s love/shy: Tumhari mehendi aur meri plate. Dono zaroori hain.
+V cta: Shaadi mein baarish ne kya kharab kiya tha? Comment karo! | Baarish wali shaadi
+A btn: Plate ne mehendi bacha li. Main hero hoon.
+
+= mehendi_mehendi_on_him | Abhishek ki mehendi | palace | E2
+V hook: Abhishek, tumhare hath pe mehendi kisne lagayi? | Abhishek ki mehendi?
+A shy/surprised: Choti cousin ne. Zid kar rahi thi.
+V: Kya likha hai?
+A: Pata nahi. Padha nahi.
+V teasing/shy: Dikhao.
+V p surprised/laugh: Ye toh likha hai, mujhe chocolate do.
+A p shy/laugh m=facepalm: Ab samjha wo kyun hans rahi thi.
+V s love/smile: Ek chocolate mujhe bhi. Main bhi zid karungi.
+V cta: Shaadi mein bacchon ne tumse kya karwaya? Comment karo! | Bacchon ki zid
+A btn: Do chocolate le aaya. Ek main kha gaya.
+
+= mehendi_tea | Chai ki talaash | palace | E2
+A hook: Vidhi, is shaadi mein chai kahan milegi? | Chai chahiye
+V: Wahan mocktail counter hai.
+A pout/teasing: Mocktail se neend nahi jaati.
+V: Toh coffee le lo.
+A: Coffee se dil nahi bharta.
+V p teasing/laugh: Itni chai pasand hai, toh chai se shaadi kar lo.
+A p proud/surprised: Kar leta. Par wo itna gussa nahi karti.
+V pout/laugh m=facepalm: Main gussa karti hoon?
+A s love/shy: Pyaar wala gussa. Chai se bhi meetha.
+V cta: Shaadi mein tum chai dhoondhte ho ya coffee? Comment karo! | Chai ya coffee?
+A btn: Chai mil gayi. Ab gussa bhi chalega.
+
+= mehendi_baraat_plan | Baraat ka plan | palace | E2
+V hook: Abhishek, kal baraat mein tum dance karoge? | Baraat ka plan
+A: Haan. Agar DJ accha hua.
+V: Aur agar DJ bura hua?
+A proud/smile: Toh bhi. Mera dance DJ pe depend nahi karta.
+V teasing/surprised: Kis pe depend karta hai?
+A p wink/laugh: Kitne log dekh rahe hain. Zyada log, zyada dance.
+V p teasing/pout: Aur agar main dekh rahi hoon?
+A s love/shy: Toh full concert.
+V cta: Baraat mein tum sabse pehle naachte ho ya last mein? Comment karo! | Baraat dancer?
+A btn proud/laugh m=bhangra_shoulders: Practice abhi se shuru.
+
+= mehendi_bangles | Choodiyan | palace | E2
+V hook: Abhishek, ye choodiyan kaisi hain? | Choodiyan kaisi hain?
+A: Bahut sundar. Kitne ki hain?
+V: Ye mat poocho.
+A surprised/teasing: Kyun?
+V shy/pout: Kyunki tumhe pasand aayi hain, toh tum gift karoge.
+A p surprised/laugh: Maine kab bola gift karunga?
+V p wink/surprised: Abhi. Tumhari aankhon ne bola.
+A s shy/love m=shrug: Meri aankhein bahut kharchili hain.
+V cta: Tumhare partner ki aankhein kya kehti hain? Comment karo! | Aankhon wali baat
+A btn: Aankhein band. Wallet bhi band.

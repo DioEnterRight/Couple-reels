@@ -1,0 +1,281 @@
+# Shaadi gossip - Sangeet night (E3), part two. Guests. Format: tools/episodes.py
+
+= sangeet_retro_theme | Retro theme | palace | E3
+V hook: Abhishek, sangeet ka theme retro hai. Tumne kya socha? | Retro night look
+A proud/smile: Badi collar, bade baal, aur ye chashma.
+V surprised/teasing: Ye chashma toh tumhare dadaji ka hai.
+A p proud/laugh: Isiliye toh original retro hai.
+V p laugh/pout: Unko pata hai?
+A shy/laugh m=shrug: Ab pata chal jayega. Wo bhi aaye hain.
+V s love/smile: Dadaji ko bhi photo mein bulao. Asli retro jodi.
+V cta: Retro theme pe tum kya pehnoge? Comment karo! | Retro look?
+A btn: Dadaji ne chashma wapas maanga. Ab main modern hoon.
+
+= sangeet_mirror_ball | Disco ball | banquet_hall | E3
+A hook: Vidhi, ye disco ball mujhe hypnotise kar raha hai. | Disco ball ka jaadu
+V: Kyunki tum ek ghante se use hi dekh rahe ho.
+A: Ghoomta hi rehta hai.
+V teasing/surprised: Bilkul tumhari tarah. Party mein.
+A p proud/laugh m=retro_twist: Main ghoomta hoon taaki sab chamke.
+V p laugh/teasing: Sab chamak rahe hain. Tumhara sar bhi.
+A s love/shy: Sar nahi. Aankhein. Tumhe dekh ke.
+V cta d=twist: Party mein tum disco ball ho ya wall flower? Comment karo! | Disco ball ya wall?
+A btn: Disco ball ruk gaya. Main abhi bhi ghoom raha hoon.
+
+= sangeet_corridor_secret | Corridor wali gossip | corridor | E3
+V hook: Abhishek, corridor mein do log chhup ke baat kar rahe hain. | Corridor mein kya chal raha?
+A surprised/teasing: Kaun?
+V m=whisper: Dulhe ka bhai aur dulhan ki saheli.
+A p excited/laugh: Agli shaadi fix!
+V p wink/surprised: Shhh. Unhe pata nahi chalna chahiye ki humein pata hai.
+A: Toh hum kya karein?
+V s love/shy: Wahi jo hum karte the. Chup chaap dekhte the ek dusre ko.
+A shy/love: Ab toh khul ke dekhta hoon.
+V cta: Shaadi mein tumne kaunsi chhupi love story pakdi? Comment karo! | Love story pakdi?
+A btn laugh/surprised: Unhone bhi humein dekh liya. Ab hum gossip hain.
+
+= sangeet_speaker_volume | Speaker ke paas | palace | E3
+A hook: Vidhi, kya bola? Kuch sunai nahi de raha! | Kuch sunai nahi deta
+V: MAINE BOLA, PAANI CHAHIYE!
+A: Haan, main bhi nachunga!
+V surprised/laugh: Paani!
+A: Theek hai, aaj nachenge!
+V p laugh/pout m=facepalm: Chalo speaker se door chalte hain.
+A p shy/laugh: Ab sunai de raha hai. Tum paani bol rahi thi?
+V s love/smile: Haan. Par ab nachenge bhi. Tumne mana liya.
+V cta: Shaadi mein speaker ke paas baat karne ka kissa? Comment karo! | Speaker ke paas?
+A btn: Paani le aaya. Kaan abhi bhi baj rahe hain.
+
+= sangeet_matching_steps | Couple ka step | palace | E3
+V hook: Abhishek, humara couple step yaad hai na? | Couple step yaad hai?
+A: Haan. Pehle tum ghoomogi, phir main.
+V: Phir?
+A determined/surprised: Phir hum dono ghoomenge.
+V teasing/surprised: Phir?
+A p shy/laugh m=shrug: Phir chakkar aayega aur hum baith jayenge.
+V p laugh/teasing: Baithna step mein nahi tha.
+A s love/shy: Par tumhare saath baithna bhi dance hai.
+V cta d=twirl: Tumhara couple step kaunsa hai? Comment karo! | Couple step?
+A btn: Pehli baar mein perfect. Chakkar bhi.
+
+= sangeet_mehendi_left | Mehendi baaki hai | palace | E3
+A hook: Vidhi, sangeet mein bhi mehendi ka rang dikh raha hai. | Mehendi abhi bhi
+V proud/smile: Haan. Ab aur gehra ho gaya.
+A: Kal toh halka tha.
+V: Raat bhar nimbu chini lagaya.
+A surprised/teasing: Raat bhar?
+V p wink/laugh: Haan. Kyunki rang gehra, pyaar gehra.
+A p proud/laugh: Toh mujhe bhi mehendi lagwani padegi. Competition hai.
+V s love/shy: Tumhara pyaar toh already gehra hai. Mehendi ki zaroorat nahi.
+V cta: Mehendi ka rang gehra karne ka tumhara jugaad kya hai? Comment karo! | Mehendi jugaad?
+A btn: Nimbu chini mere haath pe bhi lagao.
+
+= sangeet_singing_cousin | Gaane wala cousin | palace | E3
+V hook: Abhishek, wo cousin bahut sur mein ga raha hai. | Asli singer mil gaya
+A: Haan. Main uske baad gaunga.
+V surprised/teasing: Uske baad? Pakka?
+A: Kyun? Kya problem hai?
+V p teasing/laugh: Uske baad tum gaoge toh comparison hoga.
+A p proud/laugh: Comparison achha hai. Variety hogi.
+V s love/smile: Tum gao. Main sabse zor se taali bajaungi.
+V cta: Family mein sabse acha kaun gaata hai? Tag karo! | Family singer?
+A btn: Maine gaaya. Cousin ne mic wapas le liya.
+
+= sangeet_mocktail | Mocktail ka naam | palace | E3
+A hook: Vidhi, is mocktail ka naam Love Potion hai. | Love Potion mocktail
+V: Toh?
+A: Main teen pee chuka hoon.
+V teasing/surprised: Aur kuch hua?
+A p proud/laugh: Haan. Mujhe aur pyaar ho gaya. Tumse.
+V p shy/laugh: Ye mocktail se nahi. Ye sugar se hua.
+A s love/shy: Jo bhi ho. Asar tum pe hai.
+V cta: Shaadi ke mocktail ka sabse funny naam kya tha? Comment karo! | Mocktail ka naam?
+V btn wink/laugh: Chauthi mat peena. Phir tum shayari karoge.
+
+= sangeet_stage_fall | Stage se utarte hue | palace | E3
+V hook: Abhishek, tum stage se utarte hue gir kaise gaye? | Stage se gire?
+A shy/surprised: Wo... seedhi thi hi nahi.
+V: Seedhi thi. Tumne dekhi nahi.
+A pout/teasing: Main audience ko wave kar raha tha.
+V p teasing/laugh: Audience ne bhi tumhe girte hue dekha.
+A p proud/laugh: Toh unhe free show mila. Encore.
+V s love/smile: Chot toh nahi aayi?
+A s shy/love: Bas ego pe. Wo tumhari smile se theek ho jayega.
+V cta: Shaadi mein tum kabhi stage pe gire ho? Comment karo! | Kabhi gire ho?
+A btn: Encore ke liye log seedhi dikha rahe hain.
+
+= sangeet_surprise_dance | Surprise dance | palace | E3
+A hook: Vidhi, dulhe ke dost surprise dance kar rahe hain. Mujhe bhi bula liya! | Surprise dance call
+V excited/surprised: Tumhe step pata hai?
+A: Nahi. Par wo bole, peeche khade rehna.
+V teasing/smile: Phir toh tum perfect ho.
+A p shy/laugh m=shrug: Peeche khada tha. Par main hi sabse zyada naacha.
+V p laugh/teasing: Haan. Sab aage the, tum apni alag party kar rahe the.
+A s love/shy: Kyunki meri audience tum thi. Sirf tum.
+V cta: Kabhi bina practice ke surprise dance kiya hai? Comment karo! | Bina practice dance?
+A btn proud/laugh m=shoulder_shimmy: Dosto ne bola, next shaadi mein main lead hoon.
+
+= sangeet_bua_judge | Bua ka judgement | palace | E3
+V hook: Abhishek, bua ne kaha tum bahut patle ho. | Bua ka verdict
+A surprised/pout: Main patla hoon?
+V: Haan. Aur unhone ek plate aur bhej di.
+A p excited/laugh: Bua sabse achhi hain.
+V teasing/surprised: Wo ab mujhe kehti hain, tum isko khilati nahi ho.
+A p proud/laugh: Sahi pakda bua ne.
+V p pout/laugh m=facepalm: Tum khud hi itna khaate ho, main kya khilaun?
+A s love/shy: Tum sirf mere saath baitho. Bhookh apne aap bhar jaati hai.
+V cta: Family mein kaun kehta hai tum patle ho gaye? Tag karo! | Patle kaun?
+A btn: Bua ne teesri plate bheji. Main ab mota ho jaaunga.
+
+= sangeet_wrong_name | Galat naam | palace | E3
+A hook: Vidhi, maine dulhan ko galat naam se bulaya. | Galat naam!
+V surprised/laugh: Kya bulaya?
+A: Neha.
+V: Uska naam toh Pooja hai.
+A p shy/laugh m=facepalm: Haan. Neha uski behen hai. Dono same dikhti hain.
+V p teasing/laugh: Aur Neha ne kya bola?
+A: Neha ne bola, main bhi kabhi dulhan banungi. Tab sahi naam lena.
+V s love/smile: Tumhe ek hi naam yaad rakhna hai. Vidhi.
+V cta: Shaadi mein kisi ko galat naam se bulaya hai? Comment karo! | Galat naam?
+A btn: Vidhi. Vidhi. Vidhi. Ratta maar raha hoon.
+
+= sangeet_gift_dance | Dance ka inaam | palace | E3
+V hook: Abhishek, best dancer ka inaam tumhe mila! | Best dancer award!
+A excited/surprised: Mujhe? Sach mein?
+V: Haan. Uncle ne announce kiya.
+A p proud/laugh m=victory_jump: Main jaanta tha. Practice rang laayi.
+V p teasing/laugh: Uncle ne bola, sabse zyada mehnat wala dancer.
+A surprised/pout: Mehnat wala? Matlab accha nahi?
+V s love/shy: Matlab dil se naache. Wahi sabse achha hai.
+V cta: Shaadi mein tumne koi award jeeta hai? Comment karo! | Award mila?
+A btn: Inaam mein ek box mila. Andar ek aur box. Andar chocolate.
+
+= sangeet_aunties_reel | Aunties ki reel | palace | E3
+A hook: Vidhi, aunties ka group reel bana raha hai. | Aunty reel squad
+V: Unhe pata hai trend kya hai?
+A: Unhe trend banana aata hai.
+V surprised/teasing: Matlab?
+A p excited/laugh: Unki pichhli reel pe paanch hazaar likes the.
+V p shocked/laugh: Paanch hazaar? Humari pe pachaas.
+A s shy/love: Unse class lete hain. Couple reel ki.
+V cta: Tumhari family mein reels kaun banata hai? Comment karo! | Family reel star?
+V btn laugh/proud: Aunties ne humein bhi reel mein le liya. Background mein.
+
+= sangeet_jhumka_lost | Jhumka kho gaya | palace | E3
+V hook: Abhishek, mera ek jhumka kho gaya! | Jhumka kho gaya!
+A: Kahan?
+V: Pata hota toh kho nahi jaata.
+A determined/surprised m=think: Aakhri baar kab dekha?
+V: Dance se pehle.
+A p proud/laugh: Toh dance floor pe hoga. Main dhoondhta hoon.
+V p surprised/laugh: Tum ghutno pe kyun ho?
+A s love/shy: Jhumka mil gaya. Ab jab ghutno pe hoon hi... ek sawaal pooch loon?
+V shy/love m=shy_smile: Jhumka pehle wapas do.
+V cta: Shaadi mein tumhara kya kho gaya tha? Comment karo! | Kya kho gaya?
+A btn: Jhumka diya. Sawaal agli shaadi mein.
+
+= sangeet_gaana_battle | Ladkewale vs ladkiwale | palace | E3
+A hook: Vidhi, ladkewale aur ladkiwale mein gaana battle hai. | Gaana battle!
+V: Hum kis side?
+A: Main ladkewale.
+V wink/surprised: Main ladkiwale.
+A surprised/pout: Phir se dushman?
+V p proud/laugh: Aur is baar main jeetungi. Mere paas dholki hai.
+A p shy/laugh m=shrug: Mere paas sirf mera gala hai. Wo bhi kharab.
+V s love/smile: Hum dono jeetenge. Last gaana saath mein.
+V cta: Gaana battle mein tum kis side ho? Comment karo! | Ladkewale ya ladkiwale?
+A btn: Ladkiwale jeet gaye. Main bhi khush hoon. Shh.
+
+= sangeet_tired_feet | Pair thak gaye | palace | E3
+V hook: Abhishek, mere pair ab bilkul nahi chal rahe. | Pair ne strike kar di
+A: Main massage kar doon?
+V shy/surprised: Yahan? Sab dekh rahe hain.
+A: Toh ghar pe.
+V p teasing/laugh: Ghar door hai.
+A p proud/laugh: Toh main tumhe ghar tak uthake le jaata hoon.
+V surprised/laugh: Tum? Tumhare pair bhi thake hain.
+A s love/shy: Par tumhare liye mere pair ke paas extra energy hai.
+V cta: Shaadi ke baad pair ki halat kya hoti hai? Comment karo! | Pair ki halat?
+A btn: Do kadam chala. Ab mujhe utha lo.
+
+= sangeet_bride_pov | Dulhan ka nazariya | palace | E3
+A hook: Vidhi, dulhan bahut tensed lag rahi hai. | Dulhan tensed kyun?
+V: Har dulhan hoti hai. Kal shaadi hai.
+A: Tum bhi hogi?
+V shy/teasing: Shayad. Ya shayad nahi.
+A: Kyun nahi?
+V p wink/laugh: Kyunki main jaanti hoon, dulha ghabrayega. Main nahi.
+A p shy/laugh m=facepalm: Abhi se itna confidence?
+V s love/shy: Tumhare saath hoon na. Confidence apne aap aa jaata hai.
+V cta: Shaadi se pehle kaun zyada ghabrata hai, dulha ya dulhan? Comment karo! | Kaun ghabrata?
+A btn: Main abhi se ghabra raha hoon. Practice.
+
+= sangeet_flash_mob | Flash mob | palace | E3
+V hook: Abhishek, flash mob shuru hone wala hai. Tum ready ho? | Flash mob time
+A: Main toh surprise wala member hoon.
+V: Matlab?
+A proud/smile: Main achanak bheed se nikal ke aaunga.
+V teasing/surprised: Aur sab hairaan honge?
+A p shy/laugh: Pichhli baar mujhe bheed se nikalne mein do minute lage.
+V p laugh/teasing: Tab tak gaana khatam ho gaya tha.
+A s love/shy: Is baar main tumhare saath aaunga. Tum raasta banao.
+V cta d=bollywood_hook: Flash mob mein tumhara role kya hota hai? Comment karo! | Flash mob role?
+A btn proud/laugh m=point_cam: Time pe pahuch gaya. Gaana shuru hi nahi hua.
+
+= sangeet_chacha_dance | Chacha ka signature step | palace | E3
+A hook: Vidhi, chacha ka wo step dekho. Wo har shaadi mein karte hain. | Chacha ka step
+V: Haath upar, ek pair hawa mein.
+A: Main bhi seekh loon?
+V teasing/surprised: Family tradition hai kya?
+A p proud/laugh m=challenge_point: Haan. Ab main agla chacha banunga.
+V p laugh/teasing: Chacha banne ke liye pehle kisi ka chacha banna padega.
+A s shy/love: Pehle kisi ka jijaji ban jaata hoon. Tumhari behen ka.
+V shy/love m=shy_smile: Seedha bolo na.
+V cta: Tumhari family ke kisi uncle ka signature step kaunsa hai? Comment karo! | Uncle ka step?
+A btn: Seedha bola. Ab chacha ne bhi sun liya.
+
+= sangeet_photo_mirror | Mirror selfie | corridor | E3
+V hook: Abhishek, corridor ke mirror mein selfie lete hain. | Mirror selfie
+A: Light kahan se aa rahi hai?
+V: Upar se. Perfect hai.
+A: Mera chehra kyun nahi dikh raha?
+V p teasing/laugh: Kyunki tum phone ke peeche ho.
+A p shy/laugh m=facepalm: Matlab main sirf haath hoon is photo mein?
+V s love/smile: Haan. Mera favourite haath.
+V cta: Mirror selfie mein tum dikhte ho ya sirf phone? Comment karo! | Mirror selfie problem
+A btn: Doosri selfie. Ab mera sar bhi hai. Aadha.
+
+= sangeet_late_night_maggi | Raat ki maggi | palace | E3
+A hook: Vidhi, sangeet ke baad bhookh lagi hai. | Raat do baje bhookh
+V: Abhi toh teen plate khayi.
+A: Wo dance mein khatam ho gayi.
+V teasing/surprised: Toh kya chahiye?
+A p excited/smile: Maggi. Kitchen mein bana sakte hain?
+V p laugh/teasing: Shaadi wale ghar ke kitchen mein ab sirf rasgulle hain.
+A s love/shy: Toh rasgulla maggi. Naya dish. Humare naam pe.
+V cta: Shaadi ke baad raat mein tum kya khaate ho? Comment karo! | Raat ka khana?
+V btn laugh/pout: Rasgulla maggi bani. Kisi ne nahi khayi.
+
+= sangeet_ghungroo | Ghungroo | palace | E3
+V hook: Abhishek, tumne ghungroo kyun pehne hain? | Abhishek ke ghungroo
+A proud/smile: Classical dance karunga.
+V surprised/teasing: Tumhe classical aata hai?
+A: Ek video dekha tha.
+V: Kitni der ka?
+A p shy/laugh: Do minute. Bees second skip kiye.
+V p laugh/teasing: Toh dance bhi do minute ka hoga.
+A s love/shy: Do minute mein bhi tumhe hasa doon toh kaafi hai.
+V cta: Kabhi bina seekhe koi dance try kiya hai? Comment karo! | Bina seekhe dance?
+A btn: Ghungroo ki awaaz se sab ruk gaye. Dance nahi, bas awaaz.
+
+= sangeet_balcony_talk | Balcony wali baat | corridor | E3
+A hook: Vidhi, andar bahut shor hai. Thodi der yahan baithein? | Shor se door
+V: Haan. Mere kaan thak gaye.
+A: Shaadi mein sab kitne khush hain na.
+V love/smile: Haan. Sab ek dusre ke liye naach rahe hain.
+A: Humari shaadi mein bhi aisa hi hoga?
+V p teasing/shy: Aisa? Isse bhi zyada shor hoga.
+A p wink/laugh: Toh tab bhi hum yahan chupke se baithenge.
+V s love/shy: Haan. Apni hi shaadi se bhaag ke.
+V cta: Shaadi mein tumhara chhupne ka spot kaunsa hai? Comment karo! | Chhupne ka spot?
+A btn: Chacha ne dhoondh liya. Wapas dance floor.

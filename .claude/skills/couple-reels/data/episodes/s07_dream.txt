@@ -1,0 +1,274 @@
+# Dream wedding (E5): Abhishek & Vidhi imagine THEIR OWN wedding. Format: tools/episodes.py
+
+= dream_guest_list | Guest list ki ladai | palace | E5
+V hook: Abhishek, socho humari shaadi ki guest list. | Humari guest list
+A: Simple. Sirf family aur dost.
+V: Mere dost teen sau hain.
+A surprised/teasing: Teen sau dost? Tumhare paas?
+V p proud/laugh: School, college, office, gym, aur building ki aunties.
+A p shy/laugh m=facepalm: Building ki aunties dost kab bani?
+V s love/shy: Jab unhone tumhe pehli baar dekha. Sab pooch rahi thi, ye kaun hai.
+V cta: Tumhari shaadi ki guest list kitni lambi hogi? Comment karo! | Guest list?
+A btn: Mere guest: mummy, papa, aur chai wale bhaiya.
+
+= dream_theme | Shaadi ka theme | palace | E5
+A hook: Vidhi, humari shaadi ka theme kya hoga? | Dream shaadi theme
+V excited/smile: Royal. Raat ki shaadi. Hazaar diye.
+A: Aur mera?
+V: Tumhara kya?
+A p proud/laugh: Mera theme. Khaana. Har kone mein counter.
+V p laugh/teasing: Royal shaadi mein chaat ka counter?
+A s love/shy: Royal chaat. Tumhare jaisa. Khatta meetha.
+V cta: Tumhari dream shaadi ka theme kya hai? Comment karo! | Dream theme?
+V btn wink/proud: Theek hai. Ek counter tumhara. Bees mere.
+
+= dream_entry_song | Entry ka gaana | banquet_hall | E5
+V hook: Abhishek, meri entry pe kaunsa gaana bajega? | Dulhan ki entry song
+A: Koi slow romantic gaana.
+V: Nahi. Kuch dhamakedaar.
+A surprised/teasing: Dulhan dhamakedaar entry karegi?
+V p proud/laugh m=point_cam: Haan. Smoke, fireworks, sab.
+A p shy/laugh: Aur main? Main kahan khada rahunga?
+V s love/shy: Wahan. Jahan main pahuchungi. Tum meri manzil ho.
+V cta: Tumhari entry ka gaana kaunsa hoga? Comment karo! | Entry ka gaana?
+A btn: Main bhi smoke chahta hoon. Thoda sa.
+
+= dream_varmala_plan | Varmala ka plan | palace | E5
+A hook: Vidhi, varmala pe mere dost mujhe upar uthayenge. | Varmala strategy
+V teasing/surprised: Toh mere bhai mujhe uthayenge.
+A: Phir mere dost table pe chadh jayenge.
+V p wink/laugh: Phir main crane mangwa lungi.
+A surprised/laugh: Crane?
+V p proud/laugh: Haan. Main haarne wali nahi.
+A s love/shy: Theek hai. Main khud jhuk jaata hoon. Tumse jeetne ka maza hi nahi.
+V cta: Varmala pe kaun jhukega tumhari shaadi mein? Comment karo! | Kaun jhukega?
+V btn love/shy: Hum dono jhuk jayenge. Barabar.
+
+= dream_mehendi_name | Mehendi mein naam | palace | E5
+V hook: Abhishek, meri mehendi mein tumhara naam chhupa hoga. | Naam dhoondh paoge?
+A: Main ek second mein dhoondh lunga.
+V teasing/surprised: Pakka?
+A p proud/laugh: Haan. Main tumhe dekh ke jaanta hoon, tum kahan chhupati ho.
+V surprised/shy: Kahan?
+A s love/shy: Apni muskaan ke peeche. Har baar.
+V p teasing/laugh: Ye romantic tha. Par naam toh paanv pe hoga.
+V cta: Tumhari mehendi mein naam kahan chhupaoge? Comment karo! | Naam kahan?
+A btn: Paanv pe? Ab main ghutno pe dhoondhunga.
+
+= dream_budget | Shaadi ka budget | palace | E5
+A hook: Vidhi, humari shaadi ka budget kya hai? | Shaadi ka budget
+V: Mujhe nahi pata. Bas sab achha hona chahiye.
+A: Sab achha ka matlab?
+V proud/smile: Saree, decoration, khana, photographer, band.
+A p shy/laugh m=shrug: Ye sab achha hoga toh mere paas kuch nahi bachega.
+V p wink/laugh: Tumhare paas main bachungi.
+A s love/shy: Phir toh main sabse ameer hoon.
+V cta: Shaadi mein sabse zyada kharcha kis pe hona chahiye? Comment karo! | Kharcha kahan?
+A btn: Bachpan wala gullak tod raha hoon.
+
+= dream_honeymoon | Honeymoon kahan? | palace | E5
+V hook: Abhishek, honeymoon pe kahan chalenge? | Honeymoon plan
+A: Pahadon pe. Thanda, shaant.
+V: Nahi. Beach pe. Dhoop, samundar.
+A: Pahad.
+V determined/surprised: Beach.
+A p proud/laugh: Theek hai. Pahad ke upar beach dhoondh lete hain.
+V p laugh/teasing: Wo nahi milega.
+A s love/shy: Toh tum jahan, main wahan. Simple.
+V cta: Pahad ya beach? Comment karo! | Pahad ya beach?
+V btn wink/proud: Beach. Aur tum pahad jaisa chashma pehen lena.
+
+= dream_first_dance | Pehla dance | banquet_hall | E5
+A hook: Vidhi, shaadi mein humara first dance kaisa hoga? | First dance plan
+V: Slow. Romantic. Sab ki aankhon mein aansu.
+A: Aansu kyun?
+V teasing/surprised: Kyunki tum mere pair kuchloge.
+A p shy/laugh m=facepalm: Main practice karunga. Roz.
+V p proud/laugh: Roz kitna?
+A s love/shy: Jab tak tum muskurane na lago. Aur ruko mat.
+V cta d=waltz: Shaadi ke first dance pe kaunsa gaana? Comment karo! | First dance song?
+A btn: Practice shuru. Takiye ke saath.
+
+= dream_mandap | Mandap ke saat phere | mandap | E5
+V hook: Abhishek, socho. Mandap, havan, aur hum. | Saat phere, saath hum
+A love/smile: Aur pandit ji ke lambe mantra.
+V: Tum so toh nahi jaoge?
+A p proud/laugh: Nahi. Main har phere pe tumse ek promise karunga.
+V surprised/shy: Pehla promise kya hai?
+A s love/shy: Har subah ki chai main banaunga.
+V p wink/laugh: Saat phere, saat chai. Har din.
+V cta: Tumhara pehla shaadi wala promise kya hoga? Comment karo! | Pehla promise?
+A btn: Saatwa promise: tumhari chai mein kabhi namak nahi.
+
+= dream_card | Shaadi ka card | palace | E5
+A hook: Vidhi, shaadi ke card pe kya likhenge? | Card pe kya likhein?
+V: Sirf humare naam. Simple aur sundar.
+A: Aur ek line. Mujhe likhne do.
+V teasing/surprised: Kya?
+A p proud/laugh: Khana zaroor khaake jaana.
+V p laugh/pout m=facepalm: Ye card hai ya menu?
+A s love/shy: Accha. Doosri line. Ek kahani, jo chai se shuru hui.
+V shy/love m=shy_smile: Ye wali rakh lo.
+V cta: Tumhare shaadi ke card pe kya line hogi? Comment karo! | Card ki line?
+A btn: Pehli line bhi rakh lo. Back side pe.
+
+= dream_saas | Saas bahu | palace | E5
+V hook: Abhishek, shaadi ke baad tumhari mummy aur main ek team. | Saas bahu team
+A surprised/teasing: Ek team? Kiske khilaaf?
+V p wink/laugh: Tumhare khilaaf. Tumhari aadat sudharni hai.
+A p shy/pout: Kaunsi aadat?
+V: Geela towel bistar pe.
+A: Wo toh mummy bhi bolti hain.
+V s proud/smile: Isiliye toh team. Ab tumhe do log bolenge.
+V cta: Saas bahu milke kis pe sabse zyada bolti hain? Comment karo! | Saas bahu team?
+A btn: Papa ne mujhe apni team mein le liya.
+
+= dream_destination | Destination wedding | palace_courtyard | E5
+A hook: Vidhi, destination wedding karein? | Destination wedding?
+V excited/surprised: Haan! Pahadon ke beech. Ya kisi mahal mein.
+A: Phir mehmaan kaise aayenge?
+V: Flight se.
+A p shy/laugh m=shrug: Phir bua flight mein bhi khana maangengi.
+V p laugh/teasing: Bua ko tum sambhaal lena.
+A s love/shy: Tum mujhe sambhaal lena. Main sab sambhaal lunga.
+V cta: Ghar pe shaadi ya destination wedding? Comment karo! | Ghar ya destination?
+V btn proud/laugh: Destination fix. Humara ghar ka aangan.
+
+= dream_vows | Shaadi ki kasam | mandap | E5
+V hook: Abhishek, shaadi mein apni kasmein khud likhenge. | Apni kasmein
+A: Main likh chuka hoon.
+V surprised/shy: Sunao.
+A: Main tumhe hamesha hasaunga.
+V: Aur?
+A p proud/laugh: Tumhare liye aakhri samosa chhodunga.
+V p laugh/love: Ye sabse badi kasam hai.
+A s love/shy: Aur jab tum gussa karogi, main chup rahunga. Thoda.
+V cta: Tumhari shaadi ki ek kasam kya hogi? Comment karo! | Tumhari kasam?
+V btn laugh/teasing: Thoda chup? Main pura chup chahti hoon.
+
+= dream_reveal_look | Dulhan ka look | banquet_hall | E5
+A hook: Vidhi, shaadi mein tum kaisi dikhogi? | Dream look
+V shy/smile: Tum socho.
+A: Lal saree, bahut saare gehne...
+V p proud/surprised: Ab dekho.
+V r d=twirl lo=3.4 slow=0.6 fx=sparkle_burst shot=low_hero move=arc_reveal love/surprised: Aisi. | Dream look
+A s love/shy: Main toh bolna bhool gaya.
+V cta: Tumhari dream shaadi ka look kaisa hoga? Comment karo! | Tumhara dream look?
+A btn: Ab bhi bolna bhoola hua hoon.
+
+= dream_food_menu | Shaadi ka menu | palace | E5
+V hook: Abhishek, shaadi ka menu tum decide karoge. | Menu Abhishek ka
+A excited/surprised: Sach mein? Main?
+V: Haan. Bas ek shart. Paneer zaroor.
+A p proud/laugh: Paneer ke paanch type. Chaat ke saat. Mithai ke das.
+V p surprised/laugh: Mehmaan khana khaayenge ya dhoondhenge?
+A s love/shy: Dono. Aur tumhara favourite, alag table pe. Sirf tumhare liye.
+V cta: Shaadi ke menu mein ek dish jo zaroor ho? Comment karo! | Must-have dish?
+A btn: Menu ki list ab teen page lambi hai.
+
+= dream_jaimala_photo | Throne wali photo | banquet_hall | E5
+A hook: Vidhi, shaadi ke baad humari throne wali photo kaisi hogi? | Raja rani photo
+V proud/smile: Main rani jaisi. Seedhi. Shaan se.
+A: Aur main?
+V p teasing/laugh: Tum raja jaise. Par neend mein.
+A p shy/laugh m=facepalm: Neend mein kyun?
+V s love/shy: Kyunki raat bhar ki shaadi hogi. Aur tum mere kandhe pe so jaoge.
+V cta: Shaadi mein sabse pehle kaun thakega? Comment karo! | Kaun thakega?
+A btn: Photographer ko bolunga, aankhein khuli wali photo lena.
+
+= dream_joota_chupai | Apna joota | palace | E5
+V hook: Abhishek, humari shaadi mein meri behen tumhara joota churayegi. | Joota chupai, round two
+A proud/smile: Main pehle se do jode laaunga.
+V surprised/teasing: Do?
+A p proud/laugh: Haan. Ek wo churayegi, ek main pehenunga.
+V p wink/laugh: Wo dono churayegi.
+A shy/laugh m=shrug: Toh nange pair shaadi karunga.
+V s love/smile: Aur main joote ke paise khud dungi. Apni behen ko.
+V cta: Joota chupai mein dulhe ko kitne paise dene chahiye? Comment karo! | Joote ki keemat?
+A btn: Teen jode laaunga. Aur ek locker.
+
+= dream_kanyadaan_papa | Papa ki yaad | palace_courtyard | E5
+A hook: Vidhi, humari shaadi mein tumhare papa ro denge? | Papa ka dil
+V emotional/love: Haan. Wo abhi se rote hain jab main late aati hoon.
+A: Toh main unse ek promise karunga.
+V surprised/shy: Kya?
+A s love/shy: Ki unki beti hamesha time pe ghar pahuchegi. Mere saath.
+V p teasing/laugh: Tum khud late hote ho.
+A p shy/laugh m=facepalm: Ye promise papa ke liye hai, mere liye nahi.
+V cta: Shaadi mein sabse pehle kaun roega tumhari family mein? Comment karo! | Kaun roega?
+V btn love/shy: Papa ko ye clip dikhaungi. Wo abhi ro denge.
+
+= dream_bachelor | Bachelor party | palace | E5
+V hook: Abhishek, shaadi se pehle tumhari bachelor party mein kya hoga? | Bachelor party
+A: Dost aayenge, gaane gayenge, pizza khayenge.
+V teasing/surprised: Bas?
+A p proud/laugh: Aur raat das baje sab so jayenge.
+V p laugh/teasing: Das baje? Ye bachelor party hai ya school trip?
+A s shy/love: Agli subah tumse milna hai. Fresh dikhna hai.
+V cta: Tumhari bachelor party mein kya hoga? Comment karo! | Bachelor plan?
+V btn wink/proud: Meri wali raat bhar chalegi. Tum so jaana.
+
+= dream_proposal_redo | Proposal dobara | palace_courtyard | E5
+A hook: Vidhi, shaadi se pehle main tumhe dobara propose karunga. | Proposal 2.0
+V surprised/shy: Dobara? Kyun?
+A: Pehli baar mein main bhool gaya tha ghutne pe baithna.
+V p laugh/teasing: Haan. Tum sofa pe baithe the. Chips kha rahe the.
+A p shy/laugh m=facepalm: Is baar diye honge. Phool honge.
+V s love/shy: Chips bhi rakhna. Wo humari kahani ka hissa hai.
+V cta: Tumhara proposal kaisa tha? Comment karo! | Proposal story?
+A btn: Chips aur diye. Perfect.
+
+= dream_dance_family | Family ka dance | banquet_hall | E5
+V hook: Abhishek, sangeet pe tumhare papa naachenge? | Papa naachenge?
+A: Mere papa? Kabhi nahi.
+V: Main unhe manaa lungi.
+A surprised/teasing: Kaise?
+V p wink/laugh: Main unke liye unka favourite purana gaana lagwaungi.
+A p shy/laugh: Phir toh wo poori raat naachenge. Mummy ke saath.
+V s love/shy: Wahi toh. Humari shaadi sab ki hogi.
+V cta: Tumhari family mein kaun sabse kam naachta hai? Tag karo! | Kaun nahi naachta?
+A btn: Mummy ne abhi se purane gaane ki list bana li.
+
+= dream_saree_shopping | Saree kaun chunega | palace | E5
+A hook: Vidhi, tumhari shaadi ki saree main chunu? | Saree kaun chunega?
+V surprised/laugh: Tum? Bilkul nahi.
+A: Kyun?
+V teasing/surprised: Kyunki tum sab mein bolte ho, ye bhi achha hai.
+A p proud/laugh: Kyunki tum sab mein achhi lagti ho.
+V p shy/laugh: Ye bolke tum shopping se nahi bach sakte.
+A s love/shy: Theek hai. Main aaunga. Aur har saree pe wahi bolunga.
+V cta: Shaadi ki shopping mein partner ka role kya hai? Comment karo! | Shopping partner?
+V btn laugh/proud: Aur bag tum uthaoge. Sab.
+
+= dream_rain_wedding | Baarish wali shaadi | palace_courtyard | E5
+V hook: Abhishek, agar humari shaadi ke din baarish ho gayi toh? | Baarish wali shaadi?
+A: Toh hum baarish mein phere lenge.
+V surprised/teasing: Aur mehmaan?
+A p proud/laugh: Mehmaan chhate leke aayenge. Colourful chhate.
+V p laugh/teasing: Aur meri saree?
+A s love/shy: Main tumhare upar sabse bada chhata pakdunga. Saari zindagi.
+V cta: Shaadi ke din baarish ho toh lucky ya unlucky? Comment karo! | Baarish lucky hai?
+A btn: Ab chhate ki shopping bhi list mein.
+
+= dream_mehendi_ceremony | Humari mehendi | palace | E5
+A hook: Vidhi, humari mehendi pe main bhi dance karunga. | Humari mehendi
+V excited/surprised: Solo?
+A p proud/laugh m=thumka: Haan. Thumka bhi.
+V p laugh/teasing: Tumhara thumka? Ye dekhna hai.
+A: Main practice kar raha hoon.
+V surprised/teasing: Kab se?
+A s shy/love: Jab se tumne haan bola. Teen saal se.
+V cta: Tumhari mehendi pe sabse funny dance kaun karega? Comment karo! | Mehendi ka star?
+A btn shy/laugh m=thumka: Abhi bhi kamar ruk jaati hai. Do saal aur.
+
+= dream_after_wedding | Shaadi ke baad pehli subah | palace | E5
+V hook: Abhishek, shaadi ke baad pehli subah kya karoge? | Pehli subah
+A: Pehle chai.
+V: Phir?
+A: Phir tumhare liye nashta.
+V surprised/shy: Sach mein?
+A p proud/laugh: Haan. Bread aur jam. Meri speciality.
+V p laugh/teasing: Ye toh koi bhi bana leta hai.
+A s love/shy: Par mere wale mein pyaar extra hota hai. Aur jam bhi.
+V cta: Shaadi ke baad pehla nashta kaun banayega tumhari jodi mein? Comment karo! | Pehla nashta?
+V btn wink/proud: Aur main tumhe pehla bill dungi. Shaadi ka.

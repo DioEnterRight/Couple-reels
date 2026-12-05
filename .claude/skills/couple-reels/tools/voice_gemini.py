@@ -3,9 +3,14 @@
   export GEMINI_API_KEY=...                       # aistudio.google.com -> Get API key (GitHub: repo secret GEMINI_API_KEY)
   python3 tools/voice_gemini.py content/<date>/<reel>.hi.script.json out/<id>/      # -> voice.wav + words.json
 
-Each beat is one request: the Devanagari `line` (Hinglish as spoken), the speaker's own voice (Vidhi / Abhishek, set in
-data/voices.json -> gemini) and an acting direction built from the speaker's expression in that beat ("teasing and
-playful", "shy, a little embarrassed"...). Gemini acts the line; the code then trims the silence, places it inside its
+ONE request per reel (mode "conversation", the default): the whole scene goes to Gemini as a two-speaker dialogue
+(Vidhi = Leda, Abhishek = Puck, data/voices.json -> gemini) with director's notes per turn (from each beat's
+expression: "teasing and playful", "shy, a little embarrassed"...). That fits the free tier (about 10 requests a day)
+and the two of them sound like they are talking to each other. The answer is cut back into lines at the pauses: a
+dynamic-programming fit of the pauses to where each line should end, checked by length and by voice pitch (Vidhi's
+turns must sound higher than Abhishek's). A cut that does not check out = exit 2 (reel.py moves the WHOLE reel to the
+next voice) unless "per_line_fallback" is on (one request per line: needs a paid key).
+Mode "per_line": each beat is one request (the old way). Either way the code then trims the silence, places it inside its
 beat (same timing contract as voice.py / voice_local.py: lead-in 0.15 s, 0.25 s quiet at the end) and, if a take runs
 long, asks once more for a quicker take, then time-stretches up to 1.3x (pitch kept). Still too long = exit 2, and
 reel.py falls back to the next voice for the WHOLE reel (never two voice engines in one reel).
@@ -19,6 +24,7 @@ import base64
 import hashlib
 import io
 import json
+import math
 import os
 import subprocess
 import sys
@@ -40,6 +46,10 @@ MAX_STRETCH = 1.3
 
 class TTSError(Exception):
     pass
+
+
+DEBUG = False
+NAMES = {"vidhi": "Vidhi", "abhishek": "Abhishek", "narrator": "Vidhi"}
 
 
 def key():
@@ -157,6 +167,238 @@ def synth(cfg, text, voice, style, cache_dir):
     return a, sr
 
 
+def conversation(cfg, beats, cache_dir):
+    """the whole scene in one request -> (audio float32 mono, sample rate)"""
+    p = cfg["persona"]
+    turns = []
+    notes = ["Director's notes: a short funny Instagram reel in natural casual Hinglish (Hindi with English words), "
+             "Indian accent, two people chatting.",
+             "Vidhi: %s." % p["vidhi"], "Abhishek: %s." % p["abhishek"],
+             "Read every turn EXACTLY as written, nothing added. Leave a clear pause of about half a second between "
+             "turns. Mood of each turn:"]
+    for i, b in enumerate(beats):
+        who = b.get("speaker", "narrator")
+        expr = (b.get("expr") or {}).get(who, "smile")
+        mood = cfg["styles"].get(expr, cfg["styles"]["smile"])
+        if b.get("card") == "cta":
+            mood += ", " + cfg.get("cta_style", "")
+        notes.append("  turn %d (%s): %s" % (i + 1, NAMES[who], mood.strip(", ")))
+        turns.append("%s: %s" % (NAMES[who], b["line"]))
+    text = "\n".join(notes) + "\n\nTRANSCRIPT:\n" + "\n".join(turns)
+    speakers = [{"speaker": "Vidhi", "voice": cfg["voices"]["vidhi"]}, {"speaker": "Abhishek", "voice": cfg["voices"]["abhishek"]}]
+    h = hashlib.sha1(json.dumps([cfg["model"], speakers, text], ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
+    path = os.path.join(cache_dir, "conv_" + h + ".wav")
+    if os.path.exists(path):
+        with wave.open(path) as w:
+            return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0, w.getframerate()
+    ans, api = None, cfg.get("api", "interactions")
+    if api == "interactions":
+        for sc in (speakers, {"speakers": speakers}):           # two documented shapes of speech_config
+            try:
+                ans = post(BASE + "/interactions", {"model": cfg["model"], "input": text,
+                                                    "response_format": {"type": "audio"},
+                                                    "generation_config": {"speech_config": sc}})
+                break
+            except TTSError as e:
+                if not any(c in str(e) for c in ("HTTP 400", "HTTP 404")):
+                    raise
+        if ans is None:
+            print("    (interactions API refused - switching to generateContent)")
+            api = "generate_content"
+    if api == "generate_content":
+        msv = {"speakerVoiceConfigs": [{"speaker": s["speaker"], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": s["voice"]}}}
+                                       for s in speakers]}
+        ans = post("%s/models/%s:generateContent" % (BASE, cfg["model"]),
+                   {"contents": [{"parts": [{"text": text}]}],
+                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"multiSpeakerVoiceConfig": msv}}})
+    a, sr = decode(*find_audio(ans))
+    os.makedirs(cache_dir, exist_ok=True)
+    with wave.open(path, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+    return a, sr
+
+
+class SplitError(Exception):
+    pass
+
+
+def _weight(line):
+    """how long a line should take: Devanagari letters + pauses"""
+    letters = sum(1 for c in line if "\u0905" <= c <= "\u0939" or "\u0958" <= c <= "\u095f")
+    vowels = sum(1 for c in line if "\u093e" <= c <= "\u094c")
+    pauses = sum(line.count(c) for c in ",।?!…:")
+    return max(2.0, letters + 0.4 * vowels + 3.0 * pauses)
+
+
+def f0(seg, sr):
+    """median pitch (Hz) of the voiced 40 ms frames, autocorrelation"""
+    n, hop = int(0.04 * sr), int(0.02 * sr)
+    lo, hi = int(sr / 400), int(sr / 70)
+    out = []
+    lvl = np.sqrt(np.mean(seg ** 2)) + 1e-9
+    for s in range(0, len(seg) - n, hop):
+        x = seg[s:s + n] - np.mean(seg[s:s + n])
+        if np.sqrt(np.mean(x ** 2)) < 0.5 * lvl:
+            continue
+        ac = np.correlate(x, x, "full")[n - 1:]
+        if ac[0] <= 0:
+            continue
+        k = lo + int(np.argmax(ac[lo:hi]))
+        if ac[k] / ac[0] > 0.35:
+            out.append(sr / k)
+    return float(np.median(out)) if out else 0.0
+
+
+def pitch_track(a, sr, fr):
+    """pitch per 10 ms frame (0 = unvoiced), FFT autocorrelation over 40 ms windows"""
+    n = int(0.04 * sr)
+    m = len(a) // fr
+    pad = np.concatenate([a, np.zeros(n)])
+    idx = np.arange(m)[:, None] * fr + np.arange(n)[None, :]
+    X = pad[idx] * np.hanning(n)[None, :]
+    X -= X.mean(axis=1, keepdims=True)
+    P = np.abs(np.fft.rfft(X, 2 * n, axis=1)) ** 2
+    ac = np.fft.irfft(P, axis=1)[:, :n]
+    lo, hi = int(sr / 400), int(sr / 70)
+    k = lo + np.argmax(ac[:, lo:hi], axis=1)
+    rows = np.arange(m)
+    for _ in range(2):                                 # octave errors: prefer half the lag when it is nearly as strong
+        half = np.clip(k // 2, lo, hi)
+        best_h = np.max(np.stack([ac[rows, np.clip(half + d, 0, n - 1)] for d in (-2, -1, 0, 1, 2)]), axis=0)
+        arg_h = half + np.argmax(np.stack([ac[rows, np.clip(half + d, 0, n - 1)] for d in (-2, -1, 0, 1, 2)]), axis=0) - 2
+        use = (k // 2 >= lo) & (best_h >= 0.8 * ac[rows, k])
+        k = np.where(use, arg_h, k)
+    strength = ac[rows, k] / (ac[:, 0] + 1e-12)
+    energy = np.sqrt(np.mean(X ** 2, axis=1))
+    voiced = (strength > 0.45) & (energy > 0.25 * np.percentile(energy, 90))
+    return np.where(voiced, sr / k, 0.0)
+
+
+def split_turns(a, sr, beats, bounds_out=None):
+    """one dialogue take -> one clip per beat, cut at the pauses that best match where each line should end"""
+    N = len(beats)
+    if N == 1:
+        return [a]
+    fr = int(0.01 * sr)
+    m = len(a) // fr
+    rms = np.sqrt(np.mean(a[:m * fr].reshape(m, fr) ** 2, axis=1)) + 1e-9
+    speech = np.percentile(rms, 90)
+    quiet = rms < speech * 10 ** (-28 / 20)
+    voiced = np.where(~quiet)[0]
+    if len(voiced) < 10:
+        raise SplitError("no speech in the take")
+    s0, s1 = voiced[0], voiced[-1] + 1
+    cands, k = [], s0
+    while k < s1:                                      # pauses inside the speech: (mid frame, length in frames)
+        if quiet[k]:
+            j = k
+            while j < s1 and quiet[j]:
+                j += 1
+            if j - k >= 7:
+                cands.append(((k + j) / 2.0, j - k, k, j))
+            k = j
+        else:
+            k += 1
+    if len(cands) < N - 1:
+        raise SplitError("%d pauses for %d lines" % (len(cands), N))
+    w = [_weight(b["line"]) for b in beats]
+    span = s1 - s0
+    # who is talking: Vidhi (Leda) sits well above Abhishek (Puck); 2-means on log pitch
+    pt = pitch_track(a, sr, fr)
+    lp_ = np.log(pt[pt > 0]) if np.any(pt > 0) else np.array([0.0])
+    c1, c2 = np.percentile(lp_, 25), np.percentile(lp_, 75)
+    for _ in range(20):
+        g = np.abs(lp_ - c1) < np.abs(lp_ - c2)
+        if g.all() or (~g).all():
+            break
+        c1, c2 = lp_[g].mean(), lp_[~g].mean()
+    two = abs(c2 - c1) > math.log(1.3)
+    thr = math.exp((c1 + c2) / 2)
+    gender = {"vidhi": 1.0, "abhishek": 0.0, "narrator": 1.0}
+
+    def frac_high(f0s):
+        v = f0s[f0s > 0]
+        return (float(np.mean(v > thr)), len(v)) if len(v) else (0.5, 0)
+    wg = [x + 3.0 for x in w]                          # + the pause after each line
+    cum = (np.cumsum(wg)[:-1] - 1.5) / (sum(wg) - 3.0)
+    exp_ = s0 + cum * span                             # where line k should end (frames)
+    C, K = len(cands), N - 1
+    INF = float("inf")
+    tot_w = sum(wg)
+    exp_len = [span * x / tot_w for x in wg]          # frames each line (+ its pause) should take
+    lthr = math.log(thr)
+    voiced_idx = pt > 0
+
+    def seg_cost(i, a0, a1):
+        """line i spoken between frames a0..a1: length fit + whose voice it is (median pitch of the whole line)"""
+        ln = a1 - a0
+        dev = (ln - exp_len[i]) / max(exp_len[i], 25.0)
+        out = 4.0 * dev * dev
+        if two:
+            v = pt[a0:a1][voiced_idx[a0:a1]]
+            if len(v) > 5:
+                p_hi = 1.0 / (1.0 + math.exp(-(math.log(float(np.median(v))) - lthr) / 0.07))
+                out += 6.0 * abs(gender[beats[i].get("speaker", "narrator")] - p_hi)
+        return out
+
+    def cut_bonus(kk, c):
+        change = beats[kk].get("speaker") != beats[kk + 1].get("speaker")
+        return -(1.0 if change else 0.7) * min(cands[c][1], 60) / 30.0
+
+    # cost[kk][c]: best total with cut kk at pause c (segments 0..kk scored)
+    cost = np.full((K, C), INF)
+    back = np.full((K, C), -1, dtype=int)
+    for c in range(C):
+        cost[0, c] = seg_cost(0, s0, int(cands[c][0])) + cut_bonus(0, c)
+    for kk in range(1, K):
+        for c in range(kk, C):
+            best, arg = INF, -1
+            for c2 in range(kk - 1, c):
+                if cost[kk - 1, c2] == INF:
+                    continue
+                v = cost[kk - 1, c2] + seg_cost(kk, int(cands[c2][0]), int(cands[c][0]))
+                if v < best:
+                    best, arg = v, c2
+            if arg >= 0:
+                cost[kk, c] = best + cut_bonus(kk, c)
+                back[kk, c] = arg
+    final = [cost[K - 1, c] + seg_cost(K, int(cands[c][0]), s1) if np.isfinite(cost[K - 1, c]) else INF for c in range(C)]
+    c = int(np.argmin(final))
+    if not np.isfinite(final[c]):
+        raise SplitError("no fit")
+    picks = [c]
+    for kk in range(K - 1, 0, -1):
+        c = int(back[kk, c])
+        picks.append(c)
+    picks = picks[::-1]
+    bounds = [s0] + [int(cands[p][0]) for p in picks] + [s1]
+    segs = [a[bounds[i] * fr:bounds[i + 1] * fr] for i in range(N)]
+    if bounds_out is not None:
+        bounds_out[:] = [b * fr / sr for b in bounds]
+    if DEBUG:
+        print("split: thr %.0f Hz two=%s pauses=%d" % (thr, two, len(cands)))
+    # checks: length vs the expected share, and pitch: Vidhi's turns above Abhishek's
+    for i in range(N):
+        ln = bounds[i + 1] - bounds[i]
+        r = ln / exp_len[i]
+        if not 0.4 <= r <= 2.6 and abs(ln - exp_len[i]) > 70:
+            raise SplitError("line %d is %.1fx its expected length" % (i + 1, r))
+    if two:
+        bad = []
+        for i in range(N):
+            fh, nv = frac_high(pt[bounds[i]:bounds[i + 1]])
+            if nv > 8 and abs(fh - gender[beats[i].get("speaker", "narrator")]) > 0.5:
+                bad.append(i + 1)
+        if bad:
+            raise SplitError("lines %s do not sound like their speaker" % bad)
+    elif any(b.get("speaker") == "vidhi" for b in beats) and any(b.get("speaker") == "abhishek" for b in beats):
+        raise SplitError("cannot tell the two voices apart")
+    return segs
+
+
 def stretch(a, factor):
     """speed up by `factor` keeping the pitch (ffmpeg atempo)"""
     with tempfile.TemporaryDirectory() as d:
@@ -183,6 +425,16 @@ def main(argv):
     total = sum(float(b.get("seconds", 3.0)) for b in beats)
     mix = np.zeros(int((total + 1) * SR_OUT), dtype=np.float32)
     t, words = 0.0, []
+    takes = None
+    if cfg.get("mode", "conversation") == "conversation":
+        try:
+            a, sr = conversation(cfg, beats, cache)
+            takes = [resample(trim(s), sr) for s in split_turns(a, sr, beats)]
+            print("  gemini: 1 request, %d lines" % len(takes))
+        except (TTSError, SplitError) as e:
+            print("gemini conversation: %s" % e)
+            if not cfg.get("per_line_fallback"):
+                return 2
     try:
         for i, b in enumerate(beats):
             sec = float(b.get("seconds", 3.0))
@@ -192,9 +444,12 @@ def main(argv):
             extra = cfg.get("cta_style", "") if b.get("card") == "cta" else ""
             room = sec - lead - TAIL
             style = direction(cfg, who, expr, extra)
-            a, sr = synth(cfg, b["line"], voice, style, cache)
-            a = resample(trim(a), sr)
-            if len(a) / SR_OUT > room * 1.12:                                  # a slow take: ask once for a quicker one
+            if takes is not None:
+                a = takes[i]
+            else:
+                a, sr = synth(cfg, b["line"], voice, style, cache)
+                a = resample(trim(a), sr)
+            if takes is None and len(a) / SR_OUT > room * 1.12:                 # a slow take: ask once for a quicker one
                 a2, sr2 = synth(cfg, b["line"], voice, direction(cfg, who, expr, "quick, snappy pace"), cache)
                 a2 = resample(trim(a2), sr2)
                 if len(a2) < len(a):

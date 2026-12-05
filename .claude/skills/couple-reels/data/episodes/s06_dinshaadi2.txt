@@ -1,0 +1,287 @@
+# Shaadi gossip - Day wedding (E4), part two. Guests. Format: tools/episodes.py
+
+= din_swagat | Gate pe swagat | palace_gate | E4
+V hook: Abhishek, gate pe sab ko tilak laga rahe hain. | Gate pe swagat
+A: Aur gulab ki pankhudiyan bhi phenk rahe hain.
+V: Tumhare baalon mein phool atak gaye.
+A proud/smile: Achha hai. Natural decoration.
+V p teasing/laugh: Ab tum chalta phirta bagicha lag rahe ho.
+A p wink/laugh: Toh tum bagiche ki rani.
+V s love/shy: Rani ko pehle phool nikaalne do. Baith jao.
+V cta: Shaadi ke gate pe sabse achha swagat kahan hua? Comment karo! | Swagat kaisa tha?
+A btn: Aunty ne aur phool daal diye. Ab main gamla hoon.
+
+= din_milni | Milni ka scene | palace_gate | E4
+A hook: Vidhi, milni mein sab ek dusre ko gale laga rahe hain. | Milni time
+V: Haan. Dono families ke rishtedaar.
+A: Mujhe bhi kisi ne gale laga liya.
+V surprised/teasing: Kaun tha?
+A shy/laugh: Pata nahi. Bola, beta, bade ho gaye.
+V p laugh/teasing: Tumne kya bola?
+A p proud/laugh m=shrug: Ji, aap bhi. Ab hum dost hain.
+V s love/smile: Tum kisi ko bhi apna bana lete ho.
+V cta: Milni mein kisi anjaan ne tumhe gale lagaya? Comment karo! | Anjaan hug?
+A btn: Wo uncle phir aaye. Ab apni beti se milwa rahe hain.
+
+= din_ice_cream | Ice cream ki line | palace_lawn | E4
+V hook: Abhishek, ice cream counter pe sabse lambi line hai. | Ice cream queue
+A: Main laga hoon line mein.
+V: Kitni der?
+A determined/smile: Bas bees log aur.
+V p teasing/laugh: Tab tak ice cream pighal jayegi.
+A p proud/laugh: Toh main do lunga. Ek pighalne ke liye, ek tumhare liye.
+V s love/shy: Aur tumhare liye?
+A s shy/love: Main tumhe khaate hue dekhunga. Wahi meetha hai.
+V cta: Shaadi mein kaunse counter ki line sabse lambi hoti hai? Comment karo! | Sabse lambi line?
+A btn: Counter pe pahucha. Ice cream khatam.
+
+= din_cufflink | Cufflink gaayab | palace | E4
+A hook: Vidhi, mera ek cufflink kho gaya. | Cufflink kahan gaya?
+V: Kab?
+A: Varmala ke time. Main bhi taali baja raha tha.
+V teasing/surprised: Taali se cufflink kaise girta hai?
+A p proud/laugh m=clap: Itni zor se bajayi. Dil se.
+V p laugh/teasing: Dil se bajao toh cufflink udd jaate hain?
+A s shy/love: Tum saath ho toh ek cufflink ka kya.
+V cta: Shaadi mein sabse ajeeb cheez kya khoyi hai? Comment karo! | Kya khoya?
+V btn proud/laugh: Mil gaya. Rasmalai ki katori mein.
+
+= din_umbrella | Dhoop ka chhata | palace_lawn | E4
+V hook: Abhishek, dhoop bahut tez hai. Chhata khol do. | Dhoop ka ilaaj
+A: Chhata mere hath mein hai. Tum khol lo.
+V: Mere haath mein plate hai.
+A teasing/surprised: Toh plate rakh do.
+V p pout/laugh: Plate mein rasmalai hai. Nahi rakh sakti.
+A p shy/laugh m=shrug: Theek hai. Main tumhare upar chhata pakadta hoon.
+V s love/shy: Aur tum?
+A s proud/love: Main dhoop mein jal jaaunga. Par tum thandi raho.
+V cta: Din ki shaadi mein dhoop se kaise bachte ho? Comment karo! | Dhoop ka jugaad?
+A btn: Chhata ulta khul gaya. Ab ye dish hai.
+
+= din_paan | Meetha paan | palace_lawn | E4
+A hook: Vidhi, paan counter dekho! Meetha paan. | Paan counter
+V: Tum toh paan nahi khaate.
+A: Shaadi mein khaata hoon. Tradition hai.
+V teasing/surprised: Kab se?
+A p proud/laugh: Aaj se. Abhi se.
+V p laugh/teasing: Tumhare honth laal ho gaye.
+A s wink/love: Toh tumhare jaise sundar lag raha hoon?
+V shy/laugh m=facepalm: Lipstick aur paan mein farak hai.
+V cta: Shaadi mein paan khaate ho? Comment karo! | Paan ya nahi?
+A btn: Doosra paan. Ab gaal bhi laal.
+
+= din_dadi_blessing | Dadi ka aashirwad | palace | E4
+V hook: Abhishek, dulhe ki dadi ne humein bulaya hai. | Dadi ne bulaya
+A surprised/teasing: Humein? Kyun?
+V: Bol rahi thi, achhi jodi hai.
+A shy/love: Dadi ka aashirwad mil gaya?
+V p wink/laugh: Haan. Aur unhone pucha, shaadi kab?
+A p shy/laugh m=facepalm: Aur tumne kya bola?
+V s love/shy: Ki aapke pote ki shaadi ke baad, dadi.
+A: Matlab abhi kitne saal?
+V cta: Shaadi mein kisne tumhe sabse pyara aashirwad diya? Comment karo! | Kiska aashirwad?
+V btn laugh/teasing: Dadi ne lifafa bhi diya. Advance mein.
+
+= din_confetti_cannon | Confetti ka dhamaka | varmala_stage | E4
+A hook: Vidhi, varmala pe confetti cannon chala aur sab mere upar gira. | Confetti attack
+V surprised/laugh: Tum toh glitter ka pahad lag rahe ho.
+A: Pura saal ye nikalta rahega.
+V teasing/smile: Har jagah shaadi ki yaad.
+A p proud/laugh: Office mein bhi. Laptop mein bhi.
+V p laugh/teasing: Boss puchega, kiski shaadi thi?
+A s love/shy: Main bolunga, abhi kisi ki. Jaldi meri.
+V cta: Shaadi ka glitter kitne din tak nikla? Comment karo! | Glitter kab tak?
+A btn: Ghar pahuch ke chai mein bhi glitter tha.
+
+= din_groom_prank | Dosto ka prank | palace | E4
+V hook: Abhishek, dulhe ke dost uska phone kyun le gaye? | Dulhe ka phone gaayab
+A: Prank hai. Uski wallpaper badalni hai.
+V surprised/teasing: Kya lagayenge?
+A p excited/laugh: Uski bachpan wali photo. Bina daant wali.
+V p laugh/pout: Ye toh zulm hai.
+A: Tumhari shaadi mein main bhi karunga.
+V p teasing/surprised: Meri shaadi mein toh dulha tum ho.
+A shy/laugh m=facepalm: Ye socha nahi tha.
+V cta: Shaadi mein dosto ka sabse funny prank kya tha? Comment karo! | Best prank?
+V btn wink/proud: Tumhari bachpan wali photo pehle se mere paas hai.
+
+= din_kids_asleep | Kursi pe neend | palace | E4
+A hook: Vidhi, bacche kursiyon pe so gaye. | Kursi pe neend
+V: Raat ki shaadi thi kal. Thak gaye.
+A: Main bhi thak gaya hoon.
+V teasing/surprised: Toh tum bhi so jao. Do kursi jod ke.
+A p shy/laugh: Main lamba hoon. Teen kursi chahiye.
+V p laugh/teasing: Teen kursi pe sabse lamba baccha.
+A s love/shy: Tumhare kandhe pe ek minute? Bas ek.
+V shy/love m=shy_smile: Ek minute. Main ginti hoon.
+V cta: Shaadi mein kahan sabse ajeeb jagah so gaye ho? Comment karo! | Kahan so gaye?
+A btn: Ek minute hua. Neend nahi aayi. Smile aa gayi.
+
+= din_coconut | Nariyal paani | palace_lawn | E4
+V hook: Abhishek, nariyal paani counter! | Nariyal paani
+A excited/smile: Garmi mein sabse best.
+V: Tum do le aao.
+A: Ek tumhara, ek mera.
+V p teasing/laugh: Nahi. Dono mere.
+A p surprised/pout: Phir main?
+V s love/shy: Tum mujhe dekh ke thande ho jao.
+A shy/laugh m=shrug: Ye scientific nahi hai.
+V cta: Din ki shaadi mein tumhara favourite drink kya hai? Comment karo! | Favourite drink?
+A btn: Teesra le aaya. Chhupa ke.
+
+= din_dulhan_shy | Dulhan ki muskaan | varmala_stage | E4
+A hook: Vidhi, dulhan dulhe ko dekh ke muskura rahi hai. | Pehli muskaan
+V love/smile: Haan. Kitna pyara pal hai.
+A: Tum bhi muskuraogi?
+V teasing/shy: Main toh hasungi.
+A surprised/teasing: Kyun?
+V p wink/laugh: Kyunki tum us din bhi kuch na kuch gira doge.
+A p shy/laugh m=facepalm: Main itna bhi clumsy nahi hoon.
+V s love/shy: Gira ke bhi tum sabse cute dulhe lagoge.
+V cta: Varmala pe dulha dulhan ka sabse pyara pal kaunsa hai? Comment karo! | Sabse pyara pal?
+A btn: Abhi bhi maine paani gira diya. Practice ho rahi hai.
+
+= din_photographer_orders | Photographer ke order | palace | E4
+V hook: Abhishek, photographer humein order de raha hai. | Photographer boss
+A: Kya bola?
+V: Thoda left. Thoda right. Ab haso.
+A proud/smile: Main has raha hoon.
+V p teasing/laugh: Wo bol raha hai, natural haso. Ye darr wali hasi hai.
+A p shy/laugh m=shrug: Mera natural yahi hai.
+V s love/smile: Mujhe dekho. Ab haso.
+A s love/shy: Ab apne aap aa gayi.
+V cta: Photographer ke saamne tum natural rehte ho? Comment karo! | Photo mein natural?
+A btn: Photographer ne bola, ye couple ready hai. Shaadi ke liye.
+
+= din_rabdi_jalebi | Jalebi rabdi | palace_lawn | E4
+A hook: Vidhi, jalebi rabdi! Ye toh dil ki baat hai. | Jalebi rabdi
+V: Tum diet pe the na?
+A: Diet Monday se.
+V teasing/surprised: Aaj Saturday hai.
+A p proud/laugh: Toh do din aur khula hai.
+V p laugh/teasing: Pichhle Monday bhi yahi bola tha.
+A s love/shy: Har shaadi ek nayi Monday leke aati hai.
+V cta: Tumhari diet kis din se shuru hoti hai? Comment karo! | Diet kab se?
+V btn laugh/pout: Ek jalebi mujhe bhi. Meri diet bhi Monday se.
+
+= din_dulha_kiss | Maathe pe | palace | E4
+V hook: Abhishek, dulhe ki mummy ne dulhan ke maathe pe tika lagaya. | Saas ka pyaar
+A: Kitna pyara hai na?
+V: Haan. Tumhari mummy bhi aisi hain?
+A p proud/laugh: Meri mummy toh tumhe abhi se bahu bulati hain.
+V surprised/shy: Sach mein?
+A p wink/laugh: Haan. Phone mein tumhara naam Bahu save hai.
+V s love/shy: Aur tumhare phone mein?
+A shy/love: Ghar ki boss.
+V cta: Tumhare partner ki family tumhe kya bulati hai? Comment karo! | Family nickname?
+V btn proud/laugh: Ghar ki boss. Ye mujhe pasand hai.
+
+= din_feet_touch | Pair chhuna | palace | E4
+A hook: Vidhi, maine aaj sau baar pair chhue. | Sau baar pair chhue
+V: Shaadi mein yahi hota hai.
+A: Ab meri kamar mein dard hai.
+V teasing/surprised: Kitne log the?
+A p shy/laugh: Pata nahi. Main sab ke chhoo raha tha. Ek waiter ke bhi.
+V p laugh/pout m=facepalm: Waiter ke?
+A s proud/smile: Unhone aashirwad bhi diya. Extra rasmalai ke saath.
+V cta: Shaadi mein tum kitne logon ke pair chhoote ho? Comment karo! | Kitne pair chhue?
+V btn laugh/teasing: Waiter ko bhi lifafa de do ab.
+
+= din_rose_shower | Gulab ki baarish | varmala_stage | E4
+V hook: Abhishek, varmala pe gulab ki pankhudiyan gir rahi hain. | Gulab ki baarish
+A: Main upar se phenk raha tha.
+V surprised/teasing: Tum? Kaise?
+A proud/smile: Balcony se. Dulhe ke dost ne bulaya.
+V p teasing/laugh: Aur aadhi pankhudiyan mere sar pe kyun aayi?
+A p wink/laugh: Kyunki tum meri dulhan wali practice ho.
+V s love/shy: Practice? Ye pakka hai?
+A s love/shy: Pakka. Asli wala bhi tum hi ho.
+V cta: Varmala pe tum kya karte ho? Comment karo! | Varmala pe kya kiya?
+A btn: Balcony se gulab khatam. Ab main chips phenk raha hoon.
+
+= din_gift_heavy | Bhaari gift | palace | E4
+A hook: Vidhi, ye gift itna bhaari kyun hai? | Ye gift hai ya gym?
+V: Dinner set hai. Bees plates.
+A surprised/pout: Bees? Unke ghar mein do log hain.
+V teasing/surprised: Mehmaan aayenge na.
+A p shy/laugh m=shrug: Toh mehmaan apni plate laayein.
+V p laugh/pout: Ye bolne ki cheez nahi hai.
+A s love/smile: Accha. Main utha leta hoon. Tumhare liye.
+V cta: Shaadi mein tumne sabse bhaari gift kya diya? Comment karo! | Bhaari gift?
+V btn laugh/teasing: Stage tak aate aate tum dinner set jaise flat ho gaye.
+
+= din_suit_tight | Tight kurta | palace | E4
+V hook: Abhishek, tum itne seedhe kyun khade ho? | Abhishek seedha kyun?
+A: Kurta tight hai. Hilunga toh phat jayega.
+V surprised/laugh: Toh dance kaise karoge?
+A p proud/laugh: Sirf aankhon se.
+V p laugh/teasing: Aur khana?
+A shy/pout: Wahi toh problem hai. Khaane ke baad aur tight hoga.
+V s love/smile: Theek hai. Aaj main tumhe chammach se khilaungi. Dheere.
+V cta: Shaadi mein kapde tight hone ka kissa? Comment karo! | Kapde tight?
+A btn: Ek gulab jamun aur. Silai pe trust hai.
+
+= din_aunty_fan | Aunty ka fan | palace | E4
+A hook: Vidhi, wo aunty kab se mujhe hand fan se hawa de rahi hain. | Aunty ka pankha
+V: Kyunki tumhe paseena aa raha hai.
+A: Ya kyunki unki beti single hai?
+V p teasing/laugh: Dono.
+A shy/surprised: Main kya karun?
+V p wink/laugh: Unhe batao tumhari girlfriend hai. Aur wo bhi paseene mein hai.
+A s love/shy: Aunty, ye meri hai. Ye bhi hawa ki haqdaar hai.
+V cta: Shaadi mein aunty ne tumhare liye kya rishta laaya? Comment karo! | Aunty ka rishta?
+V btn laugh/proud: Aunty ne ab mujhe bhi hawa di. Approved.
+
+= din_lost_in_crowd | Bheed mein kho gaye | palace | E4
+V hook: Abhishek, tum kahan ho? Main stage ke paas hoon. | Bheed mein kho gaye
+A: Main bhi stage ke paas hoon.
+V: Main tumhe dekh nahi pa rahi.
+A: Haath hilao.
+V p surprised/laugh: Yahan sab haath hila rahe hain!
+A p proud/laugh: Toh mere jaisa koi dhoondho. Sabse handsome.
+V s love/smile: Mil gaye. Glitter wale.
+V cta: Shaadi ki bheed mein partner kho jaaye toh kya karte ho? Comment karo! | Kho gaye toh?
+A btn: Glitter ka fayda. GPS jaisa.
+
+= din_guest_count | Kitne mehmaan | palace | E4
+A hook: Vidhi, yahan kam se kam do hazaar log hain. | Do hazaar mehmaan
+V: Humari shaadi mein kitne?
+A determined/smile: Pachaas. Bas.
+V p surprised/laugh: Pachaas? Mere toh sirf cousins pachaas hain.
+A p shy/laugh m=facepalm: Phir mere taraf se kaun aayega?
+V s love/smile: Tum. Aur tumhari mummy. Aur do hazaar mere log.
+V cta: Tumhari shaadi mein kitne mehmaan honge? Comment karo! | Kitne mehmaan?
+A btn: Main abhi se tent wale ko call kar raha hoon.
+
+= din_tilak_stuck | Tilak abhi bhi | palace | E4
+V hook: Abhishek, tumhare maathe pe abhi bhi tilak hai. | Tilak wala hero
+A: Haan. Gate pe lagaya tha.
+V: Aur ab chawal bhi chipke hain.
+A proud/smile: Achha hai. Mujhe aashirwad yaad rahega.
+V p teasing/laugh: Office mein bhi aise jaoge?
+A p wink/laugh: Haan. Boss ko lagega main bahut dharmik hoon.
+V s love/smile: Tum dharmik nahi, bas sundar ho.
+V cta: Shaadi ke baad kaunsi cheez sabse der tak saath rehti hai? Comment karo! | Shaadi ki yaad?
+A btn: Ek chawal gir gaya. Aashirwad aadha ho gaya.
+
+= din_return_gift | Return gift | palace_gate | E4
+A hook: Vidhi, jaate waqt sabko return gift mil raha hai. | Return gift time
+V: Kya hai?
+A: Ek dabba mithai.
+V teasing/surprised: Bas?
+A p proud/laugh: Aur ek photo frame. Dulha dulhan ki.
+V p laugh/teasing: Unki photo humare ghar mein kyun?
+A s love/shy: Taaki humein yaad rahe, agla number humara hai.
+V cta: Shaadi ka sabse achha return gift kya mila? Comment karo! | Best return gift?
+V btn wink/proud: Photo frame rakh lo. Baad mein apni photo laga denge.
+
+= din_shoes_off | Jootiyan utaari | palace | E4
+V hook: Abhishek, tum nange pair kyun ghoom rahe ho? | Juttiyan kahan?
+A: Juttiyan tight thi. Utaar di.
+V: Kahan rakhi?
+A shy/surprised: Mandap ke paas.
+V p surprised/laugh: Wahan saaliyan joota chupai kar rahi hain!
+A p shy/laugh m=facepalm: Matlab meri juttiyan bhi gayi.
+V s love/smile: Chalo. Main tumhari taraf se bargain karti hoon.
+V cta: Shaadi mein tumhare joote kabhi gaayab hue? Comment karo! | Joote gaayab?
+A btn: Saaliyon ne meri juttiyan ke bhi paise maange.

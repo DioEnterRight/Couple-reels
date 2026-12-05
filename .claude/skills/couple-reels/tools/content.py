@@ -411,7 +411,7 @@ def ep_shaadi_ke_baad(e, seated):
 
 # key: (function, title, kind, where, outfit). where = a casual set (restaurant / cinema / boutique) or one of the
 # outfit's palace sets (data/sets.json look_sets)
-EPISODES = {
+HAND_EPISODES = {
     "aunty_sawaal": (ep_aunty_sawaal, "Shaadi wali aunty ka sawaal", "shaadi", "palace_lawn", "E4"),
     "khana_kab": (ep_khana_kab, "Khana kab khulega?", "shaadi", "palace_lawn", "E2"),
     "same_lehenga": (ep_same_lehenga, "Same lehenga emergency", "shaadi", "varmala_stage", "E4"),
@@ -439,9 +439,33 @@ EPISODES = {
     "shaadi_ke_baad": (ep_shaadi_ke_baad, "Shaadi ke baad pehla plan", "dream", "cinema", "E1"),
 }
 # the posting order: a shaadi-gossip reel and a bf/gf reel every day
-ORDER = ["aunty_sawaal", "pehla_message", "khana_kab", "late_reply", "same_lehenga", "bite", "uncle_step", "contact_name",
+HAND_ORDER = ["aunty_sawaal", "pehla_message", "khana_kab", "late_reply", "same_lehenga", "bite", "uncle_step", "contact_name",
          "dulha_late", "movie_night", "rishta_gossip", "photo", "photographer", "sorry", "shopping_bags", "aux_war",
          "sangeet_step", "trip", "dream_shaadi", "pehli_nazar", "ziddi", "rapid_fire", "planner", "zyada_pyaar", "shaadi_ke_baad"]
+
+
+def _library():
+    """the written episode library (data/episodes/*.txt, tools/episodes.py) after the 25 hand-made ones; posting order
+    alternates a wedding-gossip reel (slot 01, 13:01) and a date-life reel (slot 02, 20:01)"""
+    import episodes
+    eps = episodes.load_all()
+    reg = {}
+    for ep in eps:
+        reg[ep["key"]] = ((lambda e, seated, _ep=ep: episodes.build_raw(_ep, seated)), ep["title"], episodes.kind_of(ep),
+                          ep["where"], ep["outfit"])
+    shaadi = [e["key"] for e in eps if episodes.kind_of(e) != "bfgf"]
+    bfgf = [e["key"] for e in eps if episodes.kind_of(e) == "bfgf"]
+    order = []
+    for k in range(max(len(shaadi), len(bfgf))):
+        order += shaadi[k:k + 1] + bfgf[k:k + 1]
+    return reg, order
+
+
+EPISODES = dict(HAND_EPISODES)
+ORDER = list(HAND_ORDER)
+_reg, _ord = _library()
+EPISODES.update(_reg)
+ORDER += _ord
 EXTRA_TAGS = {"shaadi": ["#ShaadiGossip", "#IndianWedding", "#WeddingSeason"], "bfgf": ["#BfGfGoals", "#DateNight"],
               "dream": ["#DreamWedding", "#FutureGoals"]}
 

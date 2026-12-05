@@ -1,0 +1,292 @@
+# Date life - restaurant (casual look). Format: tools/episodes.py
+
+= rest_kuch_bhi | Kuch bhi order karo | restaurant | E1
+A hook: Vidhi, kya order karein? | Kuch bhi = sab kuch nahi
+V: Kuch bhi.
+A: Paneer tikka?
+V pout/surprised: Nahi, wo heavy hai.
+A: Pasta?
+V teasing/pout: Pichhli baar khaya tha.
+A p shy/laugh m=facepalm: Toh kuch bhi ka matlab kya hai?
+V p proud/laugh: Jo main tumhari plate se khaungi.
+A s love/shy: Toh do plate le leta hoon. Dono tumhari.
+V cta: Tumhara partner bhi kuch bhi bolta hai? Comment karo! | Kuch bhi wala partner?
+A btn: Waiter bhi samajh gaya. Do plate laaya.
+
+= rest_bill_split | Bill kaun dega? | restaurant | E1
+V hook: Abhishek, aaj bill main dungi. | Bill pe ladai
+A surprised/teasing: Nahi, main dunga.
+V: Pichhli baar tumne diya tha.
+A: Toh is baar bhi.
+V determined/pout: Aaj meri salary aayi hai.
+A p proud/laugh: Toh tum dessert ka bill do.
+V p wink/laugh: Dessert sabse mehnga hai yahan.
+A s shy/love: Accha. Tum sab do. Main tumhe ghar chhod dunga. Free mein.
+V cta: Tumhari jodi mein bill kaun deta hai? Comment karo! | Bill kaun deta?
+V btn laugh/proud: Free ride ke liye shukriya. Petrol tumhara.
+
+= rest_phone_down | Phone neeche | restaurant | E1
+V hook: Abhishek, phone neeche rakho. Ye date hai. | Phone down, date on
+A: Bas ek message.
+V: Kiska?
+A shy/teasing: Mummy ka.
+V surprised/teasing: Kya likha hai?
+A p shy/laugh m=shrug: Pooch rahi hain, Vidhi ne kya order kiya.
+V p laugh/surprised: Tumhari mummy humari date follow kar rahi hain?
+A s love/shy: Live updates. Wo tumhari fan hain.
+V cta: Date pe phone kaun zyada chalata hai? Comment karo! | Phone addict kaun?
+V btn proud/laugh: Mummy ko bolo, dessert bhi main chunungi.
+
+= rest_spicy | Teekha challenge | restaurant | E1
+A hook: Vidhi, ye sabse teekha dish hai menu mein. | Teekha challenge
+V: Tum kha paoge?
+A proud/smile: Main teekha kha leta hoon.
+V: Pehla bite lo.
+A determined/surprised: Ye toh kuch nahi.
+V p teasing/laugh: Tumhari aankh mein paani kyun hai?
+A p shy/laugh: Ye pyaar ke aansu hain. Tumhe dekh ke.
+V s love/smile: Paani piyo, romantic hero.
+V cta: Tum kitna teekha kha sakte ho? Comment karo! | Teekha champion?
+A btn: Teen glass paani. Pyaar abhi bhi zinda hai.
+
+= rest_first_date | Pehli date yaad hai? | restaurant | E1
+V hook: Abhishek, humari pehli date yaad hai? | Pehli date
+A: Haan. Isi restaurant mein.
+V surprised/love: Tumhe yaad hai?
+A p proud/laugh: Haan. Tumne meri fries kha li thi.
+V pout/laugh m=facepalm: Ye yaad hai? Aur kuch nahi?
+A s love/shy: Aur ye ki tum hasi thi, toh main bhool gaya ki fries thi bhi.
+V shy/love: Ye wali yaad achhi hai.
+V cta: Tumhari pehli date pe kya hua tha? Comment karo! | Pehli date story?
+A btn: Aaj bhi fries order ki hai. Do plate.
+
+= rest_diet | Diet pe date | restaurant | E1
+A hook: Vidhi, tum diet pe ho na? | Diet aur date
+V: Haan. Main sirf salad khaungi.
+A: Theek hai. Mera pizza aa gaya.
+V: Ek bite mere liye.
+A teasing/surprised: Diet?
+V p wink/laugh: Ek bite se diet nahi tootti.
+A p shy/laugh m=shrug: Ye teesri bite hai.
+V s love/smile: Teen bite, ek salad. Balanced diet.
+V cta: Diet pe partner ki plate se kaun khata hai? Comment karo! | Diet todne wala?
+A btn: Ab main salad kha raha hoon. Pizza tumhara.
+
+= rest_waiter_name | Waiter ka naam | restaurant | E1
+V hook: Abhishek, waiter tumhe naam se kyun bula raha hai? | Waiter aur Abhishek
+A shy/surprised: Main yahan aksar aata hoon.
+V: Kiske saath?
+A: Akela.
+V surprised/teasing: Akela restaurant mein?
+A p shy/laugh: Haan. Office ke baad. Paneer khaane.
+V p laugh/teasing: Paneer ke saath date?
+A s love/shy: Ab paneer ko chhod diya. Tumhe le aaya.
+V cta: Tumhara koi favourite restaurant hai jahan sab tumhe jaante hain? Comment karo! | Regular kahan?
+V btn wink/proud: Paneer se mila do. Main jealous hoon.
+
+= rest_anniversary | Anniversary bhool gaye? | restaurant | E1
+V hook: Abhishek, aaj kya din hai? | Aaj kya din hai?
+A surprised/think: Aaj? Saturday?
+V pout/teasing: Aur?
+A: Mahine ki pandrah?
+V p pout/surprised: Aur?
+A p proud/laugh: Humari anniversary. Isiliye toh yahan laaya hoon.
+V surprised/love: Tumhe yaad tha?
+A s shy/love m=shrug: Phone ne yaad dilaya. Par cake maine khud order kiya.
+V cta: Anniversary kaun bhoolta hai tumhari jodi mein? Comment karo! | Kaun bhoolta hai?
+V btn laugh/love: Phone ko bhi thank you bol do.
+
+= rest_photo_food | Pehle photo | restaurant | E1
+A hook: Vidhi, khana thanda ho raha hai. | Pehle photo, phir khana
+V: Ruko. Pehle photo.
+A: Teen photo ho gayi.
+V: Light achhi nahi aayi.
+A determined/pout: Main torch jalata hoon.
+V p excited/laugh: Haan! Ab perfect hai.
+A p shy/laugh m=facepalm: Ab khana thanda ho gaya. Ab garam karne ka photo lo.
+V s love/smile: Mera khana tum kha lo. Main photo kha lungi.
+V cta: Khane se pehle photo kaun leta hai? Comment karo! | Photo pehle?
+A btn: Waiter ne bhi photo li. Humari.
+
+= rest_menu_long | Lamba menu | restaurant | E1
+V hook: Abhishek, ye menu toh kitaab hai. | Menu ya novel?
+A: Bees page hain.
+V: Main kaise decide karun?
+A proud/smile: Main help karta hoon. Aankh band karo aur ungli rakho.
+V surprised/teasing: Ye kaunsa tareeka hai?
+A p proud/laugh: Kismat ka. Mera favourite.
+V p laugh/teasing: Ungli dessert pe rakhi.
+A s love/shy: Toh pehle dessert. Kismat ki baat maan lo.
+V cta: Menu dekh ke tum kitni der lagate ho? Comment karo! | Menu mein kitni der?
+A btn: Waiter ne bhi ungli wala tareeka seekh liya.
+
+= rest_sharing | Share karna padega | restaurant | E1
+A hook: Vidhi, maine apne liye burger liya. | Share karna padega
+V: Achha.
+A: Tumne kuch kyun nahi liya?
+V teasing/smile: Mujhe bhookh nahi hai.
+A p surprised/pout: Phir tum mera burger kyun dekh rahi ho?
+V p wink/laugh: Bas dekh rahi hoon. Kitna sundar hai.
+A s shy/love: Aadha tumhara. Pyaar mein burger bhi aadha.
+V cta: Bhookh nahi hai bolke kaun khata hai? Tag karo! | Bhookh nahi hai?
+V btn laugh/proud: Aadha diya? Main toh poora le gayi.
+
+= rest_kids_table | Bagal wali table | restaurant | E1
+V hook: Abhishek, bagal wali table pe bacche humein dekh ke has rahe hain. | Bacche kyun has rahe?
+A: Shayad meri naak pe sauce laga hai.
+V surprised/laugh: Haan. Laga hai.
+A shy/surprised: Tumne bataya kyun nahi?
+V p teasing/laugh: Main bhi has rahi thi.
+A p proud/laugh m=wave: Toh main bacchon ka entertainment hoon.
+V s love/smile: Aur meri bhi. Free ka.
+V cta: Date pe tumhare chehre pe kya laga reh gaya tha? Comment karo! | Chehre pe kya?
+A btn: Sauce saaf. Bacche abhi bhi has rahe hain.
+
+= rest_birthday_song | Birthday surprise | restaurant | E1
+A hook: Vidhi, ye waiters gaana gaate hue kahan ja rahe hain? | Birthday surprise
+V: Humari table pe.
+A surprised/teasing: Aaj kiska birthday hai?
+V p wink/laugh: Kisi ka nahi. Maine bola, tumhara hai.
+A p shy/laugh m=facepalm: Kyun?
+V s proud/laugh: Free cake milta hai.
+A love/laugh: Tum genius ho. Aur thodi chor bhi.
+V cta: Free cake ke liye tumne kya kiya hai? Comment karo! | Free cake jugaad?
+A btn: Cake mila. Ab main har mahine birthday manaunga.
+
+= rest_ex_spotted | Ex dikh gaya | restaurant | E1
+V hook: Abhishek, peeche mat dekhna. Mera ex wahan baitha hai. | Ex alert!
+A surprised/teasing: Peeche?
+V: Mat dekho!
+A p proud/laugh: Main use dekh nahi raha. Main tumhe dekh raha hoon.
+V p shy/laugh: Achha. Ye line kahan se laaye?
+A s love/shy: Dil se. Aur thodi movie se.
+V cta: Date pe ex dikh jaaye toh kya karte ho? Comment karo! | Ex dikha toh?
+A btn: Usne mujhe hello bola. Ab hum dost hain.
+
+= rest_chef_special | Chef special | restaurant | E1
+A hook: Vidhi, chef special le lein? | Chef special
+V: Usme kya hai?
+A: Pata nahi. Waiter bolta hai surprise hai.
+V teasing/surprised: Surprise khana?
+A p proud/laugh: Haan. Adventure.
+V p laugh/teasing: Pichhli baar surprise mein karela aaya tha.
+A shy/laugh m=shrug: Wo bhi accha tha. Thoda.
+V s love/smile: Tum har cheez mein accha dhoondhte ho. Karele mein bhi.
+V cta: Restaurant mein kabhi kuch ajeeb order kiya hai? Comment karo! | Ajeeb order?
+A btn: Chef special aaya. Karela hi hai.
+
+= rest_mocktail_names | Mocktail ka naam | restaurant | E1
+V hook: Abhishek, is mocktail ka naam Blue Lagoon hai. | Mocktail ka naam
+A: Main Sunset loonga.
+V: Kyun?
+A proud/smile: Kyunki usme sabse zyada rang hai.
+V p teasing/laugh: Tum drinks bhi rang dekh ke chunte ho?
+A p wink/laugh: Haan. Tumhe bhi tumhari smile dekh ke chuna tha.
+V s shy/love: Aur main tumhe tumhari bakwaas dekh ke.
+V cta: Mocktail naam dekh ke chunte ho ya taste? Comment karo! | Naam ya taste?
+A btn: Sunset aaya. Bas cola tha. Rang bhi nahi.
+
+= rest_tip_debate | Kitni tip? | restaurant | E1
+A hook: Vidhi, waiter ko kitni tip dein? | Tip kitni?
+V: Wo bahut achha tha.
+A: Haan. Usne humari photo bhi li.
+V: Aur cake bhi laaya.
+A p proud/laugh: Toh achhi tip. Aur ek five star rating.
+V p laugh/teasing: Rating tumhe kaun dega?
+A s love/shy: Tum. Har date ke baad.
+V cta: Tum restaurant mein tip dete ho? Comment karo! | Tip dete ho?
+V btn wink/proud: Aaj ki date: chaar star. Paani zyada tha.
+
+= rest_rain_date | Baarish mein date | restaurant | E1
+V hook: Abhishek, baahar baarish ho rahi hai. | Baarish aur chai
+A: Toh hum yahin baithe rehte hain.
+V: Aur ek chai?
+A excited/smile: Aur pakode.
+V p love/smile: Baarish, chai, pakode, aur tum.
+A p proud/laugh: Mera naam last mein kyun?
+V s wink/love: Kyunki best cheez last mein aati hai.
+V cta: Baarish mein tumhara favourite khana kya hai? Comment karo! | Baarish ka khana?
+A btn: Teesri chai. Baarish ruk gayi. Hum nahi.
+
+= rest_cheese_pull | Cheese pull video | restaurant | E1
+A hook: Vidhi, cheese pull ka video bana rahi ho? | Cheese pull
+V: Haan. Dheere se uthao.
+A: Aise?
+V: Aur upar.
+A determined/surprised: Aur upar?
+V p excited/laugh: Haan! Aur upar!
+A p shy/laugh m=facepalm: Cheese toot gaya. Mere kurte pe gir gaya.
+V s love/smile: Ab ye cheese pull nahi, cheese fall hai. Phir bhi cute.
+V cta: Kabhi food video ke liye kuch gira hai? Comment karo! | Food video fail?
+A btn: Video viral. Kurta bhi.
+
+= rest_late_arrival | Late aaye | restaurant | E1
+V hook: Abhishek, tum aadha ghanta late ho. | Aadha ghanta late
+A shy/surprised: Traffic tha.
+V: Tumhara ghar paanch minute door hai.
+A: Paanch minute ka traffic.
+V p teasing/laugh: Sach bolo.
+A p shy/laugh m=shrug: Shirt chun raha tha. Teen badli.
+V s love/shy: Aur ye wali chuni? Achhi hai.
+A shy/love: Pehli wali hi thi.
+V cta: Date pe ready hone mein kaun zyada time leta hai? Comment karo! | Kaun late?
+A btn: Agli baar teen shirt saath laaunga. Tum chun lena.
+
+= rest_quiz | Kitna jaante ho? | restaurant | E1
+A hook: Vidhi, ek quiz. Mera favourite colour? | Kitna jaanti ho?
+V: Blue.
+A: Favourite khana?
+V: Paneer. Har roop mein.
+A: Mera sabse bada darr?
+V p wink/laugh: Meri mummy.
+A p shy/laugh m=facepalm: Ye sahi tha. Par kisi ko batana mat.
+V s love/smile: Aur meri mummy ko tum pasand ho. Darr kis baat ka?
+V cta: Apne partner ke baare mein teen sawaal. Kitne sahi hue? Comment karo! | Quiz score?
+A btn: Teen mein teen. Ab main tumhara quiz lunga.
+
+= rest_dessert_fight | Dessert ka faisla | restaurant | E1
+V hook: Abhishek, dessert mein brownie ya gulab jamun? | Brownie ya gulab jamun?
+A: Gulab jamun.
+V: Mujhe brownie chahiye.
+A: Toh brownie.
+V p teasing/surprised: Nahi, tumhe jo pasand hai wo lo.
+A p shy/laugh m=shrug: Theek hai. Gulab jamun.
+V pout/teasing: Phir main brownie kaise khaungi?
+A s love/shy: Dono le leta hoon. Tum dono khana. Main dekhunga.
+V cta: Dessert pe tumhari jodi mein ladai hoti hai? Comment karo! | Dessert ki ladai?
+V btn proud/laugh: Dono le aao. Aur ek tumhare liye bhi.
+
+= rest_proposal_table | Bagal mein proposal | restaurant | E1
+A hook: Vidhi, bagal wali table pe proposal ho raha hai! | Live proposal!
+V excited/surprised: Haan! Ladke ne ring nikaali!
+A: Aur ladki ro rahi hai.
+V love/smile: Kitna pyara hai.
+A p teasing/surprised: Tum kyun ro rahi ho?
+V p shy/laugh: Pata nahi. Bas aansu aa gaye.
+A s love/shy: Jab meri baari aayegi, tab kitna rogi?
+V shy/love m=shy_smile: Tab hasungi. Kyunki tum ring gira doge.
+V cta: Kabhi restaurant mein live proposal dekha hai? Comment karo! | Live proposal dekha?
+A btn: Ring girane ki practice shuru. Matlab nahi girane ki.
+
+= rest_leftover | Bacha hua khana | restaurant | E1
+V hook: Abhishek, ye bacha hua khana pack karwa lein? | Pack karwa lo
+A: Haan. Kal ka lunch.
+V: Do roti aur thodi daal.
+A proud/smile: Aur ek tukda paneer.
+V p teasing/laugh: Ek tukda pack karwaoge?
+A p shy/laugh m=shrug: Paneer ka respect hota hai.
+V s love/smile: Theek hai. Mere wale mein bhi ek tukda hai. Tumhara.
+V cta: Restaurant mein bacha khana pack karwate ho? Comment karo! | Pack karwate ho?
+A btn: Do dabbe. Ek paneer ka. Ek pyaar ka.
+
+= rest_window_seat | Window seat | restaurant | E1
+A hook: Vidhi, tumhe hamesha window seat kyun chahiye? | Window seat zid
+V: Kyunki view accha hota hai.
+A: Bahar sirf parking hai.
+V: Parking mein bhi view hai.
+A teasing/surprised: Kaunsa view?
+V p wink/laugh: Tumhari bike. Jab tak wo hai, tum bhi ho.
+A p shy/laugh m=facepalm: Matlab tum mujhe nahi, meri bike dekh rahi ho?
+V s love/shy: Dono. Bike ke saath tum free aate ho.
+V cta: Tumhe restaurant mein kaunsi seat chahiye hoti hai? Comment karo! | Favourite seat?
+A btn: Ab bike ka naam bhi Vidhi rakh doon?

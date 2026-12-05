@@ -1,0 +1,279 @@
+# Date life - cinema (casual look, seated). Format: tools/episodes.py
+
+= cin_movie_choice | Kaunsi movie? | cinema | E1
+A hook: Vidhi, action movie ya romantic? | Movie kaun chunega?
+V: Romantic.
+A: Pichhli baar bhi romantic thi.
+V teasing/surprised: Aur usse pehle?
+A: Wo bhi romantic.
+V p wink/laugh: Toh tradition hai. Tod nahi sakte.
+A p shy/laugh m=shrug: Toh action kab dekhenge?
+V s love/smile: Romantic mein bhi action hota hai. Hero dauda tha na.
+V cta: Date pe movie kaun chunta hai tumhari jodi mein? Comment karo! | Movie kaun chunta?
+A btn: Hero daudta raha. Main so gaya.
+
+= cin_popcorn_war | Popcorn ki ladai | cinema | E1
+V hook: Abhishek, popcorn interval se pehle khatam kyun? | Popcorn kahan gaya?
+A shy/surprised: Trailer bahut lambe the.
+V: Toh?
+A p shy/laugh m=eat_popcorn: Trailer dekhte dekhte haath chalta raha.
+V p pout/laugh: Maine sirf do khaye.
+A s love/shy: Interval mein bada wala laata hoon. Pura tumhara.
+V teasing/surprised: Pakka?
+V cta: Movie mein popcorn kaun khatam karta hai? Tag karo! | Popcorn chor
+A btn: Bada wala laaya. Ab hum dono ka.
+
+= cin_horror | Horror movie | cinema | E1
+A hook: Vidhi, tum horror movie se darti nahi ho? | Kaun darta hai?
+V proud/smile: Bilkul nahi. Tum darte ho?
+A: Main? Kabhi nahi.
+V p teasing/laugh: Toh tum aankhein band kyun kar rahe ho?
+A p shy/laugh m=shrug: Aankhon ko aaram de raha hoon.
+V p laugh/teasing: Aur mera haath itni zor se kyun pakda?
+A s love/shy: Taaki tum na daro.
+V cta: Horror movie mein tumhari jodi mein kaun darta hai? Comment karo! | Kaun darta hai?
+V btn wink/proud: Main nahi dari. Main tumhe dekh rahi thi.
+
+= cin_spoiler | Spoiler mat do | cinema | E1
+V hook: Abhishek, tumne ye movie pehle dekhi hai? | Spoiler alert
+A shy/surprised: Nahi. Bilkul nahi.
+V: Toh tum har scene se pehle muskura kyun rahe ho?
+A p shy/laugh: Bas... andaza lagaya.
+V teasing/surprised: Ab kya hoga?
+A p proud/laugh: Hero ki ghadi gir jayegi.
+V p surprised/laugh: Gir gayi!
+A s love/shy m=facepalm: Accha theek hai. Dekhi thi. Par tumhare saath doosri baar dekhni thi.
+V cta: Movie spoil kaun karta hai tumhare group mein? Tag karo! | Spoiler kaun?
+V btn laugh/pout: Ab ending bhi batao. Waise bhi sab pata hai.
+
+= cin_crying | Romantic scene | cinema | E1
+A hook: Vidhi, tum ro rahi ho? | Movie pe aansu
+V emotional/surprised: Nahi. Aankh mein popcorn gaya.
+A: Popcorn?
+V: Haan. Namak wala.
+A p teasing/laugh: Popcorn aankh mein kaise jaata hai?
+V p shy/laugh: Jab hero heroine se milta hai, tab jaata hai.
+A s love/shy: Mera rumaal le lo. Popcorn ke liye.
+V cta: Movie dekh ke kaun rota hai tumhari jodi mein? Comment karo! | Kaun rota hai?
+A btn: Ab mere aankh mein bhi popcorn gaya.
+
+= cin_phone_light | Phone ki light | cinema | E1
+V hook: Abhishek, aage wala uncle phone kyun chala raha hai? | Phone wale uncle
+A: Message padh rahe hain.
+V: Puri light meri aankh mein aa rahi hai.
+A proud/smile: Main bolta hoon.
+V surprised/teasing: Kya bologe?
+A p proud/laugh: Uncle, aapka phone movie se zyada bright hai.
+V p laugh/teasing: Uncle ne kya bola?
+A s shy/laugh m=shrug: Beta, movie se zyada accha bhi hai.
+V cta: Cinema mein sabse annoying cheez kya hai? Comment karo! | Sabse annoying?
+V btn laugh/teasing: Uncle ne ab volume bhi kholi.
+
+= cin_seat_kick | Peeche se kick | cinema | E1
+A hook: Vidhi, peeche se koi meri seat pe laat maar raha hai. | Seat kick
+V: Bacche hain.
+A: Teen ghante se?
+V teasing/surprised: Toh unse baat karo.
+A p shy/laugh: Unki mummy bhi wahi kar rahi hain.
+V p laugh/pout m=facepalm: Poori family?
+A s love/smile: Chalo, seat badal lete hain. Tumhare saath kahin bhi.
+V cta: Cinema mein tumhe kisne pareshan kiya? Comment karo! | Cinema mein pareshan?
+A btn: Nayi seat. Aage wala uncle phone ke saath.
+
+= cin_3d_glasses | Teen D chashma | cinema | E1
+V hook: Abhishek, ye teen D chashma tumpe kitna funny lag raha hai. | Teen D look
+A proud/smile: Main cool lag raha hoon.
+V: Bilkul. Jaise science teacher.
+A p proud/laugh: Science teacher bhi cool hote hain.
+V p teasing/laugh: Phir chashma ulta kyun pehna hai?
+A shy/laugh m=facepalm: Isiliye sab dhundhla tha.
+V s love/smile: Ab seedha karo. Aur mujhe dekho. Ab teen D mein.
+V cta: Teen D movie pasand hai ya normal? Comment karo! | Teen D ya normal?
+A btn: Tum teen D mein bhi sabse sundar ho.
+
+= cin_interval_samosa | Interval ka samosa | cinema | E1
+A hook: Vidhi, interval mein samosa lein? | Interval samosa
+V: Yahan samosa teen sau ka hai.
+A surprised/pout: Teen sau? Ek samosa?
+V: Haan. Aur chai do sau.
+A p shy/laugh: Movie ki ticket se mehnga samosa?
+V p wink/laugh: Isiliye maine ghar se laaye hain.
+A s love/shy: Tum sach mein meri soulmate ho.
+V cta: Cinema mein sabse mehngi cheez kya li hai? Comment karo! | Mehnga snack?
+A btn: Samose thande hain. Par pyaar garam hai.
+
+= cin_late_entry | Movie shuru ho gayi | cinema | E1
+V hook: Abhishek, movie shuru ho gayi. Hum late hain. | Late entry
+A: Andhere mein seat kaise dhoondhein?
+V: Torch jalao.
+A determined/surprised: Ye row G hai?
+V: Pata nahi.
+A p shy/laugh m=shrug: Main kisi ki god mein baith gaya.
+V p laugh/teasing: Aur wo kya bole?
+A s proud/laugh: Bole, beta, apni girlfriend ke paas jao.
+V cta: Late aane pe cinema mein kya hua? Comment karo! | Late entry kissa?
+V btn laugh/proud: Mil gayi seat. Uncle ke bagal mein.
+
+= cin_romance_awkward | Awkward scene | cinema | E1
+A hook: Vidhi, ye romantic scene kitna lamba hai. | Awkward scene
+V shy/teasing: Kyun? Sharam aa rahi hai?
+A: Mummy papa ke saath dekha hota toh.
+V p laugh/teasing: Toh tum kya karte?
+A p proud/laugh: Paani peene chala jaata. Paanch minute ke liye.
+V s love/shy: Mere saath toh baith sakte ho.
+A shy/love: Haan. Tumhare saath sab theek lagta hai.
+V cta: Family ke saath movie mein awkward scene aaye toh kya karte ho? Comment karo! | Awkward scene?
+A btn: Ab paani lene jaana padega. Pyaas lagi hai sach mein.
+
+= cin_review | Movie review | cinema | E1
+V hook: Abhishek, movie kaisi lagi? | Movie review
+A: Paanch mein se teen.
+V: Sirf teen? Itni achhi thi.
+A teasing/surprised: Hero ne heroine ko barish mein chhod diya.
+V p laugh/teasing: Isliye do number kaate?
+A p proud/laugh: Main kabhi nahi chhodta. Chhata leke aata.
+V s love/shy: Toh tum paanch mein se paanch.
+V cta: Pichhli movie ko tum kitne star doge? Comment karo! | Kitne star?
+A btn: Mujhe bhi review mein likh do. Paanch star.
+
+= cin_couple_seat | Couple seat | cinema | E1
+A hook: Vidhi, couple seat book ki hai. | Couple seat
+V excited/smile: Sach mein? Aww.
+A: Haan. Beech mein koi armrest nahi.
+V wink/shy: Achha idea tha.
+A p proud/laugh: Aur popcorn rakhne ki jagah bhi hai.
+V p laugh/teasing: Romance ke liye ya popcorn ke liye?
+A s love/shy: Dono. Tumhare saath popcorn bhi romantic hai.
+V cta: Couple seat ya normal seat? Comment karo! | Couple seat?
+V btn proud/laugh: Popcorn beech mein. Haath bhi beech mein.
+
+= cin_crowd_clap | Seeti aur taali | cinema | E1
+V hook: Abhishek, hero ki entry pe sab seeti maar rahe hain. | Hero entry
+A excited/smile: Main bhi maarta hoon.
+V: Tumhe seeti aati hai?
+A determined/surprised: Haan. Dekho.
+V p laugh/teasing: Ye seeti hai ya hawa nikal rahi hai?
+A p shy/laugh m=facepalm: Practice chahiye.
+V s love/smile: Koi baat nahi. Main taali bajati hoon. Tumhari entry pe bhi.
+V cta: Cinema mein tum seeti maarte ho? Comment karo! | Seeti maarte ho?
+A btn: Peeche wale uncle ne meri seeti pe taali bajayi.
+
+= cin_sleep | Movie mein neend | cinema | E1
+A hook: Vidhi, maine poori movie dekhi. | Kisne movie dekhi?
+V teasing/surprised: Achha? Ending kya thi?
+A: Hero jeet gaya.
+V: Aur villain?
+A p proud/laugh: Haar gaya.
+V p laugh/teasing: Movie mein villain tha hi nahi. Tum so rahe the.
+A s shy/love: Tumhare kandhe pe neend achhi aati hai.
+V cta: Movie mein kaun so jaata hai? Tag karo! | Movie mein neend
+V btn laugh/proud: Agli baar main tumhe popcorn se jagaungi.
+
+= cin_trailer_us | Trailer humara | cinema | E1
+V hook: Abhishek, socho agar humari love story ka trailer bane. | Humara trailer
+A: Kya title hoga?
+V excited/smile: Chai aur Chaos.
+A p proud/laugh: Aur mera intro? Slow motion mein?
+V p teasing/laugh: Slow motion mein tum samosa kha rahe ho.
+A shy/laugh m=shrug: Ye toh documentary ho gayi.
+V s love/shy: Par sabse hit documentary.
+V cta: Tumhari love story ka title kya hoga? Comment karo! | Love story ka title?
+A btn: Coming soon. Agle saal.
+
+= cin_ticket_lost | Ticket kahan hai? | cinema | E1
+A hook: Vidhi, ticket kahan hai? | Ticket gaayab
+V: Tumhare phone mein.
+A: Phone ki battery khatam.
+V surprised/pout: Abhishek!
+A p shy/laugh: Mujhe pata hai. Main charge karna bhool gaya.
+V p proud/laugh: Screenshot mere phone mein hai.
+A s love/shy: Isiliye toh tum meri backup ho. Hamesha.
+V cta: Tumhari jodi mein backup kaun hai? Comment karo! | Backup kaun?
+V btn wink/proud: Backup ko popcorn bhi chahiye. Bada wala.
+
+= cin_heroine_compare | Heroine jaisi | cinema | E1
+V hook: Abhishek, heroine kitni sundar hai na? | Heroine se compare
+A shy/surprised: Haan. Theek hai.
+V: Sirf theek?
+A: Matlab... tum zyada.
+V p teasing/laugh: Kya main heroine jaisi dikhti hoon?
+A p proud/laugh: Nahi. Heroine tumhare jaisi dikhti hai. Thodi si.
+V s love/shy: Ye jawab perfect tha.
+V cta: Kis actor jaisa dikhta hai tumhara partner? Comment karo! | Kiske jaisa?
+A btn: Practice ki thi ye line. Kal raat.
+
+= cin_ac_cold | AC bahut thanda | cinema | E1
+A hook: Vidhi, yahan AC bahut thanda hai. | AC ki thand
+V: Maine jacket laayi hai.
+A excited/smile: Mujhe de do.
+V teasing/surprised: Ye meri hai.
+A p shy/pout: Main thand se jam raha hoon.
+V p wink/laugh: Toh mere paas aa jao. Jacket share karte hain.
+A s love/shy: Ye AC ka sabse achha istemaal hai.
+V cta: Cinema mein jacket kaun leke aata hai? Comment karo! | Jacket kaun laata?
+A btn: AC aur thanda karo. Please.
+
+= cin_kids_cartoon | Cartoon movie | cinema | E1
+V hook: Abhishek, hum cartoon movie dekhne kyun aaye? | Cartoon movie date
+A: Kyunki baaki sab housefull tha.
+V: Yahan sirf bacche hain.
+A p proud/laugh: Aur hum. Sabse bade bacche.
+V teasing/surprised: Tum hans kyun rahe ho itna?
+A p shy/laugh m=shrug: Movie sach mein achhi hai.
+V s love/smile: Tumhare andar ka baccha zinda hai. Mujhe wahi pasand hai.
+V cta: Kabhi bacchon wali movie dekhne gaye ho? Comment karo! | Cartoon movie?
+A btn: Part two kab aayega? Main ready hoon.
+
+= cin_hand_hold | Haath pakadna | cinema | E1
+A hook: Vidhi, movie mein tumhara haath pakdu? | Haath pakdu?
+V shy/teasing: Pooch kyun rahe ho?
+A: Kyunki tumhare haath mein popcorn hai.
+V p laugh/teasing: Toh?
+A p proud/laugh: Toh pehle popcorn khatam karna padega.
+V s love/shy: Ya popcorn tum pakdo, haath main.
+A shy/love: Dono pakad leta hoon.
+V cta: Movie mein haath pakadte ho? Comment karo! | Haath pakadte ho?
+V btn wink/laugh: Ab popcorn bhi mera, haath bhi.
+
+= cin_exit_rush | Bahar nikalne ki jaldi | cinema | E1
+V hook: Abhishek, credits shuru hote hi sab bhaag rahe hain. | Credits pe bhagdad
+A: Hum bhi chalein?
+V: Ruko. Credits ke baad scene hota hai.
+A surprised/teasing: Sach mein?
+V p proud/laugh: Haan. Asli fan wahi dekhte hain.
+A p shy/laugh m=shrug: Das minute ho gaye. Scene kahan hai?
+V s laugh/love: Shayad is movie mein nahi tha. Par tumhare saath das minute aur mil gaye.
+V cta: Tum credits ke baad tak rukte ho? Comment karo! | Credits tak?
+A btn: Safai wale bhaiya ne humein bahar bheja.
+
+= cin_snack_smuggle | Bag mein snacks | cinema | E1
+A hook: Vidhi, tumhara bag itna bhara kyun hai? | Bag mein kya hai?
+V wink/smile: Chips, chocolate, aur do samose.
+A surprised/teasing: Security ne nahi roka?
+V p proud/laugh: Maine bola, ye make up ka saman hai.
+A p laugh/surprised: Samosa make up?
+V s love/smile: Haan. Chehre pe smile laata hai.
+V cta: Cinema mein chupke se snacks le gaye ho? Comment karo! | Snack smuggler?
+A btn: Ek samosa mera. Mera chehra bhi smile maangta hai.
+
+= cin_booking_fight | Ticket booking | cinema | E1
+V hook: Abhishek, tumne kaunsi seat book ki? | Seat selection
+A: Sabse aage. Pehli row.
+V surprised/pout: Pehli row? Gardan toot jayegi.
+A: Sasti thi.
+V p teasing/laugh: Kitni sasti?
+A p shy/laugh m=shrug: Bees rupaye kam.
+V s love/smile: Bees rupaye ke liye meri gardan? Agli baar main book karungi.
+V cta: Movie mein tumhari favourite row kaunsi hai? Comment karo! | Favourite row?
+A btn: Bees rupaye bachaye. Gardan ki massage pe sau lag gaye.
+
+= cin_sing_along | Saath mein gaana | cinema | E1
+A hook: Vidhi, tum movie ke gaane ke saath ga rahi ho? | Cinema karaoke
+V shy/teasing: Dheere se.
+A: Aage wale log mud ke dekh rahe hain.
+V p proud/laugh: Wo mera fan club hai.
+A p teasing/laugh: Ya complaint club?
+V s pout/love: Tum bhi gao mere saath. Fan club bada ho jayega.
+A shy/love: Theek hai. Dheere se.
+V cta: Cinema mein gaane ke saath kaun gaata hai? Tag karo! | Cinema singer?
+A btn: Ab poora hall ga raha hai.

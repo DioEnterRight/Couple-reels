@@ -58,7 +58,7 @@ class Report:
 
 
 def words_of(text):
-    return re.findall(r"[\w\u0900-\u097F'-]+", (text or "").lower())
+    return re.findall(r"[\w\u0900-\u0963\u0966-\u097F'-]+", (text or "").lower())    # (। ॥ are not letters)
 
 
 def animal_hits(text):
@@ -66,8 +66,8 @@ def animal_hits(text):
     low = (text or "").lower()
     toks = set(words_of(low))
     hits = [w for w in b["animals_en"] + b["animals_roman"] if w in toks]
-    hits += [w for w in b["animals_hi"] if w in low]
-    return hits
+    hits += [w for w in b["animals_hi"] if toks & {w, w + "ें", w + "ों", w + "े", w + "ो", w + "ी"}]    # whole words:
+    return hits                                                  # गाया / लगाया are not गाय
 
 
 def outfit_terms(text):
