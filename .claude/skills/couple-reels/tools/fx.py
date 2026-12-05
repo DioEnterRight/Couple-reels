@@ -282,7 +282,9 @@ def cue_layer(layer, kind, dt, palette, seed):
             y = H * 0.85 - dt * 420 * sp - off * 0.2 + rnd.uniform(0, 200)
             if dt > 3.0 or y < -60:
                 continue
-            fade = max(0.0, min(1.0, 3.0 - dt))
+            fade = max(0.0, min(1.0, 3.0 - dt)) * max(0.0, min(1.0, (y - H * 0.40) / (H * 0.15)))   # gone before
+            if fade <= 0:                                                                          # the faces
+                continue
             r = 18 + 14 * ((i * 37) % 10) / 10
             x = x0 + 40 * math.sin(dt * 3 + i)
             col = [(255, 92, 140), (255, 160, 190), (232, 70, 124), (255, 255, 255)][i % 4] + (int(235 * fade),)

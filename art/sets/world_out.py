@@ -191,7 +191,7 @@ def pitch_strip(w=3.0, d=20.0):
     return cv
 
 
-def stands_back(w=60.0, h=14.0, tod="day", seed=7, near=False):
+def stands_back(w=60.0, h=14.0, tod="day", seed=7, near=False, board="SIXER!"):
     """stands full of fans (dots of colour), a roof, floodlights at night, a big screen"""
     cv = Canvas(w, h, 30, lwk=1.4)
     strip_sky(cv, tod, seed=seed)
@@ -211,13 +211,16 @@ def stands_back(w=60.0, h=14.0, tod="day", seed=7, near=False):
     for k in range(4):                                                               # floodlight towers
         x = w * (0.12 + 0.25 * k)
         cv.add(L(x, top, x, 0.9, "#4B5260", 0.12))
-        cv.add(R(x - 0.9, 0.2, 1.8, 0.8, "#E9ECF1" if tod == "night" else "#C9CED8", 0.04, 0.05))
-        for i in range(4):
-            for j in range(2):
-                cv.add(C(x - 0.65 + i * 0.43, 0.42 + j * 0.36, 0.14, "#FFF6D6" if tod == "night" else "#FFFFFF", 0.02))
+        night = tod == "night"
+        if night:                                                                    # a soft halo, then the panel
+            cv.add(E(x, 0.6, 1.7, 0.9, cv.rad([(0, "#FFF6D6", 0.55), (1, "#FFF6D6", 0)]), 0))
+        cv.add(R(x - 0.9, 0.2, 1.8, 0.8, "#2B2F3A" if night else "#C9CED8", 0.04, 0.05))
+        for i in range(5):
+            for j in range(3):
+                cv.add(C(x - 0.68 + i * 0.34, 0.36 + j * 0.24, 0.085, "#FFF8E1" if night else "#F4F6F8", 0.012))
     sx = w * 0.62
     cv.add(R(sx - 2.6, top + 0.4, 5.2, 2.4, "#1E1B1E", 0.06, 0.1))
-    cv.add(T(sx, top + 1.95, "SIXER!", 1.0, "#FFC93C", stroke=INK, lw=0.04))
+    cv.add(T(sx, top + 1.95, board, 1.0, "#FFC93C", stroke=INK, lw=0.04))
     return cv
 
 
@@ -671,7 +674,7 @@ def cricket_ground(S, tex, prop, VA, PR):
 
 
 def football_ground(S, tex, prop, VA, PR):
-    S.back(tex(stands_back, "w_stands_day_2", 60.0, 12.0, "day", 9), -30, 30, 28, 0, 12)
+    S.back(tex(stands_back, "w_stands_day_2", 60.0, 12.0, "day", 9, board="GOAL!"), -30, 30, 28, 0, 12)
     S.floor(tex(grass_turf, "w_turf_football", lines=True), -20, 20, -10, 28)
     S.sp(prop(goalpost, "w_goalpost"), 0.0, 6.0)
     S.sp(prop(corner_flag, "w_corner_flag"), -7.0, 4.0)
@@ -686,9 +689,7 @@ def stadium_stands(S, tex, prop, VA, PR):
     S.back(tex(stadium_field, "w_stadium_field"), -40, 40, 40, -12, 22)
     S.back(tex(railing_back, "w_railing_blue", 20.0, 1.1, BLUE), -10, 10, 1.6, 0, 1.1)
     S.floor(tex(seats_floor, "w_seats"), -10, 10, -6, 1.6)
-    for x in range(-8, 9, 4):
-        S.glow(x, 30, 9.0, 1.4, "#FFF6D6", 0.6, 0.0)
-    S.zone(-8, -2.0, -3.5, 1.2)
+    S.zone(-8, -2.0, -3.5, 1.2)                     # (the floodlights glow in the texture - no big white discs)
     S.zone(2.0, 8, -3.5, 1.2)
 
 
