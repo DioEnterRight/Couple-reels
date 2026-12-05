@@ -167,6 +167,29 @@ def synth(cfg, text, voice, style, cache_dir):
     return a, sr
 
 
+def inline_tags(cfg, beats):
+    """the little human sounds Gemini performs (Gemini 3.8 Flash TTS inline tags: <laugh>, <giggle>, <chuckle>,
+    <gasp>, <sigh>...; 3.1 / 2.5 write them [laughs]): a laugh before the line of someone laughing, a gasp before a
+    surprised line, a sigh before a pout. At most max_per_reel, never on the CTA, nothing on quiet days."""
+    it = cfg.get("inline_tags") or {}
+    out = [""] * len(beats)
+    if not it.get("enabled"):
+        return out
+    square = any(m in cfg.get("model", "") for m in ("2.5", "3.1"))
+    n = 0
+    for i, b in enumerate(beats):
+        who = b.get("speaker", "narrator")
+        expr = (b.get("expr") or {}).get(who, "smile")
+        tag = it.get("speaker", {}).get(expr)
+        if isinstance(tag, dict):
+            tag = tag.get(who)
+        if not tag or b.get("card") == "cta" or n >= it.get("max_per_reel", 3) or b.get("_quiet"):
+            continue
+        out[i] = "[%s]" % tag if square else "<%s>" % tag
+        n += 1
+    return out
+
+
 def conversation(cfg, beats, cache_dir):
     """the whole scene in one request -> (audio float32 mono, sample rate)"""
     p = cfg["persona"]
@@ -175,7 +198,8 @@ def conversation(cfg, beats, cache_dir):
              "Indian accent, two people chatting.",
              "Vidhi: %s." % p["vidhi"], "Abhishek: %s." % p["abhishek"],
              "Read every turn EXACTLY as written, nothing added. Leave a clear pause of about half a second between "
-             "turns. Mood of each turn:"]
+             "turns. A sound in angle or square brackets (laugh, giggle, chuckle, gasp, sigh) is performed as that "
+             "sound, never read out. Mood of each turn:"]
     for i, b in enumerate(beats):
         who = b.get("speaker", "narrator")
         expr = (b.get("expr") or {}).get(who, "smile")
@@ -183,7 +207,7 @@ def conversation(cfg, beats, cache_dir):
         if b.get("card") == "cta":
             mood += ", " + cfg.get("cta_style", "")
         notes.append("  turn %d (%s): %s" % (i + 1, NAMES[who], mood.strip(", ")))
-        turns.append("%s: %s" % (NAMES[who], b["line"]))
+        turns.append("%s: %s%s" % (NAMES[who], (b["_vtag"] + " ") if b.get("_vtag") else "", b["line"]))
     text = "\n".join(notes) + "\n\nTRANSCRIPT:\n" + "\n".join(turns)
     speakers = [{"speaker": "Vidhi", "voice": cfg["voices"]["vidhi"]}, {"speaker": "Abhishek", "voice": cfg["voices"]["abhishek"]}]
     h = hashlib.sha1(json.dumps([cfg["model"], speakers, text], ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
@@ -304,7 +328,7 @@ def split_turns(a, sr, beats, bounds_out=None):
             k += 1
     if len(cands) < N - 1:
         raise SplitError("%d pauses for %d lines" % (len(cands), N))
-    w = [_weight(b["line"]) for b in beats]
+    w = [_weight(b["line"]) + (5.0 if b.get("_vtag") else 0.0) for b in beats]       # a laugh / gasp takes time too
     span = s1 - s0
     # who is talking: Vidhi (Leda) sits well above Abhishek (Puck); 2-means on log pitch
     pt = pitch_track(a, sr, fr)
@@ -427,9 +451,13 @@ def main(argv):
     t, words = 0.0, []
     takes = None
     if cfg.get("mode", "conversation") == "conversation":
+        quiet = script.get("music_mood") in ("reflective",)
+        tagged = [dict(b, _quiet=quiet) for b in beats]
+        for b, tg in zip(tagged, inline_tags(cfg, tagged)):
+            b["_vtag"] = tg
         try:
-            a, sr = conversation(cfg, beats, cache)
-            takes = [resample(trim(s), sr) for s in split_turns(a, sr, beats)]
+            a, sr = conversation(cfg, tagged, cache)
+            takes = [resample(trim(s), sr) for s in split_turns(a, sr, tagged)]
             print("  gemini: 1 request, %d lines" % len(takes))
         except (TTSError, SplitError) as e:
             print("gemini conversation: %s" % e)

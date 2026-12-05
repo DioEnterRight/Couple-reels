@@ -79,3 +79,13 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
   #EDBD9C - on a phone it read as no top at all → coral #EE8466 (a clothing colour must never sit near a skin tone).
   The old 2-a-day folders for 1-15 Jan were still in git (daily.yml renders a folder that exists) → every content day
   folder is regenerated with the calendar, and test `content_folders_match_the_calendar` fails on a stale one.
+- M34 (owner, Dec 2026: "hands a very big issue ... this time hand issue must be stopped") The talk gesture laid the
+  forearm flat across the belly in every line (a 2D rig cannot point an arm at the camera) - it read as holding the
+  stomach, the same in every reel, both hands often identical. Research (animation hand-posing, McNeill / Kendon
+  gesture studies): gestures live in front of the torso, the stroke lands just before the stressed syllable, hands
+  never twin, a resting hand curls. → foreshortened forearms (`fs_l/fs_r`), hand shapes per motion, palm-up talk with
+  word-timed strokes, a lead hand per line, wrist drag, point-at-lens. Tests check every line and listening stretch.
+- M35 Reels were voice + music only → original synthesised SFX, listener reactions, room beds, a sung music layer.
+  Reactions never sit on a word; quiet days get none; no animal sound, ever (no birds in the park).
+- M36 "What if the scripts run out?" → runway count + alert, a checked Gemini writer that appends to the END of the
+  order (no planned day moves), remixed reruns as the last resort. Never a missed day.

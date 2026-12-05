@@ -94,7 +94,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "abhishek": "popcorn_tub"
+      }
     },
     {
       "line": "रोमांस के लिए या पॉपकॉर्न के लिए?",

@@ -44,7 +44,10 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "push_in"
+      "move": "push_in",
+      "hold": {
+        "abhishek": "mehendi_cone"
+      }
     },
     {
       "line": "नहीं। वो हम दोनों को देख के कुछ लिख रही हैं।",
@@ -168,7 +171,10 @@
       "fx": [
         "confetti"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "आंटी ने आँख मारी। पक्का डेट फ़िक्स है।",

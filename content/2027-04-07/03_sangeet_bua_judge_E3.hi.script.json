@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Bua ka verdict",
-      "set": "corridor",
+      "set": "banquet_hall",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

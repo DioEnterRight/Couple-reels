@@ -112,7 +112,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "abhishek": "bill_folder"
+      }
     },
     {
       "line": "ये सबसे सच्ची तारीफ़ थी।",

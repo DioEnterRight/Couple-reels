@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Wallpaper reveal",
-      "set": "restaurant",
+      "set": "park",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
@@ -60,7 +60,10 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "slow_push"
+      "move": "slow_push",
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "हाँ। तुम्हारे साथ वाली चाय। पहली डेट की।",
@@ -129,17 +132,17 @@
         "vidhi": "happy",
         "abhishek": "love"
       },
-      "motion": {
-        "vidhi": "talk",
-        "abhishek": "sway"
-      },
+      "duet": "heart",
       "card": "cta",
       "card_text": "Wallpaper kya hai?",
       "move": "pull_out",
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "अब मेरा वॉलपेपर तुम्हारी चाय का कप। बराबर।",
@@ -167,8 +170,8 @@
     "hearts"
   ],
   "end_motion": {
-    "vidhi": "sway",
-    "abhishek": "couple_sway"
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
   },
   "look": "C1"
 }

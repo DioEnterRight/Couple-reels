@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Bachpan ki photo",
-      "set": "restaurant",
+      "set": "chai_tapri",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
@@ -145,10 +145,7 @@
         "vidhi": "happy",
         "abhishek": "love"
       },
-      "motion": {
-        "vidhi": "talk",
-        "abhishek": "sway"
-      },
+      "duet": "heart",
       "card": "cta",
       "card_text": "Bachpan ki photo?",
       "move": "pull_out",
@@ -183,8 +180,8 @@
     "hearts"
   ],
   "end_motion": {
-    "vidhi": "sway",
-    "abhishek": "couple_sway"
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
   },
   "look": "C2"
 }

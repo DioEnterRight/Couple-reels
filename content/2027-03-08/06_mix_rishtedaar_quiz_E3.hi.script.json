@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Rishtedaar pehchano",
-      "set": "banquet_hall",
+      "set": "corridor",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

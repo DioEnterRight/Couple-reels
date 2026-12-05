@@ -112,7 +112,10 @@
         "abhishek": "shrug",
         "vidhi": "idle"
       },
-      "move": "handheld"
+      "move": "handheld",
+      "hold": {
+        "abhishek": "choco_bar"
+      }
     },
     {
       "line": "चॉकलेट मुझे दो। सौ उन्हें।",
@@ -152,7 +155,10 @@
       "fx": [
         "confetti"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "भैया ने सौ लिए। चॉकलेट भी माँग रहे हैं।",

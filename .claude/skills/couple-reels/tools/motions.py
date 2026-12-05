@@ -15,13 +15,29 @@ import os
 
 BONES = ["hips", "torso", "head", "upper_arm_l", "forearm_l", "hand_l", "upper_arm_r", "forearm_r", "hand_r",
          "thigh_l", "shin_l", "foot_l", "thigh_r", "shin_r", "foot_r", "skirt", "dupatta"]
-KEYS = BONES + ["root_dx", "root_dz", "root_rot", "flip"]
+KEYS = BONES + ["root_dx", "root_dz", "root_rot", "flip", "fs_l", "fs_r", "hs_l", "hs_r"]
+DEFAULTS = {"flip": 1.0, "fs_l": 1.0, "fs_r": 1.0, "hs_l": 1.0, "hs_r": 1.0}
 S, C, PI = math.sin, math.cos, math.pi
 
 
 def zero():
-    p = {k: 0.0 for k in KEYS}
-    p["flip"] = 1.0
+    p = {k: DEFAULTS.get(k, 0.0) for k in KEYS}
+    p["shape"] = {"l": "relax", "r": "relax"}
+    return p
+
+
+def shape(p, side, name):
+    """hand shape for that side: relax (rest), palm (palm up - explaining), point, fist, open (flat, spread)"""
+    p.setdefault("shape", {"l": "relax", "r": "relax"})
+    p["shape"] = dict(p["shape"], **{side: name})
+    return p
+
+
+def fore(p, side, fs, hs=None):
+    """foreshorten the forearm (fs < 1: it points at the camera - a hand held out in front, not across the belly);
+    hs scales the hand (closer = bigger), by default with the foreshortening"""
+    p["fs_" + side] = fs
+    p["hs_" + side] = hs if hs is not None else 1.0 + 0.3 * (1.0 - fs)
     return p
 
 
@@ -39,11 +55,15 @@ LIMBS = {"arm": ("upper_arm_", "forearm_"), "leg": ("thigh_", "shin_")}
 
 
 def base(t=0.0, seed=0.0):
-    """relaxed standing pose with breathing: arms hang close to the body, legs straight"""
+    """relaxed standing pose with breathing: arms hang close to the body with a soft bend at the elbow (the forearm a
+    touch forward, so a little shorter on screen), hands relaxed - fingers gently curled, never a flat spread hand;
+    the two sides are never identical (no twinning)"""
     p = zero()
     br = S(t * 2 * PI / 3.6 + seed)
-    p["abs"] = {"arm_l": [-84 + 1.2 * br, -88 + 1.2 * br], "arm_r": [-84 + 1.2 * br, -88 + 1.2 * br],
+    p["abs"] = {"arm_l": [-84 + 1.2 * br, -93 + 1.4 * br], "arm_r": [-85 + 1.2 * br, -97 + 1.0 * br],
                 "leg_l": [-87.0, -89.0], "leg_r": [-87.0, -89.0]}
+    fore(p, "l", 0.93, 1.0)
+    fore(p, "r", 0.9, 1.0)
     p["torso"] = 1.0 * br
     p["head"] = 1.5 * S(t * 2 * PI / 5.1 + seed * 1.7)
     p["root_dz"] = 0.003 * br
@@ -86,8 +106,12 @@ def rest_angles(rig):
 def resolve(p, rest=None):
     """pose with absolute limb directions -> flat bone deltas the renderers apply"""
     rest = rest or REST_DEFAULT
-    out = {k: p.get(k, 0.0) for k in KEYS}
-    for key, (t_up, t_lo) in p.get("abs", {}).items():
+    out = {k: p.get(k, DEFAULTS.get(k, 0.0)) for k in KEYS}
+    out["shape"] = dict(p.get("shape") or {"l": "relax", "r": "relax"})
+    for key, val in p.get("abs", {}).items():
+        if key.startswith("hand_") or val is None:
+            continue
+        t_up, t_lo = val
         limb, s = key.split("_")
         r_up, r_lo = rest[key]
         d_up = t_up - r_up
@@ -96,12 +120,32 @@ def resolve(p, rest=None):
         up_bone, lo_bone = LIMBS[limb]
         out[up_bone + s] += sign * d_up
         out[lo_bone + s] += sign * d_lo
+    for s in "lr":                                    # a hand given its own direction (palm up: fingers to the camera)
+        hd = p.get("abs", {}).get("hand_" + s)
+        if hd is not None and "arm_" + s in p.get("abs", {}):
+            out["hand_" + s] += (1.0 if s == "l" else -1.0) * (hd[0] - p["abs"]["arm_" + s][1])
     return out
 
 
 # ------------------------------------------------------------------ procedural motions: f(t, bpm, seed) -> pose
+def _h(seed, k):
+    """a stable pseudo-random number in [0, 1) from (seed, k)"""
+    x = math.sin(seed * 12.9898 + k * 78.233) * 43758.5453
+    return x - math.floor(x)
+
+
 def m_idle(t, bpm, seed):
-    return base(t, seed)
+    """listening / standing: relaxed, with a variant per segment so two listeners (or two lines) never look cloned -
+    arms soft at the sides, or one hand resting in front of the hip; small nods while the partner talks"""
+    p = base(t, seed)
+    v = _h(seed, 1)
+    if v > 0.62:                                    # one hand rests in front of the hip, the other hangs soft
+        sd = "l" if v > 0.81 else "r"
+        k = ease(min(1.0, t / 0.6))
+        arm(p, sd, -82 - 4 * k, -97 - 32 * k)
+        fore(p, sd, 1.0 - 0.3 * k)
+    p["head"] += 1.6 * S(t * 2 * PI / 1.7 + seed * 3) * (0.5 + 0.5 * S(t * 0.9 + seed))      # small listening nods
+    return p
 
 
 def m_sway(t, bpm, seed):
@@ -249,9 +293,17 @@ def m_hand_heart(t, bpm, seed):
 
 
 def m_point_cam(t, bpm, seed):
+    """points at YOU (the viewer): the arm comes forward, so the forearm is short on screen and the pointing hand big -
+    not an arm stretched out sideways (Dec 2026 fix); a little jab on the word"""
+    k = ease(min(1.0, t / 0.3))
+    jab = 0.5 + 0.5 * S(t * 2 * PI / 0.8)
     p = base(t, seed)
-    arm(p, "l", -25, -10)
-    p["head"] = 3 * S(t * 3)
+    arm(p, "l", -84 + k * 12, -94 - k * (124 + 8 * jab))       # the hand up at the chest, toward the lens
+    fore(p, "l", 1.0 - k * (0.58 + 0.04 * jab), 1.0 + k * (0.32 + 0.05 * jab))
+    if k > 0.4:
+        p["abs"]["hand_l"] = [-96 - 6 * jab]
+    shape(p, "l", "aim" if k > 0.4 else "relax")
+    p["head"] = 3 * S(t * 3) - 2 * jab
     return p
 
 
@@ -363,18 +415,22 @@ def m_walk_in_place(t, bpm, seed):
 # These use the LEFT arm = Abhishek's inner arm (towards Vidhi); the plan mirrors them for Vidhi (TOWARD), so both hold
 # and give with the hand nearest the partner. animatic.py draws the prop at that hand.
 def m_hold(t, bpm, seed):
-    """carry it at the waist, in front (a rose, a box, a little teddy)"""
+    """carry it at the waist, in front (a rose, a box, a little teddy): the hand closed round it"""
     k = ease(min(1.0, t / 0.4))
     p = base(t, seed)
     arm(p, "l", -84 + 4 * k, -88 - 26 * k + 2 * S(t * 2.1 + seed))
+    fore(p, "l", 1.0 - 0.12 * k, 1.0)
+    shape(p, "l", "fist")
     return p
 
 
-def m_hold_talk(t, bpm, seed):
-    """talks with the free hand, keeps holding it with the inner hand"""
-    p = m_talk(t, bpm, seed)
+def m_hold_talk(t, bpm, seed, beats=None):
+    """talks with the free (outer) hand, keeps holding it with the inner hand"""
+    p = m_talk(t, bpm, seed, beats, only="r")
     q = m_hold(t, bpm, seed)
     p["abs"]["arm_l"] = q["abs"]["arm_l"]
+    p["fs_l"], p["hs_l"], p["hand_l"] = q["fs_l"], q["hs_l"], 0.0
+    shape(p, "l", "fist")
     return p
 
 
@@ -486,18 +542,61 @@ def m_fly_kite(t, bpm, seed):
     return p
 
 
-def m_talk(t, bpm, seed):
-    """talking with the hands: the elbow stays by the side and the forearm comes up IN FRONT of the body (inward,
-    towards the body's middle - never straight out sideways), gesturing in small beats; head nods along.
-    (Dec 2026: the forearm used to point out to the side - the hand flew off-screen in every close-up.)"""
-    k = ease(min(1.0, t / 0.35))
+def strokes(t, seed, beats=None, lead=0.08):
+    """co-speech gesture strokes (McNeill / Kendon: preparation -> stroke -> hold -> retraction; the stroke apex lands
+    just BEFORE the stressed syllable): `beats` = word onsets in s from the line start (make_plan.py adds them from
+    the voice timings), else a seeded speech rhythm. Returns (envelope 0..1 at t, index of the current stroke)."""
+    if beats is None:
+        beats, x, k = [], 0.25 + 0.2 * _h(seed, 7), 0
+        while x < 12.0:
+            beats.append(x)
+            k += 1
+            x += 0.55 + 0.4 * _h(seed, 10 + k)
+    env, idx = 0.0, -1
+    for i, b in enumerate(beats):
+        a = b - lead
+        if t < a - 0.16:
+            break
+        rise = ease((t - (a - 0.16)) / 0.16)                     # quick stroke up to the apex
+        fall = 1.0 - ease((t - (a + 0.06)) / 0.38)               # short hold, then eases back
+        e = min(rise, fall) * (1.0 if i == 0 else 0.6 + 0.4 * _h(seed, 40 + i))
+        if e > env:
+            env, idx = e, i
+    return env, idx
+
+
+def m_talk(t, bpm, seed, beats=None, only=None):
+    """talking with the hands, the way people do (research Dec 2026): the gesture lives in front of the torso
+    (McNeill's centre gesture space), the forearm comes FORWARD toward the camera (drawn shorter - foreshortened),
+    the palm opens upward (the casual explaining hand), and the strokes land on the stressed words. One hand leads
+    (seeded per line: right, left, or both with the second smaller and later - never twinned); the other hand
+    rests relaxed. Never a forearm laid flat across the belly, never a hand flung out sideways."""
+    k = ease(min(1.0, t / 0.3))
     p = base(t, seed)
-    g = S(t * 2 * PI / 1.1 + seed)
-    g2 = S(t * 2 * PI / 0.7 + seed * 2)
-    arm(p, "r", -84 + k * (12 + 4 * g), -88 - k * (92 + 16 * g2 + 8 * max(0.0, g)))
-    arm(p, "l", -82 + 3 * g2, -95 - 25 * max(0.0, g))
-    p["head"] = 3 * S(t * 2 * PI / 0.9 + seed) + 1.5 * g2
-    p["torso"] = 1.5 * g
+    mode = _h(seed, 3)
+    lead_side = "r" if mode < 0.55 or mode >= 0.82 and _h(seed, 4) < 0.5 else "l"
+    both = mode >= 0.82
+    if only:                                               # the other hand is busy (holding something)
+        lead_side, both = only, False
+    env, idx = strokes(t, seed, beats)
+    big = 0.35 * _h(seed, 60 + max(idx, 0))                    # some strokes reach higher (emphasis)
+
+    def gesture(sd, e, amp):
+        low = 1.0 - amp                                         # the second hand sits lower and closer (no twins)
+        up = -81 + k * (4 + 3 * amp * e - 3 * low)              # elbow eases a little away from the body
+        fa = -97 - k * (93 - 14 * low + amp * e * (22 + 18 * big))      # forearm comes forward, hand to belly height
+        arm(p, sd, up, fa)                                       # on the stroke
+        fore(p, sd, 1.0 - k * (0.5 - 0.2 * low + 0.04 * amp * e), 1.0 + k * (0.1 + 0.06 * e))
+        if k > 0.4:                                             # palm up, fingers toward the camera (they point down
+            p["abs"]["hand_" + sd] = [-84 + 16 * amp * e]       # on screen), flicking open on the beat
+            shape(p, sd, "palm")
+
+    gesture(lead_side, env, 1.0)
+    if both:
+        env2, _ = strokes(t - 0.12, seed + 5.1, beats)
+        gesture("l" if lead_side == "r" else "r", env2, 0.55)
+    p["head"] = 1.8 * S(t * 2 * PI / 0.9 + seed) - 2.2 * env           # nods into the stressed word
+    p["torso"] = 1.2 * S(t * 2 * PI / 1.3 + seed) + 0.8 * env
     return p
 
 
@@ -554,6 +653,8 @@ def m_eat_popcorn(t, bpm, seed):
 
 
 PROCEDURAL = {name[2:]: fn for name, fn in globals().items() if name.startswith("m_") and callable(fn)}
+BEAT_MOTIONS = ("talk", "hold_talk")                 # take the line's word onsets as gesture beats
+VARIED = ("idle", "talk", "hold_talk", "hold", "look_at_partner")      # a fresh seed per segment
 import choreo  # noqa: E402  (keyframed couple duets: "duet_<name>@abhishek" / "duet_<name>@vidhi")
 PROCEDURAL.update(choreo.register())
 
@@ -615,9 +716,30 @@ def names():
     return sorted(out)
 
 
+# hand shapes per move (what the hands DO): a hand on the forehead is flat and open, a held prop is gripped in a fist,
+# a shrug shows both palms, a salute is a flat hand, a thinker's knuckles sit under the chin. Unlisted = relaxed.
+SHAPE_OF = {"wave": {"r": "open"}, "clap": {"l": "open", "r": "open"}, "namaste": {"l": "open", "r": "open"},
+            "fist_pump": {"l": "fist", "r": "fist"}, "victory_jump": {"l": "fist", "r": "fist"},
+            "high_five": {"l": "open"}, "challenge_point": {"r": "point", "l": "fist"}, "point_cam": {"l": "point"},
+            "hand_heart": {"l": "open", "r": "open"}, "shrug": {"l": "palm", "r": "palm"}, "facepalm": {"r": "open"},
+            "think": {"l": "fist"}, "whisper": {"r": "open"}, "eat_popcorn": {"l": "fist", "r": "fist"},
+            "phone": {"l": "fist"}, "cheeks": {"l": "open", "r": "open"}, "blow_kiss": {"l": "open", "r": "open"},
+            "salute": {"r": "open"}, "drum": {"l": "open", "r": "open"}, "fly_kite": {"l": "fist", "r": "fist"},
+            "hold_up": {"l": "fist"}, "offer": {"l": "fist"}, "hug_prop": {"l": "open", "r": "open"},
+            "smell": {"l": "fist"}, "toast": {"r": "fist"}, "varmala_raise": {"l": "fist", "r": "fist"},
+            "couple_sway": {"l": "open"}, "thumka": {"l": "open", "r": "open"}, "twirl": {"l": "open", "r": "open"},
+            "slow_twirl": {"l": "open", "r": "open"}, "bhangra_shoulders": {"l": "open", "r": "open"},
+            "retro_twist": {"l": "fist", "r": "fist"}, "shoulder_shimmy": {"l": "open", "r": "open"},
+            "baraat_dance": {"l": "open", "r": "open"}}
+
+
 def motion_pose(name, t, bpm=110, seed=0.0):
     if name in PROCEDURAL:
-        return PROCEDURAL[name](t, bpm, seed)
+        p = PROCEDURAL[name](t, bpm, seed)
+        for sd, shp in SHAPE_OF.get(name, {}).items():
+            if (p.get("shape") or {}).get(sd, "relax") == "relax":
+                shape(p, sd, shp)
+        return p
     clip = load_clip(name)
     if clip is None:
         raise KeyError("unknown motion: %s (not procedural, no assets/motions/%s.json)" % (name, name))
@@ -635,22 +757,33 @@ def mirror_pose(p):
         q[k] = -p.get(k, 0.0)
     for a, b in (("hand_l", "hand_r"), ("foot_l", "foot_r")):
         q[a], q[b] = -p.get(b, 0.0), -p.get(a, 0.0)
+    for a, b in (("fs_l", "fs_r"), ("hs_l", "hs_r")):
+        q[a], q[b] = p.get(b, 1.0), p.get(a, 1.0)
+    sh = p.get("shape") or {}
+    q["shape"] = {"l": sh.get("r", "relax"), "r": sh.get("l", "relax")}
     if "abs" in p:
         ab = p["abs"]
-        q["abs"] = {"arm_l": ab.get("arm_r"), "arm_r": ab.get("arm_l"), "leg_l": ab.get("leg_r"), "leg_r": ab.get("leg_l")}
+        q["abs"] = {"arm_l": ab.get("arm_r"), "arm_r": ab.get("arm_l"), "leg_l": ab.get("leg_r"), "leg_r": ab.get("leg_l"),
+                    "hand_l": ab.get("hand_r"), "hand_r": ab.get("hand_l")}
         q["abs"] = {k: v for k, v in q["abs"].items() if v is not None}
     return q
 
 
 def blend(a, b, k):
-    return {key: a[key] + (b[key] - a[key]) * k for key in KEYS}
+    out = {key: a[key] + (b[key] - a[key]) * k for key in KEYS}
+    out["shape"] = dict((b if k >= 0.5 else a).get("shape") or {"l": "relax", "r": "relax"})
+    return out
 
 
 def pose_at(track, t, bpm=110, seed=0.0, fade=0.3, rest=None):
     """track = [{start, motion}...] sorted -> flat bone deltas for this rig (`rest` = rest_angles(rig)).
     Cross-fades `fade` s into each new motion, then adds follow-through (skirt and dupatta lag the hips / torso)."""
     def seg_pose(seg, tt):
-        p = motion_pose(seg["motion"], tt - seg["start"], bpm, seed)
+        sd = seed + 1.37 * seg["start"]                 # every line / listening stretch gestures a little differently
+        if seg.get("beats") and seg["motion"] in BEAT_MOTIONS:
+            p = PROCEDURAL[seg["motion"]](tt - seg["start"], bpm, sd, beats=seg["beats"])
+        else:
+            p = motion_pose(seg["motion"], tt - seg["start"], bpm, sd if seg["motion"] in VARIED else seed)
         return mirror_pose(p) if seg.get("mirror") else p
 
     def raw(tt):
@@ -671,4 +804,7 @@ def pose_at(track, t, bpm=110, seed=0.0, fade=0.3, rest=None):
     lag = raw(max(0.0, t - 0.1))
     p["skirt"] += 0.6 * (lag["hips"] - p["hips"]) + 0.4 * (lag["root_rot"] - p["root_rot"])
     p["dupatta"] += 0.7 * (lag["torso"] - p["torso"]) + 0.5 * (lag["root_rot"] - p["root_rot"])
+    for s_ in "lr":                                     # the wrist leads, the hand follows (overlapping action)
+        turn = (lag["upper_arm_" + s_] + lag["forearm_" + s_]) - (p["upper_arm_" + s_] + p["forearm_" + s_])
+        p["hand_" + s_] += max(-14.0, min(14.0, 0.45 * turn))
     return p

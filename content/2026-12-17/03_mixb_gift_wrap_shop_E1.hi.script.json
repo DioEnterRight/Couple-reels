@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "gift_box"
+      }
     },
     {
       "line": "दिल वाला।",
@@ -152,7 +155,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "मुझे अख़बार में गिफ़्ट मिलेगा? आज का?",

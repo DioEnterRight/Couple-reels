@@ -172,7 +172,10 @@
         "abhishek": "laugh_bounce"
       },
       "move": "slow_push",
-      "button": true
+      "button": true,
+      "hold": {
+        "vidhi": "popcorn_tub"
+      }
     }
   ],
   "crowd": {

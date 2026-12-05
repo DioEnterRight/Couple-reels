@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Aunty ne aag laga di",
-      "set": "corridor",
+      "set": "banquet_hall",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

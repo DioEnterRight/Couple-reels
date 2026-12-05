@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Dholki ke gaane",
-      "set": "corridor",
+      "set": "banquet_hall",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

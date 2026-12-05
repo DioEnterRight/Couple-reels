@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Shagun kitna?",
-      "set": "palace_gate",
+      "set": "palace_lawn",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Pehli nazar mein…",
-      "set": "restaurant",
+      "set": "park",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
@@ -109,10 +109,7 @@
         "abhishek": "happy",
         "vidhi": "love"
       },
-      "motion": {
-        "abhishek": "talk",
-        "vidhi": "sway"
-      },
+      "duet": "heart",
       "card": "cta",
       "card_text": "Save karo",
       "move": "pull_out",
@@ -130,8 +127,8 @@
     "hearts"
   ],
   "end_motion": {
-    "vidhi": "sway",
-    "abhishek": "couple_sway"
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
   },
-  "look": "C2"
+  "look": "C1"
 }

@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "mehendi_cone"
+      }
     },
     {
       "line": "कितना क्यूट! सब ताली बजा रहे हैं।",
@@ -152,7 +155,10 @@
       "fx": [
         "confetti"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "प्रैक्टिस के लिए घुटनों पे पैड लगाऊँगा।",

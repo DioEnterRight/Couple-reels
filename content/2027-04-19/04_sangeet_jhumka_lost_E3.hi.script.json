@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Jhumka kho gaya!",
-      "set": "banquet_hall",
+      "set": "corridor",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

@@ -2,6 +2,7 @@
 import datetime
 import json
 import math
+import re
 import os
 import sys
 import tempfile
@@ -299,7 +300,8 @@ def motions_finite_and_mirror_involution():
         for t in (0.0, 0.37, 1.9):
             p = motions.motion_pose(name, t, 120)
             r = motions.resolve(p)
-            assert all(math.isfinite(v) for v in r.values()), name
+            assert all(math.isfinite(v) for k, v in r.items() if k != "shape"), name
+            assert set(r["shape"]) == {"l", "r"}, name
             m2 = motions.mirror_pose(motions.mirror_pose(p))
             assert motions.resolve(m2) == r, name
 
@@ -619,22 +621,202 @@ def hands_stay_in_front_of_the_body():
     for who, look in (("abhishek", "V2"), ("vidhi", "V1"), ("abhishek", "C1"), ("vidhi", "E2")):
         rig = read_json(os.path.join(REPO, "assets", "characters", who, "build", look, "rig.json"))
         rest = motions.rest_angles(rig)
-        hands = {p["name"]: p for p in rig["parts"] if p["name"] in ("hand_l", "hand_r")}
-        head = next(p for p in rig["parts"] if p["name"] == "head")
+        parts = {p["name"]: p for p in rig["parts"]}
+        head = parts["head"]
         sh, neck = abs(rig["joints"]["shoulder_l"][0]), rig["joints"]["neck"][1]
         for name in CONVERSATION_MOVES:
             for k in range(45):
                 pose = motions.resolve(motions.motion_pose(name, k * 0.1, 110, 0.4), rest)
                 wb = preview2d.world_bones(rig, pose)
+                shown = preview2d.hands_drawn(rig, pose)
                 for side, sign in (("l", 1), ("r", -1)):
-                    hp = hands["hand_" + side]
-                    bx, bz, ba = wb[hp["bone"]]
-                    piv = rig["bones"][hp["bone"]]["pivot"]
-                    ox, oz = preview2d.rot((hp["cx"] - piv[0], hp["cz"] - piv[1]), ba)
-                    x, z = bx + ox, bz + oz
+                    hp = parts[next(n for n in shown if n.startswith("hand_" + side))]
+                    x, z, _, _, _ = preview2d.part_xform(rig, pose, wb, hp)
                     lim = head["w"] / 2 + 0.06 if z > neck - 0.05 else sh + 0.10
                     assert x * sign <= lim, "%s %s: %s's %s hand %.2f m out at %.1f s (limit %.2f)" % (
                         who, look, name, side, x * sign, k * 0.1, lim)
+
+
+
+HAND_LOOKS = (("abhishek", "C1"), ("vidhi", "C2"), ("abhishek", "F1"), ("vidhi", "E3"))
+
+
+@test
+def hands_move_like_people():
+    """Dec 2026 (user: "hands a very big issue ... this time hand issue must be stopped"). Researched rules, checked
+    on every talk line and listening stretch: the talking hand comes FORWARD (foreshortened) with an open palm, it is
+    never a forearm laid flat across the belly; strokes land just before the stressed words; the two hands never
+    mirror each other (no twinning); a resting hand is relaxed (fingers curled), never the flat spread hand; lines
+    differ (lead hand and stroke rhythm change per line)."""
+    import motions
+    import preview2d
+    shapes = ("relax", "palm", "point", "fist", "aim")
+    for who, look in HAND_LOOKS:
+        rig = read_json(os.path.join(REPO, "assets", "characters", who, "build", look, "rig.json"))
+        names = {p["name"] for p in rig["parts"]}
+        for sd in "lr":
+            for shp in shapes:
+                assert "hand_%s_%s" % (sd, shp) in names, (who, look, sd, shp)
+    leads = set()
+    for line in range(24):
+        seed = 0.4 + 1.37 * line * 2.9
+        beats = [0.3, 0.9, 1.6, 2.4]
+        for k in range(8, 30):
+            t = k * 0.1
+            p = motions.m_talk(t, 110, seed, beats)
+            assert "palm" in p["shape"].values(), (line, t, p["shape"])
+            for sd in "lr":
+                up, fa = p["abs"]["arm_" + sd]
+                flat_across = -205 < fa < -155 and p["fs_" + sd] > 0.75
+                assert not flat_across, "line %d: %s forearm flat across the belly (%.0f, fs %.2f)" % (line, sd, fa, p["fs_" + sd])
+                if p["shape"][sd] == "palm":
+                    assert p["fs_" + sd] < 0.7, "a gesturing forearm must come forward (fs %.2f)" % p["fs_" + sd]
+            l, r = p["abs"]["arm_l"], p["abs"]["arm_r"]
+            twin = abs(l[0] - r[0]) + abs(l[1] - r[1]) + 100 * abs(p["fs_l"] - p["fs_r"])
+            assert twin > 3 or p["shape"]["l"] != p["shape"]["r"], "twinned hands (line %d, %.1f s)" % (line, t)
+        leads.add(next(sd for sd in "rl" if motions.m_talk(1.0, 110, seed, beats)["shape"][sd] == "palm"))
+        for b in beats:                                                  # the stroke apex sits just before the word
+            e_at, _ = motions.strokes(b - 0.08, seed, beats)
+            e_late, _ = motions.strokes(b + 0.4, seed, beats)
+            assert e_at > 0.55 and e_at > e_late, (line, b, e_at, e_late)
+    assert leads == {"l", "r"}, "every line gestures with the same hand"
+    idle = [motions.m_idle(1.0, 110, 0.37 + i * 1.37) for i in range(12)]
+    assert all(set(p["shape"].values()) == {"relax"} for p in idle)       # resting hands are relaxed, never flat
+    assert len({round(p["abs"]["arm_l"][1]) for p in idle} | {round(p["abs"]["arm_r"][1]) for p in idle}) > 2
+    for sd in "lr":                                                         # idle arms hang soft, not across the body
+        assert all(p["abs"]["arm_" + sd][1] > -140 for p in idle)
+
+
+
+@test
+def sound_design_events_and_mix():
+    """sfx.py: whoosh on whip cuts, pop + ding on the hook card, the fx cues have sounds, the listener's reaction sits
+    in a gap (never on a spoken word), quiet days get no stings / laughs, no animal sounds anywhere; the full mix
+    (voice + sfx duck the music, room bed under) is a valid ffmpeg graph"""
+    import shutil
+    import subprocess
+    import music
+    import sfx
+    cfg = load("sfx")
+    bad = {"bird", "birds", "dog", "cat", "cow", "cricket", "crickets", "rooster", "chirp", "bark", "moo"}
+    assert not bad & set(re.findall(r"[a-z]+", json.dumps({k: v for k, v in cfg.items() if k != "_doc"}).lower())), \
+        "animal sounds in data/sfx.json"
+    plan = {"seconds": 12.0, "video_id": "t", "shots": [
+        {"name": "two_shot", "start": 0.0, "end": 3.0, "set": "restaurant/C"},
+        {"name": "close_vidhi", "start": 3.0, "end": 5.0, "set": "restaurant/C", "trans": "whip"},
+        {"name": "close_abhishek", "start": 5.0, "end": 7.0, "set": "restaurant/C", "react": True,
+         "react_who": "abhishek", "react_expr": "laugh"}],
+        "overlays": [{"kind": "hook", "start": 0.0, "end": 2.5}, {"kind": "cta", "start": 8.0, "end": 10.0}],
+        "fx_cues": [{"start": 1.0, "kind": "hearts"}, {"start": 2.0, "kind": "confetti"}], "characters": []}
+    words = [{"start": 4.9, "end": 5.3, "beat": 2}, {"start": 7.2, "end": 7.6, "beat": 3}]
+    ev = sfx.plan_events(plan, {}, words, cfg)
+    names = [e[1] if isinstance(e[1], str) else e[1][0] for e in ev]
+    for want in ("whoosh", "pop", "ding", "heart_pop", "popper", "voice"):
+        assert want in names, (want, names)
+    log, amb = sfx.render(plan, {}, words, cfg)
+    react = [x for x in log if "abhishek" in x]
+    assert react, log
+    t = float(react[0].split()[0])
+    assert not any(w["start"] - 0.06 < t + 0.2 and w["end"] + 0.06 > t for w in words), (t, words)
+    quiet = sfx.plan_events(plan, {"music_mood": "reflective"}, words, cfg)
+    assert not any(isinstance(e[1], tuple) or e[1] in ("popper", "boing", "scratch", "sad_trombone") for e in quiet)
+    assert amb == "cafe"
+    if shutil.which("ffmpeg"):
+        with tempfile.TemporaryDirectory() as td:
+            ins = []
+            for k in ("voice", "music", "sfx", "amb"):
+                f = os.path.join(td, k + ".wav")
+                subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "sine=f=440:d=3", f], check=True)
+                ins += ["-i", f]
+            g = music.mix_filter_full({"voice": 0, "music": 1, "sfx": 2, "amb": 3}, 3.0, -14)
+            subprocess.run(["ffmpeg", "-v", "error"] + ins + ["-filter_complex", g, "-map", "[aout]", os.path.join(td, "o.wav")], check=True)
+
+
+@test
+def music_vocals_and_voice_tags():
+    """the music has an original sung layer (choir 'ooh/aah' or 'ah' chops) and Gemini performs laughs / gasps / sighs
+    (inline tags: <gasp> on 3.8, [gasp] on 3.1), at most 3 a reel, never on the CTA, none on quiet days"""
+    import music
+    import numpy as np
+    import voice_gemini as vg
+    for inst in ("choir_ooh", "choir_aah", "vox"):
+        y = music.note(inst, 64, 1.0)
+        assert np.isfinite(y).all() and np.abs(y).max() > 0.05, inst
+    moods = load("music")["moods"]
+    assert sum(1 for m in moods.values() if m.get("vocal")) >= 10
+    a, info = music.compose("eid_soft", 8.0, "t")
+    assert np.isfinite(a).all() and a.shape[0] > 0
+    cfg = dict(load("voices")["gemini"])
+    beats = [{"speaker": "vidhi", "line": "x", "expr": {"vidhi": "surprised"}},
+             {"speaker": "abhishek", "line": "x", "expr": {"abhishek": "laugh"}},
+             {"speaker": "vidhi", "line": "x", "expr": {"vidhi": "pout"}},
+             {"speaker": "abhishek", "line": "x", "expr": {"abhishek": "surprised"}},
+             {"speaker": "vidhi", "line": "x", "card": "cta", "expr": {"vidhi": "laugh"}}]
+    tags = vg.inline_tags(cfg, beats)
+    assert tags[:3] == ["<gasp>", "<chuckle>", "<sigh>"] and tags[3] == "" and tags[4] == "", tags
+    assert vg.inline_tags(dict(cfg, model="gemini-3.1-flash-tts-preview"), beats)[0] == "[gasp]"
+    assert vg.inline_tags(cfg, [dict(b, _quiet=True) for b in beats]) == [""] * 5
+
+
+@test
+def props_follow_the_script_and_new_places():
+    """the prop director hands the speaker the thing they talk about (chai at the tapri, popcorn in the cinema), only
+    where it belongs and only when the episode has no props of its own; generic restaurant talks play at the chai
+    tapri or in the park; the new sets and props exist"""
+    import content
+    raw = [{"speaker": "vidhi", "rom": "Ek aur chai?"}, {"speaker": "abhishek", "rom": "Haan."}]
+    assert content.auto_props(raw, "chai_tapri") == "chai_cup" and raw[0]["hold"] == {"vidhi": "chai_cup"}
+    raw = [{"speaker": "vidhi", "rom": "Popcorn lo"}]
+    assert content.auto_props(raw, "boutique") is None                  # popcorn only in the cinema
+    raw = [{"speaker": "vidhi", "rom": "Ek aur chai?", "hold": {"vidhi": "rose"}}]
+    assert content.auto_props(raw, "chai_tapri") is None                # its own props win
+    sets = load("sets")
+    for name in ("chai_tapri", "park"):
+        assert os.path.exists(os.path.join(REPO, "assets", "sets", name, "C.json")), name
+        assert name in sets["casual_sets"] and name in load("music")["casual"] and name in load("look")["sets"]
+    props = load("props")["props"]
+    for name in ("chai_cup", "popcorn_tub", "samosa_plate", "bill_folder", "mehendi_cone", "mic", "ice_cream"):
+        assert os.path.exists(os.path.join(REPO, props[name]["img"])), name
+    where = {content.build(k, datetime.date(2026, 12, 20), 1)["beats"][0].get("set") for k in content.ORDER}
+    assert {"chai_tapri", "park", "restaurant"} <= where
+
+
+@test
+def script_backup_plan():
+    """the scripts never run out: the runway is known, new episodes (tools/writer.py) are checked like hand-written
+    ones and go to the END of the order (no planned day moves), and a rerun is remixed (other look / place)"""
+    import importlib
+    import content
+    import episodes
+    import writer
+    n, first = writer.runway(datetime.date(2026, 12, 5))
+    assert n > 30 and first > datetime.date(2027, 1, 1), (n, first)
+    order0 = list(content.ORDER)
+    path = os.path.join(episodes.DIR, "auto_testrun.txt")
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("= auto_testrun_01 | Chai pe charcha | chai_tapri | E1\nV hook: Abhishek, ek aur chai? | Ek aur chai?\n"
+                    "A shy/laugh: Teesri ho jayegi.\nV p teasing/laugh: Toh? Sardi hai.\nA s love/shy: Tumhare saath sab achha.\n"
+                    "V s love/smile: Sach.\nV cta: Tum din mein kitni chai peete ho? Comment karo! | Kitni chai?\nA btn: Bhaiya, do aur.\n")
+        importlib.reload(episodes)
+        c2 = importlib.reload(content)
+        assert c2.ORDER[:len(order0)] == order0 and c2.ORDER[-1] == "auto_testrun_01"
+        ok, why = writer.accept(open(path, encoding="utf-8").read().splitlines(), datetime.date(2027, 1, 10))
+        assert ok, why
+    finally:
+        os.unlink(path)
+        importlib.reload(episodes)
+        importlib.reload(content)
+    bl = writer.blocks("```\n= auto_x_01 | T | park | E1\nV hook: Hi | Hi\nnoise\nA: Haan.\n```")
+    assert bl == [["= auto_x_01 | T | park | E1", "V hook: Hi | Hi", "A: Haan."]]
+    k = next(k for k in content.ORDER if content.build(k, datetime.date(2026, 12, 20), 1)["beats"][0].get("set") in ("chai_tapri", "park"))
+    i = content.ORDER.index(k)
+    d1 = next(d for d in (datetime.date(2026, 12, 4) + datetime.timedelta(days=j) for j in range(400))
+              if k in content.plan_day(d))
+    d2 = next(d for d in (d1 + datetime.timedelta(days=j) for j in range(1, 400)) if k in content.plan_day(d))
+    assert content.cycle_of(k, d2) == content.cycle_of(k, d1) + 1, (i, d1, d2)
+    s1, s2 = content.build(k, d1, 1), content.build(k, d2, 1)
+    assert s1["beats"][0]["set"] != s2["beats"][0]["set"]                     # the rerun plays somewhere else
 
 
 if __name__ == "__main__":

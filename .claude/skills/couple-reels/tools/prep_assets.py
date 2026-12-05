@@ -12,6 +12,8 @@ Identity parts come from base/; an outfit may override hand_l / hand_r (bangles,
 """
 import os
 import sys
+import re  # noqa: E402
+HAND_SUFFIX = re.compile(r"_(fist|point|namaste|relax|palm|aim)$")      # hand shapes share the hand bone and z
 
 from PIL import Image
 
@@ -93,8 +95,8 @@ def prep(who, outfit):
         box = (max(0, box[0] - pad), max(0, box[1] - pad), min(canvas[0], box[2] + pad), min(canvas[1], box[3] + pad))
         im.crop(box).save(os.path.join(out, name + ".png"), optimize=True)
         slot = name.split("_")[0] if name.split("_")[0] in FACE_SLOTS else None
-        bone = "head" if slot else rig["part_bone"].get(name.replace("_fist", "").replace("_point", "").replace("_namaste", ""), "torso")
-        zkey = slot or name.replace("_fist", "").replace("_point", "").replace("_namaste", "")
+        bone = "head" if slot else rig["part_bone"].get(HAND_SUFFIX.sub("", name), "torso")
+        zkey = slot or HAND_SUFFIX.sub("", name)
         z = z_order.index(zkey) if zkey in z_order else z_order.index("torso")
         c = m(((box[0] + box[2]) / 2, (box[1] + box[3]) / 2))
         parts.append({"name": name, "file": name + ".png", "bone": bone, "slot": slot, "z": z,

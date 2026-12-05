@@ -38,6 +38,12 @@ def render(body, defs=""):
 
 def save(layers, folder):
     os.makedirs(folder, exist_ok=True)
+    layers = dict(layers)
+    for side in "lr":                     # every hand also in its other shapes (relax / palm / point / fist)
+        h = layers.get("hand_" + side)
+        if h and h[0] in _HAND_ARGS:
+            for shp in HAND_SHAPES:
+                layers.setdefault("hand_%s_%s" % (side, shp), hand_layer(shape=shp, **_HAND_ARGS[h[0]]))
     for name, (body, defs) in layers.items():
         render(body, defs).save(os.path.join(folder, name + ".png"), compress_level=6)
 
@@ -594,10 +600,63 @@ def blush_layer(b):
     return s, defs
 
 
-def hand_layer(b, side, bangles=(), mehendi=False, ring=False, kalava=False, nails=None):
-    """a real (cartoon) hand: palm, four slightly spread fingers with knuckle creases and nails, a bent thumb.
-    Drawn pointing down from the wrist, turned along the forearm. Thumb sits on the body side (never mirrored art:
-    the right hand is the left hand's mirror only in its own local frame)."""
+HAND_SHAPES = ("relax", "palm", "point", "fist", "aim")      # + the plain open hand ("hand_l" / "hand_r")
+_HAND_ARGS = {}                                       # layer svg -> its hand_layer() arguments (save() adds the shapes)
+
+
+def _hand_geometry(shape, rf):
+    """per hand shape, in the hand's own frame (wrist at 0,0, the hand hanging down +y, thumb on -x):
+    palm outline, fingers [(knuckle, tip, r_knuckle, r_tip)], thumb segments, extra ink marks.
+    References (Dec 2026 research): a resting hand is never flat - the fingers curl gently, grouped (middle, ring and
+    little together, the index floating a little); gesturing hands show the palm (palm up = open, casual); a fist
+    and a point read by their knuckles."""
+    if shape == "relax":            # relaxed: gentle curl, fingers grouped, shorter in view, the thumb resting along
+        palm = "M -40 -8 C -46 30 -50 74 -46 108 C -28 122 26 122 46 106 C 50 72 48 30 42 -8 Z"
+        fingers = [((-31, 104), (-36, 162), 12.5 * rf, 11 * rf), ((-10, 112), (-12, 176), 13 * rf, 11.5 * rf),
+                   ((11, 110), (10, 170), 12.5 * rf, 11 * rf), ((30, 100), (30, 152), 11 * rf, 10 * rf)]
+        thumb = [((-36, 34), (-56, 84), 16 * rf, 14 * rf), ((-56, 84), (-46, 120), 14 * rf, 12 * rf)]
+        marks = ["M -26 132 q 12 7 24 0", "M -2 140 q 12 7 24 0", "M 20 132 q 10 6 20 0"]          # curl creases
+        return palm, fingers, thumb, marks
+    if shape == "palm":             # palm up, open, fingers toward the camera (foreshortened): the explaining hand
+        palm = "M -42 -6 C -56 30 -60 70 -52 100 C -30 120 32 120 54 98 C 62 66 56 28 44 -6 Z"
+        fingers = [((-36, 98), (-48, 140), 13 * rf, 12 * rf), ((-12, 108), (-16, 156), 13.5 * rf, 12.5 * rf),
+                   ((12, 108), (14, 152), 13 * rf, 12 * rf), ((34, 96), (44, 134), 11.5 * rf, 10.5 * rf)]
+        thumb = [((40, 30), (72, 70), 16 * rf, 14 * rf), ((72, 70), (78, 104), 14 * rf, 12 * rf)]   # turned out
+        marks = ["M -40 70 C -10 58 20 58 44 66", "M -38 50 C -14 40 10 42 30 50", "M 30 20 C 8 40 4 70 10 96"]
+        return palm, fingers, thumb, marks
+    if shape == "point":            # index straight out, the other three curled into the palm, thumb over them
+        palm = "M -40 -8 C -46 26 -48 64 -44 94 C -26 108 26 108 44 92 C 48 62 48 26 42 -8 Z"
+        fingers = [((-30, 92), (-34, 200), 12.5 * rf, 10.5 * rf), ((-6, 100), (-6, 120), 13 * rf, 13 * rf),
+                   ((14, 98), (14, 116), 12.5 * rf, 12.5 * rf), ((32, 90), (32, 106), 11 * rf, 11 * rf)]
+        thumb = [((-36, 34), (-30, 80), 16 * rf, 14 * rf), ((-30, 80), (0, 96), 14 * rf, 12 * rf)]
+        marks = ["M -18 116 L 40 112"]
+        return palm, fingers, thumb, marks
+    if shape == "aim":              # pointing AT the camera: the fist from the front, the index fingertip toward us
+        palm = "M -42 -8 C -48 26 -50 66 -46 96 C -28 112 28 112 46 94 C 50 62 48 26 42 -8 Z"
+        fingers = [((-12, 96), (-14, 128), 18 * rf, 20 * rf), ((10, 100), (10, 120), 13.5 * rf, 13.5 * rf),
+                   ((28, 96), (28, 114), 12 * rf, 12 * rf), ((-34, 90), (-34, 106), 11 * rf, 11 * rf)]
+        thumb = [((-40, 36), (-40, 80), 16 * rf, 14 * rf), ((-40, 80), (-30, 104), 14 * rf, 12.5 * rf)]
+        marks = ["M -2 108 L 40 104", "M -14 140 m -9 0 a 9 7 0 1 0 18 0 a 9 7 0 1 0 -18 0"]
+        return palm, fingers, thumb, marks
+    if shape == "fist":             # a soft fist: four knuckles in a row, thumb across the front
+        palm = "M -42 -8 C -48 26 -50 66 -46 96 C -28 112 28 112 46 94 C 50 62 48 26 42 -8 Z"
+        fingers = [((-30, 96), (-30, 118), 13 * rf, 13 * rf), ((-9, 102), (-9, 124), 13.5 * rf, 13.5 * rf),
+                   ((12, 100), (12, 122), 13 * rf, 13 * rf), ((31, 92), (31, 112), 11.5 * rf, 11.5 * rf)]
+        thumb = [((-38, 36), (-34, 84), 16 * rf, 14 * rf), ((-34, 84), (4, 100), 14 * rf, 12.5 * rf)]
+        marks = ["M -40 108 L 40 104", "M -20 96 l 0 22", "M 2 100 l 0 22", "M 22 98 l 0 20"]
+        return palm, fingers, thumb, marks
+    palm = "M -40 -8 C -46 30 -52 76 -50 116 C -30 128 30 128 52 112 C 54 74 50 30 42 -8 Z"      # open (the original)
+    fingers = [((-34, 112), (-38, 196), 12.5 * rf, 10 * rf), ((-11, 120), (-11, 222), 13 * rf, 10.5 * rf),
+               ((12, 118), (15, 210), 12.5 * rf, 10 * rf), ((33, 108), (40, 180), 11 * rf, 9 * rf)]
+    thumb = [((-36, 34), (-62, 92), 16 * rf, 14 * rf), ((-62, 92), (-54, 134), 14 * rf, 11.5 * rf)]
+    return palm, fingers, thumb, []
+
+
+def hand_layer(b, side, bangles=(), mehendi=False, ring=False, kalava=False, nails=None, shape="open"):
+    """a real (cartoon) hand: palm, fingers with knuckle creases and nails, a bent thumb. Drawn pointing down from the
+    wrist, turned along the forearm. Thumb sits on the body side (never mirrored art: the right hand is the left
+    hand's mirror only in its own local frame). shape: open (default), relax, palm, point, fist - save() writes all
+    of them next to every hand (hand_l_relax.png ...) and the renderer picks one per motion."""
     w = b.J["wrist_" + side]
     e = b.J["elbow_" + side]
     ang = -math.degrees(math.atan2(w[0] - e[0], w[1] - e[1]))
@@ -605,45 +664,67 @@ def hand_layer(b, side, bangles=(), mehendi=False, ring=False, kalava=False, nai
     sx = k if side == "l" else -k
     f = b.sex == "f"
     rf = 1.0 if f else 1.12                                   # finger thickness
-    palm = path("M -40 -8 C -46 30 -52 76 -50 116 C -30 128 30 128 52 112 C 54 74 50 30 42 -8 Z")
-    fingers = [((-34, 112), (-38, 196), 12.5 * rf, 10 * rf),    # index
-               ((-11, 120), (-11, 222), 13 * rf, 10.5 * rf),    # middle
-               ((12, 118), (15, 210), 12.5 * rf, 10 * rf),      # ring
-               ((33, 108), (40, 180), 11 * rf, 9 * rf)]         # little
-    thumb = limb((-36, 34), (-62, 92), 16 * rf, 14 * rf) + limb((-62, 92), (-54, 134), 14 * rf, 11.5 * rf)
-    shapes = [palm] + thumb
+    palm_d, fingers, thumb_seg, marks = _hand_geometry(shape, rf)
+    thumb = []
+    for a_, b_, ra, rb in thumb_seg:
+        thumb += limb(a_, b_, ra, rb)
+    shapes = [path(palm_d)] + thumb
     for a_, b_, ra, rb in fingers:
         shapes += limb(a_, b_, ra, rb)
     s = [outlined(shapes, b.skin)]
     sh = darker(b.skin_sh, 0.15)
-    for (a_, b_, ra, rb), (a2, b2, _, _) in zip(fingers[:-1], fingers[1:]):     # gaps between fingers
-        mx0, my0 = (a_[0] + a2[0]) / 2, max(a_[1], a2[1]) + 18
-        mx1, my1 = (b_[0] + b2[0]) / 2, min(b_[1], b2[1]) - 6
-        s.append('<path d="M %.1f %.1f L %.1f %.1f" stroke="%s" stroke-width="5" stroke-linecap="round"/>' % (mx0, my0, mx1, my1, INK))
-    for a_, b_, ra, rb in fingers:                                               # knuckle creases + nails
-        kx, ky = lerp(a_, b_, 0.48)
-        s.append('<path d="M %.1f %.1f q %.1f 5 %.1f 0" stroke="%s" stroke-width="3.5" fill="none" opacity="0.6"/>' % (kx - ra * 0.6, ky, ra * 0.6, ra * 1.2, sh))
-        nx_, ny_ = lerp(a_, b_, 0.9)
-        s.append('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" opacity="%.2f"/>' % (nx_, ny_, rb * 0.62, rb * 0.82, nails or "#ffffff", 0.75 if nails else 0.4))
-    s.append('<path d="M -24 70 C -28 96 -36 116 -45 128" stroke="%s" stroke-width="5" fill="none" stroke-linecap="round"/>' % INK)     # thumb / index split
-    s.append('<path d="M -36 40 C -22 64 -10 84 -6 104" stroke="%s" stroke-width="4" fill="none" opacity="0.45"/>' % sh)                 # thumb-pad crease
-    s.append('<ellipse cx="-58" cy="128" rx="7" ry="9" fill="%s" opacity="%.2f" transform="rotate(20 -58 128)"/>' % (nails or "#ffffff", 0.75 if nails else 0.4))
+    nail_op = 0.75 if nails else 0.4
+    if shape == "open":
+        for (a_, b_, ra, rb), (a2, b2, _, _) in zip(fingers[:-1], fingers[1:]):     # gaps between fingers
+            mx0, my0 = (a_[0] + a2[0]) / 2, max(a_[1], a2[1]) + 18
+            mx1, my1 = (b_[0] + b2[0]) / 2, min(b_[1], b2[1]) - 6
+            s.append('<path d="M %.1f %.1f L %.1f %.1f" stroke="%s" stroke-width="5" stroke-linecap="round"/>' % (mx0, my0, mx1, my1, INK))
+    elif shape in ("relax", "palm"):
+        for (a_, b_, ra, rb), (a2, b2, _, _) in zip(fingers[:-1], fingers[1:]):     # fingers touching (grouped)
+            mx0, my0 = (a_[0] + a2[0]) / 2, max(a_[1], a2[1]) + 14
+            mx1, my1 = (b_[0] + b2[0]) / 2, min(b_[1], b2[1]) - 2
+            s.append('<path d="M %.1f %.1f L %.1f %.1f" stroke="%s" stroke-width="4.5" stroke-linecap="round"/>' % (mx0, my0, mx1, my1, INK))
+    if shape == "palm":                                                          # the palm side: lighter, finger pads
+        s.append('<path d="%s" fill="%s" opacity="0.35"/>' % (palm_d, b.skin_hi))
+        for a_, b_, ra, rb in fingers:
+            s.append('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" opacity="0.45"/>' % (b_[0], b_[1] - rb * 0.2, rb * 0.7, rb * 0.6, b.skin_hi))
+    elif shape in ("open", "relax", "point"):
+        for i, (a_, b_, ra, rb) in enumerate(fingers):                              # knuckle creases + nails
+            if shape == "point" and i:
+                continue
+            kx, ky = lerp(a_, b_, 0.48)
+            s.append('<path d="M %.1f %.1f q %.1f 5 %.1f 0" stroke="%s" stroke-width="3.5" fill="none" opacity="0.6"/>' % (kx - ra * 0.6, ky, ra * 0.6, ra * 1.2, sh))
+            nx_, ny_ = lerp(a_, b_, 0.9)
+            s.append('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" opacity="%.2f"/>' % (nx_, ny_, rb * 0.62, rb * 0.82, nails or "#ffffff", nail_op))
+    for m_ in marks:
+        s.append('<path d="%s" stroke="%s" stroke-width="4.5" fill="none" stroke-linecap="round" opacity="%s"/>' % (
+            m_, INK if shape in ("fist", "point", "aim") else sh, "0.9" if shape in ("fist", "point", "aim") else "0.7"))
+    if shape == "open":
+        s.append('<path d="M -24 70 C -28 96 -36 116 -45 128" stroke="%s" stroke-width="5" fill="none" stroke-linecap="round"/>' % INK)     # thumb / index split
+        s.append('<path d="M -36 40 C -22 64 -10 84 -6 104" stroke="%s" stroke-width="4" fill="none" opacity="0.45"/>' % sh)                 # thumb-pad crease
+        s.append('<ellipse cx="-58" cy="128" rx="7" ry="9" fill="%s" opacity="%.2f" transform="rotate(20 -58 128)"/>' % (nails or "#ffffff", nail_op))
+    elif shape == "relax":
+        s.append('<path d="M -26 66 C -30 88 -36 104 -42 114" stroke="%s" stroke-width="4.5" fill="none" stroke-linecap="round"/>' % INK)
     s.append('<ellipse cx="14" cy="56" rx="22" ry="30" fill="%s" opacity="0.25"/>' % b.skin_hi)
     if mehendi:
         m = "#8a3a1c"
-        s.append('<g fill="none" stroke="%s" stroke-width="4"><circle cx="2" cy="60" r="24"/><circle cx="2" cy="60" r="10" fill="%s"/>'
-                 '<path d="M -40 104 C -14 114 18 114 44 102 M -36 14 C -12 24 14 24 38 12"/></g>' % (m, m)
-                 + "".join('<circle cx="%.1f" cy="%.1f" r="5" fill="%s"/>' % (2 + math.cos(a) * 38, 60 + math.sin(a) * 38, m) for a in [i * math.pi / 4 for i in range(8)])
-                 + "".join('<path d="M %.1f %.1f L %.1f %.1f" stroke="%s" stroke-width="4"/><circle cx="%.1f" cy="%.1f" r="7" fill="%s"/>'
-                           % (a_[0], a_[1] + 16, lerp(a_, b_, 0.7)[0], lerp(a_, b_, 0.7)[1], m, b_[0], b_[1] - 4, m) for a_, b_, _, _ in fingers))
+        s.append('<g fill="none" stroke="%s" stroke-width="4"><circle cx="2" cy="56" r="24"/><circle cx="2" cy="56" r="10" fill="%s"/>'
+                 '<path d="M -36 14 C -12 24 14 24 38 12"/></g>' % (m, m)
+                 + "".join('<circle cx="%.1f" cy="%.1f" r="5" fill="%s"/>' % (2 + math.cos(a) * 38, 56 + math.sin(a) * 38, m) for a in [i * math.pi / 4 for i in range(8)])
+                 + ("".join('<path d="M %.1f %.1f L %.1f %.1f" stroke="%s" stroke-width="4"/><circle cx="%.1f" cy="%.1f" r="7" fill="%s"/>'
+                            % (a_[0], a_[1] + 16, lerp(a_, b_, 0.7)[0], lerp(a_, b_, 0.7)[1], m, b_[0], b_[1] - 4, m) for a_, b_, _, _ in fingers)
+                    if shape in ("open", "relax") else ""))
     if ring:
-        rx_, ry_ = lerp(fingers[2][0], fingers[2][1], 0.32)
+        rx_, ry_ = lerp(fingers[2][0], fingers[2][1], 0.32 if shape in ("open", "relax", "palm") else 0.0)
         s.append('<rect x="%.1f" y="%.1f" width="30" height="10" rx="5" fill="#d8b45a" stroke="%s" stroke-width="3"/>' % (rx_ - 15, ry_ - 5, INK))
     for i, (col, rx, h) in enumerate(bangles):
         s.append('<ellipse cx="0" cy="%d" rx="%d" ry="%d" fill="%s" stroke="%s" stroke-width="3"/>' % (-14 + i * 13, rx * 0.84, h, col, INK))
     if kalava:
         s.append('<ellipse cx="0" cy="-10" rx="48" ry="8" fill="#c8102e" stroke="%s" stroke-width="3"/><ellipse cx="0" cy="3" rx="47" ry="5" fill="#e2a400"/>' % INK)
-    return '<g transform="translate(%d %d) rotate(%.2f) scale(%.3f %.3f)">%s</g>' % (w[0], w[1], ang, sx, k, "".join(s)), ""
+    out = ('<g transform="translate(%d %d) rotate(%.2f) scale(%.3f %.3f)">%s</g>' % (w[0], w[1], ang, sx, k, "".join(s)), "")
+    if shape == "open":
+        _HAND_ARGS[out[0]] = dict(b=b, side=side, bangles=tuple(bangles), mehendi=mehendi, ring=ring, kalava=kalava, nails=nails)
+    return out
 
 
 

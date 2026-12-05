@@ -65,6 +65,16 @@ inner hand (his left, her right); idle / talk become hold / hold_talk while the 
 A face gesture with the prop hand (facepalm / whisper with her right hand, think, popcorn, blow kiss, phone) becomes
 the hold too, and a raised prop (kite: `hold_up`) keeps the arm up - a prop never sweeps over a face.
 
+## Everyday sets (date life; casual, variant C) - `art/sets/everyday.py`
+| set | time | what is in it | inserts |
+|---|---|---|---|
+| chai_tapri | evening | a street corner: chai stall (kettle, jars, "GARAM CHAI" board), chaat cart, stools, string lights, shop fronts | stall, cart, kettle |
+| park | day | trees, a paved path, flower beds, a fountain, a kulfi cart, a bench, lamp posts, the city far | fountain, cart, bench, flowers |
+
+Restaurant episodes that never mention the restaurant play here (`data/sets.json` relocate). Everyday hand props:
+chai_cup, popcorn_tub, samosa_plate, bill_folder, mehendi_cone, jalebi_plate, gulab_jamun_bowl, shopping_bag,
+menu_card, mic, movie_tickets, book, ice_cream, puchka_plate - handed out by the prop director (`data/props.json` auto).
+
 ## Festival sets (24 Dec - Apr; casual sets, variant F) - `art/sets/festive.py`
 | set | time | what is in it | look |
 |---|---|---|---|

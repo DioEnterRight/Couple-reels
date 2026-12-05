@@ -153,7 +153,10 @@
         "vidhi": "laugh_bounce"
       },
       "move": "slow_push",
-      "button": true
+      "button": true,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     }
   ],
   "crowd": {

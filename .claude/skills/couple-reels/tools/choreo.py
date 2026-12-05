@@ -96,6 +96,7 @@ class Dance:
         now, lag = self.sample(c), self.sample(c - self.lag)
         p = {k: 0.0 for k in KEYS}
         p["flip"] = 1.0
+        p["shape"] = {"l": "open", "r": "open"}                         # dancing hands are open, alive
         for s in SCALAR:
             p[s] = now[s]
         p["head"] = lag["head"]                                         # head arrives a moment late

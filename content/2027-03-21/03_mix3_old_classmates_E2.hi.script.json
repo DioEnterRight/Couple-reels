@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "School reunion",
-      "set": "palace_lawn",
+      "set": "palace_gate",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

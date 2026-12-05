@@ -96,7 +96,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "vidhi": "gift_box"
+      }
     },
     {
       "line": "मतलब क्लासिक। क्लासिक हमेशा इन होता है।",
@@ -152,7 +155,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "मम्मी को मत बताना। क्लासिक वाला।",
@@ -183,5 +189,5 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "look": "C1"
+  "look": "C2"
 }

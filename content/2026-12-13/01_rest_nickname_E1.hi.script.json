@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Contact name reveal",
-      "set": "restaurant",
+      "set": "chai_tapri",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
@@ -78,7 +78,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "vidhi": "chai_cup"
+      }
     },
     {
       "line": "चाय? क्यों?",
@@ -161,17 +164,17 @@
         "vidhi": "happy",
         "abhishek": "love"
       },
-      "motion": {
-        "vidhi": "talk",
-        "abhishek": "sway"
-      },
+      "duet": "heart",
       "card": "cta",
       "card_text": "Contact name?",
       "move": "pull_out",
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "नहीं। रोशनी। धूप वाली रोशनी।",
@@ -199,8 +202,8 @@
     "hearts"
   ],
   "end_motion": {
-    "vidhi": "sway",
-    "abhishek": "couple_sway"
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
   },
   "look": "C1"
 }

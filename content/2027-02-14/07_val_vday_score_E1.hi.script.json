@@ -112,7 +112,10 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "handheld"
+      "move": "handheld",
+      "hold": {
+        "abhishek": "choco_bar"
+      }
     },
     {
       "line": "पाँच। चॉकलेट पिघली हुई थी।",
@@ -187,7 +190,10 @@
         "heart_burst"
       ],
       "crowd_focus": "soft",
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "अभिषेक और विधि को कितने नंबर दोगे? कमेंट करो!",

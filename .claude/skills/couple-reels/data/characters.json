@@ -90,12 +90,18 @@
     },
     "base_optional": [
       "blush",
-      "hand_l_fist",
-      "hand_r_fist",
+      "hand_l_relax",
+      "hand_r_relax",
+      "hand_l_palm",
+      "hand_r_palm",
       "hand_l_point",
       "hand_r_point",
+      "hand_l_fist",
+      "hand_r_fist",
       "hand_l_namaste",
-      "hand_r_namaste"
+      "hand_r_namaste",
+      "hand_l_aim",
+      "hand_r_aim"
     ],
     "outfit_required": [
       "torso",
@@ -121,9 +127,20 @@
       "hand_l",
       "hand_r",
       "back_view",
-      "three_quarter"
+      "three_quarter",
+      "hand_l_relax",
+      "hand_r_relax",
+      "hand_l_palm",
+      "hand_r_palm",
+      "hand_l_point",
+      "hand_r_point",
+      "hand_l_fist",
+      "hand_r_fist",
+      "hand_l_aim",
+      "hand_r_aim"
     ],
-    "_hide_doc": "An outfit may list parts that are fully covered (e.g. thighs under a lehenga) in outfits/<outfit>/outfit.json {\"hide\": [\"thigh_l\", ...]}; covered parts may then be omitted."
+    "_hide_doc": "An outfit may list parts that are fully covered (e.g. thighs under a lehenga) in outfits/<outfit>/outfit.json {\"hide\": [\"thigh_l\", ...]}; covered parts may then be omitted.",
+    "_hand_doc": "Hands come in shapes: hand_l / hand_r = open; hand_<side>_relax (resting, fingers gently curled and grouped), _palm (palm up, the explaining gesture), _point, _fist, _aim (pointing AT the camera: fist from the front, the fingertip toward us). art/chibi/kit.py save() writes every shape next to each hand; the renderer draws the one the motion asks for (pose['shape'])."
   },
   "joints": {
     "_doc": "joints.json per character: pixel coordinates (x right, y DOWN, canvas origin top-left) of these joints in the A-pose canvas. Same for every outfit (body shape is locked).",

@@ -96,7 +96,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "चाय भी चलेगी। तुम्हारी ख़ुशी में सब मीठा है।",

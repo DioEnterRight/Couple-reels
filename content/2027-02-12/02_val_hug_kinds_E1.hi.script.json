@@ -130,7 +130,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "vidhi": "shopping_bag"
+      }
     },
     {
       "line": "वो हग नहीं, मजबूरी है।",
@@ -166,7 +169,10 @@
         "hearts"
       ],
       "crowd_focus": "soft",
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "तुम्हारा फ़ेवरेट हग कौन-सा है? कमेंट करो!",

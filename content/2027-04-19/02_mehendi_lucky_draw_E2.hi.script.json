@@ -133,7 +133,10 @@
         "hearts"
       ],
       "crowd_focus": "soft",
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "शादी के लकी ड्रॉ में तुमने क्या जीता? कमेंट करो!",
@@ -152,7 +155,10 @@
       "fx": [
         "sparkle_burst"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "मिक्सर घर ले जाने के लिए अब एक और कैब चाहिए।",

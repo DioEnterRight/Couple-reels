@@ -65,6 +65,28 @@
       "look_left": "warm and natural",
       "look_right": "warm and natural"
     },
-    "cta_style": "talking straight to the viewers, upbeat"
+    "cta_style": "talking straight to the viewers, upbeat",
+    "inline_tags": {
+      "_doc": "Gemini performs these sounds at the start of the speaker's line (tools/voice_gemini.py inline_tags): expression -> tag (or per character). Gemini 3.8 Flash TTS tags: laugh laughter chuckle chuckles giggle snicker sigh sighs gasp groan tsk breath exhales phew whispers cheer...",
+      "enabled": true,
+      "max_per_reel": 3,
+      "speaker": {
+        "laugh": {
+          "vidhi": "giggle",
+          "abhishek": "chuckle"
+        },
+        "excited": "laugh",
+        "shy": {
+          "vidhi": "giggle"
+        },
+        "surprised": "gasp",
+        "pout": "sigh",
+        "emotional": "sigh",
+        "playful": {
+          "vidhi": "giggle",
+          "abhishek": "chuckle"
+        }
+      }
+    }
   }
 }

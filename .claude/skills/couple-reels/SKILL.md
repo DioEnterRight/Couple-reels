@@ -35,7 +35,9 @@ python3 $T/animatic.py out/X/plan.json out/X/raw --scale 1.0          # the 3D s
 python3 $T/fx.py out/X/plan.json out/X/raw out/X/fx                   # grade, glow, particles, transitions
 python3 $T/finish.py out/X/plan.json out/X/fx out/X.mp4               # cards, Hinglish subtitles, voice, end card
 # (reel.py runs voice -> retime.py (cuts dead air, rewrites out/X/script.json) -> make_plan on the retimed script)
-# then music.py track (original music for that reel, timed to its plan) -> finish.py mixes it under the voice
+# then music.py track (original music for that reel, timed to its plan, with a sung choir / 'ah' layer) and
+# sfx.py track (whooshes, pops, comic stings, the listener's laugh / giggle / gasp in the pause, a room bed per set)
+# -> finish.py: voice + effects duck the music, the room bed sits under, -14 LUFS
 # python3 $T/music.py onto old.mp4 out/X/plan.json new.mp4 --script out/X/script.json   # add music to a finished reel
 python3 $T/post_instagram.py out/X.mp4 --caption-file c.txt            # IG_ACCESS_TOKEN + IG_USER_ID
 ```
@@ -73,6 +75,26 @@ the owner's request only: Dikshit (7 Jan, @dikshit_bagrecha) and the creator Jin
 invented facts about them; no other real person. Faith days (Ramzan, Eid, Shivratri, Good Friday, Ram Navami,
 Mahavir Jayanti) are warm and respectful: no jokes about the faith or the fast, Good Friday has no punchline and calm
 music; no religious figures drawn, no slogans. Moon-sighting dates (Ramzan, Eid) move in `festivals.json`.
+
+**Hands (Dec 2026, owner: "this time the hand issue must be stopped"):** researched rules, in code and in tests
+(`hands_move_like_people`, `hands_stay_in_front_of_the_body`): a talking hand comes FORWARD (the forearm drawn shorter -
+foreshortened, `fore()`), palm up (the explaining hand), in front of the torso, strokes landing just before the stressed
+words (word onsets from the voice, `motions.strokes`); one hand leads per line (right / left / both, never twinned);
+resting hands are relaxed (curled fingers - `hand_*_relax`), a held prop is gripped (`_fist`), a hand pointing at the
+viewer comes at the lens (`_aim`). Never a forearm laid flat across the belly, never a hand flung out sideways.
+Hand shapes: `art/chibi/kit.py` (relax, palm, point, fist, aim + the open hand); the motion says which (`shape()`).
+
+**Sound (Dec 2026):** `tools/sfx.py` (all synthesised, `data/sfx.json`), vocal reactions from the Gemini pack
+(`tools/reactions.py`, one request, `assets/audio/reactions/`) or synthesised; Gemini also performs inline `<laugh>`
+`<gasp>` `<sigh>` in the lines (`data/voices.json` inline_tags). No animal sounds, ever.
+
+**More places + props:** `chai_tapri` (evening street chai stall + chaat cart) and `park` (`art/sets/everyday.py`);
+generic restaurant talks play there (`data/sets.json` relocate). The prop director (`content.auto_props`,
+`data/props.json` auto) hands the speaker what they talk about (chai, popcorn, samose, the bill, mehendi, kulfi, mic...).
+
+**When the scripts run out (`tools/writer.py`):** runway = days of new episodes left (printed daily; a GitHub issue under
+30); under 21 days Gemini writes new episodes, each checked like a hand-written one, appended to the END of the order
+(`data/episodes/auto_*.txt`); without new ones the order repeats, remixed (other look, other place, new music).
 
 ## Where things are
 | need | read / use |

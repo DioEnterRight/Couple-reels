@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "bill_folder"
+      }
     },
     {
       "line": "नहीं, मैं दूँगा।",
@@ -202,5 +205,5 @@
     "vidhi": "sway",
     "abhishek": "couple_sway"
   },
-  "look": "C2"
+  "look": "C1"
 }

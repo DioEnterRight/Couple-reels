@@ -429,6 +429,62 @@
         "#E3B94F",
         "#FFFFFF"
       ]
+    },
+    "chai_tapri": {
+      "grade": {
+        "contrast": 1.05,
+        "saturation": 1.1,
+        "warmth": 0.08,
+        "shadow_tint": [
+          8,
+          0,
+          14
+        ],
+        "lift": 8
+      },
+      "glow": 0.32,
+      "vignette": 0.2,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          5
+        ]
+      ],
+      "palette": [
+        "#FFC861",
+        "#B0261E",
+        "#2E6B8A",
+        "#FFE29A"
+      ]
+    },
+    "park": {
+      "grade": {
+        "contrast": 1.03,
+        "saturation": 1.1,
+        "warmth": 0.03,
+        "shadow_tint": [
+          0,
+          6,
+          10
+        ],
+        "lift": 10
+      },
+      "glow": 0.2,
+      "vignette": 0.12,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          4
+        ]
+      ],
+      "palette": [
+        "#6DBB63",
+        "#FFB3C7",
+        "#7EC3F0",
+        "#FFC93C"
+      ]
     }
   },
   "outfits": {

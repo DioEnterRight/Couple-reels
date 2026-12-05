@@ -509,6 +509,312 @@
         0.5,
         0.92
       ]
+    },
+    "chai_cup": {
+      "img": "assets/sets/props/hand/chai_cup.png",
+      "w_m": 0.11,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "popcorn_tub": {
+      "img": "assets/sets/props/hand/popcorn_tub.png",
+      "w_m": 0.2,
+      "h_m": 0.26,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "samosa_plate": {
+      "img": "assets/sets/props/hand/samosa_plate.png",
+      "w_m": 0.32,
+      "h_m": 0.18,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "bill_folder": {
+      "img": "assets/sets/props/hand/bill_folder.png",
+      "w_m": 0.18,
+      "h_m": 0.26,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "mehendi_cone": {
+      "img": "assets/sets/props/hand/mehendi_cone.png",
+      "w_m": 0.06,
+      "h_m": 0.22,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.35
+      ]
+    },
+    "jalebi_plate": {
+      "img": "assets/sets/props/hand/jalebi_plate.png",
+      "w_m": 0.32,
+      "h_m": 0.18,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "gulab_jamun_bowl": {
+      "img": "assets/sets/props/hand/gulab_jamun_bowl.png",
+      "w_m": 0.24,
+      "h_m": 0.17,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "shopping_bag": {
+      "img": "assets/sets/props/hand/shopping_bag.png",
+      "w_m": 0.3,
+      "h_m": 0.42,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.06
+      ]
+    },
+    "menu_card": {
+      "img": "assets/sets/props/hand/menu_card.png",
+      "w_m": 0.2,
+      "h_m": 0.28,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.88
+      ]
+    },
+    "mic": {
+      "img": "assets/sets/props/hand/mic.png",
+      "w_m": 0.07,
+      "h_m": 0.26,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.7
+      ]
+    },
+    "movie_tickets": {
+      "img": "assets/sets/props/hand/movie_tickets.png",
+      "w_m": 0.16,
+      "h_m": 0.12,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.4,
+        0.75
+      ]
+    },
+    "book": {
+      "img": "assets/sets/props/hand/book.png",
+      "w_m": 0.18,
+      "h_m": 0.24,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "ice_cream": {
+      "img": "assets/sets/props/hand/ice_cream.png",
+      "w_m": 0.09,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.82
+      ]
+    },
+    "puchka_plate": {
+      "img": "assets/sets/props/hand/puchka_plate.png",
+      "w_m": 0.3,
+      "h_m": 0.17,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    }
+  },
+  "auto": {
+    "_doc": "the prop director (tools/content.py auto_props): an episode with NO prop tags of its own gets ONE prop - the first line whose words name it (word -> prop), if the scene's set is one where it belongs; the speaker holds it from that line to the end of the scene (a set change or a dance ends it). Never in palace sets for street food, never on quiet days.",
+    "words": {
+      "chai": "chai_cup",
+      "kulhad": "chai_cup",
+      "popcorn": "popcorn_tub",
+      "samosa": "samosa_plate",
+      "samose": "samosa_plate",
+      "bill": "bill_folder",
+      "mehendi": "mehendi_cone",
+      "jalebi": "jalebi_plate",
+      "jalebiyan": "jalebi_plate",
+      "rasgulla": "gulab_jamun_bowl",
+      "gulab jamun": "gulab_jamun_bowl",
+      "shopping": "shopping_bag",
+      "menu": "menu_card",
+      "mic": "mic",
+      "ticket": "movie_tickets",
+      "tickets": "movie_tickets",
+      "kitaab": "book",
+      "kulfi": "ice_cream",
+      "golgappe": "puchka_plate",
+      "golgappa": "puchka_plate",
+      "puchka": "puchka_plate",
+      "panipuri": "puchka_plate",
+      "selfie": "phone",
+      "gift": "gift_box",
+      "chocolate": "choco_bar",
+      "teddy": "teddy"
+    },
+    "sets": {
+      "chai_cup": [
+        "restaurant",
+        "chai_tapri",
+        "park",
+        "home",
+        "boutique",
+        "palace",
+        "mandap",
+        "banquet_hall",
+        "corridor",
+        "palace_lawn",
+        "palace_courtyard",
+        "palace_gate"
+      ],
+      "popcorn_tub": [
+        "cinema"
+      ],
+      "samosa_plate": [
+        "restaurant",
+        "chai_tapri",
+        "home",
+        "palace_lawn",
+        "banquet_hall",
+        "palace_courtyard"
+      ],
+      "bill_folder": [
+        "restaurant",
+        "valentine_cafe"
+      ],
+      "mehendi_cone": [
+        "palace_lawn",
+        "palace_courtyard",
+        "palace_gate"
+      ],
+      "jalebi_plate": [
+        "chai_tapri",
+        "palace_lawn",
+        "banquet_hall",
+        "palace_courtyard",
+        "home"
+      ],
+      "gulab_jamun_bowl": [
+        "banquet_hall",
+        "palace_lawn",
+        "palace_courtyard",
+        "restaurant",
+        "home"
+      ],
+      "shopping_bag": [
+        "boutique",
+        "gift_shop",
+        "park"
+      ],
+      "menu_card": [
+        "restaurant"
+      ],
+      "mic": [
+        "banquet_hall",
+        "corridor",
+        "varmala_stage",
+        "palace_courtyard"
+      ],
+      "movie_tickets": [
+        "cinema"
+      ],
+      "book": [
+        "park",
+        "home"
+      ],
+      "ice_cream": [
+        "park",
+        "chai_tapri"
+      ],
+      "puchka_plate": [
+        "chai_tapri"
+      ],
+      "phone": [
+        "*"
+      ],
+      "gift_box": [
+        "*"
+      ],
+      "choco_bar": [
+        "*"
+      ],
+      "teddy": [
+        "boutique",
+        "gift_shop",
+        "home",
+        "park"
+      ]
     }
   }
 }

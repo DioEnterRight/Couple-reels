@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "popcorn_tub"
+      }
     },
     {
       "line": "ट्रेलर बहुत लंबे थे।",

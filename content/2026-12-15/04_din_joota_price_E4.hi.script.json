@@ -110,7 +110,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "abhishek": "phone"
+      }
     },
     {
       "line": "सेल्फ़ी से कौन मानेगा?",
@@ -168,7 +171,10 @@
       "fx": [
         "sparkle_burst"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "सालियों ने सेल्फ़ी ले ली। पैसे भी ले लिए।",

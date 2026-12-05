@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Dadi ne bulaya",
-      "set": "varmala_stage",
+      "set": "palace_gate",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

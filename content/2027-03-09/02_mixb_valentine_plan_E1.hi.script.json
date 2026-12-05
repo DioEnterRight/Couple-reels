@@ -117,7 +117,10 @@
         "hearts"
       ],
       "crowd_focus": "soft",
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "gulab_jamun_bowl"
+      }
     },
     {
       "line": "तुम? ख़ुद?",
@@ -186,5 +189,5 @@
     "vidhi": "sway",
     "abhishek": "couple_sway"
   },
-  "look": "C2"
+  "look": "C1"
 }

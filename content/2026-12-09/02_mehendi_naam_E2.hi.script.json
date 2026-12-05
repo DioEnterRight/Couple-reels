@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "mehendi_cone"
+      }
     },
     {
       "line": "मैं ढूँढ लूँगा। दो सेकंड।",
@@ -166,7 +169,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "अभी तक नहीं मिला।",

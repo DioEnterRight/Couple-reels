@@ -1,0 +1,26 @@
+# The vocal reaction pack (laughs, giggles, gasps, sighs, hmm, aww) in Vidhi's and Abhishek's own Gemini voices:
+# ONE request, committed to assets/audio/reactions/. Run it once (Actions -> reactions pack -> Run workflow); the
+# daily job also makes it by itself the first time it finds it missing. Needs the repo secret GEMINI_API_KEY.
+name: reactions pack
+on:
+  workflow_dispatch:
+    inputs:
+      force: {description: "redo the takes (yes/no)", required: false, default: "no"}
+permissions:
+  contents: write
+jobs:
+  pack:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install numpy scipy soundfile
+      - name: Make the pack
+        env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+        run: python3 .claude/skills/couple-reels/tools/reactions.py $([ "${{ inputs.force }}" = "yes" ] && echo --force)
+      - name: Commit
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add assets/audio/reactions || true
+          git diff --cached --quiet || { git commit -m "Reaction pack: Gemini laughs, giggles, gasps, sighs"; git push; }

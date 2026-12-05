@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "shopping_bag"
+      }
     },
     {
       "line": "सिर्फ़ ज़रूरी चीज़ें, अभिषेक।",
@@ -198,7 +201,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "और हाँ, बिल तुम्हारे नाम पे है।",

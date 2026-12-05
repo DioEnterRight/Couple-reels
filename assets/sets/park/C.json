@@ -1,0 +1,254 @@
+{
+ "name": "park",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/ev_park_back.png",
+   "p00": [
+    -50,
+    30,
+    14
+   ],
+   "p10": [
+    50,
+    30,
+    14
+   ],
+   "p01": [
+    -50,
+    30,
+    -6
+   ],
+   "order": 30
+  },
+  {
+   "img": "assets/sets/tex/ev_grass.png",
+   "p00": [
+    -14,
+    30,
+    0.0
+   ],
+   "p10": [
+    14,
+    30,
+    0.0
+   ],
+   "p01": [
+    -14,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/val_hedge_l.png",
+   "p00": [
+    -9,
+    -10,
+    2.2
+   ],
+   "p10": [
+    -9,
+    24,
+    2.2
+   ],
+   "p01": [
+    -9,
+    -10,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/val_hedge_r.png",
+   "p00": [
+    9,
+    24,
+    2.2
+   ],
+   "p10": [
+    9,
+    -10,
+    2.2
+   ],
+   "p01": [
+    9,
+    24,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/ev_tree_0.png",
+   "x": -5.5,
+   "y": 4.0,
+   "h": 4.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_tree_1.png",
+   "x": 5.8,
+   "y": 5.0,
+   "h": 4.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_tree_2.png",
+   "x": -7.0,
+   "y": 10.0,
+   "h": 3.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_tree_0.png",
+   "x": 7.2,
+   "y": 12.0,
+   "h": 4.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_tree_1.png",
+   "x": -4.5,
+   "y": 16.0,
+   "h": 4.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_tree_2.png",
+   "x": 4.8,
+   "y": 18.0,
+   "h": 3.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_fountain.png",
+   "x": 0,
+   "y": 9.0,
+   "h": 1.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_bench.png",
+   "x": -3.0,
+   "y": 2.2,
+   "h": 1.05,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_kulfi_cart.png",
+   "x": 3.6,
+   "y": 3.0,
+   "h": 2.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_flower_bed_0.png",
+   "x": -2.6,
+   "y": 5.5,
+   "h": 0.55,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_flower_bed_1.png",
+   "x": 2.7,
+   "y": 6.0,
+   "h": 0.55,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_flower_bed_0.png",
+   "x": -2.8,
+   "y": 12.5,
+   "h": 0.55,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_flower_bed_1.png",
+   "x": 2.9,
+   "y": 13.0,
+   "h": 0.55,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -3.4,
+   "y": 8.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 3.4,
+   "y": 8.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -3.4,
+   "y": 15.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 3.4,
+   "y": 15.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -8,
+    -3.6
+   ],
+   "y": [
+    5,
+    16
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    3.8,
+    8
+   ],
+   "y": [
+    6,
+    16
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

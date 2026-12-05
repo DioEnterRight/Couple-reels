@@ -44,7 +44,10 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "push_in"
+      "move": "push_in",
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "शायरी में पराठा?",
@@ -152,7 +155,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "जज ने पूरा पॉइंट दिया। पराठा के लिए।",

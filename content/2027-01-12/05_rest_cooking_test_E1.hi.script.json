@@ -76,7 +76,10 @@
         "vidhi": "talk",
         "abhishek": "idle"
       },
-      "move": "handheld"
+      "move": "handheld",
+      "hold": {
+        "vidhi": "chai_cup"
+      }
     },
     {
       "line": "सिर्फ़ चाय?",

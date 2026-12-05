@@ -44,7 +44,10 @@
         "abhishek": "talk",
         "vidhi": "eat_popcorn"
       },
-      "move": "push_in"
+      "move": "push_in",
+      "hold": {
+        "abhishek": "popcorn_tub"
+      }
     },
     {
       "line": "और सैड सीन पे रोने वाला कौन?",

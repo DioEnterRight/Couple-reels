@@ -19,7 +19,7 @@ import camera  # noqa: E402
 import motions  # noqa: E402
 import stage3d as S3  # noqa: E402
 from common import REPO, build_dir, read_json  # noqa: E402
-from preview2d import face_choice, rot, world_bones  # noqa: E402
+from preview2d import face_choice, hands_drawn, part_shown, part_xform, rot, world_bones  # noqa: E402
 
 _PART = {}
 _PART_BYTES = [0]
@@ -30,8 +30,16 @@ def rp(p):
     return p if os.path.isabs(p) else os.path.join(REPO, p)
 
 
-def part_img(path, k):
-    """part image scaled by k (cached per 1 % step)"""
+def part_img(path, k, sx=1.0, sy=1.0):
+    """part image scaled by k (cached per 1 % step); sx / sy stretch it (foreshortened forearm, nearer hand)"""
+    if abs(sx - 1.0) > 1e-3 or abs(sy - 1.0) > 1e-3:
+        sx, sy = round(sx * 50) / 50, round(sy * 50) / 50            # 2 % steps keep the cache small
+        key = (path, round(k, 3), sx, sy)
+        if key not in _PART:
+            im = part_img(path, k)
+            _PART[key] = im.resize((max(1, int(im.width * sx)), max(1, int(im.height * sy))), Image.BICUBIC)
+            _PART_BYTES[0] += _PART[key].width * _PART[key].height * 4
+        return _PART[key]
     kk = round(k, 3)
     key = (path, kk)
     if key not in _PART:
@@ -67,16 +75,16 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
     flip = pose.get("flip", 1.0)
     k = ppm * rig["metres_per_px"]
 
+    shown_hands = hands_drawn(rig, pose)
+
     def centre(p):
-        bx, bz, ba = wb[p["bone"]]
-        piv = rig["bones"][p["bone"]]["pivot"]
-        off = rot((p["cx"] - piv[0], p["cz"] - piv[1]), ba)
-        return bx + off[0], bz + off[1]
+        x, z, _, _, _ = part_xform(rig, pose, wb, p)
+        return x, z
 
     hold_at, hold_xy = None, None
     if held:
         meta, inner = held
-        hands = {p["name"]: p for p in rig["parts"] if p["name"] in ("hand_l", "hand_r")}
+        hands = {p["name"][:6]: p for p in rig["parts"] if p["name"] in shown_hands}
         if meta.get("mode") == "chest" and len(hands) == 2:
             (ax, az), (bx_, bz_) = centre(hands["hand_l"]), centre(hands["hand_r"])
             hold_xy, hold_at = ((ax + bx_) / 2, (az + bz_) / 2), "upper_arm_r"
@@ -97,23 +105,18 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
         layer.alpha_composite(im, (int(round(X - gx * im.width)), int(round(Y - gy * im.height))))
 
     for p in rig["parts"]:
-        if hold_at and p["name"] == hold_at:
+        if hold_at and (p["name"] == hold_at or p["name"].startswith(hold_at + "_")):
             draw_prop()
             hold_at = None
-        if p["slot"] and p["name"] != "%s_%s" % (p["slot"], face[p["slot"]]):
+        if not part_shown(p, face, shown_hands):
             continue
-        if p["name"] == "blush" and not face.get("blush"):
-            continue
-        if "_" in p["name"] and p["name"].rsplit("_", 1)[1] in ("fist", "point", "namaste"):
-            continue
-        bx, bz, ba = wb[p["bone"]]
-        cx, cz = centre(p)
+        cx, cz, ba, sx, sy = part_xform(rig, pose, wb, p)
         X = fx + cx * ppm * flip
         Y = fy - cz * ppm
         r = max(p["w"], p["h"]) * ppm
         if X + r < 0 or X - r > W or Y + r < 0 or Y - r > H:
             continue
-        im = part_img(os.path.join(folder, p["file"]), k)
+        im = part_img(os.path.join(folder, p["file"]), k, sx, sy)
         if abs(flip - 1.0) > 1e-3:
             im = im.resize((max(1, int(im.width * abs(flip))), im.height), Image.BILINEAR)
             if flip < 0:

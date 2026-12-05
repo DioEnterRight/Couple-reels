@@ -117,7 +117,10 @@
         "hearts"
       ],
       "crowd_focus": "soft",
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "jalebi_plate"
+      }
     },
     {
       "line": "शादी में हलवाई से दोस्ती की है कभी? कमेंट करो!",
@@ -136,7 +139,10 @@
       "fx": [
         "sparkle_burst"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "अब मैं भी जाती हूँ। तुम्हारी गर्लफ़्रेंड हूँ ना।",

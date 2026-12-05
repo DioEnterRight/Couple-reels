@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "mehendi_cone"
+      }
     },
     {
       "line": "मैं खिलाता हूँ।",
@@ -152,7 +155,10 @@
       "fx": [
         "confetti"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "आंटी भी लाइन में लग गई। उनके हाथ में भी मेहंदी है।",

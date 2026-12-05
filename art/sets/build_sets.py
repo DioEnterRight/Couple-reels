@@ -16,6 +16,7 @@ import palace  # noqa: E402
 import props as PR  # noqa: E402
 import valentine as VA  # noqa: E402
 import festive as FE  # noqa: E402
+import everyday as EV  # noqa: E402
 from setkit import OUT, REPO  # noqa: E402
 
 _done = {}
@@ -690,10 +691,24 @@ def eid_lane(variant="F", tod="night"):
     S.write()
 
 
+def chai_tapri(variant="C", tod="night"):
+    """date life (evening): a street-corner chai stall and a chaat cart - chai, samose, golgappe, the bill"""
+    S = Set("chai_tapri", variant, tod, kind="casual", clear="#3C3F7A")
+    EV.chai_tapri(S, tex, prop, FE, PR)
+    S.write()
+
+
+def park(variant="C", tod="day"):
+    """date life (day): a city park - trees, a fountain, flower beds, a kulfi cart, benches"""
+    S = Set("park", variant, tod, kind="casual", clear="#7EC3F0")
+    EV.park(S, tex, prop, VA, PR)
+    S.write()
+
+
 def hand_props():
     """the props they hold (rose, bouquet, ring box, chocolates, teddy, kite, pichkari, diya...) -> assets/sets/props/hand/"""
     out = {}
-    for name, (fn, kw) in list(VA.HAND_PROPS.items()) + list(FE.HAND_PROPS.items()):
+    for name, (fn, kw) in list(VA.HAND_PROPS.items()) + list(FE.HAND_PROPS.items()) + list(EV.HAND_PROPS.items()):
         sp = fn(**kw)
         path = os.path.join(OUT, "props", "hand", name + ".png")
         if not os.path.exists(path) or REBUILD:
@@ -717,9 +732,10 @@ def main(args):
             ("varmala", lambda: varmala("E4", "day")), ("mandap", lambda: mandap("E5", "night")),
             ("restaurant", restaurant), ("cinema", cinema), ("cinema", cinema_screen), ("boutique", boutique),
             ("valentine rose_garden", rose_garden), ("valentine rooftop", rooftop), ("valentine gift_shop", gift_shop),
-            ("valentine cafe", valentine_cafe), ("valentine festival hand_props", hand_props),
+            ("valentine cafe", valentine_cafe), ("valentine festival everyday hand_props", hand_props),
             ("festival home", home), ("festival christmas", christmas_home), ("festival kite", kite_terrace),
-            ("festival holi", holi_gali), ("festival party", party_terrace), ("festival eid", eid_lane)]
+            ("festival holi", holi_gali), ("festival party", party_terrace), ("festival eid", eid_lane),
+            ("everyday chai_tapri", chai_tapri), ("everyday park", park)]
     for key, fn in jobs:
         if not only or any(o in key for o in only):
             fn()

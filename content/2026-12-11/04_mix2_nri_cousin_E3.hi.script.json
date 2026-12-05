@@ -44,7 +44,10 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "push_in"
+      "move": "push_in",
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "और तुमने क्या बोला?",
@@ -136,7 +139,10 @@
       "fx": [
         "confetti"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "अब वो मुझे भी ब्रो बोलता है।",

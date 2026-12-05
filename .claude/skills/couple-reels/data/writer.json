@@ -1,0 +1,10 @@
+{
+  "_doc": "tools/writer.py - the backup plan when the scripts run out. runway = days of NEW episodes left (then the order repeats, remixed). warn_days: the daily job opens a GitHub issue under this. min_days: under this the daily job asks Gemini (GEMINI_API_KEY) for per_run new episodes (max_requests calls), checks each like a hand-written one and appends the good ones to data/episodes/auto_<date>.txt (the END of the posting order). model: a Gemini text model name, or auto (the newest Flash text model the key can use). examples: real episodes shown to the model as the house style.",
+  "warn_days": 30,
+  "min_days": 21,
+  "per_run": 14,
+  "max_requests": 3,
+  "temperature": 0.9,
+  "model": "auto",
+  "examples": ["talk_phone_wallpaper", "cin_interval_samosa", "mehendi_cousin"]
+}

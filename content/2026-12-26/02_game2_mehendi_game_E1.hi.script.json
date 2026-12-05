@@ -96,7 +96,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "vidhi": "gulab_jamun_bowl"
+      }
     },
     {
       "line": "दोनों गोल और मीठे हैं।",
@@ -152,7 +155,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "तीसरा गेस। काजू कतली। चकोर है।",

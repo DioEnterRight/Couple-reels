@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Light chali gayi!",
-      "set": "banquet_hall",
+      "set": "corridor",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

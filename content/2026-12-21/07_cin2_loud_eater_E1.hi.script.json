@@ -78,7 +78,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "vidhi": "popcorn_tub"
+      }
     },
     {
       "line": "पॉपकॉर्न की आवाज़ सॉफ़्ट होती है। क्लासी।",

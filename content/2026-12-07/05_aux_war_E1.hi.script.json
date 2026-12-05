@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Car mein aux kiske paas?",
-      "set": "restaurant",
+      "set": "chai_tapri",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
@@ -172,10 +172,7 @@
         "abhishek": "happy",
         "vidhi": "love"
       },
-      "motion": {
-        "abhishek": "talk",
-        "vidhi": "sway"
-      },
+      "duet": "heart",
       "card": "cta",
       "card_text": "Aux kiske paas?",
       "move": "pull_out",
@@ -210,8 +207,8 @@
     "hearts"
   ],
   "end_motion": {
-    "vidhi": "sway",
-    "abhishek": "couple_sway"
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
   },
   "look": "C1"
 }

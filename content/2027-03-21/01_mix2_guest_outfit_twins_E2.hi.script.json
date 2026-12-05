@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Twin moment",
-      "set": "palace_lawn",
+      "set": "palace_gate",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

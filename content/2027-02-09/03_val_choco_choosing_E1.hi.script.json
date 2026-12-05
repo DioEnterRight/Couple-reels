@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "choco_bar"
+      }
     },
     {
       "line": "ये बहुत इम्पॉर्टेंट डिसीज़न है।",
@@ -171,7 +174,10 @@
       "fx": [
         "sparkle_burst"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "अब तक नहीं चुनी। दुकान बंद हो रही है।",

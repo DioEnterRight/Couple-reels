@@ -111,7 +111,10 @@
         "abhishek": "talk",
         "vidhi": "eat_popcorn"
       },
-      "move": "drift"
+      "move": "drift",
+      "hold": {
+        "abhishek": "popcorn_tub"
+      }
     },
     {
       "line": "तो सॉरी किसने बोला?",

@@ -1,5 +1,5 @@
 {
-  "_doc": "Original background music, made in code by tools/music.py (no samples, no stock tracks: nothing to license, no copyright claims). One mood per look (looks.json music_mood) or casual set. Drum rows: 16 steps per bar, '.' rest, 'o' soft, 'x' normal, 'X' accent. bass: [step, semitones above the chord root, length in steps]. Degrees = chords per bar as scale degrees (0 = I). Gains in dB inside the music; finish.py ducks the whole track under the voice. Balance (measured): music ~15 dB under the voice while someone talks, ~7 dB under in the pauses. A festival day may set its own mood (data/festivals.json music, e.g. patriotic for Republic Day, reflective for Good Friday).",
+  "_doc": "Original background music, made in code by tools/music.py (no samples, no stock tracks: nothing to license, no copyright claims). One mood per look (looks.json music_mood) or casual set. Drum rows: 16 steps per bar, '.' rest, 'o' soft, 'x' normal, 'X' accent. bass: [step, semitones above the chord root, length in steps]. Degrees = chords per bar as scale degrees (0 = I). Gains in dB inside the music; finish.py ducks the whole track under the voice. Balance (measured): music ~15 dB under the voice while someone talks, ~7 dB under in the pauses. A festival day may set its own mood (data/festivals.json music, e.g. patriotic for Republic Day, reflective for Good Friday). vocal: an original synthesised voice layer - choir_ooh / choir_aah (a soft choir on the chords, every N bars) or vox (sung 'ah' chops on the given 16th steps); mix.vox its level.",
   "enabled": true,
   "level_db": -5,
   "duck": {
@@ -22,7 +22,9 @@
     "kite_terrace": "festive_dhol",
     "holi_gali": "holi_masti",
     "party_terrace": "party_night",
-    "eid_lane": "eid_soft"
+    "eid_lane": "eid_soft",
+    "chai_tapri": "lofi_cute",
+    "park": "playful_pop"
   },
   "moods": {
     "upbeat_sport": {
@@ -96,9 +98,17 @@
         "pad": -16,
         "arp": -12,
         "lead": -9,
-        "drone": -18
+        "drone": -18,
+        "vox": -18
       },
-      "reverb": 0.14
+      "reverb": 0.14,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          6,
+          14
+        ]
+      }
     },
     "carnival_fusion": {
       "bpm": 112,
@@ -163,9 +173,17 @@
         "pad": -16,
         "arp": -11,
         "lead": -9,
-        "drone": -18
+        "drone": -18,
+        "vox": -17
       },
-      "reverb": 0.16
+      "reverb": 0.16,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          6,
+          14
+        ]
+      }
     },
     "retro_dance": {
       "bpm": 124,
@@ -252,9 +270,17 @@
         "pad": -15,
         "arp": -12,
         "lead": -10,
-        "drone": -18
+        "drone": -18,
+        "vox": -17
       },
-      "reverb": 0.15
+      "reverb": 0.15,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          2,
+          10
+        ]
+      }
     },
     "shehnai_soft": {
       "bpm": 96,
@@ -357,9 +383,14 @@
         "pad": -10,
         "arp": -10,
         "lead": -9,
-        "drone": -18
+        "drone": -18,
+        "vox": -16
       },
-      "reverb": 0.26
+      "reverb": 0.26,
+      "vocal": {
+        "inst": "choir_aah",
+        "every": 2
+      }
     },
     "lofi_cute": {
       "bpm": 86,
@@ -426,10 +457,18 @@
         "pad": -16,
         "arp": -12,
         "lead": -14,
-        "drone": -18
+        "drone": -18,
+        "vox": -18
       },
       "reverb": 0.2,
-      "master_lp": 6500
+      "master_lp": 6500,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          6,
+          14
+        ]
+      }
     },
     "playful_pop": {
       "bpm": 104,
@@ -495,9 +534,18 @@
         "pad": -16,
         "arp": -12,
         "lead": -11,
-        "drone": -18
+        "drone": -18,
+        "vox": -18
       },
-      "reverb": 0.15
+      "reverb": 0.15,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          2,
+          10,
+          14
+        ]
+      }
     },
     "valentine_pop": {
       "bpm": 100,
@@ -568,9 +616,17 @@
         "pad": -17,
         "arp": -12,
         "lead": -12,
-        "drone": -18
+        "drone": -18,
+        "vox": -17
       },
-      "reverb": 0.18
+      "reverb": 0.18,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          6,
+          14
+        ]
+      }
     },
     "valentine_romantic": {
       "bpm": 78,
@@ -631,9 +687,14 @@
         "pad": -13,
         "arp": -12,
         "lead": -13,
-        "drone": -18
+        "drone": -18,
+        "vox": -16
       },
-      "reverb": 0.26
+      "reverb": 0.26,
+      "vocal": {
+        "inst": "choir_ooh",
+        "every": 2
+      }
     },
     "xmas_bells": {
       "bpm": 112,
@@ -699,9 +760,14 @@
         "pad": -15,
         "arp": -12,
         "lead": -10,
-        "drone": -18
+        "drone": -18,
+        "vox": -16
       },
-      "reverb": 0.22
+      "reverb": 0.22,
+      "vocal": {
+        "inst": "choir_aah",
+        "every": 2
+      }
     },
     "party_night": {
       "bpm": 122,
@@ -772,9 +838,17 @@
         "pad": -15,
         "arp": -12,
         "lead": -10,
-        "drone": -18
+        "drone": -18,
+        "vox": -16
       },
-      "reverb": 0.16
+      "reverb": 0.16,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          3,
+          11
+        ]
+      }
     },
     "festive_dhol": {
       "bpm": 104,
@@ -908,9 +982,19 @@
         "pad": -16,
         "arp": -11,
         "lead": -12,
-        "drone": -18
+        "drone": -18,
+        "vox": -16
       },
-      "reverb": 0.16
+      "reverb": 0.16,
+      "vocal": {
+        "inst": "vox",
+        "steps": [
+          2,
+          6,
+          10,
+          14
+        ]
+      }
     },
     "eid_soft": {
       "bpm": 86,
@@ -961,9 +1045,14 @@
         "pad": -11,
         "arp": -10,
         "lead": -10,
-        "drone": -18
+        "drone": -18,
+        "vox": -16
       },
-      "reverb": 0.26
+      "reverb": 0.26,
+      "vocal": {
+        "inst": "choir_ooh",
+        "every": 1
+      }
     },
     "patriotic": {
       "bpm": 108,
@@ -1028,9 +1117,14 @@
         "pad": -13,
         "arp": -12,
         "lead": -11,
-        "drone": -18
+        "drone": -18,
+        "vox": -15
       },
-      "reverb": 0.2
+      "reverb": 0.2,
+      "vocal": {
+        "inst": "choir_aah",
+        "every": 1
+      }
     },
     "reflective": {
       "bpm": 70,
@@ -1079,10 +1173,15 @@
         "pad": -11,
         "arp": -14,
         "lead": -16,
-        "drone": -18
+        "drone": -18,
+        "vox": -14
       },
       "reverb": 0.3,
-      "master_lp": 6000
+      "master_lp": 6000,
+      "vocal": {
+        "inst": "choir_ooh",
+        "every": 1
+      }
     }
   }
 }

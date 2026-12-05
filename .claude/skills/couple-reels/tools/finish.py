@@ -202,24 +202,18 @@ def main():
         n_in += 1
     filt.append("[%s]format=yuv420p[vout]" % last)
     au = plan.get("audio") or {}
-    voice, music = _path(au.get("voice")), _path(au.get("music"))
     dur = plan["seconds"]
-    if voice:
-        cmd += ["-i", voice]
-        vi = n_in
-        n_in += 1
-    if music:
-        cmd += ["-i", music]
-        mi = n_in
-        n_in += 1
+    ins = {}
+    for k in ("voice", "music", "sfx", "amb"):              # dialogue + effects duck the music; the room bed sits under
+        pth = _path(au.get(k))
+        if pth:
+            cmd += ["-i", pth]
+            ins[k] = n_in
+            n_in += 1
     lufs = au.get("lufs", -14)
-    if voice and music:                      # music ducked under the voice (data/music.json: level + duck)
+    if ins:
         import music as _m
-        mc = load("music")
-        filt.append(_m.mix_filter(vi, mi, dur, mc["duck"], mc["level_db"], lufs))
-    elif voice or music:
-        src = vi if voice else mi
-        filt.append("[%d:a]aresample=48000,apad,atrim=0:%.3f,afade=out:st=%.3f:d=1.0,loudnorm=I=%s:TP=-1.5:LRA=11[aout]" % (src, dur, dur - 1.0, lufs))
+        filt.append(_m.mix_filter_full(ins, dur, lufs))
     else:
         cmd += ["-f", "lavfi", "-t", "%.3f" % dur, "-i", "anullsrc=r=48000:cl=stereo"]
         filt.append("[%d:a]anull[aout]" % n_in)

@@ -25,6 +25,55 @@ def rot(v, deg):
     return (v[0] * math.cos(a) - v[1] * math.sin(a), v[0] * math.sin(a) + v[1] * math.cos(a))
 
 
+def fore_scale(pose, bone):
+    """forearm length on screen (1 = side-on, ~0.45 = pointing at the camera): pose keys fs_l / fs_r"""
+    if bone in ("forearm_l", "forearm_r"):
+        return max(0.35, min(1.0, pose.get("fs_" + bone[-1], 1.0)))
+    return 1.0
+
+
+def hand_scale(pose, bone):
+    """a hand closer to the camera reads a little bigger: pose keys hs_l / hs_r"""
+    if bone in ("hand_l", "hand_r"):
+        return max(0.8, min(1.3, pose.get("hs_" + bone[-1], 1.0)))
+    return 1.0
+
+
+HAND_VARIANTS = ("fist", "point", "namaste", "relax", "palm", "aim")
+
+
+def hands_drawn(rig, pose):
+    """the hand part per side this pose shows: pose['shape'] = {"l": "palm", "r": "relax"} ("open" = the plain hand);
+    a shape the rig does not have falls back to the plain hand"""
+    names = {p["name"] for p in rig["parts"]}
+    out = set()
+    for sd in "lr":
+        shp = (pose.get("shape") or {}).get(sd, "relax")
+        nm = "hand_%s_%s" % (sd, shp) if shp != "open" else "hand_" + sd
+        out.add(nm if nm in names else "hand_" + sd)
+    return out
+
+
+def part_shown(p, face, hands):
+    if p["slot"] and p["name"] != "%s_%s" % (p["slot"], face[p["slot"]]):
+        return False
+    if p["name"] == "blush" and not face.get("blush"):
+        return False
+    if p["name"].startswith("hand_"):
+        return p["name"] in hands
+    return True
+
+
+def part_xform(rig, pose, wb, p):
+    """part centre (metres), angle and its (sx, sy) stretch: forearms foreshorten along their length, hands scale"""
+    bx, bz, ba = wb[p["bone"]]
+    piv = rig["bones"][p["bone"]]["pivot"]
+    fs, hs = fore_scale(pose, p["bone"]), hand_scale(pose, p["bone"])
+    m = fs * hs
+    off = rot(((p["cx"] - piv[0]) * m, (p["cz"] - piv[1]) * m), ba)
+    return bx + off[0], bz + off[1], ba, hs, fs * hs
+
+
 def world_bones(rig, pose):
     """bone -> (pivot x, pivot z, world angle) in character space (metres, pelvis at its rest height)"""
     B = rig["bones"]
@@ -39,7 +88,8 @@ def world_bones(rig, pose):
             return out[b]
         px, pz, pa = solve(par)
         off = (B[b]["pivot"][0] - B[par]["pivot"][0], B[b]["pivot"][1] - B[par]["pivot"][1])
-        o = rot(off, pa)
+        fs = fore_scale(pose, par)                    # a forearm pointing at the camera looks shorter (foreshortened)
+        o = rot((off[0] * fs, off[1] * fs), pa)
         out[b] = (px + o[0], pz + o[1], pa + pose.get(b, 0.0))
         return out[b]
 
@@ -71,21 +121,14 @@ def compose(rig, pose, face, ppm=380, size=(900, 1000)):
     ground = H - 40
     wb = world_bones(rig, pose)
     folder = build_dir(rig["who"], rig["outfit"])
+    hands = hands_drawn(rig, pose)
     for p in rig["parts"]:
-        if p["slot"]:
-            if p["name"] != "%s_%s" % (p["slot"], face[p["slot"]]):
-                continue
-        if p["name"] == "blush" and not face.get("blush"):
+        if not part_shown(p, face, hands):
             continue
-        if "_" in p["name"] and p["name"].rsplit("_", 1)[1] in ("fist", "point", "namaste"):
-            continue
-        bx, bz, ba = wb[p["bone"]]
-        piv = rig["bones"][p["bone"]]["pivot"]
-        off = rot((p["cx"] - piv[0], p["cz"] - piv[1]), ba)
-        cx, cz = bx + off[0], bz + off[1]
+        cx, cz, ba, sx, sy = part_xform(rig, pose, wb, p)
         im = _img(os.path.join(folder, p["file"]))
         k = ppm * rig["metres_per_px"]
-        im = im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
+        im = im.resize((max(1, int(im.width * k * sx)), max(1, int(im.height * k * sy))), Image.LANCZOS)
         im = im.rotate(ba, resample=Image.BICUBIC, expand=True)
         X = W / 2 + cx * ppm
         Y = ground - cz * ppm

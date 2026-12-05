@@ -40,6 +40,13 @@ last episode the order starts again). The page and hashtags in `data/brand.json`
 Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`). Pause posting: repo variable
 `IG_AUTOPOST=off`. Run either workflow by hand for any date.
 
+**Never runs out of scripts:** every morning the daily job prints the runway (days of new episodes left; today the
+library lasts to 2 March 2027) and opens a GitHub issue when it drops under 30 days. Under 21 days it asks Gemini for
+new episodes (`tools/writer.py`), checks each one like a hand-written one and commits the good ones to the end of the
+posting order. If nothing new comes in, the order starts again - remixed (other look, other place, new music) - so no
+day is ever missed. Top up by hand any time: **Actions -> write episodes**. **Actions -> reactions pack** makes the
+characters' laughs / giggles / gasps in their own Gemini voices once (the daily job also does it the first time).
+
 ## By hand
 ```bash
 pip install -r requirements.txt                       # + ffmpeg
@@ -50,6 +57,9 @@ python3 $T/reel.py content/2026-12-04                         # that day's reels
 python3 $T/cover.py --auto out/work/2026-12-04/01_aunty_sawaal_E4/hi/plan.json cover.png   # 1080x1920 cover
 python3 $T/content.py calendar 2027-01-16 2027-02-15                # write more day folders (optional: CI makes them)
 python3 $T/episodes.py check                                      # all 500 library episodes valid, every word known
+python3 $T/writer.py runway                                       # days of new episodes left
+python3 $T/writer.py write --count 14                             # Gemini writes 14 more, checked (GEMINI_API_KEY)
+python3 $T/sfx.py demo out/sfx_demo/                              # every sound effect / reaction / room bed as WAVs
 python3 art/chibi/build_all.py && python3 art/sets/build_sets.py  # redraw people and sets (needs cairosvg)
 python3 .claude/skills/couple-reels/tests/test_skill.py
 ```

@@ -78,7 +78,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "वो ओरेगैनो था!",

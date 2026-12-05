@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Choreographer Vidhi",
-      "set": "banquet_hall",
+      "set": "corridor",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"

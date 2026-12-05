@@ -23,7 +23,7 @@
       },
       "card": "hook",
       "card_text": "Soft launch",
-      "set": "restaurant",
+      "set": "park",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
@@ -145,10 +145,7 @@
         "vidhi": "happy",
         "abhishek": "love"
       },
-      "motion": {
-        "vidhi": "talk",
-        "abhishek": "sway"
-      },
+      "duet": "heart",
       "card": "cta",
       "card_text": "Soft launch?",
       "move": "pull_out",
@@ -183,8 +180,8 @@
     "hearts"
   ],
   "end_motion": {
-    "vidhi": "sway",
-    "abhishek": "couple_sway"
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
   },
   "look": "C1"
 }

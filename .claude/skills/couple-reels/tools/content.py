@@ -16,6 +16,7 @@ page's end card (data/brand.json). Beat seconds come from the length of the spok
 """
 import argparse
 import datetime as dt
+import hashlib
 import json
 import os
 import random
@@ -466,12 +467,14 @@ def _library():
             out += [x[i] for x in lists if i < len(x)]
         return out
     eps = [e for e in eps if episodes.kind_of(e) not in ("valentine", "festival")]   # those post on their own day
+    auto = [e["key"] for e in eps if e["key"].startswith("auto_")]                   # tools/writer.py: appended LAST,
+    eps = [e for e in eps if not e["key"].startswith("auto_")]                       # so no planned day ever moves
     shaadi = rotate([e for e in eps if episodes.kind_of(e) != "bfgf"])
     bfgf = rotate([e for e in eps if episodes.kind_of(e) == "bfgf"])
     order = []
     for k in range(max(len(shaadi), len(bfgf))):       # after the 25 hand-made ones (odd count): date life first,
         order += bfgf[k:k + 1] + shaadi[k:k + 1]       # so the two kinds keep taking turns
-    return reg, order
+    return reg, order + auto
 
 
 EPISODES = dict(HAND_EPISODES)
@@ -479,6 +482,7 @@ ORDER = list(HAND_ORDER)
 _reg, _ord = _library()
 EPISODES.update(_reg)
 ORDER += _ord
+ORDER_INDEX = {k: i for i, k in enumerate(ORDER)}
 EXTRA_TAGS = {"shaadi": ["#ShaadiGossip", "#IndianWedding", "#WeddingSeason"], "bfgf": ["#BfGfGoals", "#DateNight"],
               "dream": ["#DreamWedding", "#FutureGoals"], "valentine": ["#ValentinesWeek", "#ValentinesDay", "#CoupleGoals"],
               "festival": ["#FestiveSeason", "#IndianFestivals"]}
@@ -619,11 +623,16 @@ def build(key, day, k=1):
     casual = load("sets")["casual_sets"]
     if outfit in load("sets")["looks"]:              # the episode names its casual look (V1 / V2 for Valentine's Week)
         look, outfit = outfit, "E1"
-    first = ev_set(outfit, day.toordinal() + k) if where == "palace" else where
+    cyc = cycle_of(key, day)                         # a rerun is remixed: other place, other look (writer.py)
+    where = relocated(key, fn, outfit, where, cyc)
+    first = ev_set(outfit, day.toordinal() + k + cyc) if where == "palace" else where
     if first in casual and look is None:
-        look = ("C1", "C2")[(day.toordinal() + k) % 2]
+        look = ("C1", "C2")[(day.toordinal() + k + cyc) % 2]
     raw = fn(outfit, seated_set(first))
     raw[0].setdefault("set", first)
+    occ = OCCASION.get(key)
+    if not (occ and occ.get("music") == "reflective"):
+        auto_props(raw, first)
     beats = finalize(direct(raw, first))
     last = first
     for b in beats:
@@ -631,10 +640,64 @@ def build(key, day, k=1):
     expr_fill(beats, random.Random("ep-%s-%s" % (key, day)))
     s = script(key, outfit, day, k, title, beats, look=look, end_fx=next((r.get("fx") for r in raw if r.get("card") == "cta"), raw[-1].get("fx")), seated_end=seated_set(last))
     s["series"] = "%s:%s" % (kind, key)
-    occ = OCCASION.get(key)
     if occ and occ.get("music"):                       # a festival day's own music mood (patriotic, reflective...)
         s["music_mood"] = occ["music"]
     return s
+
+
+def cycle_of(key, day):
+    """0 the first time an episode posts, 1 on its first rerun (the order wrapped round), 2 ..."""
+    if key not in ORDER_INDEX or day < START:
+        return 0
+    i0, n = max(0, day_start(day)), max(1, len(ORDER))
+    for r in range(regular_used(day)):
+        if ORDER[(i0 + r) % n] == key:
+            return (i0 + r) // n
+    return i0 // n
+
+
+def relocated(key, fn, outfit, where, cycle=0):
+    """data/sets.json "relocate": a restaurant episode that never mentions the restaurant moves to the chai tapri or
+    the park (the same one every time, from the key; a rerun takes the other one)"""
+    rl = load("sets").get("relocate") or {}
+    if where != rl.get("from"):
+        return where
+    text = " ".join(b.get("rom", "") for b in fn(outfit, True)).lower()
+    if any(re.search(r"\b%s" % w, text) for w in rl.get("unless", [])):
+        return where
+    return rl["to"][(int(hashlib.md5(key.encode()).hexdigest(), 16) + cycle) % len(rl["to"])]
+
+
+def auto_props(raw, first_set):
+    """the prop director (data/props.json "auto"): an episode with no props of its own gets ONE - the first line that
+    names something (chai, popcorn, samose, the bill, mehendi, kulfi...) in a set where it belongs: the speaker holds
+    it from that line until the scene changes or they dance. In place, on the raw beats."""
+    if any(b.get("hold") or b.get("give") for b in raw):
+        return None
+    cfg = load("props")
+    auto, props = cfg.get("auto") or {}, cfg["props"]
+    words = auto.get("words", {})
+    cur = first_set
+    for i, b in enumerate(raw):
+        cur = b.get("set") or cur
+        who = b.get("speaker")
+        if who not in ("vidhi", "abhishek") or b.get("duet"):
+            continue
+        text = " " + re.sub(r"[^a-z ]", " ", b.get("rom", "").lower()) + " "
+        hit = next((pr for w, pr in words.items() if " %s " % w in text and pr in props), None)
+        if not hit:
+            continue
+        where = auto.get("sets", {}).get(hit, ["*"])
+        if "*" not in where and not any(cur == s_ or cur.startswith(s_) for s_ in where):
+            continue
+        b["hold"] = {who: hit}
+        scene = cur
+        for b2 in raw[i + 1:]:
+            if (b2.get("set") and b2["set"] != scene) or b2.get("duet"):
+                b2["hold"] = dict(b2.get("hold") or {}, **{who: None})
+                break
+        return hit
+    return None
 
 
 def regular_on(day):

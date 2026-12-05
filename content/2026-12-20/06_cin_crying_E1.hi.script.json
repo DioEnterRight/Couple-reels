@@ -44,7 +44,10 @@
         "vidhi": "talk",
         "abhishek": "idle"
       },
-      "move": "push_in"
+      "move": "push_in",
+      "hold": {
+        "vidhi": "popcorn_tub"
+      }
     },
     {
       "line": "पॉपकॉर्न?",

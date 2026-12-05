@@ -129,6 +129,10 @@ Valentine's Week (`art/sets/valentine.py`): sets rose_garden, rooftop, gift_shop
 hold in their hands (`assets/sets/props/hand/`, sizes and grip points in `data/props.json`); looks V1 / V2 are in
 `vidhi.py` / `abhishek.py`. Rebuild: `python3 art/sets/build_sets.py valentine` and `python3 art/chibi/vidhi.py V1 V2`.
 
+Hands: every hand is drawn in six shapes (`art/chibi/kit.py` hand_layer shape=open/relax/palm/point/fist/aim);
+`kit.save()` writes `hand_l_relax.png` ... next to each hand automatically. Everyday (`art/sets/everyday.py`): sets
+chai_tapri, park + 14 hand props; `python3 art/sets/build_sets.py everyday`.
+
 Festivals (`art/sets/festive.py`): sets home, christmas_home, kite_terrace, holi_gali, party_terrace, eid_lane and the
 festive hand props; looks X1 N1 F1 R1 H1 D1 in `vidhi.py` / `abhishek.py`. Rebuild: `python3 art/sets/build_sets.py
 home christmas kite holi party eid` and `python3 art/chibi/vidhi.py X1 N1 F1 R1 H1 D1` (same for abhishek.py), then

@@ -23,12 +23,15 @@
       },
       "card": "hook",
       "card_text": "Uncle ke haath mein mic",
-      "set": "banquet_hall",
+      "set": "corridor",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "mic"
+      }
     },
     {
       "line": "अब कितनी देर चलेगा?",
@@ -166,7 +169,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "अंकल माइक लेके डांस फ्लोर पे आ गए।",

@@ -1,0 +1,145 @@
+{
+  "_doc": "tools/sfx.py: sound effects, the listener's vocal reaction and a room bed for every reel - all synthesised (original, nothing to license; the reactions use the Gemini pack in assets/audio/reactions/ when tools/reactions.py has made it). fx: fx cue -> sound. stings: the listener's expression when a punchline cuts to them -> comic sting; reactions: -> their vocal reaction, one of the list (laugh, giggle, chuckle, gasp, sigh, hmm, aww; voice_kinds = what each of them does: he chuckles, she giggles). max_stings / max_reactions per reel keep it from turning into a laugh track. gain in dB. ambience: set name prefix -> room bed (cafe, crowd, street, outdoor, fireplace, shop, room). No animals ever (no birds, no dogs, no crickets). Quiet days (music mood reflective) get no stings, no laughs, no applause.",
+  "enabled": true,
+  "level_db": -3,
+  "ambience_db": -27,
+  "fx": {
+    "speed_lines": "whoosh_short",
+    "hearts": "heart_pop",
+    "heart_burst": "heart_pop",
+    "love_frame": "sparkle",
+    "sparkle_burst": "sparkle",
+    "sparkle": "sparkle",
+    "confetti": "popper",
+    "cheer": "popper",
+    "fireworks": "firework",
+    "snow": "chime",
+    "snow_burst": "chime",
+    "gulal": "poof",
+    "tiranga": "drumroll",
+    "rose_rain": "sparkle",
+    "kiss_pop": "kiss",
+    "light_sweep": "chime",
+    "kites": "whoosh_short"
+  },
+  "gain": {
+    "whoosh_short": -14,
+    "heart_pop": -12,
+    "sparkle": -14,
+    "popper": -10,
+    "firework": -9,
+    "chime": -16,
+    "poof": -10,
+    "drumroll": -12,
+    "kiss": -10,
+    "boing": -15,
+    "bonk": -14,
+    "slide_down": -16,
+    "sad_trombone": -15,
+    "scratch": -13,
+    "reaction": -8
+  },
+  "stings": {
+    "surprised": "boing",
+    "pout": "sad_trombone",
+    "teasing": "slide_down",
+    "determined": "bonk"
+  },
+  "reactions": {
+    "laugh": [
+      "laugh",
+      "giggle",
+      "chuckle"
+    ],
+    "happy": [
+      "chuckle"
+    ],
+    "excited": [
+      "laugh"
+    ],
+    "playful": [
+      "giggle",
+      "chuckle"
+    ],
+    "wink": [
+      "chuckle"
+    ],
+    "shy": [
+      "giggle"
+    ],
+    "surprised": [
+      "gasp"
+    ],
+    "pout": [
+      "sigh"
+    ],
+    "emotional": [
+      "aww"
+    ],
+    "love": [
+      "aww"
+    ],
+    "proud": [
+      "hmm"
+    ],
+    "teasing": [
+      "hmm",
+      "chuckle"
+    ],
+    "determined": [
+      "hmm"
+    ]
+  },
+  "applause_sets": [
+    "palace",
+    "mandap",
+    "varmala_stage",
+    "banquet_hall",
+    "party_terrace",
+    "holi_gali",
+    "eid_lane",
+    "kite_terrace"
+  ],
+  "ambience": {
+    "restaurant": "cafe",
+    "valentine_cafe": "cafe",
+    "cinema": "room",
+    "boutique": "shop",
+    "gift_shop": "shop",
+    "rose_garden": "outdoor",
+    "rooftop": "outdoor",
+    "kite_terrace": "street",
+    "holi_gali": "street",
+    "eid_lane": "street",
+    "party_terrace": "crowd",
+    "christmas_home": "fireplace",
+    "home": "room",
+    "palace": "crowd",
+    "mandap": "crowd",
+    "varmala_stage": "crowd",
+    "banquet_hall": "crowd",
+    "corridor": "room",
+    "chai_tapri": "street",
+    "park": "outdoor"
+  },
+  "voice_kinds": {
+    "vidhi": [
+      "laugh",
+      "giggle",
+      "gasp",
+      "sigh",
+      "hmm",
+      "aww"
+    ],
+    "abhishek": [
+      "laugh",
+      "chuckle",
+      "gasp",
+      "sigh",
+      "hmm",
+      "aww"
+    ]
+  },
+  "max_stings": 2,
+  "max_reactions": 3
+}

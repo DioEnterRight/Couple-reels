@@ -1,0 +1,200 @@
+{
+ "name": "chai_tapri",
+ "variant": "C",
+ "time_of_day": "night",
+ "kind": "casual",
+ "clear": "#3C3F7A",
+ "planes": [
+  {
+   "img": "assets/sets/tex/ev_street_back.png",
+   "p00": [
+    -15,
+    10,
+    10
+   ],
+   "p10": [
+    15,
+    10,
+    10
+   ],
+   "p01": [
+    -15,
+    10,
+    0
+   ],
+   "order": 10
+  },
+  {
+   "img": "assets/sets/tex/ev_street_side_l.png",
+   "p00": [
+    -6,
+    -10,
+    10
+   ],
+   "p10": [
+    -6,
+    10,
+    10
+   ],
+   "p01": [
+    -6,
+    -10,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/ev_street_side_r.png",
+   "p00": [
+    6,
+    10,
+    10
+   ],
+   "p10": [
+    6,
+    -10,
+    10
+   ],
+   "p01": [
+    6,
+    10,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/ev_lane_floor.png",
+   "p00": [
+    -6,
+    10,
+    0.0
+   ],
+   "p10": [
+    6,
+    10,
+    0.0
+   ],
+   "p01": [
+    -6,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/ev_tapri_stall.png",
+   "x": 2.9,
+   "y": 3.2,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_chaat_cart.png",
+   "x": -3.1,
+   "y": 3.6,
+   "h": 2.1,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_stools.png",
+   "x": -1.7,
+   "y": 1.4,
+   "h": 0.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/ev_stools.png",
+   "x": 1.9,
+   "y": 1.2,
+   "h": 0.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": -5.0,
+   "y": 6.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_night.png",
+   "x": 5.0,
+   "y": 6.5,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    2.9,
+    3.2,
+    1.6
+   ],
+   "r": 1.6,
+   "color": "#FFC861",
+   "k": 0.5,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    -5.0,
+    6.0,
+    3.0
+   ],
+   "r": 0.4,
+   "color": "#FFD27A",
+   "k": 0.6,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    5.0,
+    6.5,
+    3.0
+   ],
+   "r": 0.4,
+   "color": "#FFD27A",
+   "k": 0.6,
+   "flicker": 0.3
+  }
+ ],
+ "crowd_zones": [
+  {
+   "x": [
+    -5.5,
+    -1.2
+   ],
+   "y": [
+    5.0,
+    9
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    1.2,
+    5.5
+   ],
+   "y": [
+    5.5,
+    9
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

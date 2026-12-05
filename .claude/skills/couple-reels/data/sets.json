@@ -108,6 +108,14 @@
     "eid_lane": {
       "variant": "F",
       "use": "Ramzan iftar, Chand Raat, Eid (dusk): lanterns over an old lane, arches, crescent moon, sweets stall, iftar table"
+    },
+    "chai_tapri": {
+      "variant": "C",
+      "use": "date life (evening): a street-corner chai stall + a chaat cart, stools, string lights - chai, samose, golgappe, 'who pays' jokes"
+    },
+    "park": {
+      "variant": "C",
+      "use": "date life (day): a city park - trees, a fountain, flower beds, a kulfi cart, a bench - walks, ice cream, long talks"
     }
   },
   "inserts": {
@@ -632,6 +640,73 @@
         "dist": 2.6,
         "lens": 32
       }
+    },
+    "chai_tapri/C": {
+      "stall": {
+        "look": [
+          2.9,
+          3.2,
+          1.4
+        ],
+        "dist": 3.6,
+        "lens": 30
+      },
+      "cart": {
+        "look": [
+          -3.1,
+          3.6,
+          1.0
+        ],
+        "dist": 3.2,
+        "lens": 32
+      },
+      "kettle": {
+        "look": [
+          3.4,
+          3.2,
+          1.25
+        ],
+        "dist": 1.6,
+        "lens": 40
+      }
+    },
+    "park/C": {
+      "fountain": {
+        "look": [
+          0.0,
+          9.0,
+          1.0
+        ],
+        "dist": 5.0,
+        "lens": 30
+      },
+      "cart": {
+        "look": [
+          3.6,
+          3.0,
+          1.0
+        ],
+        "dist": 3.2,
+        "lens": 32
+      },
+      "bench": {
+        "look": [
+          -3.0,
+          2.2,
+          0.6
+        ],
+        "dist": 2.4,
+        "lens": 35
+      },
+      "flowers": {
+        "look": [
+          -2.6,
+          5.5,
+          0.3
+        ],
+        "dist": 2.0,
+        "lens": 38
+      }
     }
   },
   "looks": {
@@ -683,5 +758,37 @@
       "abhishek": "off-white pathani kurta, mint embroidered waistcoat, white salwar, tan juttis",
       "use": "Ramzan iftar, Chand Raat, Eid"
     }
+  },
+  "relocate": {
+    "_doc": "tools/content.py build(): a date-life episode written for the restaurant whose lines never touch the restaurant (no waiter, menu, order, bill, table, food dish...) plays at the chai tapri or in the park instead (picked by the episode key, so it is always the same place) - more places, same stories.",
+    "from": "restaurant",
+    "to": [
+      "chai_tapri",
+      "park"
+    ],
+    "unless": [
+      "waiter",
+      "menu",
+      "order",
+      "bill",
+      "table",
+      "restaurant",
+      "khana",
+      "dish",
+      "plate",
+      "starter",
+      "dessert",
+      "pizza",
+      "biryani",
+      "paneer",
+      "dal",
+      "roti",
+      "naan",
+      "chef",
+      "tip",
+      "candle",
+      "booth",
+      "seat"
+    ]
   }
 }

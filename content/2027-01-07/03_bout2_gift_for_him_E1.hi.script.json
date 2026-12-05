@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "gift_box"
+      }
     },
     {
       "line": "किसी के लिए।",
@@ -168,7 +171,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "घर तक नहीं रुक सकता। अभी खोलूँगा।",

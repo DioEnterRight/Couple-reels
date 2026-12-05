@@ -1,0 +1,25 @@
+# Top the script library up by hand: Gemini writes N new episodes in the house format, each checked like a
+# hand-written one (tools/writer.py), appended to the END of the posting order and committed. Needs GEMINI_API_KEY.
+name: write episodes
+on:
+  workflow_dispatch:
+    inputs:
+      count: {description: "how many new episodes", required: false, default: "14"}
+permissions:
+  contents: write
+jobs:
+  write:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install numpy scipy pillow
+      - name: Write
+        env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
+        run: python3 .claude/skills/couple-reels/tools/writer.py write --count ${{ inputs.count }}
+      - name: Commit
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add .claude/skills/couple-reels/data/episodes/ .claude/skills/couple-reels/data/hinglish.txt
+          git diff --cached --quiet || { git commit -m "New episodes from tools/writer.py"; git push; }

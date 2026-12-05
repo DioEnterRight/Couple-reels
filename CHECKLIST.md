@@ -32,6 +32,16 @@
   so the free tier's ~10 requests a day covers the 7 reels (a same-day re-run can go over:
   then the backup voice speaks); the 7 render jobs start 20 s apart
 
+- ✅ Hands rebuilt from research (Dec 2026): talking hand forward + palm up, strokes on the stressed words, one hand
+  leads per line, relaxed curled fingers at rest, grip on props, point at the lens; 6 hand shapes for every look;
+  tests `hands_move_like_people` + `hands_stay_in_front_of_the_body`
+- ✅ Sound design: synthesised SFX (whoosh, pop, ding, sparkle, heart pop, popper, firework, chime, gulal poof, drum
+  roll, kiss, comic stings, applause), the listener's vocal reaction in the pause, room beds per set, a sung layer in
+  the music (choir ooh/aah, 'ah' chops), Gemini inline laughs / gasps / sighs
+- ⏳ Run **Actions -> reactions pack** once (or let the daily job do it): real laughs in their Gemini voices
+- ✅ 2 new places (chai tapri, park) + 14 new props, the prop director gives them what they talk about
+- ✅ Backup plan: runway alert (GitHub issue under 30 days), Gemini writer under 21 days, remixed reruns otherwise
+
 ## Voice + text
 - 🟡 Gemini Flash TTS (`voice_gemini.py`, Vidhi = Leda, Abhishek = Puck), acted per line from the face in the
   scene; tested against a mock of the API (Google is not reachable from the build sandbox)

@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "gift_box"
+      }
     },
     {
       "line": "कार में।",
@@ -168,7 +171,10 @@
       "fx": [
         "sparkle_burst"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "प्यार वाला गिफ़्ट। लिफ़ाफ़ा नहीं, सिर्फ़ फ़ीलिंग्स।",

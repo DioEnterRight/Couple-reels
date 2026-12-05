@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "mehendi_cone"
+      }
     },
     {
       "line": "अब धो लो। चार घंटे हो गए।",
@@ -152,7 +155,10 @@
       "fx": [
         "sparkle_burst"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
     },
     {
       "line": "रात भर जागा। मेहंदी बच गई।",

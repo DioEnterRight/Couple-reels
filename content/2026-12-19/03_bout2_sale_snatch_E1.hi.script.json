@@ -133,7 +133,10 @@
         "hearts"
       ],
       "crowd_focus": "soft",
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "सेल में कभी किसी से लड़ाई हुई? कमेंट करो!",
@@ -152,7 +155,10 @@
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "आंटी ने चाय भी ली। कुर्ता भी।",

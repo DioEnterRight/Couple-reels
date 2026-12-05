@@ -23,12 +23,15 @@
       },
       "card": "hook",
       "card_text": "Pahaad ya beach?",
-      "set": "restaurant",
+      "set": "chai_tapri",
       "move": "crash_zoom",
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "बीच। धूप, समंदर, फ़ोटोज़।",
@@ -106,17 +109,17 @@
         "vidhi": "happy",
         "abhishek": "love"
       },
-      "motion": {
-        "vidhi": "talk",
-        "abhishek": "sway"
-      },
+      "duet": "heart",
       "card": "cta",
       "card_text": "Pahaad ya beach?",
       "move": "pull_out",
       "fx": [
         "hearts"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     }
   ],
   "crowd": {
@@ -127,8 +130,8 @@
     "hearts"
   ],
   "end_motion": {
-    "vidhi": "sway",
-    "abhishek": "couple_sway"
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
   },
   "look": "C1"
 }

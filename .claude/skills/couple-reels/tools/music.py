@@ -176,9 +176,47 @@ def saw_amps(n=16):
     return [1.0 / k for k in range(1, n + 1)]
 
 
+FORMANTS = {"a": ((800, 90), (1200, 100), (2650, 130)), "o": ((560, 80), (900, 90), (2500, 130)),
+            "u": ((340, 70), (820, 90), (2400, 130)), "e": ((480, 80), (1900, 110), (2700, 130))}
+
+
+def formant(x, vowel, scale=1.1):
+    """a vowel: the source through three resonances (a sung 'aah' / 'ooh' - original, synthesised)"""
+    out = np.zeros_like(x)
+    for k, (f, bw) in enumerate(FORMANTS[vowel]):
+        out += (1.0, 0.6, 0.3)[k] * bp(x, f * scale - bw, f * scale + bw)
+    return out
+
+
+def voice_src(f, L, detune_c=0.0, vib=(5.2, 14.0)):
+    amps = [1.0 / k ** 1.5 for k in range(1, max(2, int(4200 / f)))]
+    return additive(f, L, amps, detune_c, vib) + 0.04 * noise(int(L * SR))[:len(tt(L))]
+
+
+_NOTES = {}
+
+
 def note(inst, m, sec, vel=1.0):
-    """one note of a pitched instrument -> mono array (includes its release tail)"""
+    """one note of a pitched instrument -> mono array (includes its release tail); cached"""
+    key = (inst, m, round(sec, 3))
+    if key not in _NOTES:
+        if len(_NOTES) > 4000:
+            _NOTES.clear()
+        _NOTES[key] = _note(inst, m, sec)
+    return _NOTES[key] * vel
+
+
+def _note(inst, m, sec):
     f = hz(m)
+    if inst in ("choir_aah", "choir_ooh"):           # a small synthesised choir: three voices, vibrato, breath
+        L = sec + 0.45
+        v = "a" if inst == "choir_aah" else "u"
+        y = sum(formant(voice_src(f, L, d, (5.0 + 0.3 * i, 12.0)), v) for i, d in enumerate((-7, 0, 7)))
+        return lp(y * adsr(len(tt(L)), 0.28, 0.4, 0.9, 0.4, hold=sec), 5000) * 1.6
+    if inst == "vox":                                # vocal chop: a short sung 'ah' on the off-beat
+        L = min(sec, 0.22) + 0.06
+        y = formant(voice_src(f, L, 0, (0, 0)), "a" if m % 2 else "o")
+        return y * adsr(len(tt(L)), 0.008, 0.08, 0.6, 0.05, hold=L - 0.06) * 1.8
     if inst in ("pluck", "pluck_lead"):
         y = ks(f, sec + 0.6, 0.75, 0.994) * adsr(int((sec + 0.6) * SR), 0.002, 0.25, 0.5, 0.15, hold=sec)
     elif inst == "pizz":
@@ -216,7 +254,7 @@ def note(inst, m, sec, vel=1.0):
         y = np.tanh(1.8 * y) * adsr(len(t), 0.004, 0.25, 0.75, 0.06, hold=sec)
     else:
         raise ValueError(inst)
-    return y * vel
+    return y
 
 
 def legato(inst, notes, n_total):
@@ -234,7 +272,7 @@ def legato(inst, notes, n_total):
             g = min(b - a, int(0.07 * SR))
             seg[:g] = last[1] + (tgt - last[1]) * (1 - np.exp(-np.arange(g) / (0.018 * SR)))
         tn = np.arange(b - a) / SR
-        depth = {"shehnai": 22, "flute": 14, "synth_lead": 10}[inst]
+        depth = {"shehnai": 22, "flute": 14, "synth_lead": 10, "hum": 16}[inst]
         seg = seg * 2 ** (depth * np.sin(2 * np.pi * 5.4 * tn) * np.clip((tn - 0.18) / 0.25, 0, 1) / 1200)
         f[a:b] = seg
         e = np.minimum(tn / 0.045, 1) * np.clip((du - tn) / 0.09, 0, 1) * (0.85 + 0.15 * np.exp(-tn / 0.2))
@@ -251,6 +289,9 @@ def legato(inst, notes, n_total):
         amps = [(1 / k ** 0.5) * (0.35 + 2.4 * g(k * fm, 1250, 450) + 1.4 * g(k * fm, 2700, 700)) for k in range(1, 16)]
         y = sum(a * np.sin((k + 1) * ph) for k, a in enumerate(amps) if (k + 1) * fm < 9000)
         y = y / max(amps) * 0.6 + bp(noise(n_total), 1500, 3500) * 0.02
+    elif inst == "hum":                      # a hummed melody ('mm-mm', then an open 'ooh'): her voice, no words
+        y = sum(np.sin(k * ph) / k ** 1.4 for k in range(1, 16) if k * fm < 6000)
+        y = formant(y, "u", 1.15) * 1.8 + lp(y, 900) * 0.3 + 0.02 * bp(noise(n_total), 2000, 6000)
     else:                                    # synth_lead: soft square
         y = sum(np.sin(k * ph) / k for k in (1, 3, 5, 7, 9))
         y = lp(y, 3000)
@@ -360,7 +401,7 @@ def compose(mood_name, seconds, seed, react=(), end_card=None):
     bars = int(math.ceil(end_t / bar)) + 1
     degs = M["degrees"]
     swing = M.get("swing", 0.0)
-    st = {k: np.zeros(n) for k in ("drums", "bass", "comp", "pad", "arp", "lead", "drone")}
+    st = {k: np.zeros(n) for k in ("drums", "bass", "comp", "pad", "arp", "lead", "drone", "vox")}
 
     def at(stem, t, y, g=1.0):
         a = int(t * SR)
@@ -414,6 +455,13 @@ def compose(mood_name, seconds, seed, react=(), end_card=None):
             seq = v + [v[1] + 12]
             for k in range(8):
                 at("arp", step_t(b, 2 * k), note(M["arp"], seq[k % len(seq)] + 12, 2 * step), 0.35 if k % 2 == 0 else 0.25)
+        voc = M.get("vocal")                              # vocals: a soft choir 'ooh / aah', or sung 'ah' chops
+        if voc and voc["inst"].startswith("choir") and b % voc.get("every", 1) == 0:
+            for m in v:
+                at("vox", t0, note(voc["inst"], m + voc.get("octave", 0), bar * voc.get("every", 1) * 0.98), 0.3)
+        elif voc and voc["inst"] == "vox" and b >= voc.get("from_bar", 1):
+            for k, s_ in enumerate(voc["steps"]):
+                at("vox", step_t(b, s_), note("vox", v[(k + b) % len(v)] + 12, 2 * step), 0.45)
         if M.get("drone") and b % 1 == 0:
             for k, iv in enumerate((7, 12, 12, 0)):
                 at("drone", t0 + k * beat, ks(hz(root - 12 + iv), 2.5, 0.4, 0.9993) * np.tanh(1.0), 0.5)
@@ -422,7 +470,7 @@ def compose(mood_name, seconds, seed, react=(), end_card=None):
     mel = melody(rnd, scale, root, [v for (_, v, _) in voicings], M["lead_mid"], bars, beat)
     last_ph = max([p for (_, _, _, p) in mel] or [0])
     mel = [(s, d, m) for (s, d, m, p) in mel if (p % 2 == 0 or p == last_ph) and s < end_t - 0.05]
-    if lead in ("flute", "shehnai", "synth_lead"):
+    if lead in ("flute", "shehnai", "synth_lead", "hum"):
         st["lead"] += legato(lead, [(s, min(d, end_t - s), m) for (s, d, m) in mel], n)
     else:
         for (s, d, m) in mel:
@@ -445,7 +493,7 @@ def compose(mood_name, seconds, seed, react=(), end_card=None):
     st["bass"][a:a + len(yb)] += yb[:max(0, n - a)]
     big = cache.get("kick") if "kick" in M["drums"] else dha() if "dha" in M["drums"] else drum("t_dhi")
     st["drums"][a:a + len(big)] += big[:max(0, n - a)] * 1.1
-    if lead in ("flute", "shehnai", "synth_lead"):
+    if lead in ("flute", "shehnai", "synth_lead", "hum"):
         st["lead"] += legato(lead, [(end_t, 1.2, root + 12 if root + 12 <= M["lead_mid"] + 6 else root)], n) * 0.8
     # comic pauses: the groove drops out while a punchline cuts to the listener's face
     gate = np.ones(n)
@@ -459,20 +507,20 @@ def compose(mood_name, seconds, seed, react=(), end_card=None):
         g[a:a + r] = np.linspace(1, 0.12, r)
         g[b - r:b] = np.linspace(0.12, 1, r)
         gate = np.minimum(gate, g)
-    for k in ("drums", "bass", "lead", "arp"):
+    for k in ("drums", "bass", "lead", "arp", "vox"):
         st[k] *= gate
     # mix: per-stem gain, a little width, a short room reverb on the melodic parts
     mix = M["mix"]
-    pan = {"drums": 0.0, "bass": 0.0, "comp": -0.25, "pad": 0.2, "arp": 0.35, "lead": 0.1, "drone": -0.3}
+    pan = {"drums": 0.0, "bass": 0.0, "comp": -0.25, "pad": 0.2, "arp": 0.35, "lead": 0.1, "drone": -0.3, "vox": -0.15}
     L, R = np.zeros(n), np.zeros(n)
     send = np.zeros(n)
     for k, y in st.items():
-        g = 10 ** (mix.get(k, -12) / 20.0)
+        g = 10 ** (mix.get(k, -16 if k == "vox" else -12) / 20.0)
         p = pan[k]
         L += y * g * math.cos((p + 1) * math.pi / 4)
         R += y * g * math.sin((p + 1) * math.pi / 4)
-        if k in ("comp", "pad", "arp", "lead", "drone"):
-            send += y * g
+        if k in ("comp", "pad", "arp", "lead", "drone", "vox"):
+            send += y * g * (1.6 if k == "vox" else 1.0)
     ir_t = tt(1.6)
     ir = noise(len(ir_t)) * np.exp(-ir_t / 0.38)
     ir = lp(ir, 5000)
@@ -524,6 +572,42 @@ def mix_filter(vi, mi, dur, duck, level_db, lufs, music_already_stream=False):
         "[mu][vs]sidechaincompress=threshold=%s:ratio=%s:attack=%s:release=%s[md]" % (
             duck["threshold"], duck["ratio"], duck["attack_ms"], duck["release_ms"]),
         "[va][md]amix=inputs=2:normalize=0,loudnorm=I=%s:TP=-1.5:LRA=11[aout]" % lufs])
+
+
+def mix_filter_full(ins, dur, lufs):
+    """voice + sfx (one dialogue stem) -> ducks the music; the room bed sits under everything at a fixed low level.
+    ins = {"voice": i, "music": i, "sfx": i, "amb": i} (any may be missing) -> [aout]"""
+    mc, sc = load("music"), load("sfx")
+    duck = mc["duck"]
+    f, fg = [], []
+    if "voice" in ins:
+        f.append("[%d:a]aresample=48000,apad,atrim=0:%.3f[v0]" % (ins["voice"], dur))
+        fg.append("[v0]")
+    if "sfx" in ins:
+        f.append("[%d:a]aresample=48000,apad,atrim=0:%.3f,volume=%sdB[s0]" % (ins["sfx"], dur, sc.get("level_db", -3)))
+        fg.append("[s0]")
+    if fg:
+        f.append("%samix=inputs=%d:normalize=0,asplit=2[dlg][dsc]" % ("".join(fg), len(fg)) if len(fg) > 1 else
+                 "%sasplit=2[dlg][dsc]" % fg[0])
+    parts = ["[dlg]"] if fg else []
+    if "music" in ins:
+        f.append("[%d:a]aresample=48000,apad,atrim=0:%.3f,volume=%sdB,afade=out:st=%.3f:d=1.2[mu]" % (
+            ins["music"], dur, mc["level_db"], dur - 1.2))
+        if fg:
+            f.append("[mu][dsc]sidechaincompress=threshold=%s:ratio=%s:attack=%s:release=%s[md]" % (
+                duck["threshold"], duck["ratio"], duck["attack_ms"], duck["release_ms"]))
+            parts.append("[md]")
+        else:
+            parts.append("[mu]")
+    elif fg:
+        f.append("[dsc]anullsink")
+    if "amb" in ins:
+        f.append("[%d:a]aresample=48000,apad,atrim=0:%.3f,volume=%sdB,afade=out:st=%.3f:d=1.0[am]" % (
+            ins["amb"], dur, sc.get("ambience_db", -27), dur - 1.0))
+        parts.append("[am]")
+    f.append("%samix=inputs=%d:normalize=0,loudnorm=I=%s:TP=-1.5:LRA=11[aout]" % ("".join(parts), len(parts), lufs)
+             if len(parts) > 1 else "%sloudnorm=I=%s:TP=-1.5:LRA=11[aout]" % (parts[0], lufs))
+    return ";".join(f)
 
 
 def onto(mp4, plan_path, out, script_path=None):

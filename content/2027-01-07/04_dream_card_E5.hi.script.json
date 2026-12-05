@@ -133,7 +133,10 @@
         "hearts"
       ],
       "crowd_focus": "soft",
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
     },
     {
       "line": "ये वाली रख लो।",
@@ -168,7 +171,10 @@
       "fx": [
         "confetti"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
     },
     {
       "line": "पहली लाइन भी रख लो। बैक साइड पे।",

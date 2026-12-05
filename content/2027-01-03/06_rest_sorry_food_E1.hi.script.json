@@ -96,7 +96,10 @@
       },
       "move": "crash_zoom",
       "trans": "whip",
-      "react": true
+      "react": true,
+      "hold": {
+        "vidhi": "bill_folder"
+      }
     },
     {
       "line": "सॉरी मेरा भी। और बिल भी मेरा।",

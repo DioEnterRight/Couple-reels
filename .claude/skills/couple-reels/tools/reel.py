@@ -101,6 +101,19 @@ def add_music(work):
     write_json(plan, p)
 
 
+def add_sfx(work):
+    """sound effects, the listener's vocal reactions and the room bed (tools/sfx.py), written into the plan"""
+    plan = os.path.join(work, "plan.json")
+    sfx, amb = os.path.join(work, "sfx.wav"), os.path.join(work, "amb.wav")
+    cmd = [os.path.join(T, "sfx.py"), "track", plan, sfx, amb, "--script", os.path.join(work, "script.json")]
+    if os.path.exists(os.path.join(work, "words.json")):
+        cmd += ["--words", os.path.join(work, "words.json")]
+    run(cmd)
+    p = read_json(plan)
+    p["audio"]["sfx"], p["audio"]["amb"] = os.path.relpath(sfx, REPO), os.path.relpath(amb, REPO)
+    write_json(plan, p)
+
+
 def ensure_rigs(script_path):
     """the rigs (assets/characters/*/build/, not in git) for every look this reel uses - BEFORE the plan is validated
     (a fresh GitHub checkout has none)"""
@@ -126,6 +139,8 @@ def make(base, outdir, jobs, voice, keep, music=True):
     voice_and_plan(script, os.path.join(work, "hi"), voice)
     if music and load("music").get("enabled", True):
         add_music(os.path.join(work, "hi"))
+    if load("sfx").get("enabled", True):
+        add_sfx(os.path.join(work, "hi"))
     plan = os.path.join(work, "hi", "plan.json")
     p = read_json(plan)
     for c in p["characters"]:

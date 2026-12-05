@@ -55,6 +55,20 @@ class PlanError(Exception):
     pass
 
 
+def gesture_beats(ws, s0):
+    """stroke times for the talking hand (s from the line start): the onsets of the content words - a stroke at most
+    every 0.45 s, the short particles (to, hi, na...) skipped unless they start the line"""
+    out, last = [], -9.0
+    for w in sorted(ws, key=lambda w: w["start"]):
+        t0 = max(0.12, w["start"] - s0)
+        short = len(str(w.get("word", "")).strip(" ,.!?।")) < 3
+        if (short and out) or t0 - last < 0.45:
+            continue
+        out.append(round(t0, 3))
+        last = t0
+    return out[:16]
+
+
 def beat_times(script, words, fixed=False):
     """[(start, end)] per beat. Default: real word timings win over the model's estimates. fixed=True keeps every beat
     at its script `seconds` (the voice is placed inside its beat) so the English and Hindi versions share ONE picture:
@@ -211,6 +225,10 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
             else:
                 mo = held_motion(mo, beat_hold[i][who], who)
             seg = {"start": round(s, 3), "motion": mo}
+            if b.get("speaker") == who and mo in ("talk", "hold_talk") and words:
+                gb = gesture_beats([w for w in words if w.get("beat") == i], s)
+                if gb:
+                    seg["beats"] = gb                    # gesture strokes land on the words (motions.strokes)
             if mo in TOWARD and TOWARD[mo] != side:
                 seg["mirror"] = True
             track.append(seg)
@@ -274,7 +292,8 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
             shots.append(sh)
             sh = {"name": "close_" + OTHER[b["speaker"]], "set": key, "look": sh["look"], "lens": fr["lens"],
                   "fstop": round(fr["fstop"] * CROWD_FOCUS[focus], 3), "start": cut, "end": round(times[i][1], 3),
-                  "crowd_focus": focus, "move": "push_in", "trans": "cut", "react": True}
+                  "crowd_focus": focus, "move": "push_in", "trans": "cut", "react": True,
+                  "react_who": OTHER[b["speaker"]], "react_expr": (b.get("expr") or {}).get(OTHER[b["speaker"]], "smile")}
             if stj.get("couple", {}).get("seated"):
                 sh["seated_dz"] = camera.SEATED_DZ
         shots.append(sh)

@@ -28,7 +28,10 @@
       "fx": [
         "speed_lines"
       ],
-      "min_s": 2.6
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "bill_folder"
+      }
     },
     {
       "line": "क्या हुआ? इतना ज़्यादा?",
