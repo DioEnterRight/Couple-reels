@@ -1,0 +1,226 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_kiss_movie",
+  "post_date": "2027-02-13",
+  "video_id": "2027-02-13-val_kiss_movie-E1",
+  "title": "Aankhen band kyun?",
+  "beats": [
+    {
+      "line": "अभिषेक, मूवी में रोमैंटिक सीन आया और तुमने आँखें बंद कर ली?",
+      "caption": "Abhishek, movie mein romantic scene aaya aur tumne aankhen band kar li?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.5,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Aankhen band?!",
+      "set": "cinema",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "मुझे शर्म आती है।",
+      "caption": "Mujhe sharam aati hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तुम छब्बीस साल के हो।",
+      "caption": "Tum chhabbis saal ke ho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "शर्म की कोई उम्र नहीं होती।",
+      "caption": "Sharam ki koi umar nahi hoti.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो मेरे साथ क्या करोगे?",
+      "caption": "Toh mere saath kya karoge?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "आँखें खुली रखूँगा। तुम्हें देखना है ना।",
+      "caption": "Aankhen khuli rakhunga. Tumhe dekhna hai na.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "ये लाइन कहाँ से सीखी?",
+      "caption": "Ye line kahan se seekhi?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "इसी मूवी से। आँखें बंद थी, कान खुले थे।",
+      "caption": "Isi movie se. Aankhen band thi, kaan khule the.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "पागल।",
+      "caption": "Pagal.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "मूवी में ऐसे सीन पे तुम क्या करते हो? कमेंट करो!",
+      "caption": "Movie mein aise scene pe tum kya karte ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Aankhen band ya khuli?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पॉपकॉर्न से आँखें ढक लेता हूँ। दोनों काम हो जाते हैं।",
+      "caption": "Popcorn se aankhen dhak leta hoon. Dono kaam ho jaate hain.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "V1"
+}

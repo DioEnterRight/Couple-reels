@@ -14,11 +14,16 @@ Format (one episode):
   V cta: Tumhari jodi mein cheating kaun karta hai? Comment karo! | Cheating kaun karta hai?
   A btn: Comment bhi main hi karunga.
 
-  where  : restaurant / cinema / boutique (date life, casual look) or palace (any set of that outfit) or a palace set
-  outfit : E1 game day, E2 mehendi, E3 sangeet, E4 day wedding (they are GUESTS), E5 their dream wedding; casual = E1
+  where  : restaurant / cinema / boutique (date life, casual look) or palace (any set of that outfit) or a palace set;
+           Valentine's Week: rose_garden / rooftop / gift_shop / valentine_cafe (or any casual set)
+  outfit : E1 game day, E2 mehendi, E3 sangeet, E4 day wedding (they are GUESTS), E5 their dream wedding; casual = E1;
+           or a casual look by name: V1 (red date night), V2 (matching pink day), C1, C2
+  Valentine's Week files are data/episodes/vNN_<day>.txt, keys val_*: file NN posts on 6 Feb + NN (7 a day, in order)
   tags   : V / A speaker first; hook / q (card on beat 1, text after |); cta (text after |); btn (the gag after the CTA);
            p punch (crash zoom + cut to the listener), s sweet, r reveal; ex/ox faces (shy/laugh, - = default);
            m=motion o=listener-motion d=duet set= ins= shot= move= fx=a,b lo= slow=
+           h=<prop> the speaker holds it from here (h=- empty hands), oh=<prop> the listener holds it,
+           give (hands the held prop over on this line), give=<prop> (takes it out and hands it over) - data/props.json
 Subtitles show the Roman text as written; the voice reads tools/hinglish.py's Devanagari of it.
 """
 import contextlib
@@ -41,8 +46,11 @@ EXPR = {"determined", "emotional", "excited", "happy", "laugh", "look_left", "lo
         "pout", "proud", "shy", "smile", "surprised", "teasing", "wink"}
 ALIAS = {"think": "neutral", "sad": "emotional", "angry": "pout", "smug": "proud", "confused": "surprised",
          "shock": "surprised", "shocked": "surprised", "cry": "emotional", "naughty": "playful", "flirty": "wink"}
-CASUAL = ("restaurant", "cinema", "boutique")
-SEATED = ("restaurant", "cinema", "cinema_screen")
+CASUAL = tuple(k for k in load("sets")["casual_sets"] if k != "cinema_screen")   # date life + Valentine's Week sets
+SEATED = ("restaurant", "cinema", "cinema_screen", "valentine_cafe")
+
+
+OTHER = {"vidhi": "abhishek", "abhishek": "vidhi"}
 
 
 class EpisodeError(Exception):
@@ -75,6 +83,8 @@ def parse_file(path):
 
 
 def kind_of(ep):
+    if ep["key"].startswith("val_"):                  # Valentine's Week (data/episodes/vNN_*.txt): posted on its own day
+        return "valentine"
     if ep["where"] in CASUAL or ep["outfit"] == "E1":
         return "bfgf"
     return "dream" if ep["outfit"] == "E5" else "shaadi"
@@ -127,6 +137,17 @@ def build_raw(ep, seated):
             kw.setdefault("shot", "insert")
         if "fx" in kv:
             kw["fx"] = kv["fx"].split(",")
+        hold = {}
+        if "h" in kv:                                           # the speaker holds it from this line (h=- : empty hands)
+            hold[who] = None if kv["h"] == "-" else kv["h"]
+        if "oh" in kv:                                          # the listener holds it
+            hold[OTHER[who]] = None if kv["oh"] == "-" else kv["oh"]
+        if "give" in kv:                                        # give=rose: takes it out and hands it over on this line
+            hold[who] = kv["give"]
+        if hold:
+            kw["hold"] = hold
+        if "give" in flags or "give" in kv:
+            kw["give"] = who
         if "lo" in kv:
             kw["lo"] = float(kv["lo"])
         if "slow" in kv:
@@ -140,14 +161,14 @@ def build_raw(ep, seated):
             if i != n - 2:
                 raise EpisodeError("%s: cta must be the second-last line (then the btn gag)" % ep["key"])
             fx = kw.pop("fx", None) or (["hearts"] if kind_of(ep) == "bfgf" else [_pick(seed, ["confetti", "sparkle_burst", "hearts"])])
-            extra = {k: v for k, v in kw.items() if k in ("duet", "set", "shot")}
+            extra = {k: v for k, v in kw.items() if k in ("duet", "set", "shot", "hold", "give")}
             beats.append(content.cta(who, text, dev, L["card"] or "Comment karo!", fx, seated, **extra))
             continue
         if "btn" in flags:
             if i != n - 1:
                 raise EpisodeError("%s: btn must be the last line" % ep["key"])
             beats.append(content.btn(who, text, dev, ex if faces else "laugh", ox if faces else "smile",
-                                     **{k: v for k, v in kw.items() if k in ("m", "o", "shot", "set")}))
+                                     **{k: v for k, v in kw.items() if k in ("m", "o", "shot", "set", "hold", "give")}))
             continue
         if "r" in flags:
             kw.setdefault("card", "reveal")

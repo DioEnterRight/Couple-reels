@@ -1,0 +1,86 @@
+# Valentine's Week, day 1 - 7 Feb, ROSE DAY. Posts in this order (09:01 ... 19:31). Format: tools/episodes.py
+# The week's story: Abhishek promised "saat din, saat surprise". Day look V2 (matching pink), night look V1 (red).
+
+= val_rose_kickoff | Saat din, saat surprise | rose_garden | V2
+V hook: Abhishek, aaj se Valentine week shuru. Saat din, saat surprise chahiye. | Saat din, saat surprise!
+A surprised/laugh: Saat? Mere paas toh ek hi surprise hai.
+V pout/teasing: Kaunsa?
+A s proud/shy give=rose: Main khud. Aur ye gulab.
+V s love/shy m=smell: Pehla surprise accept kiya. Baaki chhe ka wait hai.
+A p teasing/laugh: Chhe din ka budget bhi wait kar raha hai.
+V cta: Tumhe aaj kisne rose diya? Comment karo! | Aaj rose mila?
+A btn: Mujhe toh kisi ne nahi diya. Hint hint.
+
+= val_rose_colours | Kaunsa rose, kya matlab? | gift_shop | V2
+A hook h=rose_yellow: Vidhi, ye pila gulab tumhare liye. | Pila gulab matlab?
+V shocked/pout: Pila? Pila gulab dosti ka hota hai, Abhishek!
+A surprised/laugh: Toh laal kiska hota hai?
+V p proud/laugh ins=roses: Laal pyaar ka. Gulabi pasand ka. Safed sorry ka.
+A p shy/laugh: Toh mujhe safed wala dena padega pehle.
+V teasing/smile: Kyun? Kya kiya tumne?
+A p shy/laugh m=facepalm: Laal wala bhool gaya tha. Usi ke liye sorry.
+V s love/shy: Theek hai. Dono do. Sorry bhi, pyaar bhi.
+A cta: Tumhe kaunsa rose milna chahiye? Comment karo! | Kaunsa rose?
+V btn: Aur pila wala apne dost ko de do.
+
+= val_rose_uncle | Cart wale uncle | rose_garden | V2
+V hook: Abhishek, wahan poori cart bhari hai gulab se. Aur tum ek laaye? | Poori cart vs ek gulab
+A proud/smile h=rose: Ek hai. Par special hai.
+V teasing/pout: Special kaise?
+A p proud/laugh ins=cart: Cart wale uncle ne free diya.
+V surprised/smile: Free? Kyun?
+A p shy/laugh: Bole, pehli baar kisi ladki ke saath aaya hai. Celebration.
+V s love/shy: Uncle ko bhi pata hai tum kitne cute ho.
+A s love/shy give: Toh ye lo. Uncle ka aashirwaad bhi saath mein.
+A cta: Tumne aaj kitne rose diye? Comment karo! | Kitne rose diye?
+V btn: Uncle ko bhi ek gulab dena chahiye tha.
+
+= val_rose_types | Rose Day pe teen ladke | gift_shop | V2
+V q: Abhishek, Rose Day pe teen tarah ke ladke hote hain. | Teen tarah ke ladke
+A surprised/smile: Kaun kaun?
+V teasing/smile: Ek, jo poora bouquet laata hai.
+A: Do?
+V p proud/laugh: Do, jo ek gulab laata hai aur poori kahani sunata hai.
+A p shy/laugh: Teen?
+V p teasing/laugh: Teen, jo poochta hai, aaj Rose Day hai kya?
+A r love/shy give=bouquet fx=heart_burst: Main pehle wala hoon. | Bouquet wala!
+V s excited/love: Ye toh poora bagicha hai!
+V cta: Tumhara wala kaunsa type hai? Comment karo! | Kaunsa type?
+A btn: Bill dekh ke main teesra type ban jaunga.
+
+= val_rose_mummy | Do gulab, do log | valentine_cafe | V1
+A hook h=rose: Vidhi, ek gulab tumhare liye, ek mummy ke liye. | Do gulab, do log
+V surprised/smile: Mummy ke liye bhi?
+A proud/smile: Haan. Unhone hi bola tha, Vidhi ko gulab dena.
+V p surprised/laugh: Matlab idea mummy ka tha?
+A p shy/laugh: Idea mummy ka. Paise papa ke. Effort mera.
+V p teasing/laugh: Effort kya kiya?
+A p proud/laugh: Mummy se poochke aaya ki laal ya gulabi.
+V s love/shy: Mummy ko bolna, Vidhi ne thank you bola.
+A cta: Kya tum apni mummy ko bhi rose doge? Comment karo! | Mummy ko rose?
+V btn: Aur papa ko bill ke liye thank you.
+
+= val_rose_boys | Ladke ko bhi gulab | rose_garden | V2
+V hook give=rose: Abhishek, aaj tumhare liye. | Ladke ko gulab!
+A surprised/shy: Mere liye? Mujhe kabhi kisi ne phool nahi diya.
+V s love/smile: Isiliye. Ladkon ko bhi phool milne chahiye.
+A p emotional/love m=smell: Main ro dunga. Abhi. Yahin.
+V p laugh/teasing: Rona mat. Photo lo.
+A p proud/laugh: Ruko. Status lagaunga. Saari duniya dekhe.
+V teasing/laugh: Sirf ek gulab ka status?
+A s love/shy: Ek gulab nahi. Pehla gulab. Frame karwaunga.
+V cta: Ladkon ko bhi phool milne chahiye? Comment karo! | Boys deserve flowers?
+A btn: Status pe likha hai, mera bhi koi hai.
+
+= val_rose_tease | Kal Propose Day hai | valentine_cafe | V1
+V hook: Abhishek, kal Propose Day hai. Kuch plan hai? | Kal Propose Day...
+A shy/surprised: Plan? Mera? Kuch nahi.
+V pout/teasing: Bilkul kuch nahi?
+A p teasing/laugh: Bilkul kuch nahi. Kuch bhi nahi. Zero.
+V p laugh/surprised: Itni baar bolne se lag raha hai kuch toh hai.
+A shy/smile: Tum bahut detective ho.
+V s love/shy: Bas itna batao, mujhe kya pehenna hai.
+A p proud/wink: Kuch aisa jismein haan bolna aasaan ho.
+V p surprised/shy fx=heart_burst: Haan bolna?!
+A cta: Kal ka reel miss mat karna. Follow karo! | Kal: Propose Day
+V btn: Abhishek, ab neend kaise aayegi?

@@ -1,0 +1,213 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_promise_phone",
+  "post_date": "2027-02-11",
+  "video_id": "2027-02-11-val_promise_phone-E1",
+  "title": "Promise toota?",
+  "beats": [
+    {
+      "line": "अभिषेक, एक घंटे पहले प्रॉमिस किया था। फ़ोन नहीं।",
+      "caption": "Abhishek, ek ghante pehle promise kiya tha. Phone nahi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Promise toota?",
+      "set": "gift_shop",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "phone"
+      }
+    },
+    {
+      "line": "ये फ़ोन नहीं है।",
+      "caption": "Ye phone nahi hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "phone",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तो क्या है?",
+      "caption": "Toh kya hai?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ये कैलकुलेटर है। तुम्हारे गिफ़्ट्स का बजट।",
+      "caption": "Ye calculator hai. Tumhare gifts ka budget.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "बजट कितना आया?",
+      "caption": "Budget kitna aaya?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "कैलकुलेटर ने बताने से मना कर दिया।",
+      "caption": "Calculator ne batane se mana kar diya.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "एक प्रॉमिस और। बजट का रोना नहीं।",
+      "caption": "Ek promise aur. Budget ka rona nahi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ये प्रॉमिस रख सकता हूँ। तुम बजट से बाहर हो।",
+      "caption": "Ye promise rakh sakta hoon. Tum budget se bahar ho.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": null
+      }
+    },
+    {
+      "line": "कौन-सा प्रॉमिस सबसे जल्दी टूट जाता है? कमेंट करो!",
+      "caption": "Kaunsa promise sabse jaldi toot jaata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Sabse jaldi kaunsa toota?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "कैलकुलेटर अभी भी रो रहा है।",
+      "caption": "Calculator abhi bhi ro raha hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V2"
+}

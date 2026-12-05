@@ -50,3 +50,15 @@ Draw its surfaces/props in `art/sets/` (metres, the kit's outline + palette), ad
 No animals, no animal motifs, no real brands or logos.
 
 Venue facts (public): see `data/sets.json` → `venue_facts`.
+
+## Valentine's Week sets (7-14 Feb; casual sets, variant V, looks V1 / V2) - `art/sets/valentine.py`
+| set | time | what is in it | inserts |
+|---|---|---|---|
+| rose_garden | day | rose hedges, stone path with petals, a heart-of-roses photo frame behind the couple, white bench, "GULAB" rose cart, heart balloons, lamp posts, gazebo far back | heart_frame, bench, cart, roses |
+| rooftop | night | invented city skyline, glass railing, fairy-light strings on poles, candles, lanterns, a rose-petal heart round the couple, cake table, cushions, balloons, "you + me" neon | cake, city, petals, candles, lights |
+| gift_shop | day | blush walls, shelves of plush teddies + heart chocolate boxes + gift boxes, rose buckets, card rack, chocolate tower, a giant pink teddy, heart garlands | giant_teddy, roses, chocolates, shelves |
+| valentine_cafe | night, seated | the restaurant dressed for the week: red booth, hearts on the windows, heart garlands, balloons, neon, rose buckets | table, neon |
+
+Hand props (`data/props.json`, `assets/sets/props/hand/`): rose, rose_yellow, bouquet, ring_box, choco_box, choco_bar,
+teddy, teddy_big (hugged at the chest), heart_balloon, gift_box, letter, hug_card, phone, promise_jar. They sit in the
+inner hand (his left, her right); idle / talk become hold / hold_talk while the hands are full, `give` becomes offer.

@@ -1,0 +1,88 @@
+# Valentine's Week, day 2 - 8 Feb, PROPOSE DAY. Funny proposals all day, the real one at night on the rooftop.
+
+= val_propose_morning | Subah ka propose | rose_garden | V2
+A hook: Vidhi, ek sawaal poochna hai. Bahut serious. | Serious sawaal...
+V surprised/shy m=cheeks: Haan? Poocho.
+A p proud/laugh: Kya tum meri chai mein cheeni kam karogi?
+V p pout/laugh: Ye propose tha?!
+A teasing/smile: Subah ka propose. Shaam ka alag hai.
+V teasing/surprised: Shaam ko kya poochoge?
+A p wink/laugh: Kya tum mere saath wifi ka password share karogi?
+V p laugh/proud: Woh toh pehle se mera hai.
+V cta: Tumhara sabse funny propose kaunsa tha? Comment karo! | Sabse funny propose?
+A btn: Raat ka propose dekhna. Tissue saath rakhna.
+
+= val_propose_practice | Teddy ko propose?! | gift_shop | V2
+V hook oh=teddy_big: Abhishek, tum teddy ko propose kar rahe ho? | Teddy ko propose?!
+A shy/surprised: Practice. Bas practice.
+V p teasing/laugh: Teddy ne kya bola?
+A p proud/laugh: Haan bola. Pehli baar mein.
+V p laugh/pout: Mujhse toh teen baar poochna padega.
+A surprised/smile: Teen baar? Kyun?
+V s love/shy: Kyunki teen baar sunna hai mujhe.
+A s love/shy h=-: Toh teen kya, tees baar.
+V cta: Propose ki practice kisne ki hai? Comment karo! | Practice kiski?
+A btn: Teddy ab mujhse naraz hai. Usko kya bolun?
+
+= val_propose_reality | Expectation vs reality | rose_garden | V2
+V q: Abhishek, Propose Day pe ladkiyon ki expectation pata hai? | Expectation vs Reality
+A: Kya?
+V s love/smile fx=rose_rain lo=3.2: Gulab ki baarish, ghutne pe ladka, aur sab taaliyan bajaayein.
+A p proud/laugh: Aur reality?
+V p teasing/laugh: Reality, ladka bolta hai, sun na, tu meri hai na? Bas.
+A shy/surprised: Toh main kya karun?
+V teasing/smile: Beech ka kuch.
+A s love/shy give=rose: Ye lo. Ghutne mein dard hai, par dil mein tum ho.
+V p laugh/love: Ye toh expectation se bhi achha tha.
+V cta: Tumhara propose expectation tha ya reality? Comment karo! | Expectation ya reality?
+A btn: Ghutne ka dard sach mein hai. Doctor ka number do.
+
+= val_propose_voicenote | Raat teen baje ka voice note | valentine_cafe | V1
+V hook: Abhishek, tumhara pehla propose yaad hai? | Pehla propose...
+A shy/laugh m=facepalm: Mat yaad dilao.
+V p teasing/laugh: Raat ke teen baje voice note bheja tha.
+A p shy/laugh: Aur do minute baad delete bhi kiya.
+V p proud/laugh: Par main jaag rahi thi. Sun liya tha.
+A surprised/shy: Toh tumne kuch bola kyun nahi?
+V s love/shy: Main dekhna chahti thi, tum dobara bologe ya nahi.
+A s love/shy: Aur maine bola. Subah, chai pe.
+V s love/smile: Aur maine haan bola. Chai ke saath.
+A cta: Tumhara propose kaise hua tha? Comment karo! | Kaise hua propose?
+V btn: Voice note ab bhi saved hai. Ringtone banaungi.
+
+= val_propose_ring_size | Ring ka size | gift_shop | V2
+A hook: Vidhi, apna haath do. Bas aise hi. | Haath kyun chahiye?
+V surprised/teasing: Kyun? Kya naap rahe ho?
+A shy/surprised: Kuch nahi. Haath ki lakeerein padh raha hoon.
+V p teasing/laugh: Dhaage se lakeerein padhte ho?
+A p shy/laugh m=facepalm: Pakda gaya.
+V teasing/smile: Ring ka size chahiye?
+A p proud/laugh: Nahi. Bracelet ka. Ring abhi budget mein nahi.
+V s love/shy: Dhaaga bhi chalega. Agar tum baandho.
+A cta: Ring ka size kaise pata karte ho? Comment karo! | Ring size ka jugaad?
+V btn: Waise size chhe hai. Likh lo.
+
+= val_propose_rooftop | Will you be my Valentine? | rooftop | V1
+V hook: Abhishek, ye sab tumne kiya? Candles, gulab, lights? | Rooftop surprise!
+A shy/love: Haan. Teen din se plan kar raha tha.
+V surprised/excited ins=petals: Aur ye gulab ka dil?
+A p proud/laugh: Paanch sau pankhudiyan. Maine gini hain.
+V p laugh/shy: Pagal ho tum.
+A s love/shy h=ring_box d=propose fx=heart_burst lo=3.4: Vidhi, kya tum hamesha meri Valentine banogi?
+V s emotional/love m=cheeks: Haan. Sau baar haan.
+A r love/shy give fx=love_frame: Toh ye promise ring. Asli wali, ek din. | Promise ring
+V cta: Tumhe aise koi poochhe toh kya bologe? Comment karo! | Haan ya haan?
+A btn: Ab paanch sau pankhudiyan uthani bhi hain.
+
+= val_propose_tease | Kal Vidhi ki baari | rooftop | V1
+V hook h=ring_box: Abhishek, kal Chocolate Day hai. Kal meri baari. | Kal: Chocolate Day
+A surprised/excited: Tum mujhe chocolate dogi?
+V teasing/smile: Haan. Par ek shart pe.
+A surprised/pout: Shart? Valentine week mein shart?
+V p proud/laugh: Saari chocolate ka aadha mera.
+A p shy/laugh: Toh ye gift hai ya loan?
+V p teasing/laugh: Investment.
+A s love/shy: Theek hai. Meri zindagi ka bhi aadha le lo.
+V s shy/love fx=hearts: Woh toh pehle hi le liya.
+A cta: Kal Chocolate Day ka reel dekhna. Follow karo! | Kal: Chocolate Day
+V btn: Aur ring ki kisht tum bharoge.

@@ -1,0 +1,222 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_teddy_morning",
+  "post_date": "2027-02-10",
+  "video_id": "2027-02-10-val_teddy_morning-E1",
+  "title": "Tumse bada teddy",
+  "beats": [
+    {
+      "line": "हैप्पी टेडी डे, विधि! तुमसे बड़ा, जैसे कहा था।",
+      "caption": "Happy Teddy Day, Vidhi! Tumse bada, jaise kaha tha.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Happy Teddy Day!",
+      "set": "gift_shop",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "teddy_big"
+      }
+    },
+    {
+      "line": "अभिषेक! ये तो सच में बड़ा है!",
+      "caption": "Abhishek! Ye toh sach mein bada hai!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "cheeks",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "स्कूटर पे आगे बैठा था। लोग हाथ हिला रहे थे।",
+      "caption": "Scooter pe aage baitha tha. Log haath hila rahe the.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "टेडी को?",
+      "caption": "Teddy ko?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हाँ। मुझे किसी ने नहीं देखा।",
+      "caption": "Haan. Mujhe kisi ne nahi dekha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अब ये मेरा। इसके साथ सोना है आज।",
+      "caption": "Ab ye mera. Iske saath sona hai aaj.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "teddy_big",
+        "abhishek": null
+      }
+    },
+    {
+      "line": "जब मैं ना रहूँ, ये तुम्हें हग करेगा।",
+      "caption": "Jab main na rahoon, ye tumhe hug karega.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "पर मुझे तो दोनों चाहिए।",
+      "caption": "Par mujhe toh dono chahiye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हें कितना बड़ा टेडी चाहिए? कमेंट करो!",
+      "caption": "Tumhe kitna bada teddy chahiye? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kitna bada teddy?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "इसका नाम अभिषेक जूनियर रखा है।",
+      "caption": "Iska naam Abhishek Junior rakha hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V2"
+}

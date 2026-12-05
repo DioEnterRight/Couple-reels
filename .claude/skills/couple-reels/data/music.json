@@ -12,7 +12,11 @@
     "restaurant": "lofi_cute",
     "cinema": "lofi_cute",
     "cinema_screen": "lofi_cute",
-    "boutique": "playful_pop"
+    "boutique": "playful_pop",
+    "rose_garden": "valentine_pop",
+    "gift_shop": "valentine_pop",
+    "rooftop": "valentine_romantic",
+    "valentine_cafe": "valentine_romantic"
   },
   "moods": {
     "upbeat_sport": {
@@ -488,6 +492,142 @@
         "drone": -18
       },
       "reverb": 0.15
+    },
+    "valentine_pop": {
+      "bpm": 100,
+      "scale": "major",
+      "degrees": [
+        0,
+        4,
+        5,
+        3
+      ],
+      "keys": [
+        62,
+        64,
+        65
+      ],
+      "drums": {
+        "kick": "X.......X..x....",
+        "clap": "....x.......x...",
+        "shaker": "o.o.o.o.o.o.o.o."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          4,
+          7,
+          2
+        ],
+        [
+          8,
+          0,
+          3
+        ],
+        [
+          12,
+          7,
+          2
+        ],
+        [
+          14,
+          12,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "pluck",
+        "steps": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "len": 2
+      },
+      "pad": "pad",
+      "arp": null,
+      "lead": "bell",
+      "lead_mid": 77,
+      "drone": false,
+      "swing": 0.06,
+      "mix": {
+        "drums": -2,
+        "bass": -5,
+        "comp": -8,
+        "pad": -17,
+        "arp": -12,
+        "lead": -12,
+        "drone": -18
+      },
+      "reverb": 0.18
+    },
+    "valentine_romantic": {
+      "bpm": 78,
+      "scale": "major",
+      "degrees": [
+        0,
+        5,
+        3,
+        4
+      ],
+      "sevenths": true,
+      "keys": [
+        58,
+        60,
+        62
+      ],
+      "drums": {
+        "kick": "X.........x.....",
+        "rim": "....x.......x...",
+        "shaker": "..o...o...o...o."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          8,
+          0,
+          4
+        ],
+        [
+          12,
+          7,
+          3
+        ]
+      ],
+      "comp": {
+        "inst": "ep",
+        "steps": [
+          0,
+          6,
+          10
+        ],
+        "len": 5
+      },
+      "pad": "strings",
+      "arp": null,
+      "lead": "bell",
+      "lead_mid": 79,
+      "drone": false,
+      "swing": 0.1,
+      "mix": {
+        "drums": -4,
+        "bass": -6,
+        "comp": -7,
+        "pad": -13,
+        "arp": -12,
+        "lead": -13,
+        "drone": -18
+      },
+      "reverb": 0.26
     }
   }
 }

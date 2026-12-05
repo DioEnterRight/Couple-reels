@@ -1,0 +1,90 @@
+# Valentine's Week, day 4 - 10 Feb, TEDDY DAY. The giant pink teddy (a stitched plush toy) arrives on a scooter.
+
+= val_teddy_morning | Tumse bada teddy | gift_shop | V2
+A hook h=teddy_big: Happy Teddy Day, Vidhi! Tumse bada, jaise kaha tha. | Happy Teddy Day!
+V excited/surprised m=cheeks: Abhishek! Ye toh sach mein bada hai!
+A p proud/laugh: Scooter pe aage baitha tha. Log haath hila rahe the.
+V p laugh/proud: Teddy ko?
+A p pout/laugh: Haan. Mujhe kisi ne nahi dekha.
+V s love/shy h=teddy_big oh=-: Ab ye mera. Iske saath sona hai aaj.
+A s love/shy: Jab main na rahoon, ye tumhe hug karega.
+V s love/shy: Par mujhe toh dono chahiye.
+A cta: Tumhe kitna bada teddy chahiye? Comment karo! | Kitna bada teddy?
+V btn: Iska naam Abhishek Junior rakha hai.
+
+= val_teddy_name | Teddy ka naam? | rose_garden | V2
+V hook h=teddy: Abhishek, iska naam kya rakhein? | Teddy ka naam?
+A proud/smile: Golu.
+V pout/teasing: Golu? Ye cute hai, mota nahi.
+A p teasing/laugh: Toh Chotu.
+V p laugh/pout: Chotu toh tum ho.
+A p shocked/laugh: Main chotu? Main chhe foot ka hoon.
+V p teasing/laugh: Joote pehen ke.
+A shy/pout: Theek hai. Tum hi rakho naam.
+V s love/shy: Iska naam Pyaar hai. Pyaar se bulaungi.
+A cta: Apne teddy ka naam kya rakha hai? Comment karo! | Teddy ka naam?
+V btn: Aur tumhara naam aaj se Chotu.
+
+= val_teddy_jealous | Teddy se jealous | valentine_cafe | V1
+A hook: Vidhi, aaj tumne teddy ko teen baar hug kiya. Mujhe ek baar bhi nahi. | Teddy se jealous?
+V surprised/teasing: Tum teddy se jealous ho?
+A p pout/laugh: Haan. Woh kuch bolta bhi nahi, phir bhi favourite hai.
+V p teasing/laugh: Isiliye favourite hai. Kuch bolta nahi.
+A p shocked/laugh m=facepalm: Ye insult tha.
+V s love/smile: Waise teddy mein tumhari khushboo aati hai.
+A surprised/shy: Kaise?
+V p wink/shy: Maine usko tumhara perfume lagaya hai.
+A s love/shy: Toh hug mujhe hi ho raha tha. Seedha nahi, par ho raha tha.
+V cta: Kya tumhara partner teddy se jealous hota hai? Comment karo! | Teddy se jealous?
+A btn: Kal se main bhi kuch nahi bolunga. Favourite banna hai.
+
+= val_teddy_vs_bf | Teddy ya boyfriend? | gift_shop | V2
+A q: Vidhi, ladkiyon ko teddy itna pasand kyun hai? | Teddy ya boyfriend?
+V proud/smile h=teddy: Teddy kabhi seen pe nahi chhodta.
+A shy/surprised: Achha.
+V p teasing/laugh: Teddy kabhi match ke liye date cancel nahi karta.
+A p shy/laugh m=facepalm: Woh final tha!
+V p proud/laugh: Aur teddy kabhi nahi bolta, bas paanch minute.
+A pout/surprised: Toh mujh mein aur teddy mein farak kya hai?
+V s love/shy: Teddy ke paas dil nahi hai. Tumhare paas hai.
+A s love/shy fx=hearts: Aur woh dil tumhara hai.
+V cta: Teddy ki sabse achhi baat kya hai? Comment karo! | Teddy ki achhi baat?
+A btn: Ab main bhi seen pe nahi chhodunga. Bas paanch minute.
+
+= val_teddy_for_him | Ladke ko teddy | rose_garden | V2
+V hook give=teddy: Abhishek, tumhare liye bhi ek teddy. | Ladke ko teddy!
+A surprised/shy: Mere liye? Main toh bada ladka hoon.
+V teasing/smile: Bade ladke ko bhi raat ko darr lagta hai.
+A p proud/laugh: Mujhe kabhi darr nahi lagta.
+V p teasing/laugh: Kal horror movie mein meri baanh kisne pakdi thi?
+A p shy/laugh m=facepalm: Woh toh tumhe darr na lage, isliye.
+V s love/smile: Isko apne paas rakhna. Main na rahoon, toh ye rahega.
+A s love/shy: Isko roz goodnight bolunga. Tumhari tarah.
+V cta: Ladkon ko bhi teddy pasand hai? Comment karo! | Boys love teddies?
+A btn: Iska naam Vidhi Junior. Ab barabar.
+
+= val_teddy_riya | Saheli ka teddy bada | valentine_cafe | V1
+V hook: Abhishek, Riya ko usse bhi bada teddy mila. Do manzil jitna. | Saheli ka teddy bada!
+A shocked/surprised: Do manzil? Woh teddy hai ya building?
+V pout/teasing: Uski photo pe tees hazaar likes.
+A p teasing/laugh: Mere teddy pe tumhara pyaar hai. Likes nahi.
+V p pout/laugh: Pyaar dikhta nahi. Teddy dikhta hai.
+A p proud/laugh: Theek hai. Agle saal teen manzil ka.
+V surprised/shy: Rakhoge kahan?
+A p wink/laugh: Riya ke ghar ke saamne.
+V s laugh/love: Isiliye tum mere ho.
+A cta: Saheli ke gift se compare karti ho? Comment karo! | Compare karti ho?
+V btn: Waise mujhe chhota wala hi pasand hai. Gale lag jaata hai.
+
+= val_teddy_tease | Sau promise ka jar | rooftop | V1
+V hook: Abhishek, kal Promise Day hai. Kal sirf sach bolna. | Kal: Promise Day
+A surprised/shy: Sirf sach? Poore din?
+V teasing/smile: Haan. Ek bhi jhooth nahi.
+A p shy/laugh: Toh kal main chup rahunga.
+V p pout/laugh: Kyun? Itne jhooth bolte ho?
+A p teasing/laugh: Nahi. Par tumhari cooking ke baare mein sach nahi bol sakta.
+V p shocked/laugh: Abhishek!
+A s love/shy h=promise_jar: Mazaak tha. Kal ke liye ek jar bhara hai. Sau promise.
+V s surprised/love: Sau?!
+V cta: Kal Promise Day ka reel dekhna. Follow karo! | Kal: sau promise
+A btn: Pehla promise, cooking ki taareef karunga.

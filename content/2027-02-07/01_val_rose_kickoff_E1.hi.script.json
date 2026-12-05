@@ -1,0 +1,178 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_rose_kickoff",
+  "post_date": "2027-02-07",
+  "video_id": "2027-02-07-val_rose_kickoff-E1",
+  "title": "Saat din, saat surprise",
+  "beats": [
+    {
+      "line": "अभिषेक, आज से वैलेंटाइन वीक शुरू। सात दिन, सात सरप्राइज़ चाहिए।",
+      "caption": "Abhishek, aaj se Valentine week shuru. Saat din, saat surprise chahiye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Saat din, saat surprise!",
+      "set": "rose_garden",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "सात? मेरे पास तो एक ही सरप्राइज़ है।",
+      "caption": "Saat? Mere paas toh ek hi surprise hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "कौन-सा?",
+      "caption": "Kaunsa?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मैं ख़ुद। और ये गुलाब।",
+      "caption": "Main khud. Aur ye gulab.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "rose"
+      },
+      "give": "abhishek"
+    },
+    {
+      "line": "पहला सरप्राइज़ एक्सेप्ट किया। बाक़ी छह का वेट है।",
+      "caption": "Pehla surprise accept kiya. Baaki chhe ka wait hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "smell",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "छह दिन का बजट भी वेट कर रहा है।",
+      "caption": "Chhe din ka budget bhi wait kar raha hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम्हें आज किसने रोज़ दिया? कमेंट करो!",
+      "caption": "Tumhe aaj kisne rose diya? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Aaj rose mila?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "मुझे तो किसी ने नहीं दिया। हिंट हिंट।",
+      "caption": "Mujhe toh kisi ne nahi diya. Hint hint.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V2"
+}

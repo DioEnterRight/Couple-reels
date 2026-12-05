@@ -64,4 +64,6 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
 - M30 Stories ran out after 25 → 500-episode library (data/episodes, Roman Hinglish + checked Devanagari lexicon); the
   daily job makes a missing day itself. Watch for: animal words (pet = stomach still trips the check), clothes that are
   not the look's (saree in E1/E4, sneakers in E3), brands, real places, a duet in a seated set.
-
+- M31 A hugged giant teddy covered Abhishek's face, a held bouquet sat over his chin → props are drawn at `h_m` with a
+  grip point (`data/props.json`); the chest grip sits under the chin. A slow duet looped every 2 s at 118 bpm → the
+  Valentine duets run half-time. A teddy is a stitched plush toy (button eyes, seams) - never a real animal.

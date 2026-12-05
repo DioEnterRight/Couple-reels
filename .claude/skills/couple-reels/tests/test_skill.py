@@ -215,7 +215,8 @@ def seven_a_day_without_gaps_or_repeats():
     assert content.plan_day(D(2026, 12, 6)) == O[4:11] and content.plan_day(D(2026, 12, 7)) == O[11:18]
     seen, d = [], D(2026, 12, 4)
     while len(seen) < len(O):
-        seen += content.plan_day(d)
+        if d not in content.SPECIAL:                # Valentine's Week has its own episodes
+            seen += content.plan_day(d)
         d += datetime.timedelta(days=1)
     assert seen[:len(O)] == O                      # every episode once, in order, before any repeat
 
@@ -498,6 +499,46 @@ def episode_library_all_valid():
     import episodes
     eps, probs = episodes.check()
     assert len(eps) >= 500 and not probs, probs[:5]
+
+
+@test
+def valentine_week_seven_a_day_and_order_resumes():
+    import content
+    D = datetime.date
+    days = sorted(content.SPECIAL)
+    assert days == [D(2027, 2, 7) + datetime.timedelta(days=k) for k in range(8)], days
+    assert all(len(content.SPECIAL[d]) == 7 and all(k.startswith("val_") for k in content.SPECIAL[d]) for d in days)
+    assert content.plan_day(D(2027, 2, 7)) == content.SPECIAL[D(2027, 2, 7)]
+    assert content.day_start(D(2027, 2, 15)) - content.day_start(D(2027, 2, 6)) == 7     # paused, not skipped
+    assert not any(k.startswith("val_") for k in content.ORDER)
+    s = content.build(content.SPECIAL[D(2027, 2, 7)][0], D(2027, 2, 7), 1)
+    cap = content.post_caption(s)
+    assert cap.startswith("Happy Rose Day!") and "#RoseDay" in cap and cap.count("#CoupleGoals") == 1
+    assert s["look"] in ("V1", "V2") and s["outfit"] == "E1"
+
+
+@test
+def props_hold_give_and_valentine_sets():
+    """a held prop carries over beats, "give" hands it over at 70 % of the beat, the giver offers it"""
+    import content
+    s = content.build("val_propose_rooftop", datetime.date(2027, 2, 8), 6)
+    p = make_plan.build(s, fixed=True)
+    ab = next(c for c in p["characters"] if c["who"] == "abhishek")
+    vi = next(c for c in p["characters"] if c["who"] == "vidhi")
+    assert [h[1]["name"] if h[1] else None for h in ab["hold"]] == ["ring_box", None], ab["hold"]
+    assert vi["hold"][0][1]["name"] == "ring_box" and vi["hold"][0][0] == ab["hold"][1][0]
+    assert any(t["motion"] == "offer" for t in ab["track"])
+    props = load("props")["props"]
+    for name, m in props.items():
+        assert os.path.exists(os.path.join(REPO, m["img"])), name
+    sets = load("sets")
+    for name in ("rose_garden", "rooftop", "gift_shop", "valentine_cafe"):
+        assert os.path.exists(os.path.join(REPO, "assets", "sets", name, "V.json")), name
+        assert name in sets["casual_sets"] and name in load("music")["casual"] and name in load("look")["sets"]
+    assert {"V1", "V2"} <= set(sets["looks"])
+    for who in ("vidhi", "abhishek"):
+        for lk in ("V1", "V2"):
+            assert os.path.exists(os.path.join(REPO, "assets", "characters", who, "outfits", lk, "torso.png")), (who, lk)
 
 
 if __name__ == "__main__":

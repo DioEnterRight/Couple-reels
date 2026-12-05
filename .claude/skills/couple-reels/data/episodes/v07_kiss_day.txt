@@ -1,0 +1,95 @@
+# Valentine's Week, day 7 - 13 Feb, KISS DAY. Sweet and family-friendly: flying kisses, a peck on the cheek, a
+# forehead kiss, mummy's phone call at exactly the wrong moment.
+
+= val_kiss_morning | Flying kiss pakdo | rose_garden | V2
+V hook m=blow_kiss fx=kiss_pop: Happy Kiss Day, Abhishek! Ye lo. | Happy Kiss Day!
+A surprised/shy: Ye kya tha?
+V teasing/smile: Flying kiss. Pakdo!
+A p shy/laugh: Mere paas aaya hi nahi. Hawa mein ud gaya.
+V p laugh/teasing: Kaise ud gaya?
+A p proud/laugh: Hawa tez hai. Doosra bhejo. Paas se.
+V s wink/shy d=cheek_kiss fx=kiss_pop lo=3.0: Ab paas se. Theek?
+A s love/shy m=cheeks: Ab theek. Bilkul theek.
+V cta: Flying kiss pakadte ho ya ud jaata hai? Comment karo! | Pakda ya uda?
+A btn: Hawa ko thank you. Aaj ki hero.
+
+= val_kiss_mummy_call | Har baar mummy! | rooftop | V1
+A hook: Vidhi, aaj ki raat kitni pyaari hai. | Romantic moment...
+V love/shy: Haan. Taare bhi, candles bhi.
+A s love/shy: Aur tum bhi.
+V s shy/love: Abhishek...
+A s love/shy: Vidhi...
+V p shocked/surprised h=phone m=phone: Mummy ka phone!
+A p shocked/laugh m=facepalm: Har baar! Har baar!
+V p laugh/teasing: Mummy ko pata chal jaata hai.
+A p pout/laugh: Mummy ke paas radar hai.
+V s love/shy h=- m=blow_kiss fx=kiss_pop: Ye lo. Mummy ke aane se pehle.
+A cta: Tumhare romantic moment mein kaun aata hai? Comment karo! | Kaun aata hai beech mein?
+V btn: Mummy bol rahi hain, Abhishek ko namaste bolo.
+
+= val_kiss_forehead | Sabse pyaara kiss | rose_garden | V2
+V q: Abhishek, pata hai sabse pyaara kiss kaunsa hota hai? | Sabse pyaara kiss?
+A proud/smile: Jo free mein milta hai.
+V p pout/laugh: Seriously!
+A shy/surprised: Achha. Kaunsa?
+V s love/shy: Maathe wala. Usmein izzat hoti hai, pyaar hota hai, aur ek promise.
+A s love/shy d=heart fx=hearts lo=3.2: Toh ye lo. Izzat, pyaar, aur promise. Teeno.
+V s emotional/love: Ab mujhe rona aa raha hai.
+A p proud/laugh: Rona mat. Kajal kharab hoga.
+V p laugh/love: Tumhe kajal ki fikar hai?
+A p wink/laugh: Photo bhi toh leni hai.
+V cta: Tumhe kaunsa kiss sabse pyaara lagta hai? Comment karo! | Kaunsa kiss?
+A btn: Photo mein kajal theek aaya. Main nahi.
+
+= val_kiss_mark | Gaal pe laal nishaan | gift_shop | V2
+V hook: Abhishek, tumhare gaal pe ye laal nishaan kya hai? | Gaal pe nishaan?!
+A shocked/surprised: Kaunsa nishaan?
+V p pout/teasing: Lipstick ka!
+A p shy/laugh: Tumhara hi hai. Subah wala flying kiss.
+V p surprised/laugh: Flying kiss ka nishaan nahi aata.
+A p proud/laugh: Tumhara wala special hai. Land bhi karta hai.
+V p laugh/shy: Jhooth! Ye toh ketchup hai.
+A p shy/laugh m=facepalm: Haan. Samosa khaya tha.
+V s love/shy d=cheek_kiss fx=kiss_pop lo=3.0: Ab asli wala lagaati hoon.
+A cta: Kabhi aise pakde gaye ho? Comment karo! | Kabhi pakde gaye?
+V btn: Ab ye nishaan mat mitaana. Saboot hai.
+
+= val_kiss_count | Kitne kiss mile? | valentine_cafe | V1
+V hook h=phone m=phone: Abhishek, tumne is saal mujhe teen sau pachaas kiss emoji bheje. | Teen sau pachaas emoji!
+A proud/smile: Kam hain. Agle saal double.
+V teasing/smile h=-: Aur asli mein kitne mile?
+A p shy/laugh: Ginti ki zaroorat nahi.
+V p proud/laugh: Mujhe hai. Do.
+A p shocked/laugh: Sirf do?
+V p teasing/laugh: Haan. Ek birthday pe, ek jab tum match jeete the.
+A p shy/laugh: Woh match ki khushi thi.
+V s love/shy: Toh aaj Kiss Day ki khushi.
+A s love/shy m=blow_kiss fx=kiss_pop: Ye lo. Teen.
+V cta: Emoji zyada bhejte ho ya asli? Comment karo! | Emoji ya asli?
+A btn: Ab ginti main bhi rakhunga. Teen.
+
+= val_kiss_movie | Aankhen band kyun? | cinema | V1
+V hook: Abhishek, movie mein romantic scene aaya aur tumne aankhen band kar li? | Aankhen band?!
+A shy/surprised m=facepalm: Mujhe sharam aati hai.
+V p teasing/laugh: Tum chhabbis saal ke ho.
+A p shy/laugh: Sharam ki koi umar nahi hoti.
+V teasing/smile: Toh mere saath kya karoge?
+A shy/love: Aankhen khuli rakhunga. Tumhe dekhna hai na.
+V s love/shy: Ye line kahan se seekhi?
+A p proud/laugh: Isi movie se. Aankhen band thi, kaan khule the.
+V p laugh/love: Pagal.
+V cta: Movie mein aise scene pe tum kya karte ho? Comment karo! | Aankhen band ya khuli?
+A btn: Popcorn se aankhen dhak leta hoon. Dono kaam ho jaate hain.
+
+= val_kiss_tease | Kal sabse bada surprise | rooftop | V1
+V hook: Abhishek, kal Valentine's Day hai. Kal ka plan? | Kal: Valentine's Day
+A proud/smile: Secret hai.
+V pout/teasing: Ek hint toh do.
+A p wink/laugh: Hint. Tumhe rona aayega.
+V p surprised/laugh: Khushi se ya gusse se?
+A p shy/laugh: Woh kal pata chalega.
+V s love/shy: Main taiyaar hoon.
+A s love/shy: Main bhi. Ek saal se.
+V p surprised/shy fx=sparkle_burst: Ek saal se?!
+A cta: Kal ka reel bilkul miss mat karna. Follow karo! | Kal: sabse bada surprise
+V btn: Abhishek, ek hint aur! Please!

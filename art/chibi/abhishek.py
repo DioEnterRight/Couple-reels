@@ -2,7 +2,7 @@
 short textured quiff (black), rounded rectangular glasses, a fabric-strap watch on his left wrist, easy closed smile.
 Hair styling per outfit preset (no safa: they are guests); face and body never change.
 
-  python3 art/chibi/abhishek.py      # -> assets/characters/abhishek/{joints.json, base/, outfits/E1..E5, C1, C2/}
+  python3 art/chibi/abhishek.py      # -> assets/characters/abhishek/{joints.json, base/, outfits/E1..E5, C1, C2, V1, V2/}
 """
 import json
 import os
@@ -201,7 +201,53 @@ def C2():
     return L, []
 
 
-EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2))
+def boutonniere():
+    """a small red rose on his left lapel (viewer right)"""
+    x, y = CX + 100, B.nb + 175
+    return ('<path d="M %d %d q 30 40 10 90" stroke="#3F7A3A" stroke-width="10" fill="none" stroke-linecap="round"/>'
+            '<path d="M %d %d q 46 -10 52 30 q -40 8 -52 -30 Z" fill="#5FA35A" stroke="%s" stroke-width="4"/>'
+            '<circle cx="%d" cy="%d" r="36" fill="#C8102E" stroke="%s" stroke-width="5"/>'
+            '<path d="M %d %d q 18 -24 34 -2 q 6 22 -20 26 q -26 -2 -22 -30 q 6 -20 30 -22" stroke="#7E0A1D" stroke-width="5" fill="none"/>'
+            % (x, y + 20, x + 8, y + 60, INK, x, y, INK, x - 16, y + 4))
+
+
+def V1():
+    """Valentine date night: wine-red blazer with a rose boutonniere over a black crew tee, black trousers, white
+    sneakers with red accents, neat side part"""
+    wine, blk = "#7A1028", "#1E1B1E"
+    nb = B.nb
+    tee = ('<path d="M %d %d L %d %d L %d %d Z" fill="%s"/>' % (CX - 70, nb + 60, CX, nb + 140, CX + 70, nb + 60, blk)
+           + '<path d="M %d %d C %d %d %d %d %d %d" stroke="%s" stroke-width="10" fill="none"/>' % (CX - 80, nb - 8, CX - 50, nb + 50, CX + 50, nb + 50, CX + 80, nb - 8, "#3a3540"))
+    jk, d = K.jacket_layer(B, wine, lapel=K.darker(wine, 0.12), shirt=blk, buttons=1, button_col="#E8B64C")
+    L = {"torso": (jk + tee + boutonniere(), d)}
+    L.update(K.arm_layers(B, wine, wine, sleeve_to=1.0, fore_to=0.93, fore_cuff=K.darker(wine, 0.15)))
+    L["pelvis"] = K.pelvis_layer(B, blk)
+    L.update(K.leg_layers(B, blk, crease=True))
+    L.update(K.shoe_layers(B, "sneaker", "#FFFFFF", "#C8102E"))
+    L.update(with_moustache(K.hair_short_m(B, "neat")))
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+def V2():
+    """Valentine day look, matching hers: blush-pink crew sweatshirt with a red heart, cream chinos, white sneakers
+    with pink accents"""
+    pink, pink_dk, cream, red = "#F6B3C8", "#E48DA8", "#EFE6D8", "#E0284F"
+    hem = B.waist_y + 130
+    band = '<rect x="%d" y="%d" width="%d" height="70" fill="%s" stroke="%s" stroke-width="5"/>' % (CX - B.waist_x - 60, hem - 70, 2 * B.waist_x + 120, pink_dk, INK)
+    rib = "".join('<path d="M %d %d L %d %d" stroke="%s" stroke-width="4" opacity="0.5"/>' % (x, hem - 66, x, hem - 4, K.darker(pink_dk, 0.2))
+                  for x in range(CX - B.waist_x - 50, CX + B.waist_x + 60, 26))
+    L = {"torso": K.top_layer(B, pink, hem=hem, neck="round", neck_trim=pink_dk, over=K.heart(CX, B.nb + 330, 110, red, 6) + band + rib)}
+    L.update(K.arm_layers(B, pink, pink, sleeve_to=1.0, fore_to=0.92, fore_cuff=pink_dk))
+    L["pelvis"] = K.pelvis_layer(B, cream)
+    L.update(K.leg_layers(B, cream, crease=True))
+    L.update(K.shoe_layers(B, "sneaker", "#FFFFFF", "#F28DB2"))
+    L.update(with_moustache(K.hair_short_m(B, "short")))
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2), ("V1", V1), ("V2", V2))
 
 
 def main(only=None):

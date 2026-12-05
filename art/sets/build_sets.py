@@ -14,6 +14,7 @@ sys.path.insert(0, HERE)
 import casual as CA  # noqa: E402
 import palace  # noqa: E402
 import props as PR  # noqa: E402
+import valentine as VA  # noqa: E402
 from setkit import OUT, REPO  # noqa: E402
 
 _done = {}
@@ -439,6 +440,145 @@ def boutique(variant="C", tod="day"):
     S.write()
 
 
+# ================================================================================================= Valentine's Week
+def rose_garden(variant="V", tod="day"):
+    """Rose Day / Propose Day / Promise Day / Hug Day: a rose garden with a heart-of-roses photo frame"""
+    S = Set("rose_garden", variant, tod, kind="casual", clear="#7EC3F0")
+    S.back(tex(VA.garden_back, "val_garden_back"), -45, 45, 24, 0, 18)
+    S.floor(tex(VA.garden_floor, "val_garden_floor"), -20, 20, -10, 26)
+    S.lwall(tex(VA.hedge_side, "val_hedge_l"), -9, -10, 24, 0, 2.2)
+    S.rwall(tex(VA.hedge_side, "val_hedge_r", seed=5), 9, -10, 24, 0, 2.2)
+    S.sp(prop(VA.heart_frame, "val_heart_frame"), 0, 2.3)
+    S.sp(prop(VA.bench, "val_bench"), -2.9, 1.7)
+    S.sp(prop(VA.rose_cart, "val_rose_cart"), 3.7, 3.3)
+    S.sp(prop(VA.balloon_bunch, "val_balloons"), -4.7, 3.8)
+    S.sp(prop(VA.balloon_bunch, "val_balloons_2", seed=5), 6.2, 7.5)
+    for i, (x, y) in enumerate(((-2.0, 4.6), (2.0, 5.2), (-2.2, 8.0), (2.2, 8.6), (-2.2, 12.0), (2.3, 12.5), (-6.5, 1.0), (6.8, 1.5),
+                                (-7.5, 6.0), (7.4, 10.5))):
+        S.sp(prop(VA.rose_bush, "val_rose_bush_%d" % (i % 3), seed=i % 3, h=(1.0, 1.25, 0.9)[i % 3]), x, y)
+    lp = prop(PR.lamp_post, "lamp_post_day", "day")
+    for x, y in ((-3.3, 6.0), (3.3, 6.0), (-3.3, 13.0), (3.3, 13.0)):
+        S.sp(lp, x, y)
+    S.zone(-8, -3.2, 4.5, 15)
+    S.zone(3.4, 8, 5.5, 15)
+    S.write()
+
+
+def rooftop(variant="V", tod="night"):
+    """Propose night / Kiss Day / Valentine's Day: a private rooftop over the city, candles and a petal heart"""
+    S = Set("rooftop", variant, tod, kind="casual", clear="#0E1033")
+    S.back(tex(VA.rooftop_back, "val_rooftop_back"), -60, 60, 34, -12, 20)
+    S.back(tex(VA.railing, "val_railing"), -10, 10, 7.0, 0, 1.15)
+    S.lwall(tex(VA.parapet, "val_parapet_l"), -10, -8, 7.0, 0, 1.15)
+    S.rwall(tex(VA.parapet, "val_parapet_r", seed=4), 10, -8, 7.0, 0, 1.15)
+    S.floor(tex(VA.deck_floor, "val_deck", 20.0, 15.0), -10, 10, -8, 7.0)
+    S.floor(tex(VA.petal_heart, "val_petal_heart"), -1.7, 1.7, -1.3, 1.9, z=0.004, order=-1.5, strips=1)
+    pole = prop(VA.string_light_pole, "val_light_pole")
+    for x, y in ((-4.6, 0.0), (4.6, 0.0), (-4.6, 5.6), (4.6, 5.6)):
+        S.sp(pole, x, y)
+    can = prop(VA.light_canopy, "val_light_canopy", 9.2)
+    for y in (1.0, 3.0, 5.2):
+        S.sp(can, 0, y, z=3.05, anchor="top", shadow=False)
+        for x in range(-4, 5, 2):
+            S.glow(x, y, 2.6, 0.12, "#FFE29A", 0.7, 0.1)
+    cnd = prop(VA.candles, "val_candles")
+    for x, y in ((-1.95, 0.2), (1.95, 0.35), (-1.3, 1.7), (1.3, 1.75), (0.0, 2.15), (-0.9, -1.0), (0.9, -1.0)):
+        S.sp(cnd, x, y, shadow=False)
+        S.glow(x, y, 0.3, 0.06, "#FFB238", 0.9, 0.5)
+        pool(S, x, y, 0.6, "#FFB238")
+    lan = prop(VA.lantern, "val_lantern")
+    for x, y in ((-2.7, -0.3), (2.8, -0.2), (-3.5, 3.0), (3.6, 3.2)):
+        S.sp(lan, x, y)
+        S.glow(x, y, 0.3, 0.1, "#FFD27A", 0.9, 0.3)
+        pool(S, x, y, 0.9, "#FFC861")
+    S.sp(prop(VA.cake_table, "val_cake_table"), 2.4, 1.3)
+    S.glow(2.4, 1.3, 1.0, 0.05, "#FFB238", 0.6, 0.4)
+    S.sp(prop(VA.cushion_pair, "val_cushions"), -2.5, 2.4)
+    S.sp(prop(VA.balloon_bunch, "val_balloons"), -3.8, 4.6)
+    S.sp(prop(VA.balloon_bunch, "val_balloons_2", seed=5), 4.1, 4.2)
+    S.sp(prop(VA.neon_sign, "val_neon_youme"), -5.8, 6.7, z=1.15)
+    S.glow(-5.8, 6.7, 1.7, 0.6, "#FF5FA2", 0.5)
+    S.write()
+
+
+def gift_shop(variant="V", tod="day"):
+    """Teddy Day / Chocolate Day: a pink gift shop - plush teddies, heart chocolate boxes, roses, cards"""
+    S = Set("gift_shop", variant, tod, kind="casual", clear="#f6e6ea")
+    S.back(tex(VA.shop_back, "val_shop_back"), -6, 6, 6, 0, 4.6)
+    S.lwall(tex(VA.shop_side, "val_shop_side_l"), -6, -8, 6, 0, 4.6)
+    S.rwall(tex(VA.shop_side, "val_shop_side_r", seed=7), 6, -8, 6, 0, 4.6)
+    S.ceiling(tex(CA.white_ceiling, "white_ceiling"), -6, 6, -8, 6, 4.6)
+    S.floor(tex(VA.checker_floor, "val_checker"), -6, 6, -8, 6)
+    S.extra["reflect"] = 0.14
+    S.sp(prop(VA.giant_teddy, "val_giant_teddy"), 3.7, 2.9)
+    S.sp(prop(VA.rose_buckets, "val_rose_buckets"), -3.9, 2.3)
+    S.sp(prop(VA.choco_tower, "val_choco_tower"), 2.0, 4.7)
+    S.sp(prop(VA.card_rack, "val_card_rack"), -4.9, 4.6)
+    S.sp(prop(VA.balloon_bunch, "val_balloons"), 5.0, 5.0)
+    S.sp(prop(VA.balloon_bunch, "val_balloons_2", seed=5), -1.6, 5.3)
+    gar = prop(VA.heart_garland, "val_heart_garland")
+    for y in (1.2, 3.6):
+        S.sp(gar, 0, y, z=4.6, anchor="top", shadow=False)
+    ch = prop(PR.chandelier, "chandelier")
+    for x, y in ((-3, 2.4), (3, 4.4)):
+        S.sp(ch, x, y, z=4.6, anchor="top", h=1.1, shadow=False)
+        S.glow(x, y, 3.8, 0.4, "#FFF2C4", 0.6)
+    S.zone(-5, -2.6, 0.8, 4.5)
+    S.zone(2.6, 5.2, 4.0, 5.2)
+    S.write()
+
+
+def valentine_cafe(variant="V", tod="night"):
+    """Chocolate Day / Valentine's dinner: the restaurant dressed for the week (seated, a table for two)"""
+    S = Set("valentine_cafe", variant, tod, kind="casual", clear="#1a0f0c")
+    S.back(tex(VA.cafe_back, "val_cafe_back"), -6, 6, 6, 0, 4.2)
+    S.lwall(tex(VA.cafe_side, "val_cafe_side_l"), -6, -8, 6, 0, 4.2)
+    S.rwall(tex(VA.cafe_side, "val_cafe_side_r", seed=2), 6, -8, 6, 0, 4.2)
+    S.ceiling(tex(CA.wood_ceiling, "wood_ceiling"), -6, 6, -8, 6, 4.2)
+    S.floor(tex(CA.wood_floor, "wood_floor"), -6, 6, -8, 6)
+    S.extra["couple"] = {"z": -0.45, "seated": True, "clip_y": 0.0}
+    bb = prop(CA.booth_back, "booth_back_red", col="#C8102E")
+    S.sp(bb, 0, 0.45)
+    S.sp(prop(CA.resto_table, "resto_table"), 0, -0.55)
+    S.glow(0, -0.55, 0.86, 0.05, "#FFB238", 0.8, 0.5)
+    lamp = prop(CA.pendant_lamp, "pendant_lamp")
+    for x, y in ((0, -0.4), (-3.4, 2.4), (3.4, 2.4), (-3.4, 4.6), (3.4, 4.6)):
+        S.sp(lamp, x, y, z=4.2, anchor="top", shadow=False)
+        S.glow(x, y, 3.0, 0.3, "#FFD27A", 0.9, 0.05)
+        pool(S, x, y, 1.6)
+    tb = prop(CA.resto_table, "resto_table")
+    spots = []
+    for x, y in ((-3.4, 2.4), (3.4, 2.4), (-3.4, 4.6), (3.4, 4.6)):
+        S.sp(bb, x, y + 0.9)
+        S.sp(tb, x, y)
+        S.glow(x, y, 0.86, 0.05, "#FFB238", 0.8, 0.5)
+        spots += [[x - 0.42, y + 0.55, -0.45], [x + 0.42, y + 0.55, -0.45]]
+    S.extra["crowd_spots"] = spots
+    S.sp(prop(VA.balloon_bunch, "val_balloons"), -1.75, 1.0)
+    S.sp(prop(VA.balloon_bunch, "val_balloons_2", seed=5), 1.85, 1.1)
+    gar = prop(VA.heart_garland, "val_heart_garland")
+    for y in (1.6, 4.0):
+        S.sp(gar, 0, y, z=4.2, anchor="top", shadow=False)
+    S.sp(prop(VA.neon_sign, "val_neon_youme"), 0, 5.85, z=2.55, shadow=False)
+    S.glow(0, 5.8, 3.0, 0.4, "#FF5FA2", 0.4)
+    S.sp(prop(CA.monstera, "monstera"), -5.2, 0.5)
+    S.sp(prop(VA.rose_buckets, "val_rose_buckets"), 4.9, 0.9)
+    S.write()
+
+
+def hand_props():
+    """the props they hold (rose, bouquet, ring box, chocolates, teddy, balloon...) -> assets/sets/props/hand/"""
+    out = {}
+    for name, (fn, kw) in VA.HAND_PROPS.items():
+        sp = fn(**kw)
+        path = os.path.join(OUT, "props", "hand", name + ".png")
+        if not os.path.exists(path) or REBUILD:
+            sp.save(path)
+        out[name] = {"img": os.path.relpath(path, REPO), "w_m": round(sp.w, 4), "h_m": round(sp.h, 4)}
+    print("hand props: %d" % len(out))
+    return out
+
+
 REBUILD = "--rebuild" in sys.argv
 
 
@@ -451,7 +591,9 @@ def main(args):
             ("corridor", lambda: corridor("E3", "night")),
             ("banquet", lambda: banquet("E3", "night")), ("banquet", lambda: banquet("E5", "night")),
             ("varmala", lambda: varmala("E4", "day")), ("mandap", lambda: mandap("E5", "night")),
-            ("restaurant", restaurant), ("cinema", cinema), ("cinema", cinema_screen), ("boutique", boutique)]
+            ("restaurant", restaurant), ("cinema", cinema), ("cinema", cinema_screen), ("boutique", boutique),
+            ("valentine rose_garden", rose_garden), ("valentine rooftop", rooftop), ("valentine gift_shop", gift_shop),
+            ("valentine cafe", valentine_cafe), ("valentine hand_props", hand_props)]
     for key, fn in jobs:
         if not only or any(o in key for o in only):
             fn()

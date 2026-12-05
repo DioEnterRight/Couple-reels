@@ -1,0 +1,248 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_vday_morning",
+  "post_date": "2027-02-14",
+  "video_id": "2027-02-14-val_vday_morning-E1",
+  "title": "Hawa wala dil",
+  "beats": [
+    {
+      "line": "हैप्पी वैलेंटाइन्स डे, विधि!",
+      "caption": "Happy Valentine's Day, Vidhi!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Happy Valentine's Day!",
+      "set": "rose_garden",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "heart_balloon"
+      }
+    },
+    {
+      "line": "इतनी सुबह? बलून के साथ?",
+      "caption": "Itni subah? Balloon ke saath?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "cheeks",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "सात दिन का आख़िरी दिन। शुरुआत धमाकेदार।",
+      "caption": "Saat din ka aakhri din. Shuruaat dhamaakedaar.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "सात दिन में कितना ख़र्चा हुआ?",
+      "caption": "Saat din mein kitna kharcha hua?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "बलून तक बजट था। अब सिर्फ़ हवा बची है।",
+      "caption": "Balloon tak budget tha. Ab sirf hawa bachi hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो डिनर?",
+      "caption": "Toh dinner?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "डिनर तुम करवाओगी। वैलेंटाइन सबके लिए है।",
+      "caption": "Dinner tum karwaogi. Valentine sabke liye hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ये कौन-सा रूल है?",
+      "caption": "Ye kaunsa rule hai?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "प्यार का रूल। ये लो, मेरा दिल। हवा वाला।",
+      "caption": "Pyaar ka rule. Ye lo, mera dil. Hawa wala.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "give": "abhishek"
+    },
+    {
+      "line": "हवा वाला भी चलेगा। तुम्हारा है।",
+      "caption": "Hawa wala bhi chalega. Tumhara hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "आज सबसे पहले तुम्हें किसने विश किया? कमेंट करो!",
+      "caption": "Aaj sabse pehle tumhe kisne wish kiya? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Sabse pehle kisne wish kiya?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वैसे बलून भी उधार का है।",
+      "caption": "Waise balloon bhi udhaar ka hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V2"
+}

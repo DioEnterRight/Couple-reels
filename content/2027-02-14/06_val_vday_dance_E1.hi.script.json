@@ -1,0 +1,180 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_vday_dance",
+  "post_date": "2027-02-14",
+  "video_id": "2027-02-14-val_vday_dance-E1",
+  "title": "Rooftop dance",
+  "beats": [
+    {
+      "line": "विधि, एक डांस? बस हम दोनों।",
+      "caption": "Vidhi, ek dance? Bas hum dono.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Rooftop dance",
+      "set": "rooftop",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "यहाँ? सब देख रहे होंगे।",
+      "caption": "Yahan? Sab dekh rahe honge.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "सिर्फ़ तारे देख रहे हैं।",
+      "caption": "Sirf taare dekh rahe hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "ठीक है। पर पैर मत कुचलना।",
+      "caption": "Theek hai. Par pair mat kuchalna.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "duet": "waltz",
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.0
+    },
+    {
+      "line": "एक बार कुचला था। शादी में। भूल जाओ।",
+      "caption": "Ek baar kuchla tha. Shaadi mein. Bhool jao.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "duet": "twirl",
+      "move": "crash_zoom",
+      "trans": "whip",
+      "min_s": 3.0
+    },
+    {
+      "line": "कैसे भूलूँ? वीडियो वायरल है।",
+      "caption": "Kaise bhoolun? Video viral hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.0,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "duet": "dip",
+      "move": "crash_zoom",
+      "trans": "whip",
+      "min_s": 3.0
+    },
+    {
+      "line": "आज वाला भी वायरल होगा। प्यार वाला।",
+      "caption": "Aaj wala bhi viral hoga. Pyaar wala.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "duet": "heart",
+      "move": "slow_push",
+      "fx": [
+        "heart_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.0
+    },
+    {
+      "line": "अपने वैलेंटाइन को टैग करो। कमेंट करो!",
+      "caption": "Apne Valentine ko tag karo. Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Apne Valentine ko tag karo",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पैर बचा लिया। हाथ कुचला गया।",
+      "caption": "Pair bacha liya. Haath kuchla gaya.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V1"
+}

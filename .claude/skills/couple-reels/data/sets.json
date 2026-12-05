@@ -1,5 +1,5 @@
 {
-  "_doc": "The 3D chibi-style sets (art/sets/ -> assets/sets/<set>/<variant>.json, rendered by tools/stage3d.py). Palace sets = a generic drawn Rajasthani wedding palace (no real venue) where Abhishek and Vidhi are wedding GUESTS (the shaadi-gossip episodes), in a dressed-up outfit E1-E5 (look_sets says which sets each outfit uses). Casual sets (restaurant, cinema, boutique) are for the bf/gf date stories in a casual look C1/C2. The outfit always follows the set (code-checked per shot).",
+  "_doc": "The 3D chibi-style sets (art/sets/ -> assets/sets/<set>/<variant>.json, rendered by tools/stage3d.py). Palace sets = a generic drawn Rajasthani wedding palace (no real venue) where Abhishek and Vidhi are wedding GUESTS (the shaadi-gossip episodes), in a dressed-up outfit E1-E5 (look_sets says which sets each outfit uses). Casual sets (restaurant, cinema, boutique) are for the bf/gf date stories in a casual look C1/C2. The outfit always follows the set (code-checked per shot). Valentine's Week (7-14 Feb) adds four casual sets (rose_garden, rooftop, gift_shop, valentine_cafe) and two looks: V1 red date night, V2 matching pink day.",
   "look_sets": {
     "E1": [
       "palace_lawn",
@@ -68,6 +68,22 @@
     "boutique": {
       "variant": "C",
       "use": "outfit hunting, dress-code reveals, 'rate the look' polls"
+    },
+    "rose_garden": {
+      "variant": "V",
+      "use": "Valentine's Week (day): Rose Day, Propose Day, Promise Day, Hug Day - rose hedges, a heart-of-roses photo frame, a bench, a rose cart"
+    },
+    "rooftop": {
+      "variant": "V",
+      "use": "Valentine's Week (night): the surprise rooftop - candles, a rose-petal heart, fairy lights, city lights, cake"
+    },
+    "gift_shop": {
+      "variant": "V",
+      "use": "Valentine's Week (day): Teddy Day, Chocolate Day - teddies, heart chocolate boxes, roses, cards, a giant teddy"
+    },
+    "valentine_cafe": {
+      "variant": "V",
+      "use": "Valentine's Week (night, seated): a table for two - Chocolate Day, the Valentine's dinner, 'the bill' jokes"
     }
   },
   "inserts": {
@@ -291,6 +307,150 @@
         "dist": 1.3,
         "lens": 40
       }
+    },
+    "rose_garden/V": {
+      "heart_frame": {
+        "look": [
+          0.0,
+          2.3,
+          2.2
+        ],
+        "dist": 5.2,
+        "lens": 28
+      },
+      "bench": {
+        "look": [
+          -2.9,
+          1.7,
+          0.6
+        ],
+        "dist": 2.4,
+        "lens": 35
+      },
+      "cart": {
+        "look": [
+          3.7,
+          3.3,
+          1.2
+        ],
+        "dist": 3.0,
+        "lens": 32
+      },
+      "roses": {
+        "look": [
+          2.0,
+          5.2,
+          0.6
+        ],
+        "dist": 2.2,
+        "lens": 35
+      }
+    },
+    "rooftop/V": {
+      "cake": {
+        "look": [
+          2.4,
+          1.3,
+          1.1
+        ],
+        "dist": 1.8,
+        "lens": 38
+      },
+      "city": {
+        "look": [
+          0.0,
+          34.0,
+          3.0
+        ],
+        "dist": 14.0,
+        "lens": 24
+      },
+      "petals": {
+        "look": [
+          0.0,
+          0.3,
+          0.0
+        ],
+        "dist": 3.2,
+        "lens": 28,
+        "rise": 2.6
+      },
+      "candles": {
+        "look": [
+          -1.95,
+          0.2,
+          0.2
+        ],
+        "dist": 1.4,
+        "lens": 40
+      },
+      "lights": {
+        "look": [
+          0.0,
+          3.0,
+          2.8
+        ],
+        "dist": 4.0,
+        "lens": 26
+      }
+    },
+    "gift_shop/V": {
+      "giant_teddy": {
+        "look": [
+          3.7,
+          2.9,
+          0.9
+        ],
+        "dist": 2.8,
+        "lens": 32
+      },
+      "roses": {
+        "look": [
+          -3.9,
+          2.3,
+          0.7
+        ],
+        "dist": 2.0,
+        "lens": 35
+      },
+      "chocolates": {
+        "look": [
+          2.0,
+          4.7,
+          0.7
+        ],
+        "dist": 2.2,
+        "lens": 35
+      },
+      "shelves": {
+        "look": [
+          0.0,
+          6.0,
+          2.4
+        ],
+        "dist": 4.2,
+        "lens": 30
+      }
+    },
+    "valentine_cafe/V": {
+      "table": {
+        "look": [
+          0.0,
+          -0.55,
+          0.75
+        ],
+        "dist": 1.4,
+        "lens": 40
+      },
+      "neon": {
+        "look": [
+          0.0,
+          5.85,
+          3.0
+        ],
+        "dist": 3.4,
+        "lens": 32
+      }
     }
   },
   "looks": {
@@ -301,6 +461,16 @@
     "C2": {
       "vidhi": "peach sweetheart-neck top + white wide-leg trousers + nude flats (vegan), soft bun",
       "abhishek": "rust-maroon casual shirt + dark denim + tan vegan-suede loafers"
+    },
+    "V1": {
+      "vidhi": "red sweetheart midi dress with puff sleeves and a gold heart belt, red block heels, heart pendant + heart studs, bob with a red satin bow",
+      "abhishek": "wine-red blazer with a red rose boutonniere over a black crew tee, black trousers, white sneakers with red accents, neat side part",
+      "use": "Valentine week date nights (rooftop, Valentine cafe, cinema)"
+    },
+    "V2": {
+      "vidhi": "blush-pink knit sweater with a red heart, white pleated midi skirt, white sneakers with pink stripes, bob with a pink heart headband",
+      "abhishek": "blush-pink crew sweatshirt with a red heart (matching hers), cream chinos, white sneakers with pink accents",
+      "use": "Valentine week days (rose garden, gift shop) - the matching couple look"
     }
   }
 }

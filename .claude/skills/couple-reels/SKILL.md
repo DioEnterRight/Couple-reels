@@ -54,6 +54,14 @@ The episode library (500 more) is `data/episodes/*.txt`, one small Roman-Hinglis
 fails `episodes.py check` with a first guess to fix). Posting order: the 25 first, then date life / wedding gossip in
 turn, files round-robin (`content._library`).
 
+**Valentine's Week (7-14 Feb 2027):** `data/episodes/v01_rose_day.txt` ... `v08_valentines_day.txt` (keys `val_*`), 7 a
+day, posted on their own day in file order (Rose, Propose, Chocolate, Teddy, Promise, Hug, Kiss, Valentine's Day); the
+regular order pauses and goes on after (`content.SPECIAL`). One story across the week ("saat din, saat surprise"), each
+night's last reel teases tomorrow. Sets `rose_garden` `gift_shop` (day, look V2 matching pink) and `rooftop`
+`valentine_cafe` (night, look V1 red); captions open with "Happy <day>!" + that day's hashtags. Props in hand:
+episode tags `h=rose` (speaker holds it), `oh=teddy` (listener), `give` / `give=bouquet` (hands it over) -
+`data/props.json`, drawn in `art/sets/valentine.py`. A teddy is a stitched plush toy (no animals).
+
 ## Where things are
 | need | read / use |
 |---|---|
@@ -72,11 +80,13 @@ turn, files round-robin (`content._library`).
 ## Script vocabulary (anything else fails validation)
 shots `establishing wide two_shot medium close_vidhi close_abhishek low_hero high_angle fg_frame insert` (+ `insert` name,
 `side` -40..40 deg) · set = a palace set of the outfit or a casual set (`data/sets.json`; carries over) · look `C1 C2`
-(script level, needed for casual sets) · crowd_focus `sharp natural soft` ·
+(script level, needed for casual sets; Valentine's Week `V1 V2`) · crowd_focus `sharp natural soft` ·
+hold `{"vidhi": "rose"}` (props from `data/props.json`, carries over, null = empty hands) · give `vidhi|abhishek` ·
 cards `hook question reveal cta` (+ `card_text`) ·
 duet = couple dance from `tools/choreo.py` (`hand_sway twirl dip bollywood_hook bhangra garba_clap twist waltz heart
-come_on cheer namaste pose shimmy`) · move `static slow_push push_in pull_out crane_up crane_down pan_right pan_left
+come_on cheer namaste pose shimmy side_hug cheek_kiss pinky_promise propose`) · move `static slow_push push_in pull_out crane_up crane_down pan_right pan_left
 orbit arc_reveal crash_zoom dolly_zoom handheld dutch drift rise rack_focus` · trans `cut whip flash zoom spin blur` ·
-slowmo 0.3-1.0 · fx `confetti fireworks petal_shower sparkle_burst light_sweep hearts speed_lines` ·
+slowmo 0.3-1.0 · fx `confetti fireworks petal_shower sparkle_burst light_sweep hearts speed_lines heart_burst rose_rain
+kiss_pop love_frame` ·
 speakers `narrator vidhi abhishek` · motions = `python3 -c "import sys; sys.path.insert(0,'$T'); import motions; print(motions.names())"`
-(incl. talk shrug facepalm think whisper eat_popcorn for skits) · expressions = keys of `data/expressions.json`.
+(incl. talk shrug facepalm think whisper eat_popcorn for skits; hold offer hug_prop smell cheeks blow_kiss phone) · expressions = keys of `data/expressions.json`.

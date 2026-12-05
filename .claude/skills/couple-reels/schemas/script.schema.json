@@ -232,6 +232,33 @@
             "minimum": 0.8,
             "maximum": 8,
             "description": "retime never shortens this beat below min_s (dance / reveal / hook beats that need room)"
+          },
+          "hold": {
+            "type": "object",
+            "description": "what each holds from this beat on (data/props.json; null = empty hands); carries over to the next beats",
+            "properties": {
+              "vidhi": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "abhishek": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "additionalProperties": false
+          },
+          "give": {
+            "type": "string",
+            "enum": [
+              "vidhi",
+              "abhishek"
+            ],
+            "description": "this one holds their prop out (offer) and it is the partner's from 70 % of the beat"
           }
         }
       }

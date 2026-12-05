@@ -270,6 +270,41 @@ duet("shimmy", Dance(4, _sh, snap=0.4, energy=0.9), Dance(4, _sh, snap=0.4, ener
      "shoulder shimmy then a pop to each side - playful")
 
 
+# 15. side hug (Hug Day): they step in, his arm around her back, hers around his waist, heads lean together
+duet("side_hug",
+     Dance(4, [key(0, arm_l=DOWN, arm_r=DOWN), key(1.2, arm_l=(-30, -12), arm_r=CHEST, root_dx=0.17, root_rot=-6, head=-8),
+               key(3.2, arm_l=(-30, -12), arm_r=CHEST, root_dx=0.18, root_rot=-7, head=-9)], half=True, snap=0.7, energy=0.25, bounce=0.3),
+     Dance(4, [key(0, arm_r=DOWN, arm_l=DOWN), key(1.2, arm_r=(-48, -40), arm_l=CHEST, root_dx=-0.17, root_rot=8, head=12),
+               key(3.2, arm_r=(-48, -40), arm_l=CHEST, root_dx=-0.18, root_rot=9, head=13)], half=True, snap=0.7, energy=0.25, bounce=0.3),
+     "side hug: they step together, his arm round her back, her head on his shoulder - Hug Day, sweet beats")
+
+# 16. cheek kiss (Kiss Day, sweet and simple): she leans in on her toes, he freezes with a shy smile
+duet("cheek_kiss",
+     Dance(4, [key(0, arm_l=DOWN, arm_r=DOWN), key(1.4, arm_l=(-70, -60), arm_r=DOWN, root_dx=0.08, root_rot=-2, head=-4),
+               key(3.2, arm_l=(-70, -60), arm_r=(-110, -228), root_dx=0.08, root_rot=-3, head=-6)], half=True, snap=0.6, energy=0.2, bounce=0.2),
+     Dance(4, [key(0, arm_r=DOWN, arm_l=DOWN), key(1.4, arm_r=(-40, -30), arm_l=(-60, -40), root_dx=-0.15, root_rot=10, head=15, root_dz=0.03),
+               key(2.6, arm_r=(-40, -30), arm_l=(-60, -40), root_dx=-0.16, root_rot=11, head=16, root_dz=0.035),
+               key(3.4, arm_r=DOWN, arm_l=HIP, root_dx=-0.05, root_rot=2, head=4)], half=True, snap=0.6, energy=0.2, bounce=0.2),
+     "she leans in on her toes for a peck on his cheek, he blushes - Kiss Day")
+
+# 17. pinky promise (Promise Day): inner hands meet up between them, little fingers hooked, outer hands on hearts
+duet("pinky_promise",
+     Dance(4, [key(0, arm_l=DOWN, arm_r=DOWN), key(1.2, arm_l=(-12, 38), arm_r=CHEST, root_dx=0.07, root_rot=-4, head=-6),
+               key(3.2, arm_l=(-12, 40), arm_r=CHEST, root_dx=0.08, root_rot=-5, head=-7)], half=True, snap=0.7, energy=0.25, bounce=0.3),
+     Dance(4, [key(0, arm_r=DOWN, arm_l=DOWN), key(1.2, arm_r=(-12, 38), arm_l=CHEST, root_dx=-0.07, root_rot=4, head=7),
+               key(3.2, arm_r=(-12, 40), arm_l=CHEST, root_dx=-0.08, root_rot=5, head=8)], half=True, snap=0.7, energy=0.25, bounce=0.3),
+     "pinky promise: inner hands hooked up between them, outer hands on their hearts - Promise Day")
+
+# 18. propose: he holds the ring out with a little bow, she covers her mouth with both hands then opens her arms
+duet("propose",
+     Dance(4, [key(0, arm_l=DOWN, arm_r=DOWN), key(1.0, arm_l=(-22, 4), arm_r=CHEST, root_dz=-0.03, head=-10, torso=-4),
+               key(3.2, arm_l=(-22, 6), arm_r=CHEST, root_dz=-0.035, head=-11, torso=-4)], half=True, snap=0.6, energy=0.2, bounce=0.2),
+     Dance(4, [key(0, arm_r=DOWN, arm_l=DOWN), key(1.0, arm_r=(-110, -230), arm_l=(-110, -230), head=4),
+               key(2.4, arm_r=(-110, -230), arm_l=(-110, -230), head=6), key(3.4, arm_r=OPEN, arm_l=OPEN, head=0, root_dz=0.02)],
+           half=True, snap=0.6, energy=0.3, bounce=0.2),
+     "he bows and holds out the ring box, she covers her mouth, then opens her arms - Propose Day")
+
+
 def register():
     """name -> pose function for motions.PROCEDURAL"""
     out = {}

@@ -1,0 +1,212 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_rose_uncle",
+  "post_date": "2027-02-07",
+  "video_id": "2027-02-07-val_rose_uncle-E1",
+  "title": "Cart wale uncle",
+  "beats": [
+    {
+      "line": "अभिषेक, वहाँ पूरी कार्ट भरी है गुलाब से। और तुम एक लाए?",
+      "caption": "Abhishek, wahan poori cart bhari hai gulab se. Aur tum ek laaye?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.4,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Poori cart vs ek gulab",
+      "set": "rose_garden",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "एक है। पर स्पेशल है।",
+      "caption": "Ek hai. Par special hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in",
+      "hold": {
+        "abhishek": "rose"
+      }
+    },
+    {
+      "line": "स्पेशल कैसे?",
+      "caption": "Special kaise?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "कार्ट वाले अंकल ने फ़्री दिया।",
+      "caption": "Cart wale uncle ne free diya.",
+      "speaker": "abhishek",
+      "shot": "insert",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "insert": "cart",
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "फ़्री? क्यों?",
+      "caption": "Free? Kyun?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "बोले, पहली बार किसी लड़की के साथ आया है। सेलिब्रेशन।",
+      "caption": "Bole, pehli baar kisi ladki ke saath aaya hai. Celebration.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अंकल को भी पता है तुम कितने क्यूट हो।",
+      "caption": "Uncle ko bhi pata hai tum kitne cute ho.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तो ये लो। अंकल का आशीर्वाद भी साथ में।",
+      "caption": "Toh ye lo. Uncle ka aashirwaad bhi saath mein.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "give": "abhishek"
+    },
+    {
+      "line": "तुमने आज कितने रोज़ दिए? कमेंट करो!",
+      "caption": "Tumne aaj kitne rose diye? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kitne rose diye?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अंकल को भी एक गुलाब देना चाहिए था।",
+      "caption": "Uncle ko bhi ek gulab dena chahiye tha.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V2"
+}

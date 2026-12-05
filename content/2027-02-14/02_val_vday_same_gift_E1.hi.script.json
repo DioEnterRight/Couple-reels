@@ -1,0 +1,252 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_vday_same_gift",
+  "post_date": "2027-02-14",
+  "video_id": "2027-02-14-val_vday_same_gift-E1",
+  "title": "Same gift?!",
+  "beats": [
+    {
+      "line": "अभिषेक, पहले तुम खोलो।",
+      "caption": "Abhishek, pehle tum kholo.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Gift exchange",
+      "set": "gift_shop",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "gift_box",
+        "abhishek": "gift_box"
+      }
+    },
+    {
+      "line": "नहीं, पहले तुम। लेडीज़ फ़र्स्ट।",
+      "caption": "Nahi, pehle tum. Ladies first.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "साथ में। एक, दो, तीन!",
+      "caption": "Saath mein. Ek, do, teen!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "कपल घड़ी?!",
+      "caption": "Couple ghadi?!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "reveal",
+      "card_text": "Same gift?!",
+      "move": "drift",
+      "min_s": 1.8
+    },
+    {
+      "line": "तुमने भी कपल घड़ी?!",
+      "caption": "Tumne bhi couple ghadi?!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "reveal",
+      "card_text": "Tumne bhi couple ghadi?!",
+      "move": "drift",
+      "min_s": 1.8
+    },
+    {
+      "line": "सेम दुकान, सेम दिन?",
+      "caption": "Same dukaan, same din?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "proud"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "दुकान वाले अंकल ने कुछ बोला नहीं?",
+      "caption": "Dukaan wale uncle ne kuch bola nahi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "बोले थे, बेटा, लड़की पहले ही ले गई।",
+      "caption": "Bole the, beta, ladki pehle hi le gayi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "मतलब हम एक जैसे सोचते हैं।",
+      "caption": "Matlab hum ek jaise sochte hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "अब हमारे पास चार घड़ियाँ हैं। वक़्त ही वक़्त।",
+      "caption": "Ab hamare paas chaar ghadiyaan hain. Waqt hi waqt.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "कभी सेम गिफ़्ट दिया है? कमेंट करो!",
+      "caption": "Kabhi same gift diya hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kabhi same gift?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "एक जोड़ी अंकल को वापस करेंगे। रिफ़ंड पे।",
+      "caption": "Ek jodi uncle ko wapas karenge. Refund pe.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V2"
+}

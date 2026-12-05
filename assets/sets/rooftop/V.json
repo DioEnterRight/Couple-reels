@@ -1,0 +1,855 @@
+{
+ "name": "rooftop",
+ "variant": "V",
+ "time_of_day": "night",
+ "kind": "casual",
+ "clear": "#0E1033",
+ "planes": [
+  {
+   "img": "assets/sets/tex/val_rooftop_back.png",
+   "p00": [
+    -60,
+    34,
+    20
+   ],
+   "p10": [
+    60,
+    34,
+    20
+   ],
+   "p01": [
+    -60,
+    34,
+    -12
+   ],
+   "order": 34
+  },
+  {
+   "img": "assets/sets/tex/val_railing.png",
+   "p00": [
+    -10,
+    7.0,
+    1.15
+   ],
+   "p10": [
+    10,
+    7.0,
+    1.15
+   ],
+   "p01": [
+    -10,
+    7.0,
+    0
+   ],
+   "order": 7.0
+  },
+  {
+   "img": "assets/sets/tex/val_parapet_l.png",
+   "p00": [
+    -10,
+    -8,
+    1.15
+   ],
+   "p10": [
+    -10,
+    7.0,
+    1.15
+   ],
+   "p01": [
+    -10,
+    -8,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/val_parapet_r.png",
+   "p00": [
+    10,
+    7.0,
+    1.15
+   ],
+   "p10": [
+    10,
+    -8,
+    1.15
+   ],
+   "p01": [
+    10,
+    7.0,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/val_deck.png",
+   "p00": [
+    -10,
+    7.0,
+    0.0
+   ],
+   "p10": [
+    10,
+    7.0,
+    0.0
+   ],
+   "p01": [
+    -10,
+    -8,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/val_petal_heart.png",
+   "p00": [
+    -1.7,
+    1.9,
+    0.004
+   ],
+   "p10": [
+    1.7,
+    1.9,
+    0.004
+   ],
+   "p01": [
+    -1.7,
+    -1.3,
+    0.004
+   ],
+   "order": -1.5,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFB238.png",
+   "p00": [
+    -2.55,
+    0.8,
+    0.006
+   ],
+   "p10": [
+    -1.35,
+    0.8,
+    0.006
+   ],
+   "p01": [
+    -2.55,
+    -0.39999999999999997,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFB238.png",
+   "p00": [
+    1.35,
+    0.95,
+    0.006
+   ],
+   "p10": [
+    2.55,
+    0.95,
+    0.006
+   ],
+   "p01": [
+    1.35,
+    -0.25,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFB238.png",
+   "p00": [
+    -1.9,
+    2.3,
+    0.006
+   ],
+   "p10": [
+    -0.7000000000000001,
+    2.3,
+    0.006
+   ],
+   "p01": [
+    -1.9,
+    1.1,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFB238.png",
+   "p00": [
+    0.7000000000000001,
+    2.35,
+    0.006
+   ],
+   "p10": [
+    1.9,
+    2.35,
+    0.006
+   ],
+   "p01": [
+    0.7000000000000001,
+    1.15,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFB238.png",
+   "p00": [
+    -0.6,
+    2.75,
+    0.006
+   ],
+   "p10": [
+    0.6,
+    2.75,
+    0.006
+   ],
+   "p01": [
+    -0.6,
+    1.5499999999999998,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFB238.png",
+   "p00": [
+    -1.5,
+    -0.4,
+    0.006
+   ],
+   "p10": [
+    -0.30000000000000004,
+    -0.4,
+    0.006
+   ],
+   "p01": [
+    -1.5,
+    -1.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFB238.png",
+   "p00": [
+    0.30000000000000004,
+    -0.4,
+    0.006
+   ],
+   "p10": [
+    1.5,
+    -0.4,
+    0.006
+   ],
+   "p01": [
+    0.30000000000000004,
+    -1.6,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    -3.6,
+    0.6000000000000001,
+    0.006
+   ],
+   "p10": [
+    -1.8000000000000003,
+    0.6000000000000001,
+    0.006
+   ],
+   "p01": [
+    -3.6,
+    -1.2,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    1.9,
+    0.7,
+    0.006
+   ],
+   "p10": [
+    3.6999999999999997,
+    0.7,
+    0.006
+   ],
+   "p01": [
+    1.9,
+    -1.1,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    -4.4,
+    3.9,
+    0.006
+   ],
+   "p10": [
+    -2.6,
+    3.9,
+    0.006
+   ],
+   "p01": [
+    -4.4,
+    2.1,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  },
+  {
+   "img": "assets/sets/tex/pool_FFC861.png",
+   "p00": [
+    2.7,
+    4.1000000000000005,
+    0.006
+   ],
+   "p10": [
+    4.5,
+    4.1000000000000005,
+    0.006
+   ],
+   "p01": [
+    2.7,
+    2.3000000000000003,
+    0.006
+   ],
+   "order": -1.2,
+   "strips": 1
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/val_light_pole.png",
+   "x": -4.6,
+   "y": 0.0,
+   "h": 3.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_light_pole.png",
+   "x": 4.6,
+   "y": 0.0,
+   "h": 3.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_light_pole.png",
+   "x": -4.6,
+   "y": 5.6,
+   "h": 3.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_light_pole.png",
+   "x": 4.6,
+   "y": 5.6,
+   "h": 3.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_light_canopy.png",
+   "x": 0,
+   "y": 1.0,
+   "h": 1.4,
+   "z": 3.05,
+   "anchor": "top",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_light_canopy.png",
+   "x": 0,
+   "y": 3.0,
+   "h": 1.4,
+   "z": 3.05,
+   "anchor": "top",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_light_canopy.png",
+   "x": 0,
+   "y": 5.2,
+   "h": 1.4,
+   "z": 3.05,
+   "anchor": "top",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_candles.png",
+   "x": -1.95,
+   "y": 0.2,
+   "h": 0.36,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_candles.png",
+   "x": 1.95,
+   "y": 0.35,
+   "h": 0.36,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_candles.png",
+   "x": -1.3,
+   "y": 1.7,
+   "h": 0.36,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_candles.png",
+   "x": 1.3,
+   "y": 1.75,
+   "h": 0.36,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_candles.png",
+   "x": 0.0,
+   "y": 2.15,
+   "h": 0.36,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_candles.png",
+   "x": -0.9,
+   "y": -1.0,
+   "h": 0.36,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_candles.png",
+   "x": 0.9,
+   "y": -1.0,
+   "h": 0.36,
+   "z": 0.0,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/val_lantern.png",
+   "x": -2.7,
+   "y": -0.3,
+   "h": 0.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_lantern.png",
+   "x": 2.8,
+   "y": -0.2,
+   "h": 0.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_lantern.png",
+   "x": -3.5,
+   "y": 3.0,
+   "h": 0.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_lantern.png",
+   "x": 3.6,
+   "y": 3.2,
+   "h": 0.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_cake_table.png",
+   "x": 2.4,
+   "y": 1.3,
+   "h": 1.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_cushions.png",
+   "x": -2.5,
+   "y": 2.4,
+   "h": 0.42,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_balloons.png",
+   "x": -3.8,
+   "y": 4.6,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_balloons_2.png",
+   "x": 4.1,
+   "y": 4.2,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_neon_youme.png",
+   "x": -5.8,
+   "y": 6.7,
+   "h": 1.0,
+   "z": 1.15,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    -4,
+    1.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    -2,
+    1.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    0,
+    1.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    2,
+    1.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    4,
+    1.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    -4,
+    3.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    -2,
+    3.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    0,
+    3.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    2,
+    3.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    4,
+    3.0,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    -4,
+    5.2,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    -2,
+    5.2,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    0,
+    5.2,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    2,
+    5.2,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    4,
+    5.2,
+    2.6
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.7,
+   "flicker": 0.1
+  },
+  {
+   "p": [
+    -1.95,
+    0.2,
+    0.3
+   ],
+   "r": 0.06,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    1.95,
+    0.35,
+    0.3
+   ],
+   "r": 0.06,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    -1.3,
+    1.7,
+    0.3
+   ],
+   "r": 0.06,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    1.3,
+    1.75,
+    0.3
+   ],
+   "r": 0.06,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    0.0,
+    2.15,
+    0.3
+   ],
+   "r": 0.06,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    -0.9,
+    -1.0,
+    0.3
+   ],
+   "r": 0.06,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    0.9,
+    -1.0,
+    0.3
+   ],
+   "r": 0.06,
+   "color": "#FFB238",
+   "k": 0.9,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    -2.7,
+    -0.3,
+    0.3
+   ],
+   "r": 0.1,
+   "color": "#FFD27A",
+   "k": 0.9,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    2.8,
+    -0.2,
+    0.3
+   ],
+   "r": 0.1,
+   "color": "#FFD27A",
+   "k": 0.9,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    -3.5,
+    3.0,
+    0.3
+   ],
+   "r": 0.1,
+   "color": "#FFD27A",
+   "k": 0.9,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    3.6,
+    3.2,
+    0.3
+   ],
+   "r": 0.1,
+   "color": "#FFD27A",
+   "k": 0.9,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    2.4,
+    1.3,
+    1.0
+   ],
+   "r": 0.05,
+   "color": "#FFB238",
+   "k": 0.6,
+   "flicker": 0.4
+  },
+  {
+   "p": [
+    -5.8,
+    6.7,
+    1.7
+   ],
+   "r": 0.6,
+   "color": "#FF5FA2",
+   "k": 0.5,
+   "flicker": 0.0
+  }
+ ],
+ "crowd_zones": [],
+ "foreground": []
+}

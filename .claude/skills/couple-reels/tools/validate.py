@@ -24,7 +24,8 @@ CROWD_FOCI = {"sharp", "natural", "soft"}
 import camera  # noqa: E402
 import choreo  # noqa: E402
 DUET_NAMES = set(choreo.DUETS)
-FX_CUES = {"confetti", "fireworks", "petal_shower", "sparkle_burst", "light_sweep", "hearts", "speed_lines"}
+FX_CUES = {"confetti", "fireworks", "petal_shower", "sparkle_burst", "light_sweep", "hearts", "speed_lines", "heart_burst",
+           "rose_rain", "kiss_pop", "love_frame"}
 CASUAL_WORDS = ["shirt", "jeans", "chinos", "crop top", "top", "trousers", "loafers", "denim", "शर्ट", "जींस"]
 CARDS = {"none", "hook", "question", "cta", "reveal"}
 SPEAKERS = {"narrator", "vidhi", "abhishek"}
@@ -125,6 +126,7 @@ def check_script(path):
     names = set(motions.names())
     exprs = set(load("expressions")["expressions"])
     total = 0.0
+    holding = {}
     for i, b in enumerate(beats, 1):
         bad = LOCK_KEYS & {k.lower() for k in b}
         if bad:
@@ -161,6 +163,19 @@ def check_script(path):
                 r.err("beat %d fx %r not in %s" % (i, fxn, sorted(FX_CUES)))
         if b.get("slowmo") is not None and not 0.3 <= float(b["slowmo"]) <= 1.0:
             r.err("beat %d slowmo %r must be 0.3-1.0" % (i, b["slowmo"]))
+        for who, pr in (b.get("hold") or {}).items():
+            if who not in ("vidhi", "abhishek"):
+                r.err("beat %d hold %r: only vidhi and abhishek hold things" % (i, who))
+            elif pr is not None and pr not in load("props")["props"]:
+                r.err("beat %d %s holds %r: not in data/props.json %s" % (i, who, pr, sorted(load("props")["props"])))
+            else:
+                holding[who] = pr
+        if b.get("give"):
+            g = b["give"]
+            if not holding.get(g):
+                r.err("beat %d: %s gives, but holds nothing (set \"hold\" first)" % (i, g))
+            else:
+                holding[{"vidhi": "abhishek", "abhishek": "vidhi"}[g]], holding[g] = holding[g], None
         if b.get("duet") and b["duet"] not in DUET_NAMES:
             r.err("beat %d duet %r unknown: %s" % (i, b["duet"], ", ".join(sorted(DUET_NAMES))))
         for who, mo in (b.get("motion") or {}).items():

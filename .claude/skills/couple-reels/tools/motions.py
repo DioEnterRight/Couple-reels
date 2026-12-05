@@ -356,6 +356,90 @@ def m_walk_in_place(t, bpm, seed):
     return p
 
 
+# ------------------------------------------------------------------ holding things (Valentine's Week props, data/props.json)
+# These use the LEFT arm = Abhishek's inner arm (towards Vidhi); the plan mirrors them for Vidhi (TOWARD), so both hold
+# and give with the hand nearest the partner. animatic.py draws the prop at that hand.
+def m_hold(t, bpm, seed):
+    """carry it at the waist, in front (a rose, a box, a little teddy)"""
+    k = ease(min(1.0, t / 0.4))
+    p = base(t, seed)
+    arm(p, "l", -84 + 4 * k, -88 - 26 * k + 2 * S(t * 2.1 + seed))
+    return p
+
+
+def m_hold_talk(t, bpm, seed):
+    """talks with the free hand, keeps holding it with the inner hand"""
+    p = m_talk(t, bpm, seed)
+    q = m_hold(t, bpm, seed)
+    p["abs"]["arm_l"] = q["abs"]["arm_l"]
+    return p
+
+
+def m_offer(t, bpm, seed):
+    """holds it out to the partner at chest height, a small lean in"""
+    k = ease(min(1.0, t / 0.55))
+    p = base(t, seed)
+    arm(p, "l", -84 + 62 * k, -88 + 92 * k + 2 * S(t * 3))
+    p["root_rot"] = -3 * k
+    p["head"] = -5 * k
+    p["torso"] = -2 * k
+    return p
+
+
+def m_hug_prop(t, bpm, seed):
+    """hugs it to the chest with both arms (the giant teddy)"""
+    k = ease(min(1.0, t / 0.45))
+    p = base(t, seed)
+    for s_ in "lr":
+        arm(p, s_, -84 + 4 * k, -88 - 80 * k)
+    p["head"] = 4 * S(t * 1.8 + seed) * k
+    p["root_rot"] = 2.5 * S(t * 1.8 + seed) * k
+    return p
+
+
+def m_smell(t, bpm, seed):
+    """brings the rose up under the chin, a happy sniff - aww"""
+    k = ease(min(1.0, t / 0.6))
+    p = base(t, seed)
+    arm(p, "l", -84 - 14 * k, -88 - 122 * k)
+    p["head"] = -6 * k
+    return p
+
+
+def m_cheeks(t, bpm, seed):
+    """both hands on the heart: 'aww' / 'oh my god'"""
+    k = ease(min(1.0, t / 0.35))
+    p = base(t, seed)
+    for s_ in "lr":
+        arm(p, s_, -84 - 26 * k, -88 - 142 * k)
+    p["head"] = 4 * S(t * 3) * k
+    p["root_dz"] = 0.01 * k
+    return p
+
+
+def m_blow_kiss(t, bpm, seed):
+    """hand to the lips, then the kiss flies to the partner"""
+    p = base(t, seed)
+    if t < 0.55:
+        k = ease(t / 0.55)
+        arm(p, "l", -84 - 24 * k, -88 - 150 * k)
+        p["head"] = -3 * k
+    else:
+        k = ease(min(1.0, (t - 0.55) / 0.35))
+        arm(p, "l", -108 + 88 * k, -238 + 250 * k)
+        p["head"] = -3 + 6 * k
+    return p
+
+
+def m_phone(t, bpm, seed):
+    """looks down at the phone held in front of the chest, thumb scrolling"""
+    k = ease(min(1.0, t / 0.4))
+    p = base(t, seed)
+    arm(p, "l", -84 + 4 * k, -88 - 105 * k + 2 * S(t * 4))
+    p["head"] = -7 * k
+    return p
+
+
 def m_talk(t, bpm, seed):
     """talking with the hands: one forearm comes up and gestures in small beats, head nods along"""
     p = base(t, seed)

@@ -158,6 +158,23 @@ def star(d, x, y, r, col):
                (x, y + r), (x - r * 0.22, y + r * 0.22), (x - r, y), (x - r * 0.22, y - r * 0.22)], fill=col)
 
 
+def heart_shape(d, x, y, r, col):
+    """a filled heart centred at (x, y), r = half width"""
+    d.ellipse([x - r, y - r * 0.9, x + r * 0.05, y + r * 0.15], fill=col)
+    d.ellipse([x - r * 0.05, y - r * 0.9, x + r, y + r * 0.15], fill=col)
+    d.polygon([(x - r * 0.97, y - r * 0.25), (x + r * 0.97, y - r * 0.25), (x, y + r * 1.05)], fill=col)
+
+
+def lips(d, x, y, s, col, a):
+    """a little kiss mark (two lips, cute) at (x, y), size s"""
+    c = col + (a,)
+    d.chord([x - s, y - s * 0.55, x, y + s * 0.15], 180, 360, fill=c)
+    d.chord([x, y - s * 0.55, x + s, y + s * 0.15], 180, 360, fill=c)
+    d.polygon([(x - s, y - s * 0.2), (x + s, y - s * 0.2), (x + s * 0.6, y), (x - s * 0.6, y)], fill=c)
+    d.chord([x - s * 0.95, y - s * 0.45, x + s * 0.95, y + s * 0.75], 0, 180, fill=c)
+    d.line([(x - s * 0.8, y - s * 0.02), (x + s * 0.8, y - s * 0.02)], fill=(120, 10, 40, a), width=max(2, int(s * 0.08)))
+
+
 def particles(layer, kind, n, t, palette):
     d = ImageDraw.Draw(layer)
     rnd = random.Random(kind)
@@ -180,6 +197,12 @@ def particles(layer, kind, n, t, palette):
             a = int(70 + 60 * math.sin(t * 1.5 * sp + ph))
             r = 18 * sz + 10
             d.ellipse([x0 - r, y - r, x0 + r, y + r], fill=(255, 210, 140, max(0, a)))
+        elif kind == "hearts_float":                            # small hearts rising slowly (Valentine sets)
+            y = (y0 - t * 60 * sp) % (H + 80) - 40
+            x = x0 + 24 * math.sin(t * 1.1 * sp + ph)
+            a = int(110 + 70 * math.sin(t * 1.7 * sp + ph))
+            r = 9 + 8 * sz
+            heart_shape(d, x, y, r, [(255, 92, 140), (255, 170, 196), (255, 255, 255)][i % 3] + (max(0, a),))
         elif kind == "confetti_drift":
             cols = [hexrgb(c) for c in palette]
             y = (y0 + t * 90 * sp) % (H + 40) - 20
@@ -252,6 +275,54 @@ def cue_layer(layer, kind, dt, palette, seed):
             d.ellipse([x - r, y - r, x, y], fill=col)
             d.ellipse([x, y - r, x + r, y], fill=col)
             d.polygon([(x - r, y - r * 0.45), (x + r, y - r * 0.45), (x, y + r * 0.9)], fill=col)
+    elif kind == "heart_burst" and dt < 1.6:                   # hearts burst out of the middle and float off
+        fade = max(0.0, 1 - max(0.0, dt - 0.8) / 0.8)
+        for i in range(34):
+            ang, v = rnd.uniform(0, 6.283), rnd.uniform(420, 1150)
+            e = 1 - (1 - min(1.0, dt / 0.9)) ** 3
+            x = W / 2 + math.cos(ang) * v * e * 0.75
+            y = H * 0.42 + math.sin(ang) * v * e * 0.75 - 120 * dt
+            r = (16 + 22 * ((i * 37) % 10) / 10) * (0.4 + 0.6 * min(1.0, dt / 0.25))
+            col = [(255, 60, 110), (255, 150, 185), (232, 40, 90), (255, 255, 255)][i % 4]
+            heart_shape(d, x, y, r, col + (int(240 * fade),))
+        if dt < 0.5:                                           # one big heart pops in the centre first
+            k = math.sin(math.pi * dt / 0.5)
+            heart_shape(d, W / 2, H * 0.42, 60 + 160 * k, (255, 70, 120, int(200 * k)))
+    elif kind == "rose_rain":                                   # red and pink rose petals falling (4 s)
+        for i in range(140):
+            x0, sp, off = rnd.uniform(0, W), rnd.uniform(0.7, 1.4), rnd.uniform(-500, 0)
+            y = -60 + dt * 430 * sp + off
+            if dt > 4.5 or y < -40 or y > H:
+                continue
+            col = [(200, 16, 46), (224, 40, 79), (242, 141, 178), (176, 13, 40)][i % 4]
+            petal(d, x0 + 60 * math.sin(dt * 1.6 + i), y, 11 + 8 * ((i * 37) % 10) / 10, dt * 2.4 + i, col + (240,))
+    elif kind == "kiss_pop" and dt < 2.0:                       # little kiss marks pop around the top of the frame
+        for i in range(7):
+            t0 = i * 0.12
+            u = dt - t0
+            if u < 0:
+                continue
+            x, y = W * (0.12 + 0.76 * ((i * 0.37) % 1)), H * (0.12 + 0.2 * ((i * 0.61) % 1))
+            sc = min(1.0, u / 0.18) * (1.0 + 0.15 * math.sin(min(1.0, u / 0.18) * math.pi))
+            a = int(235 * max(0.0, min(1.0, (2.0 - dt) / 0.6)))
+            lips(d, x, y, 46 * sc, (214, 20, 70), a)
+    elif kind == "love_frame" and dt < 3.0:                     # pink glow round the edges + hearts along the border
+        a = max(0.0, min(1.0, dt / 0.3)) * max(0.0, min(1.0, (3.0 - dt) / 0.6))
+        fr = Image.new("RGBA", (W // 8, H // 8), (0, 0, 0, 0))
+        ImageDraw.Draw(fr).rectangle([0, 0, W // 8 - 1, H // 8 - 1], outline=(255, 105, 160, int(150 * a)), width=9)
+        layer.alpha_composite(fr.filter(ImageFilter.GaussianBlur(6)).resize((W, H), Image.BILINEAR))
+        n = 22
+        for i in range(n):
+            u = (i / n + dt * 0.05) % 1.0
+            if u < 0.25:
+                x, y = W * u * 4, 40
+            elif u < 0.5:
+                x, y = W - 40, H * (u - 0.25) * 4
+            elif u < 0.75:
+                x, y = W * (1 - (u - 0.5) * 4), H - 40
+            else:
+                x, y = 40, H * (1 - (u - 0.75) * 4)
+            heart_shape(d, x, y, 20 + 6 * math.sin(dt * 5 + i), (255, 80, 140, int(230 * a)) if i % 2 else (255, 255, 255, int(220 * a)))
     elif kind == "speed_lines" and dt < 0.7:
         fade = 1 - dt / 0.7
         cx, cy = W / 2, H * 0.42

@@ -1,0 +1,94 @@
+# Valentine's Week, day 8 - 14 Feb, VALENTINE'S DAY. The finale: the balloon, the same gift, the dinner bill, a reel
+# for the singles, the year of letters (the "ek saal se" surprise), the rooftop dance, and the week's score.
+
+= val_vday_morning | Hawa wala dil | rose_garden | V2
+A hook h=heart_balloon: Happy Valentine's Day, Vidhi! | Happy Valentine's Day!
+V excited/surprised m=cheeks: Itni subah? Balloon ke saath?
+A proud/smile: Saat din ka aakhri din. Shuruaat dhamaakedaar.
+V teasing/smile: Saat din mein kitna kharcha hua?
+A p shy/laugh: Balloon tak budget tha. Ab sirf hawa bachi hai.
+V p laugh/teasing: Toh dinner?
+A p proud/laugh: Dinner tum karwaogi. Valentine sabke liye hai.
+V p pout/laugh: Ye kaunsa rule hai?
+A s love/shy give: Pyaar ka rule. Ye lo, mera dil. Hawa wala.
+V s love/shy: Hawa wala bhi chalega. Tumhara hai.
+V cta: Aaj sabse pehle tumhe kisne wish kiya? Comment karo! | Sabse pehle kisne wish kiya?
+A btn: Waise balloon bhi udhaar ka hai.
+
+= val_vday_same_gift | Same gift?! | gift_shop | V2
+V hook h=gift_box oh=gift_box: Abhishek, pehle tum kholo. | Gift exchange
+A excited/surprised: Nahi, pehle tum. Ladies first.
+V teasing/smile: Saath mein. Ek, do, teen!
+A r surprised/surprised: Couple ghadi?! | Same gift?!
+V r surprised/laugh: Tumne bhi couple ghadi?!
+A p laugh/proud: Same dukaan, same din?
+V p shy/laugh: Dukaan wale uncle ne kuch bola nahi?
+A p proud/laugh: Bole the, beta, ladki pehle hi le gayi.
+V s love/shy: Matlab hum ek jaise sochte hain.
+A s love/shy fx=hearts: Ab hamare paas chaar ghadiyaan hain. Waqt hi waqt.
+V cta: Kabhi same gift diya hai? Comment karo! | Kabhi same gift?
+A btn: Ek jodi uncle ko wapas karenge. Refund pe.
+
+= val_vday_bill | Valentine dinner ka bill | valentine_cafe | V1
+A hook: Vidhi, bill aa gaya. Bas ek baar dekhna. | Valentine dinner ka bill
+V surprised/teasing ins=table: Kya hua? Itna zyada?
+A p shocked/laugh: Gulab wali table ka alag charge hai.
+V p laugh/surprised: Gulab ka charge?
+A p pout/laugh: Haan. Aur candle ka bhi. Aur hawa ka bhi.
+V p teasing/laugh: Hawa ka?
+A p shy/laugh: Romantic hawa. Premium.
+V s love/shy: Chalo, aadha aadha.
+A s love/shy: Nahi. Aaj tumhara din hai. Main bharunga.
+V p wink/laugh: Toh agle saal ka main bharungi.
+A cta: Valentine dinner mein bill kaun bharta hai? Comment karo! | Bill kaun bharega?
+V btn: Waise ye candle main ghar le ja rahi hoon. Paise diye hain.
+
+= val_vday_singles | Singles, ye tumhare liye | rose_garden | V2
+V hook: Abhishek, aaj single log kya kar rahe honge? | Singles, ye reel tumhari
+A proud/smile: Hamari reels dekh rahe honge. Jalte hue.
+V p pout/laugh: Bura mat bolo!
+A p shy/laugh: Achha. Woh sabse khush hain. Kisi ko gift nahi dena.
+V teasing/smile: Aur kisi ke liye budget ka rona nahi.
+A p shy/laugh: Haan. Unka paisa, unki marzi.
+V s love/smile: Waise single hona bhi pyaar hai. Khud se.
+A s love/shy: Aur sahi insaan sahi time pe aata hai. Jaise tum aayi.
+V cta: Apne single dost ko tag karo. Comment karo! | Single dost ko tag karo
+A btn h=rose: Single dost, gulab hamare paas extra hai. Le jao.
+
+= val_vday_letters | Ek saal ka surprise | rooftop | V1
+V hook: Abhishek, ye kya hai? Itne saare letter? | Ek saal ka surprise
+A s love/shy give=letter: Teen sau painsath. Har din ek. Ek saal se likh raha tha.
+V surprised/love m=cheeks: Har din?
+A s love/shy: Har din. Jis din ladai hui, us din bhi.
+V p emotional/laugh: Us din kya likha?
+A p proud/laugh: Likha, aaj bhi pyaar hai. Bas thoda kam.
+V p laugh/emotional: Abhishek!
+A s love/shy fx=rose_rain lo=3.0: Aur aaj ka letter yahi hai. Happy Valentine's Day, Vidhi.
+V s emotional/love d=side_hug fx=love_frame lo=3.2: Ye mera sabse pyaara gift hai. Hamesha.
+A cta: Tumhare liye sabse pyaara gift kya hoga? Comment karo! | Sabse pyaara gift?
+V btn: Ab teen sau painsath padhne hain. Kal chhutti lo.
+
+= val_vday_dance | Rooftop dance | rooftop | V1
+A hook: Vidhi, ek dance? Bas hum dono. | Rooftop dance
+V shy/love: Yahan? Sab dekh rahe honge.
+A teasing/smile: Sirf taare dekh rahe hain.
+V s love/shy d=waltz lo=3.0: Theek hai. Par pair mat kuchalna.
+A p shy/laugh d=twirl lo=3.0: Ek baar kuchla tha. Shaadi mein. Bhool jao.
+V p laugh/love d=dip lo=3.0: Kaise bhoolun? Video viral hai.
+A s love/shy d=heart fx=heart_burst lo=3.0: Aaj wala bhi viral hoga. Pyaar wala.
+V cta: Apne Valentine ko tag karo. Comment karo! | Apne Valentine ko tag karo
+A btn: Pair bacha liya. Haath kuchla gaya.
+
+= val_vday_score | Valentine week ka score | rooftop | V1
+V hook: Abhishek, saat din khatam. Score sunoge? | Valentine week ka score
+A shy/surprised: Darr lag raha hai. Bolo.
+V teasing/smile: Rose Day, saat. Gulab chhota tha.
+A p shy/laugh: Uncle ne free diya tha!
+V p proud/laugh: Propose Day, das. Ring ke liye.
+A proud/smile: Aur Chocolate Day?
+V p teasing/laugh: Paanch. Chocolate pighli hui thi.
+A p pout/laugh: Dil garam hai mera.
+V s love/shy: Aur aaj ka? Sau mein se sau.
+A s love/shy d=heart fx=heart_burst lo=3.0: Agle saal bhi saath. Har din Valentine.
+V cta: Abhishek aur Vidhi ko kitne number doge? Comment karo! | Kitne number doge?
+A btn: Saat din ka bill aa gaya. Ab saal bhar ki kisht.

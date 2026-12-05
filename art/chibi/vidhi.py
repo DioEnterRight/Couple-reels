@@ -1,7 +1,7 @@
 """Vidhi in the chibi doll style (kit.py) - a fictional character: 160 cm, fair-warm skin, round face, big light-brown
 eyes, a glossy chin-length BOB with bangs, small hoops. Hair styling changes per outfit preset; face and body never do.
 
-  python3 art/chibi/vidhi.py      # -> assets/characters/vidhi/{joints.json, base/, outfits/E1..E5, C1, C2/}
+  python3 art/chibi/vidhi.py      # -> assets/characters/vidhi/{joints.json, base/, outfits/E1..E5, C1, C2, V1, V2/}
 """
 import json
 import math
@@ -265,7 +265,115 @@ def C2():
     return L, []
 
 
-EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2))
+def bow_clip(col):
+    """a satin hair bow on her right side (viewer left of the parting)"""
+    x, y = CX + 230, B.T + 170
+    dk = K.darker(col, 0.25)
+    return ('<g transform="translate(%d %d) scale(1.5) translate(%d %d)"><g transform="rotate(-18 %d %d)">'
+            '<path d="M %d %d C %d %d %d %d %d %d Z" fill="%s" stroke="%s" stroke-width="6" stroke-linejoin="round"/>'
+            '<path d="M %d %d C %d %d %d %d %d %d Z" fill="%s" stroke="%s" stroke-width="6" stroke-linejoin="round"/>'
+            '<path d="M %d %d l -40 110 l 34 -14 Z M %d %d l 40 110 l -34 -14 Z" fill="%s" stroke="%s" stroke-width="5"/>'
+            '<ellipse cx="%d" cy="%d" rx="30" ry="34" fill="%s" stroke="%s" stroke-width="6"/>'
+            '<path d="M %d %d q 30 -30 70 -20 M %d %d q -30 -30 -70 -20" stroke="#ffffff" stroke-width="8" fill="none" opacity="0.5"/></g></g>'
+            % (x, y, -x, -y, x, y, x - 10, y, x - 120, y - 90, x - 150, y + 70, x - 10, y + 10, col, INK,
+               x + 10, y, x + 120, y - 90, x + 150, y + 70, x + 10, y + 10, col, INK,
+               x - 12, y + 20, x + 12, y + 20, dk, INK, x, y + 4, dk, INK, x - 100, y - 20, x + 100, y - 20))
+
+
+def heart_band(col, heart_col):
+    """headband with three little hearts"""
+    hb = headband(col)
+    hs = "".join(K.heart(CX + dx, B.T + dy, 34, heart_col, 4) for dx, dy in ((-150, -10), (0, -62), (150, -10)))
+    return hb + hs
+
+
+def pendant(col="#D8B45A", gem="#C8102E"):
+    nb = B.nb
+    return ('<path d="M %d %d C %d %d %d %d %d %d" stroke="%s" stroke-width="5" fill="none"/>' % (CX - 82, nb - 10, CX - 60, nb + 120, CX + 60, nb + 120, CX + 82, nb - 10, col)
+            + K.heart(CX, nb + 128, 24, gem, 4)), ""
+
+
+def heart_studs(col):
+    out = []
+    for sx in (-1, 1):
+        out.append(K.heart(CX + sx * (B.R + 6), B.ear_y + 60, 22, col, 4, shine=False))
+    return "".join(out)
+
+
+def midi_skirt(fill, hem_y, hem_half, kalis=10, pleats=False, extra="", belt=None):
+    """A-line midi skirt from the waist to below the knee (shins show under it)"""
+    defs = []
+    wy = B.waist_y - 40
+    d = K.skirt_d(B, hem_half, hem_y=hem_y)
+    sk = [K.path(d)]
+    dark = K.darker(fill, 0.14)
+    out = [K.outlined(sk, fill)]
+    th = B.waist_x + 16
+    folds = []
+    for k in range(1, kalis):
+        t = k / kalis
+        xt, xb = CX - th + 2 * th * t, CX - hem_half + 2 * hem_half * t
+        w, op = (10, 0.55) if pleats else ((16, 0.45) if k % 2 else (7, 0.3))
+        folds.append('<path d="M %.1f %d L %.1f %d" stroke="%s" stroke-width="%d" fill="none" opacity="%.2f"/>' % (xt, wy + 40, xb, hem_y + 60, dark, w, op))
+    out.append(K.clip(sk, "".join(folds), defs))
+    out.append(K.clip(sk, '<path d="M %d %d C %d %d %d %d %d %d L %d %d L %d %d Z" fill="#000" opacity="0.07"/>'
+                      % (CX - hem_half, hem_y - 200, CX - 200, hem_y - 140, CX + 200, hem_y - 140, CX + hem_half, hem_y - 200,
+                         CX + hem_half + 100, hem_y + 100, CX - hem_half - 100, hem_y + 100), defs))
+    if belt:
+        col, buckle = belt
+        out.append(K.clip(sk, '<rect x="%d" y="%d" width="%d" height="46" fill="%s" stroke="%s" stroke-width="5"/>' % (CX - th - 60, wy - 4, 2 * th + 120, col, INK), defs))
+        out.append(K.heart(CX, wy + 20, 30, buckle, 4))
+    out.append('<path d="%s" fill="none" stroke="%s" stroke-width="%d"/>' % (d, INK, K.LW))
+    out.append(extra)
+    return "".join(out), "".join(defs)
+
+
+def V1():
+    """Valentine date night: red sweetheart midi dress with puff sleeves and a gold heart belt, red block heels,
+    heart pendant + heart studs, bob with a red satin bow"""
+    red, red_dk, gold = "#C8102E", "#9E0C24", "#E8B64C"
+    sheen = ('<path d="M %d %d C %d %d %d %d %d %d" stroke="#ffffff" stroke-width="16" fill="none" opacity="0.18"/>'
+             % (CX - 170, B.nb + 300, CX - 140, B.nb + 420, CX - 150, B.waist_y - 160, CX - 120, B.waist_y - 60))
+    L = {"torso": K.top_layer(B, red, neck="sweetheart", over=sheen, skin_to=SKIN_TO)}
+    L.update(K.arm_layers(B, red, None, sleeve_to=0.4, cuff=red_dk))
+    L["pelvis"] = K.pelvis_layer(B, red, fly=False)
+    hem = B.J["knee_l"][1] + 190
+    L["skirt"] = midi_skirt(red, hem, 470, kalis=11, belt=(gold, gold),
+                            )
+    L.update(K.leg_layers(B, None))
+    L.update(K.shoe_layers(B, (red, red_dk)))
+    L["hand_l"] = K.hand_layer(B, "l", ring=True)
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[(gold, 50, 8)])
+    L["jewellery_head"] = (heart_studs(gold), "")
+    L["jewellery_neck"] = pendant(gold, gold)
+    L.update(bob(bow_clip(red)))
+    return L, ["thigh_l", "thigh_r"]
+
+
+def V2():
+    """Valentine day look, matching his: blush-pink knit sweater with a red heart, white pleated midi skirt, white
+    sneakers with pink stripes, bob with a pink heart headband"""
+    pink, pink_dk, wht, red = "#F6B3C8", "#E48DA8", "#FBF7F2", "#E0284F"
+    rib = "".join('<path d="M %d %d L %d %d" stroke="%s" stroke-width="5" opacity="0.35"/>' % (x, B.nb - 40, x, B.waist_y + 40, pink_dk)
+                  for x in range(CX - 400, CX + 420, 44))
+    L = {"torso": K.top_layer(B, pink, neck="round", pattern=rib, skin_to=SKIN_TO, neck_trim=pink_dk,
+                              over=K.heart(CX - 4, B.nb + 330, 96, red, 6))}
+    L.update(K.arm_layers(B, pink, pink, sleeve_to=1.0, fore_to=0.94, fore_cuff=pink_dk,
+                          pattern_fn=lambda a, b, s: "".join('<path d="M %d %d L %d %d" stroke="%s" stroke-width="5" opacity="0.3"/>'
+                                                             % (a[0] + dx, a[1] - 60, b[0] + dx, b[1] + 60, pink_dk) for dx in range(-90, 100, 44))))
+    L["pelvis"] = K.pelvis_layer(B, wht, fly=False)
+    L["skirt"] = midi_skirt(wht, B.J["knee_l"][1] + 230, 440, kalis=16, pleats=True,
+                            extra='<rect x="%d" y="%d" width="%d" height="44" fill="%s" stroke="%s" stroke-width="5"/>' % (
+                                CX - B.waist_x - 76, B.waist_y - 44, 2 * B.waist_x + 152, pink, INK))
+    L.update(K.leg_layers(B, None))
+    L.update(K.shoe_layers(B, "sneaker", "#FFFFFF", "#F28DB2"))
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[("#F28DB2", 50, 8)])
+    L["jewellery_head"] = (heart_studs("#F28DB2"), "")
+    L.update(bob(heart_band("#F28DB2", red)))
+    return L, ["thigh_l", "thigh_r"]
+
+
+EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2), ("V1", V1), ("V2", V2))
 
 
 def main(only=None):

@@ -2,6 +2,740 @@
 
 Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hinglish; the voice gets Devanagari from data/hinglish.txt). The first 25 are in tools/content.py.
 
+# Valentine's Week (2027-02-07 - 2027-02-14, 7 a day; the regular order pauses and goes on after)
+
+### 2027-02-07 - Rose Day 🌹
+
+#### 1. Saat din, saat surprise (rose_garden, V2)
+- **Vidhi:** Abhishek, aaj se Valentine week shuru. Saat din, saat surprise chahiye. _[Saat din, saat surprise!]_
+- **Abhishek:** Saat? Mere paas toh ek hi surprise hai.
+- **Vidhi:** Kaunsa?
+- **Abhishek:** Main khud. Aur ye gulab.
+- **Vidhi:** Pehla surprise accept kiya. Baaki chhe ka wait hai.
+- **Abhishek:** Chhe din ka budget bhi wait kar raha hai.
+- **Vidhi:** Tumhe aaj kisne rose diya? Comment karo! _[Aaj rose mila?]_
+- **Abhishek:** Mujhe toh kisi ne nahi diya. Hint hint.
+
+#### 2. Kaunsa rose, kya matlab? (gift_shop, V2)
+- **Abhishek:** Vidhi, ye pila gulab tumhare liye. _[Pila gulab matlab?]_
+- **Vidhi:** Pila? Pila gulab dosti ka hota hai, Abhishek!
+- **Abhishek:** Toh laal kiska hota hai?
+- **Vidhi:** Laal pyaar ka. Gulabi pasand ka. Safed sorry ka.
+- **Abhishek:** Toh mujhe safed wala dena padega pehle.
+- **Vidhi:** Kyun? Kya kiya tumne?
+- **Abhishek:** Laal wala bhool gaya tha. Usi ke liye sorry.
+- **Vidhi:** Theek hai. Dono do. Sorry bhi, pyaar bhi.
+- **Abhishek:** Tumhe kaunsa rose milna chahiye? Comment karo! _[Kaunsa rose?]_
+- **Vidhi:** Aur pila wala apne dost ko de do.
+
+#### 3. Cart wale uncle (rose_garden, V2)
+- **Vidhi:** Abhishek, wahan poori cart bhari hai gulab se. Aur tum ek laaye? _[Poori cart vs ek gulab]_
+- **Abhishek:** Ek hai. Par special hai.
+- **Vidhi:** Special kaise?
+- **Abhishek:** Cart wale uncle ne free diya.
+- **Vidhi:** Free? Kyun?
+- **Abhishek:** Bole, pehli baar kisi ladki ke saath aaya hai. Celebration.
+- **Vidhi:** Uncle ko bhi pata hai tum kitne cute ho.
+- **Abhishek:** Toh ye lo. Uncle ka aashirwaad bhi saath mein.
+- **Abhishek:** Tumne aaj kitne rose diye? Comment karo! _[Kitne rose diye?]_
+- **Vidhi:** Uncle ko bhi ek gulab dena chahiye tha.
+
+#### 4. Rose Day pe teen ladke (gift_shop, V2)
+- **Vidhi:** Abhishek, Rose Day pe teen tarah ke ladke hote hain. _[Teen tarah ke ladke]_
+- **Abhishek:** Kaun kaun?
+- **Vidhi:** Ek, jo poora bouquet laata hai.
+- **Abhishek:** Do?
+- **Vidhi:** Do, jo ek gulab laata hai aur poori kahani sunata hai.
+- **Abhishek:** Teen?
+- **Vidhi:** Teen, jo poochta hai, aaj Rose Day hai kya?
+- **Abhishek:** Main pehle wala hoon. _[Bouquet wala!]_
+- **Vidhi:** Ye toh poora bagicha hai!
+- **Vidhi:** Tumhara wala kaunsa type hai? Comment karo! _[Kaunsa type?]_
+- **Abhishek:** Bill dekh ke main teesra type ban jaunga.
+
+#### 5. Do gulab, do log (valentine_cafe, V1)
+- **Abhishek:** Vidhi, ek gulab tumhare liye, ek mummy ke liye. _[Do gulab, do log]_
+- **Vidhi:** Mummy ke liye bhi?
+- **Abhishek:** Haan. Unhone hi bola tha, Vidhi ko gulab dena.
+- **Vidhi:** Matlab idea mummy ka tha?
+- **Abhishek:** Idea mummy ka. Paise papa ke. Effort mera.
+- **Vidhi:** Effort kya kiya?
+- **Abhishek:** Mummy se poochke aaya ki laal ya gulabi.
+- **Vidhi:** Mummy ko bolna, Vidhi ne thank you bola.
+- **Abhishek:** Kya tum apni mummy ko bhi rose doge? Comment karo! _[Mummy ko rose?]_
+- **Vidhi:** Aur papa ko bill ke liye thank you.
+
+#### 6. Ladke ko bhi gulab (rose_garden, V2)
+- **Vidhi:** Abhishek, aaj tumhare liye. _[Ladke ko gulab!]_
+- **Abhishek:** Mere liye? Mujhe kabhi kisi ne phool nahi diya.
+- **Vidhi:** Isiliye. Ladkon ko bhi phool milne chahiye.
+- **Abhishek:** Main ro dunga. Abhi. Yahin.
+- **Vidhi:** Rona mat. Photo lo.
+- **Abhishek:** Ruko. Status lagaunga. Saari duniya dekhe.
+- **Vidhi:** Sirf ek gulab ka status?
+- **Abhishek:** Ek gulab nahi. Pehla gulab. Frame karwaunga.
+- **Vidhi:** Ladkon ko bhi phool milne chahiye? Comment karo! _[Boys deserve flowers?]_
+- **Abhishek:** Status pe likha hai, mera bhi koi hai.
+
+#### 7. Kal Propose Day hai (valentine_cafe, V1)
+- **Vidhi:** Abhishek, kal Propose Day hai. Kuch plan hai? _[Kal Propose Day...]_
+- **Abhishek:** Plan? Mera? Kuch nahi.
+- **Vidhi:** Bilkul kuch nahi?
+- **Abhishek:** Bilkul kuch nahi. Kuch bhi nahi. Zero.
+- **Vidhi:** Itni baar bolne se lag raha hai kuch toh hai.
+- **Abhishek:** Tum bahut detective ho.
+- **Vidhi:** Bas itna batao, mujhe kya pehenna hai.
+- **Abhishek:** Kuch aisa jismein haan bolna aasaan ho.
+- **Vidhi:** Haan bolna?!
+- **Abhishek:** Kal ka reel miss mat karna. Follow karo! _[Kal: Propose Day]_
+- **Vidhi:** Abhishek, ab neend kaise aayegi?
+
+### 2027-02-08 - Propose Day 💍
+
+#### 1. Subah ka propose (rose_garden, V2)
+- **Abhishek:** Vidhi, ek sawaal poochna hai. Bahut serious. _[Serious sawaal...]_
+- **Vidhi:** Haan? Poocho.
+- **Abhishek:** Kya tum meri chai mein cheeni kam karogi?
+- **Vidhi:** Ye propose tha?!
+- **Abhishek:** Subah ka propose. Shaam ka alag hai.
+- **Vidhi:** Shaam ko kya poochoge?
+- **Abhishek:** Kya tum mere saath wifi ka password share karogi?
+- **Vidhi:** Woh toh pehle se mera hai.
+- **Vidhi:** Tumhara sabse funny propose kaunsa tha? Comment karo! _[Sabse funny propose?]_
+- **Abhishek:** Raat ka propose dekhna. Tissue saath rakhna.
+
+#### 2. Teddy ko propose?! (gift_shop, V2)
+- **Vidhi:** Abhishek, tum teddy ko propose kar rahe ho? _[Teddy ko propose?!]_
+- **Abhishek:** Practice. Bas practice.
+- **Vidhi:** Teddy ne kya bola?
+- **Abhishek:** Haan bola. Pehli baar mein.
+- **Vidhi:** Mujhse toh teen baar poochna padega.
+- **Abhishek:** Teen baar? Kyun?
+- **Vidhi:** Kyunki teen baar sunna hai mujhe.
+- **Abhishek:** Toh teen kya, tees baar.
+- **Vidhi:** Propose ki practice kisne ki hai? Comment karo! _[Practice kiski?]_
+- **Abhishek:** Teddy ab mujhse naraz hai. Usko kya bolun?
+
+#### 3. Expectation vs reality (rose_garden, V2)
+- **Vidhi:** Abhishek, Propose Day pe ladkiyon ki expectation pata hai? _[Expectation vs Reality]_
+- **Abhishek:** Kya?
+- **Vidhi:** Gulab ki baarish, ghutne pe ladka, aur sab taaliyan bajaayein.
+- **Abhishek:** Aur reality?
+- **Vidhi:** Reality, ladka bolta hai, sun na, tu meri hai na? Bas.
+- **Abhishek:** Toh main kya karun?
+- **Vidhi:** Beech ka kuch.
+- **Abhishek:** Ye lo. Ghutne mein dard hai, par dil mein tum ho.
+- **Vidhi:** Ye toh expectation se bhi achha tha.
+- **Vidhi:** Tumhara propose expectation tha ya reality? Comment karo! _[Expectation ya reality?]_
+- **Abhishek:** Ghutne ka dard sach mein hai. Doctor ka number do.
+
+#### 4. Raat teen baje ka voice note (valentine_cafe, V1)
+- **Vidhi:** Abhishek, tumhara pehla propose yaad hai? _[Pehla propose...]_
+- **Abhishek:** Mat yaad dilao.
+- **Vidhi:** Raat ke teen baje voice note bheja tha.
+- **Abhishek:** Aur do minute baad delete bhi kiya.
+- **Vidhi:** Par main jaag rahi thi. Sun liya tha.
+- **Abhishek:** Toh tumne kuch bola kyun nahi?
+- **Vidhi:** Main dekhna chahti thi, tum dobara bologe ya nahi.
+- **Abhishek:** Aur maine bola. Subah, chai pe.
+- **Vidhi:** Aur maine haan bola. Chai ke saath.
+- **Abhishek:** Tumhara propose kaise hua tha? Comment karo! _[Kaise hua propose?]_
+- **Vidhi:** Voice note ab bhi saved hai. Ringtone banaungi.
+
+#### 5. Ring ka size (gift_shop, V2)
+- **Abhishek:** Vidhi, apna haath do. Bas aise hi. _[Haath kyun chahiye?]_
+- **Vidhi:** Kyun? Kya naap rahe ho?
+- **Abhishek:** Kuch nahi. Haath ki lakeerein padh raha hoon.
+- **Vidhi:** Dhaage se lakeerein padhte ho?
+- **Abhishek:** Pakda gaya.
+- **Vidhi:** Ring ka size chahiye?
+- **Abhishek:** Nahi. Bracelet ka. Ring abhi budget mein nahi.
+- **Vidhi:** Dhaaga bhi chalega. Agar tum baandho.
+- **Abhishek:** Ring ka size kaise pata karte ho? Comment karo! _[Ring size ka jugaad?]_
+- **Vidhi:** Waise size chhe hai. Likh lo.
+
+#### 6. Will you be my Valentine? (rooftop, V1)
+- **Vidhi:** Abhishek, ye sab tumne kiya? Candles, gulab, lights? _[Rooftop surprise!]_
+- **Abhishek:** Haan. Teen din se plan kar raha tha.
+- **Vidhi:** Aur ye gulab ka dil?
+- **Abhishek:** Paanch sau pankhudiyan. Maine gini hain.
+- **Vidhi:** Pagal ho tum.
+- **Abhishek:** Vidhi, kya tum hamesha meri Valentine banogi?
+- **Vidhi:** Haan. Sau baar haan.
+- **Abhishek:** Toh ye promise ring. Asli wali, ek din. _[Promise ring]_
+- **Vidhi:** Tumhe aise koi poochhe toh kya bologe? Comment karo! _[Haan ya haan?]_
+- **Abhishek:** Ab paanch sau pankhudiyan uthani bhi hain.
+
+#### 7. Kal Vidhi ki baari (rooftop, V1)
+- **Vidhi:** Abhishek, kal Chocolate Day hai. Kal meri baari. _[Kal: Chocolate Day]_
+- **Abhishek:** Tum mujhe chocolate dogi?
+- **Vidhi:** Haan. Par ek shart pe.
+- **Abhishek:** Shart? Valentine week mein shart?
+- **Vidhi:** Saari chocolate ka aadha mera.
+- **Abhishek:** Toh ye gift hai ya loan?
+- **Vidhi:** Investment.
+- **Abhishek:** Theek hai. Meri zindagi ka bhi aadha le lo.
+- **Vidhi:** Woh toh pehle hi le liya.
+- **Abhishek:** Kal Chocolate Day ka reel dekhna. Follow karo! _[Kal: Chocolate Day]_
+- **Vidhi:** Aur ring ki kisht tum bharoge.
+
+### 2027-02-09 - Chocolate Day 🍫
+
+#### 1. Aadha mera (gift_shop, V2)
+- **Vidhi:** Happy Chocolate Day, Abhishek! _[Happy Chocolate Day!]_
+- **Abhishek:** Itna bada dabba! Sab mera?
+- **Vidhi:** Aadha. Shart yaad hai na?
+- **Abhishek:** Kaunsa aadha? Upar wala ya neeche wala?
+- **Vidhi:** Jo achha wala hai, woh mera.
+- **Abhishek:** Toh mujhe kya milega?
+- **Vidhi:** Khaali dabba. Dil ke shape ka. Yaadgaar.
+- **Abhishek:** Dabba bhi sambhaal ke rakhunga. Tumne diya hai.
+- **Vidhi:** Chocolate share karte ho ya akele khaate ho? Comment karo! _[Share ya akele?]_
+- **Abhishek:** Abhi dabba khola. Ek bhi nahi bachi.
+
+#### 2. Diet vs chocolate (cinema, V1)
+- **Vidhi:** Abhishek, main diet pe hoon. Chocolate mat dena. _[Diet vs chocolate]_
+- **Abhishek:** Theek hai. Main khud kha leta hoon.
+- **Vidhi:** Ruko! Ek bite. Sirf taste ke liye.
+- **Abhishek:** Diet ka kya?
+- **Vidhi:** Chocolate Day pe diet chhutti pe hoti hai.
+- **Abhishek:** Aur kal?
+- **Vidhi:** Kal Teddy Day hai. Teddy ki koi diet nahi hoti.
+- **Abhishek:** Poori le lo. Main popcorn kha lunga.
+- **Vidhi:** Isiliye tum sabse achhe ho.
+- **Vidhi:** Diet aur chocolate mein kaun jeetta hai? Comment karo! _[Diet ya chocolate?]_
+- **Abhishek:** Popcorn bhi tumne kha liya. Mera kya?
+
+#### 3. Aadha ghanta, ek chocolate (gift_shop, V2)
+- **Abhishek:** Vidhi, aadha ghanta ho gaya. Ek chocolate chunni hai. _[Aadha ghanta, ek chocolate]_
+- **Vidhi:** Ye bahut important decision hai.
+- **Abhishek:** Shaadi ka decision bhi itna time nahi lega.
+- **Vidhi:** Shaadi ke liye toh maine pehle hi chun liya.
+- **Abhishek:** Kisko?
+- **Vidhi:** Tumhe. Ek second mein.
+- **Abhishek:** Chocolate ke liye aadha ghanta, mere liye ek second?
+- **Vidhi:** Tum easy the. Chocolate mushkil hai.
+- **Vidhi:** Chocolate chunne mein tumhe kitna time lagta hai? Comment karo! _[Kitna time lagta hai?]_
+- **Abhishek:** Ab tak nahi chuni. Dukaan band ho rahi hai.
+
+#### 4. Subah se jeb mein (rose_garden, V2)
+- **Abhishek:** Vidhi, ye tumhare liye. Subah se jeb mein rakhi thi. _[Subah se jeb mein...]_
+- **Vidhi:** Subah se? Dhoop mein?
+- **Abhishek:** Haan. Dil ke paas rakhi thi.
+- **Vidhi:** Ye chocolate nahi, chocolate ka paani hai.
+- **Abhishek:** Dil bahut garam hai mera.
+- **Vidhi:** Chammach lao. Peeni padegi.
+- **Abhishek:** Pighal gayi, par pyaar wahi hai.
+- **Vidhi:** Pyaar bhi pighla hua hai. Meetha.
+- **Vidhi:** Tumhari chocolate kabhi pighli hai? Comment karo! _[Pighli chocolate?]_
+- **Abhishek:** Jeb abhi bhi chocolate wali hai. Mummy ko kya bolun?
+
+#### 5. Aakhri piece kiska? (valentine_cafe, V1)
+- **Vidhi:** Abhishek, ye aakhri piece mera hai. _[Aakhri piece kiska?]_
+- **Abhishek:** Maine pehle dekha tha.
+- **Vidhi:** Maine pehle socha tha.
+- **Abhishek:** Maine pehle sapne mein khaya tha.
+- **Vidhi:** Toh sapne mein hi khao.
+- **Abhishek:** Theek hai. Aadha aadha.
+- **Vidhi:** Haan. Aadha main, aadha bhi main.
+- **Abhishek:** Ye kaunsa hisaab hai?
+- **Vidhi:** Pyaar ka hisaab. Tum haar ke bhi jeet jaate ho.
+- **Abhishek:** Aakhri piece kiska hona chahiye? Comment karo! _[Aakhri piece?]_
+- **Vidhi:** Waise woh aakhri nahi tha. Bag mein aur hain.
+
+#### 6. Ghar ki chocolate (rooftop, V1)
+- **Abhishek:** Vidhi, maine khud chocolate banayi. Ghar pe. _[Ghar ki chocolate]_
+- **Vidhi:** Sach mein? Tumne?
+- **Abhishek:** Haan. Video dekh ke. Teen ghante lage.
+- **Vidhi:** Ye chocolate hai ya eent?
+- **Abhishek:** Thodi sakht hai. Mere pyaar ki tarah.
+- **Vidhi:** Daant toot jaayega.
+- **Abhishek:** Shape toh dekho. Dil hai.
+- **Vidhi:** Dil hai, toh khaungi. Daant ki parwah nahi.
+- **Abhishek:** Isiliye tum meri Valentine ho.
+- **Vidhi:** Kisi ne tumhare liye kuch khud banaya hai? Comment karo! _[Homemade gift?]_
+- **Abhishek:** Rasoi abhi bhi saaf karni hai. Mummy wait kar rahi hain.
+
+#### 7. Mujhse bada teddy (valentine_cafe, V1)
+- **Vidhi:** Abhishek, kal Teddy Day hai. Bas itna bolungi. Bada. _[Kal: Teddy Day]_
+- **Abhishek:** Kitna bada?
+- **Vidhi:** Mujhse bada.
+- **Abhishek:** Tumse bada teddy main scooter pe kaise laaunga?
+- **Vidhi:** Teddy aage baithega. Tum peeche.
+- **Abhishek:** Mera scooter, meri seat, aur main peeche?
+- **Vidhi:** Woh mujhe hug karega jab tum busy ho.
+- **Abhishek:** Main tumhare liye kabhi busy nahi hoonga.
+- **Vidhi:** Toh teddy bhi lao, aur tum bhi aao.
+- **Abhishek:** Kal Teddy Day ka reel dekhna. Follow karo! _[Kal: Teddy Day]_
+- **Vidhi:** Aur haan, gulabi wala.
+
+### 2027-02-10 - Teddy Day 🧸
+
+#### 1. Tumse bada teddy (gift_shop, V2)
+- **Abhishek:** Happy Teddy Day, Vidhi! Tumse bada, jaise kaha tha. _[Happy Teddy Day!]_
+- **Vidhi:** Abhishek! Ye toh sach mein bada hai!
+- **Abhishek:** Scooter pe aage baitha tha. Log haath hila rahe the.
+- **Vidhi:** Teddy ko?
+- **Abhishek:** Haan. Mujhe kisi ne nahi dekha.
+- **Vidhi:** Ab ye mera. Iske saath sona hai aaj.
+- **Abhishek:** Jab main na rahoon, ye tumhe hug karega.
+- **Vidhi:** Par mujhe toh dono chahiye.
+- **Abhishek:** Tumhe kitna bada teddy chahiye? Comment karo! _[Kitna bada teddy?]_
+- **Vidhi:** Iska naam Abhishek Junior rakha hai.
+
+#### 2. Teddy ka naam? (rose_garden, V2)
+- **Vidhi:** Abhishek, iska naam kya rakhein? _[Teddy ka naam?]_
+- **Abhishek:** Golu.
+- **Vidhi:** Golu? Ye cute hai, mota nahi.
+- **Abhishek:** Toh Chotu.
+- **Vidhi:** Chotu toh tum ho.
+- **Abhishek:** Main chotu? Main chhe foot ka hoon.
+- **Vidhi:** Joote pehen ke.
+- **Abhishek:** Theek hai. Tum hi rakho naam.
+- **Vidhi:** Iska naam Pyaar hai. Pyaar se bulaungi.
+- **Abhishek:** Apne teddy ka naam kya rakha hai? Comment karo! _[Teddy ka naam?]_
+- **Vidhi:** Aur tumhara naam aaj se Chotu.
+
+#### 3. Teddy se jealous (valentine_cafe, V1)
+- **Abhishek:** Vidhi, aaj tumne teddy ko teen baar hug kiya. Mujhe ek baar bhi nahi. _[Teddy se jealous?]_
+- **Vidhi:** Tum teddy se jealous ho?
+- **Abhishek:** Haan. Woh kuch bolta bhi nahi, phir bhi favourite hai.
+- **Vidhi:** Isiliye favourite hai. Kuch bolta nahi.
+- **Abhishek:** Ye insult tha.
+- **Vidhi:** Waise teddy mein tumhari khushboo aati hai.
+- **Abhishek:** Kaise?
+- **Vidhi:** Maine usko tumhara perfume lagaya hai.
+- **Abhishek:** Toh hug mujhe hi ho raha tha. Seedha nahi, par ho raha tha.
+- **Vidhi:** Kya tumhara partner teddy se jealous hota hai? Comment karo! _[Teddy se jealous?]_
+- **Abhishek:** Kal se main bhi kuch nahi bolunga. Favourite banna hai.
+
+#### 4. Teddy ya boyfriend? (gift_shop, V2)
+- **Abhishek:** Vidhi, ladkiyon ko teddy itna pasand kyun hai? _[Teddy ya boyfriend?]_
+- **Vidhi:** Teddy kabhi seen pe nahi chhodta.
+- **Abhishek:** Achha.
+- **Vidhi:** Teddy kabhi match ke liye date cancel nahi karta.
+- **Abhishek:** Woh final tha!
+- **Vidhi:** Aur teddy kabhi nahi bolta, bas paanch minute.
+- **Abhishek:** Toh mujh mein aur teddy mein farak kya hai?
+- **Vidhi:** Teddy ke paas dil nahi hai. Tumhare paas hai.
+- **Abhishek:** Aur woh dil tumhara hai.
+- **Vidhi:** Teddy ki sabse achhi baat kya hai? Comment karo! _[Teddy ki achhi baat?]_
+- **Abhishek:** Ab main bhi seen pe nahi chhodunga. Bas paanch minute.
+
+#### 5. Ladke ko teddy (rose_garden, V2)
+- **Vidhi:** Abhishek, tumhare liye bhi ek teddy. _[Ladke ko teddy!]_
+- **Abhishek:** Mere liye? Main toh bada ladka hoon.
+- **Vidhi:** Bade ladke ko bhi raat ko darr lagta hai.
+- **Abhishek:** Mujhe kabhi darr nahi lagta.
+- **Vidhi:** Kal horror movie mein meri baanh kisne pakdi thi?
+- **Abhishek:** Woh toh tumhe darr na lage, isliye.
+- **Vidhi:** Isko apne paas rakhna. Main na rahoon, toh ye rahega.
+- **Abhishek:** Isko roz goodnight bolunga. Tumhari tarah.
+- **Vidhi:** Ladkon ko bhi teddy pasand hai? Comment karo! _[Boys love teddies?]_
+- **Abhishek:** Iska naam Vidhi Junior. Ab barabar.
+
+#### 6. Saheli ka teddy bada (valentine_cafe, V1)
+- **Vidhi:** Abhishek, Riya ko usse bhi bada teddy mila. Do manzil jitna. _[Saheli ka teddy bada!]_
+- **Abhishek:** Do manzil? Woh teddy hai ya building?
+- **Vidhi:** Uski photo pe tees hazaar likes.
+- **Abhishek:** Mere teddy pe tumhara pyaar hai. Likes nahi.
+- **Vidhi:** Pyaar dikhta nahi. Teddy dikhta hai.
+- **Abhishek:** Theek hai. Agle saal teen manzil ka.
+- **Vidhi:** Rakhoge kahan?
+- **Abhishek:** Riya ke ghar ke saamne.
+- **Vidhi:** Isiliye tum mere ho.
+- **Abhishek:** Saheli ke gift se compare karti ho? Comment karo! _[Compare karti ho?]_
+- **Vidhi:** Waise mujhe chhota wala hi pasand hai. Gale lag jaata hai.
+
+#### 7. Sau promise ka jar (rooftop, V1)
+- **Vidhi:** Abhishek, kal Promise Day hai. Kal sirf sach bolna. _[Kal: Promise Day]_
+- **Abhishek:** Sirf sach? Poore din?
+- **Vidhi:** Haan. Ek bhi jhooth nahi.
+- **Abhishek:** Toh kal main chup rahunga.
+- **Vidhi:** Kyun? Itne jhooth bolte ho?
+- **Abhishek:** Nahi. Par tumhari cooking ke baare mein sach nahi bol sakta.
+- **Vidhi:** Abhishek!
+- **Abhishek:** Mazaak tha. Kal ke liye ek jar bhara hai. Sau promise.
+- **Vidhi:** Sau?!
+- **Vidhi:** Kal Promise Day ka reel dekhna. Follow karo! _[Kal: sau promise]_
+- **Abhishek:** Pehla promise, cooking ki taareef karunga.
+
+### 2027-02-11 - Promise Day 🤞
+
+#### 1. Sau promise, ek jar (rose_garden, V2)
+- **Abhishek:** Happy Promise Day, Vidhi! Sau promise, ek jar mein. _[Sau promise, ek jar]_
+- **Vidhi:** Pehla padho!
+- **Abhishek:** Pehla. Tumhari har photo mein main achha dikhunga.
+- **Vidhi:** Ye promise mere liye hai ya tumhare liye?
+- **Abhishek:** Dono ke liye. Couple photo hai.
+- **Vidhi:** Doosra?
+- **Abhishek:** Doosra. Har ladai ke baad pehle main sorry bolunga.
+- **Vidhi:** Ye wala frame karwaungi.
+- **Abhishek:** Tumhara pehla promise kya hoga? Comment karo! _[Pehla promise?]_
+- **Vidhi:** Bache hue atthanve bhi padhne hain. Shuru karo.
+
+#### 2. Pinky promise (rose_garden, V2)
+- **Vidhi:** Abhishek, pinky promise karo. Kabhi jhooth nahi bologe. _[Pinky promise?]_
+- **Abhishek:** Kabhi bhi nahi?
+- **Vidhi:** Kabhi bhi nahi.
+- **Abhishek:** Toh pehle ek sach bata doon?
+- **Vidhi:** Kya?
+- **Abhishek:** Tumhari banayi chai mujhe kabhi pasand nahi aayi.
+- **Vidhi:** Teen saal se pi rahe ho!
+- **Abhishek:** Kyunki tumne banayi thi.
+- **Vidhi:** Chalo. Pinky promise. Ab se chai tum banaoge.
+- **Abhishek:** Pinky promise todna sabse bada paap hai? Comment karo! _[Pinky promise?]_
+- **Vidhi:** Aur haan, cheeni do chammach.
+
+#### 3. Realistic promises only (valentine_cafe, V1)
+- **Vidhi:** Abhishek, chaand taare wale promise nahi. Realistic promise do. _[Realistic promises only]_
+- **Abhishek:** Theek hai. Main kabhi late nahi aaunga.
+- **Vidhi:** Realistic bola maine.
+- **Abhishek:** Achha. Late aaunga, par khana leke aaunga.
+- **Vidhi:** Ye achha hai. Aur?
+- **Abhishek:** Tumhari shopping mein bag main uthaunga. Bina shikayat.
+- **Vidhi:** Bina shikayat? Ye chaand taaron se bhi mushkil hai.
+- **Abhishek:** Aur jab tum udaas hogi, main bina pooche samajh jaunga.
+- **Vidhi:** Bas yahi chahiye tha.
+- **Vidhi:** Tumhe kaunsa realistic promise chahiye? Comment karo! _[Realistic promise?]_
+- **Abhishek:** Shikayat nahi karunga. Bas aankhon se karunga.
+
+#### 4. Promise toota? (gift_shop, V2)
+- **Vidhi:** Abhishek, ek ghante pehle promise kiya tha. Phone nahi. _[Promise toota?]_
+- **Abhishek:** Ye phone nahi hai.
+- **Vidhi:** Toh kya hai?
+- **Abhishek:** Ye calculator hai. Tumhare gifts ka budget.
+- **Vidhi:** Budget kitna aaya?
+- **Abhishek:** Calculator ne batane se mana kar diya.
+- **Vidhi:** Ek promise aur. Budget ka rona nahi.
+- **Abhishek:** Ye promise rakh sakta hoon. Tum budget se bahar ho.
+- **Vidhi:** Kaunsa promise sabse jaldi toot jaata hai? Comment karo! _[Sabse jaldi kaunsa toota?]_
+- **Abhishek:** Calculator abhi bhi ro raha hai.
+
+#### 5. Bees saal baad (rooftop, V1)
+- **Vidhi:** Abhishek, bees saal baad bhi aise hi rahoge? _[Bees saal baad...]_
+- **Abhishek:** Nahi. Aur achha rahunga.
+- **Vidhi:** Kaise?
+- **Abhishek:** Tab tak cooking seekh lunga.
+- **Vidhi:** Bees saal lagenge?
+- **Abhishek:** Tumhari chai dekh ke? Haan.
+- **Vidhi:** Abhishek!
+- **Abhishek:** Par ek cheez nahi badlegi. Har subah tumhe dekh ke wahi muskaan.
+- **Vidhi:** Promise?
+- **Abhishek:** Promise. Bees kya, pachaas saal.
+- **Vidhi:** Bees saal baad tum kaise hoge? Comment karo! _[Bees saal baad?]_
+- **Abhishek:** Aur chai tab bhi main banaunga.
+
+#### 6. Papa ka sawaal (cinema, V1)
+- **Abhishek:** Vidhi, papa ne poocha, ladki kaisi hai. _[Papa ka sawaal]_
+- **Vidhi:** Tumne kya bola?
+- **Abhishek:** Bola, bilkul mummy jaisi. Daantti hai, par pyaar se.
+- **Vidhi:** Main daantti hoon?
+- **Abhishek:** Abhi bhi daant rahi ho.
+- **Vidhi:** Aur papa ne kya bola?
+- **Abhishek:** Bole, phir toh tu kabhi nahi jeetega.
+- **Vidhi:** Papa smart hain.
+- **Abhishek:** Maine promise kiya, haar ke bhi khush rahunga.
+- **Vidhi:** Aur main promise karti hoon, jeet ke bhi pyaar se daantungi.
+- **Abhishek:** Kya tumhare papa ko tumhara partner pasand hai? Comment karo! _[Papa approved?]_
+- **Vidhi:** Papa ka number do. Seedha baat karungi.
+
+#### 7. Jab tak main na chhodun (valentine_cafe, V1)
+- **Vidhi:** Abhishek, kal Hug Day hai. Taiyaar ho? _[Kal: Hug Day]_
+- **Abhishek:** Main hamesha taiyaar hoon.
+- **Vidhi:** Ek shart. Hug tab tak, jab tak main na chhodun.
+- **Abhishek:** Aur agar office jaana ho?
+- **Vidhi:** Toh hug ke saath office jaana.
+- **Abhishek:** Boss kya bolega?
+- **Vidhi:** Boss ko bhi ek hug de dena.
+- **Abhishek:** Tumhare liye toh poore din ki chhutti le lunga.
+- **Vidhi:** Bas yahi sunna tha.
+- **Abhishek:** Kal Hug Day ka reel dekhna. Follow karo! _[Kal: Hug Day]_
+- **Vidhi:** Aur haan, mera teddy bhi hug mein aayega.
+
+### 2027-02-12 - Hug Day 🤗
+
+#### 1. Lambi wali jhappi (rose_garden, V2)
+- **Vidhi:** Happy Hug Day, Abhishek! Ek jhappi chahiye. _[Happy Hug Day!]_
+- **Abhishek:** Sirf ek?
+- **Vidhi:** Ek, par lambi wali.
+- **Abhishek:** Kitni lambi?
+- **Vidhi:** Jitni der tumhari mummy ka phone chalta hai.
+- **Abhishek:** Woh toh do ghante hai!
+- **Vidhi:** Toh shuru karo. Ghadi chal rahi hai.
+- **Abhishek:** Ye ghadi kabhi na ruke.
+- **Vidhi:** Tumhe jhappi kitni der ki chahiye? Comment karo! _[Kitni lambi jhappi?]_
+- **Abhishek:** Mummy ka phone aa raha hai. Jhappi ke beech mein.
+
+#### 2. Teen tarah ke hug (gift_shop, V2)
+- **Vidhi:** Abhishek, hug teen tarah ke hote hain. Pata hai? _[Teen tarah ke hug]_
+- **Abhishek:** Hug bhi teen tarah ke?
+- **Vidhi:** Ek, peeth pe thap thap wala. Matlab bas dost ho.
+- **Abhishek:** Do?
+- **Vidhi:** Do, kas ke wala. Matlab bahut miss kiya.
+- **Abhishek:** Aur teen?
+- **Vidhi:** Teen, jo tum shopping ke baad dete ho. Bag pakde pakde.
+- **Abhishek:** Woh hug nahi, majboori hai.
+- **Vidhi:** Toh aaj wala bina bag ke.
+- **Abhishek:** Tumhara favourite hug kaunsa hai? Comment karo! _[Favourite hug?]_
+- **Vidhi:** Thap thap kiya toh breakup.
+
+#### 3. Hug coupon (valentine_cafe, V1)
+- **Vidhi:** Main tumse baat nahi kar rahi. _[Naraz Vidhi]_
+- **Abhishek:** Toh main akela baat kar leta hoon.
+- **Vidhi:** Karo. Main sun bhi nahi rahi.
+- **Abhishek:** Ye hug coupon hai. Hamesha ke liye valid.
+- **Vidhi:** Ye kahan se laaye?
+- **Abhishek:** Khud banaya. Teen ghante. Glitter bhi lagaya.
+- **Vidhi:** Ek coupon se naraazgi khatam nahi hoti.
+- **Abhishek:** Isiliye maine das banaye hain.
+- **Vidhi:** Theek hai. Ek abhi use kar rahi hoon.
+- **Abhishek:** Ladai ke baad hug se sab theek hota hai? Comment karo! _[Hug se sab theek?]_
+- **Vidhi:** Baaki nau ke liye ladai bacha ke rakhungi.
+
+#### 4. Emoji wala hug (cinema, V1)
+- **Vidhi:** Abhishek, kal raat tumne sirf hug wala emoji bheja. _[Emoji wala hug?]_
+- **Abhishek:** Haan. Pyaar se bheja tha.
+- **Vidhi:** Emoji se garmi nahi milti.
+- **Abhishek:** Maine teen bheje the. Teen guna garmi.
+- **Vidhi:** Ye hisaab sirf tumhe aata hai.
+- **Abhishek:** Toh kya karun?
+- **Vidhi:** Agli baar emoji nahi, khud aa jaana.
+- **Abhishek:** Raat ke gyarah baje?
+- **Vidhi:** Haan. Mummy ko main sambhaal lungi.
+- **Abhishek:** Emoji wala hug count hota hai? Comment karo! _[Emoji hug count?]_
+- **Vidhi:** Aur do samose le aana. Hug ke saath.
+
+#### 5. Hug ke beech mein teddy (rose_garden, V2)
+- **Abhishek:** Vidhi, Hug Day pe teddy ko bhi laayi ho? _[Hug mein teddy?!]_
+- **Vidhi:** Ye bhi family hai.
+- **Abhishek:** Ab hug kaise karun? Ye beech mein hai.
+- **Vidhi:** Pehle teddy ko hug karo.
+- **Abhishek:** Main teddy ko hug karun?
+- **Vidhi:** Haan. Phir woh tumhe hug karega.
+- **Abhishek:** Ye toh triangle love story hai.
+- **Vidhi:** Theek hai. Teddy side mein. Aaj sirf tum.
+- **Abhishek:** Bas yahi sunna tha.
+- **Vidhi:** Tumhare hug ke beech mein kaun aata hai? Comment karo! _[Beech mein kaun?]_
+- **Abhishek:** Teddy dekh raha hai. Jealous lag raha hai.
+
+#### 6. Bura din, ek jhappi (rooftop, V1)
+- **Abhishek:** Vidhi, aaj chup chup kyun ho? _[Bura din?]_
+- **Vidhi:** Office mein bahut bura din tha.
+- **Abhishek:** Kya hua?
+- **Vidhi:** Sab kuch galat. Kaam bhi, boss bhi.
+- **Abhishek:** Kuch mat bolo. Bas idhar aao.
+- **Abhishek:** Jhappi pehle. Baatein baad mein.
+- **Vidhi:** Pata hai, ab sab theek lag raha hai.
+- **Abhishek:** Jaadu ki jhappi. Doctor ki fees nahi.
+- **Vidhi:** Aur fees kya hai?
+- **Abhishek:** Kal ki chai tum banaogi.
+- **Vidhi:** Ek hug se bura din theek hota hai? Comment karo! _[Ek jhappi kaafi hai?]_
+- **Abhishek:** Waise cheeni kam. Pichhli baar wali yaad hai.
+
+#### 7. Kal Kiss Day hai (valentine_cafe, V1)
+- **Vidhi:** Abhishek, kal Kiss Day hai. _[Kal: Kiss Day]_
+- **Abhishek:** Kal main shehar se bahar hoon.
+- **Vidhi:** Achha? Kahan?
+- **Abhishek:** Pata nahi. Bas bahar.
+- **Vidhi:** Itna sharmaate kyun ho?
+- **Abhishek:** Main sharmata nahi. Bas practice nahi hai.
+- **Vidhi:** Toh practice karo. Ye lo, flying kiss.
+- **Abhishek:** Pakad liya. Jeb mein rakh liya.
+- **Abhishek:** Kal Kiss Day ka reel dekhna. Follow karo! _[Kal: Kiss Day]_
+- **Vidhi:** Kal ke liye ek aur bhej dungi. Backup.
+
+### 2027-02-13 - Kiss Day 😘
+
+#### 1. Flying kiss pakdo (rose_garden, V2)
+- **Vidhi:** Happy Kiss Day, Abhishek! Ye lo. _[Happy Kiss Day!]_
+- **Abhishek:** Ye kya tha?
+- **Vidhi:** Flying kiss. Pakdo!
+- **Abhishek:** Mere paas aaya hi nahi. Hawa mein ud gaya.
+- **Vidhi:** Kaise ud gaya?
+- **Abhishek:** Hawa tez hai. Doosra bhejo. Paas se.
+- **Vidhi:** Ab paas se. Theek?
+- **Abhishek:** Ab theek. Bilkul theek.
+- **Vidhi:** Flying kiss pakadte ho ya ud jaata hai? Comment karo! _[Pakda ya uda?]_
+- **Abhishek:** Hawa ko thank you. Aaj ki hero.
+
+#### 2. Har baar mummy! (rooftop, V1)
+- **Abhishek:** Vidhi, aaj ki raat kitni pyaari hai. _[Romantic moment...]_
+- **Vidhi:** Haan. Taare bhi, candles bhi.
+- **Abhishek:** Aur tum bhi.
+- **Vidhi:** Abhishek...
+- **Abhishek:** Vidhi...
+- **Vidhi:** Mummy ka phone!
+- **Abhishek:** Har baar! Har baar!
+- **Vidhi:** Mummy ko pata chal jaata hai.
+- **Abhishek:** Mummy ke paas radar hai.
+- **Vidhi:** Ye lo. Mummy ke aane se pehle.
+- **Abhishek:** Tumhare romantic moment mein kaun aata hai? Comment karo! _[Kaun aata hai beech mein?]_
+- **Vidhi:** Mummy bol rahi hain, Abhishek ko namaste bolo.
+
+#### 3. Sabse pyaara kiss (rose_garden, V2)
+- **Vidhi:** Abhishek, pata hai sabse pyaara kiss kaunsa hota hai? _[Sabse pyaara kiss?]_
+- **Abhishek:** Jo free mein milta hai.
+- **Vidhi:** Seriously!
+- **Abhishek:** Achha. Kaunsa?
+- **Vidhi:** Maathe wala. Usmein izzat hoti hai, pyaar hota hai, aur ek promise.
+- **Abhishek:** Toh ye lo. Izzat, pyaar, aur promise. Teeno.
+- **Vidhi:** Ab mujhe rona aa raha hai.
+- **Abhishek:** Rona mat. Kajal kharab hoga.
+- **Vidhi:** Tumhe kajal ki fikar hai?
+- **Abhishek:** Photo bhi toh leni hai.
+- **Vidhi:** Tumhe kaunsa kiss sabse pyaara lagta hai? Comment karo! _[Kaunsa kiss?]_
+- **Abhishek:** Photo mein kajal theek aaya. Main nahi.
+
+#### 4. Gaal pe laal nishaan (gift_shop, V2)
+- **Vidhi:** Abhishek, tumhare gaal pe ye laal nishaan kya hai? _[Gaal pe nishaan?!]_
+- **Abhishek:** Kaunsa nishaan?
+- **Vidhi:** Lipstick ka!
+- **Abhishek:** Tumhara hi hai. Subah wala flying kiss.
+- **Vidhi:** Flying kiss ka nishaan nahi aata.
+- **Abhishek:** Tumhara wala special hai. Land bhi karta hai.
+- **Vidhi:** Jhooth! Ye toh ketchup hai.
+- **Abhishek:** Haan. Samosa khaya tha.
+- **Vidhi:** Ab asli wala lagaati hoon.
+- **Abhishek:** Kabhi aise pakde gaye ho? Comment karo! _[Kabhi pakde gaye?]_
+- **Vidhi:** Ab ye nishaan mat mitaana. Saboot hai.
+
+#### 5. Kitne kiss mile? (valentine_cafe, V1)
+- **Vidhi:** Abhishek, tumne is saal mujhe teen sau pachaas kiss emoji bheje. _[Teen sau pachaas emoji!]_
+- **Abhishek:** Kam hain. Agle saal double.
+- **Vidhi:** Aur asli mein kitne mile?
+- **Abhishek:** Ginti ki zaroorat nahi.
+- **Vidhi:** Mujhe hai. Do.
+- **Abhishek:** Sirf do?
+- **Vidhi:** Haan. Ek birthday pe, ek jab tum match jeete the.
+- **Abhishek:** Woh match ki khushi thi.
+- **Vidhi:** Toh aaj Kiss Day ki khushi.
+- **Abhishek:** Ye lo. Teen.
+- **Vidhi:** Emoji zyada bhejte ho ya asli? Comment karo! _[Emoji ya asli?]_
+- **Abhishek:** Ab ginti main bhi rakhunga. Teen.
+
+#### 6. Aankhen band kyun? (cinema, V1)
+- **Vidhi:** Abhishek, movie mein romantic scene aaya aur tumne aankhen band kar li? _[Aankhen band?!]_
+- **Abhishek:** Mujhe sharam aati hai.
+- **Vidhi:** Tum chhabbis saal ke ho.
+- **Abhishek:** Sharam ki koi umar nahi hoti.
+- **Vidhi:** Toh mere saath kya karoge?
+- **Abhishek:** Aankhen khuli rakhunga. Tumhe dekhna hai na.
+- **Vidhi:** Ye line kahan se seekhi?
+- **Abhishek:** Isi movie se. Aankhen band thi, kaan khule the.
+- **Vidhi:** Pagal.
+- **Vidhi:** Movie mein aise scene pe tum kya karte ho? Comment karo! _[Aankhen band ya khuli?]_
+- **Abhishek:** Popcorn se aankhen dhak leta hoon. Dono kaam ho jaate hain.
+
+#### 7. Kal sabse bada surprise (rooftop, V1)
+- **Vidhi:** Abhishek, kal Valentine's Day hai. Kal ka plan? _[Kal: Valentine's Day]_
+- **Abhishek:** Secret hai.
+- **Vidhi:** Ek hint toh do.
+- **Abhishek:** Hint. Tumhe rona aayega.
+- **Vidhi:** Khushi se ya gusse se?
+- **Abhishek:** Woh kal pata chalega.
+- **Vidhi:** Main taiyaar hoon.
+- **Abhishek:** Main bhi. Ek saal se.
+- **Vidhi:** Ek saal se?!
+- **Abhishek:** Kal ka reel bilkul miss mat karna. Follow karo! _[Kal: sabse bada surprise]_
+- **Vidhi:** Abhishek, ek hint aur! Please!
+
+### 2027-02-14 - Valentine's Day ❤️
+
+#### 1. Hawa wala dil (rose_garden, V2)
+- **Abhishek:** Happy Valentine's Day, Vidhi! _[Happy Valentine's Day!]_
+- **Vidhi:** Itni subah? Balloon ke saath?
+- **Abhishek:** Saat din ka aakhri din. Shuruaat dhamaakedaar.
+- **Vidhi:** Saat din mein kitna kharcha hua?
+- **Abhishek:** Balloon tak budget tha. Ab sirf hawa bachi hai.
+- **Vidhi:** Toh dinner?
+- **Abhishek:** Dinner tum karwaogi. Valentine sabke liye hai.
+- **Vidhi:** Ye kaunsa rule hai?
+- **Abhishek:** Pyaar ka rule. Ye lo, mera dil. Hawa wala.
+- **Vidhi:** Hawa wala bhi chalega. Tumhara hai.
+- **Vidhi:** Aaj sabse pehle tumhe kisne wish kiya? Comment karo! _[Sabse pehle kisne wish kiya?]_
+- **Abhishek:** Waise balloon bhi udhaar ka hai.
+
+#### 2. Same gift?! (gift_shop, V2)
+- **Vidhi:** Abhishek, pehle tum kholo. _[Gift exchange]_
+- **Abhishek:** Nahi, pehle tum. Ladies first.
+- **Vidhi:** Saath mein. Ek, do, teen!
+- **Abhishek:** Couple ghadi?! _[Same gift?!]_
+- **Vidhi:** Tumne bhi couple ghadi?!
+- **Abhishek:** Same dukaan, same din?
+- **Vidhi:** Dukaan wale uncle ne kuch bola nahi?
+- **Abhishek:** Bole the, beta, ladki pehle hi le gayi.
+- **Vidhi:** Matlab hum ek jaise sochte hain.
+- **Abhishek:** Ab hamare paas chaar ghadiyaan hain. Waqt hi waqt.
+- **Vidhi:** Kabhi same gift diya hai? Comment karo! _[Kabhi same gift?]_
+- **Abhishek:** Ek jodi uncle ko wapas karenge. Refund pe.
+
+#### 3. Valentine dinner ka bill (valentine_cafe, V1)
+- **Abhishek:** Vidhi, bill aa gaya. Bas ek baar dekhna. _[Valentine dinner ka bill]_
+- **Vidhi:** Kya hua? Itna zyada?
+- **Abhishek:** Gulab wali table ka alag charge hai.
+- **Vidhi:** Gulab ka charge?
+- **Abhishek:** Haan. Aur candle ka bhi. Aur hawa ka bhi.
+- **Vidhi:** Hawa ka?
+- **Abhishek:** Romantic hawa. Premium.
+- **Vidhi:** Chalo, aadha aadha.
+- **Abhishek:** Nahi. Aaj tumhara din hai. Main bharunga.
+- **Vidhi:** Toh agle saal ka main bharungi.
+- **Abhishek:** Valentine dinner mein bill kaun bharta hai? Comment karo! _[Bill kaun bharega?]_
+- **Vidhi:** Waise ye candle main ghar le ja rahi hoon. Paise diye hain.
+
+#### 4. Singles, ye tumhare liye (rose_garden, V2)
+- **Vidhi:** Abhishek, aaj single log kya kar rahe honge? _[Singles, ye reel tumhari]_
+- **Abhishek:** Hamari reels dekh rahe honge. Jalte hue.
+- **Vidhi:** Bura mat bolo!
+- **Abhishek:** Achha. Woh sabse khush hain. Kisi ko gift nahi dena.
+- **Vidhi:** Aur kisi ke liye budget ka rona nahi.
+- **Abhishek:** Haan. Unka paisa, unki marzi.
+- **Vidhi:** Waise single hona bhi pyaar hai. Khud se.
+- **Abhishek:** Aur sahi insaan sahi time pe aata hai. Jaise tum aayi.
+- **Vidhi:** Apne single dost ko tag karo. Comment karo! _[Single dost ko tag karo]_
+- **Abhishek:** Single dost, gulab hamare paas extra hai. Le jao.
+
+#### 5. Ek saal ka surprise (rooftop, V1)
+- **Vidhi:** Abhishek, ye kya hai? Itne saare letter? _[Ek saal ka surprise]_
+- **Abhishek:** Teen sau painsath. Har din ek. Ek saal se likh raha tha.
+- **Vidhi:** Har din?
+- **Abhishek:** Har din. Jis din ladai hui, us din bhi.
+- **Vidhi:** Us din kya likha?
+- **Abhishek:** Likha, aaj bhi pyaar hai. Bas thoda kam.
+- **Vidhi:** Abhishek!
+- **Abhishek:** Aur aaj ka letter yahi hai. Happy Valentine's Day, Vidhi.
+- **Vidhi:** Ye mera sabse pyaara gift hai. Hamesha.
+- **Abhishek:** Tumhare liye sabse pyaara gift kya hoga? Comment karo! _[Sabse pyaara gift?]_
+- **Vidhi:** Ab teen sau painsath padhne hain. Kal chhutti lo.
+
+#### 6. Rooftop dance (rooftop, V1)
+- **Abhishek:** Vidhi, ek dance? Bas hum dono. _[Rooftop dance]_
+- **Vidhi:** Yahan? Sab dekh rahe honge.
+- **Abhishek:** Sirf taare dekh rahe hain.
+- **Vidhi:** Theek hai. Par pair mat kuchalna.
+- **Abhishek:** Ek baar kuchla tha. Shaadi mein. Bhool jao.
+- **Vidhi:** Kaise bhoolun? Video viral hai.
+- **Abhishek:** Aaj wala bhi viral hoga. Pyaar wala.
+- **Vidhi:** Apne Valentine ko tag karo. Comment karo! _[Apne Valentine ko tag karo]_
+- **Abhishek:** Pair bacha liya. Haath kuchla gaya.
+
+#### 7. Valentine week ka score (rooftop, V1)
+- **Vidhi:** Abhishek, saat din khatam. Score sunoge? _[Valentine week ka score]_
+- **Abhishek:** Darr lag raha hai. Bolo.
+- **Vidhi:** Rose Day, saat. Gulab chhota tha.
+- **Abhishek:** Uncle ne free diya tha!
+- **Vidhi:** Propose Day, das. Ring ke liye.
+- **Abhishek:** Aur Chocolate Day?
+- **Vidhi:** Paanch. Chocolate pighli hui thi.
+- **Abhishek:** Dil garam hai mera.
+- **Vidhi:** Aur aaj ka? Sau mein se sau.
+- **Abhishek:** Agle saal bhi saath. Har din Valentine.
+- **Vidhi:** Abhishek aur Vidhi ko kitne number doge? Comment karo! _[Kitne number doge?]_
+- **Abhishek:** Saat din ka bill aa gaya. Ab saal bhar ki kisht.
+
+# The regular order
+
 ## 1. 2026-12-04 - Shaadi wali aunty ka sawaal (shaadi, palace_lawn E4)
 - **Vidhi:** Abhishek, alert! Woh aunty humari taraf aa rahi hain. _[Har shaadi mein woh ek aunty…]_
 - **Abhishek:** Kaun? Jo har shaadi mein ek hi sawaal poochti hain?
@@ -4948,7 +5682,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhari shaadi mein sabse zyada kaun roega? Comment karo! _[Kaun roega?]_
 - **Abhishek:** Tumhare bhai ko pehle se rumaal de dunga.
 
-## 446. 2027-02-07 - Dessert ka faisla (bfgf, restaurant E1)
+## 446. 2027-02-15 - Dessert ka faisla (bfgf, restaurant E1)
 - **Vidhi:** Abhishek, dessert mein brownie ya gulab jamun? _[Brownie ya gulab jamun?]_
 - **Abhishek:** Gulab jamun.
 - **Vidhi:** Mujhe brownie chahiye.
@@ -4960,7 +5694,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Dessert pe tumhari jodi mein ladai hoti hai? Comment karo! _[Dessert ki ladai?]_
 - **Vidhi:** Dono le aao. Aur ek tumhare liye bhi.
 
-## 447. 2027-02-07 - Chai ki talaash (shaadi, palace E2)
+## 447. 2027-02-15 - Chai ki talaash (shaadi, palace E2)
 - **Abhishek:** Vidhi, is shaadi mein chai kahan milegi? _[Chai chahiye]_
 - **Vidhi:** Wahan mocktail counter hai.
 - **Abhishek:** Mocktail se neend nahi jaati.
@@ -4973,7 +5707,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein tum chai dhoondhte ho ya coffee? Comment karo! _[Chai ya coffee?]_
 - **Abhishek:** Chai mil gayi. Ab gussa bhi chalega.
 
-## 448. 2027-02-07 - Bahar nikalne ki jaldi (bfgf, cinema E1)
+## 448. 2027-02-15 - Bahar nikalne ki jaldi (bfgf, cinema E1)
 - **Vidhi:** Abhishek, credits shuru hote hi sab bhaag rahe hain. _[Credits pe bhagdad]_
 - **Abhishek:** Hum bhi chalein?
 - **Vidhi:** Ruko. Credits ke baad scene hota hai.
@@ -4984,7 +5718,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tum credits ke baad tak rukte ho? Comment karo! _[Credits tak?]_
 - **Abhishek:** Safai wale bhaiya ne humein bahar bheja.
 
-## 449. 2027-02-07 - Ring dance (shaadi, palace E3)
+## 449. 2027-02-15 - Ring dance (shaadi, palace E3)
 - **Abhishek:** Vidhi, ye couple dance kis ke liye hai? _[Couple dance kiska?]_
 - **Vidhi:** Sab couples ke liye.
 - **Abhishek:** Toh chalo.
@@ -4996,7 +5730,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Couple dance mein sabse pehle kaun jaata hai? Comment karo! _[Couple dance?]_
 - **Abhishek:** Ab mic uncle ke paas hai. Announcement ho gaya.
 
-## 450. 2027-02-07 - Mall mein baarish (bfgf, boutique E1)
+## 450. 2027-02-15 - Mall mein baarish (bfgf, boutique E1)
 - **Vidhi:** Abhishek, bahar baarish ho rahi hai. Chhata nahi hai. _[Baarish aur shopping]_
 - **Abhishek:** Toh ruk jaate hain.
 - **Vidhi:** Haan. Ruk ke shopping karte hain.
@@ -5007,7 +5741,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Baarish ki wajah se tumne kitni extra shopping ki hai? Comment karo! _[Baarish shopping?]_
 - **Abhishek:** Baarish ruk gayi. Shopping nahi.
 
-## 451. 2027-02-07 - Bouquet kisne pakda (shaadi, palace_lawn E4)
+## 451. 2027-02-15 - Bouquet kisne pakda (shaadi, palace_lawn E4)
 - **Abhishek:** Vidhi, dulhan ne bouquet phenka aur tumne pakad liya! _[Bouquet pakda!]_
 - **Vidhi:** Haan! Ab kya hoga?
 - **Abhishek:** Kehte hain, jo pakadta hai uski shaadi agli hoti hai.
@@ -5018,7 +5752,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Kabhi shaadi mein bouquet pakda hai? Comment karo! _[Bouquet pakda kya?]_
 - **Abhishek:** Main resume update kar raha hoon.
 
-## 452. 2027-02-07 - Bori race (bfgf, palace_lawn E1)
+## 452. 2027-02-15 - Bori race (bfgf, palace_lawn E1)
 - **Vidhi:** Abhishek, bori race mein tum kudo, main cheer karti hoon. _[Bori race]_
 - **Abhishek:** Main rocket ki tarah kudta hoon.
 - **Vidhi:** Rocket nahi chahiye. Bas kudo.
@@ -5028,7 +5762,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Bori race mein kaun gira tha? Comment karo! _[Bori race?]_
 - **Abhishek:** Do baar gira. Teesri baar jeeta. Second place.
 
-## 453. 2027-02-08 - Phoolon ke gehne (shaadi, palace E2)
+## 453. 2027-02-16 - Phoolon ke gehne (shaadi, palace E2)
 - **Vidhi:** Abhishek, ye phoolon ke gehne kaise lag rahe hain? _[Phoolon ke gehne]_
 - **Abhishek:** Bahut sundar. Jaise bagicha chal raha ho.
 - **Vidhi:** Bagicha?
@@ -5039,7 +5773,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhare partner ki sabse funny tareef kya thi? Comment karo! _[Funny tareef?]_
 - **Abhishek:** Ab main shayari class bhi join karunga.
 
-## 454. 2027-02-08 - Gift reveal (bfgf, restaurant E1)
+## 454. 2027-02-16 - Gift reveal (bfgf, restaurant E1)
 - **Abhishek:** Vidhi, ye box kholo. _[Surprise gift]_
 - **Vidhi:** Kya hai?
 - **Abhishek:** Kholo toh.
@@ -5051,7 +5785,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhe sabse cute gift kya mila? Comment karo! _[Cute gift?]_
 - **Abhishek:** Aur ek chocolate. Sabse chhote box mein.
 
-## 455. 2027-02-08 - Raat ki maggi (shaadi, palace E3)
+## 455. 2027-02-16 - Raat ki maggi (shaadi, palace E3)
 - **Abhishek:** Vidhi, sangeet ke baad bhookh lagi hai. _[Raat do baje bhookh]_
 - **Vidhi:** Abhi toh teen plate khayi.
 - **Abhishek:** Wo dance mein khatam ho gayi.
@@ -5062,7 +5796,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ke baad raat mein tum kya khaate ho? Comment karo! _[Raat ka khana?]_
 - **Vidhi:** Rasgulla maggi bani. Kisi ne nahi khayi.
 
-## 456. 2027-02-08 - Seat number (bfgf, cinema E1)
+## 456. 2027-02-16 - Seat number (bfgf, cinema E1)
 - **Vidhi:** Abhishek, humari seat F nau aur das hai. _[Seat ki talaash]_
 - **Abhishek:** Ye F hai.
 - **Vidhi:** Ye nau hai?
@@ -5073,7 +5807,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Cinema mein galat seat pe kabhi baithe ho? Comment karo! _[Galat seat?]_
 - **Abhishek:** Aunty ne bola, beta, F peeche hai. Bilkul peeche.
 
-## 457. 2027-02-08 - Kitne mehmaan (shaadi, palace E4)
+## 457. 2027-02-16 - Kitne mehmaan (shaadi, palace E4)
 - **Abhishek:** Vidhi, yahan kam se kam do hazaar log hain. _[Do hazaar mehmaan]_
 - **Vidhi:** Humari shaadi mein kitne?
 - **Abhishek:** Pachaas. Bas.
@@ -5083,7 +5817,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhari shaadi mein kitne mehmaan honge? Comment karo! _[Kitne mehmaan?]_
 - **Abhishek:** Main abhi se tent wale ko call kar raha hoon.
 
-## 458. 2027-02-08 - Same outfit couple (bfgf, boutique E1)
+## 458. 2027-02-16 - Same outfit couple (bfgf, boutique E1)
 - **Abhishek:** Vidhi, us couple ne bilkul humare jaise kapde pehne hain. _[Copy couple]_
 - **Vidhi:** Haan! Colour bhi same.
 - **Abhishek:** Unhone humein dekh ke copy kiya.
@@ -5093,7 +5827,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Kabhi kisi ne tumhara outfit copy kiya? Comment karo! _[Outfit copy?]_
 - **Vidhi:** Photo viral. Hum original hain.
 
-## 459. 2027-02-08 - Saree kaun chunega (dream, palace E5)
+## 459. 2027-02-16 - Saree kaun chunega (dream, palace E5)
 - **Abhishek:** Vidhi, tumhari shaadi ki saree main chunu? _[Saree kaun chunega?]_
 - **Vidhi:** Tum? Bilkul nahi.
 - **Abhishek:** Kyun?
@@ -5104,7 +5838,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ki shopping mein partner ka role kya hai? Comment karo! _[Shopping partner?]_
 - **Vidhi:** Aur bag tum uthaoge. Sab.
 
-## 460. 2027-02-09 - Score badla (bfgf, palace_lawn E1)
+## 460. 2027-02-17 - Score badla (bfgf, palace_lawn E1)
 - **Vidhi:** Abhishek, scoreboard pe humari team ke das points kaise badh gaye? _[Score ka jaadu]_
 - **Abhishek:** Pata nahi.
 - **Vidhi:** Tumhare haath mein chalk kyun hai?
@@ -5114,7 +5848,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Game mein score badalna cheating hai ya strategy? Comment karo! _[Cheating ya strategy?]_
 - **Vidhi:** Theek hai. Main chup. Par aadhe points mere.
 
-## 461. 2027-02-09 - Kalire ka khel (shaadi, palace E2)
+## 461. 2027-02-17 - Kalire ka khel (shaadi, palace E2)
 - **Abhishek:** Vidhi, dulhan ne kalire hilaye aur tumpe gira! _[Kalire gira!]_
 - **Vidhi:** Haan! Matlab agli shaadi meri!
 - **Abhishek:** Kiske saath?
@@ -5124,7 +5858,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein kisne tumhari agli shaadi predict ki? Comment karo! _[Agli shaadi kiski?]_
 - **Abhishek:** Teesri baar badhai. Pakka karna hai.
 
-## 462. 2027-02-09 - Pehli ladai (bfgf, restaurant E1)
+## 462. 2027-02-17 - Pehli ladai (bfgf, restaurant E1)
 - **Abhishek:** Vidhi, humari pehli ladai yaad hai? _[Pehli ladai]_
 - **Vidhi:** Haan. Tum late aaye the.
 - **Abhishek:** Aur tum chhatri leke khadi thi.
@@ -5135,7 +5869,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhari pehli ladai kis baat pe hui? Comment karo! _[Pehli ladai?]_
 - **Vidhi:** Aaj bhi wo phool kitaab mein rakhe hain.
 
-## 463. 2027-02-09 - Tent mein paani (shaadi, palace E2)
+## 463. 2027-02-17 - Tent mein paani (shaadi, palace E2)
 - **Abhishek:** Vidhi, tent ki chhat se paani tapak raha hai. _[Tent mein barish]_
 - **Vidhi:** Seedha mere plate mein.
 - **Abhishek:** Ab tumhari daal aur patli ho gayi.
@@ -5146,7 +5880,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein tent ne kab dhokha diya? Comment karo! _[Tent fail?]_
 - **Vidhi:** Ab tumhari plate mein bhi paani. Barabar.
 
-## 464. 2027-02-09 - Review likhna (bfgf, restaurant E1)
+## 464. 2027-02-17 - Review likhna (bfgf, restaurant E1)
 - **Vidhi:** Abhishek, restaurant ka review likhte hain. _[Hamara review]_
 - **Abhishek:** Paanch star.
 - **Vidhi:** Kyun?
@@ -5156,7 +5890,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Restaurant ka review likhte ho? Comment karo! _[Review likhte ho?]_
 - **Abhishek:** Review mein likha: ladki ke saath aao. Paanch star.
 
-## 465. 2027-02-09 - Sheeshe wala kaam (shaadi, palace E3)
+## 465. 2027-02-17 - Sheeshe wala kaam (shaadi, palace E3)
 - **Abhishek:** Vidhi, tumhare lehenge mein sheeshe ka kaam hai. Main dikh raha hoon. _[Sheeshe mein Abhishek]_
 - **Vidhi:** Haan. Hazaar chhote mirror.
 - **Abhishek:** Har ek mein main hoon.
@@ -5166,7 +5900,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhare partner ki sabse filmy line kya hai? Comment karo! _[Filmy line?]_
 - **Abhishek:** Hazaar Abhishek. Sab ek saath pose kar rahe hain.
 
-## 466. 2027-02-09 - Bagal mein proposal (bfgf, restaurant E1)
+## 466. 2027-02-17 - Bagal mein proposal (bfgf, restaurant E1)
 - **Abhishek:** Vidhi, bagal wali table pe proposal ho raha hai! _[Live proposal!]_
 - **Vidhi:** Haan! Ladke ne ring nikaali!
 - **Abhishek:** Aur ladki ro rahi hai.
@@ -5178,7 +5912,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Kabhi restaurant mein live proposal dekha hai? Comment karo! _[Live proposal dekha?]_
 - **Abhishek:** Ring girane ki practice shuru. Matlab nahi girane ki.
 
-## 467. 2027-02-10 - Baraat ka plan (shaadi, palace E2)
+## 467. 2027-02-18 - Baraat ka plan (shaadi, palace E2)
 - **Vidhi:** Abhishek, kal baraat mein tum dance karoge? _[Baraat ka plan]_
 - **Abhishek:** Haan. Agar DJ accha hua.
 - **Vidhi:** Aur agar DJ bura hua?
@@ -5190,7 +5924,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Baraat mein tum sabse pehle naachte ho ya last mein? Comment karo! _[Baraat dancer?]_
 - **Abhishek:** Practice abhi se shuru.
 
-## 468. 2027-02-10 - Bag mein snacks (bfgf, cinema E1)
+## 468. 2027-02-18 - Bag mein snacks (bfgf, cinema E1)
 - **Abhishek:** Vidhi, tumhara bag itna bhara kyun hai? _[Bag mein kya hai?]_
 - **Vidhi:** Chips, chocolate, aur do samose.
 - **Abhishek:** Security ne nahi roka?
@@ -5200,7 +5934,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Cinema mein chupke se snacks le gaye ho? Comment karo! _[Snack smuggler?]_
 - **Abhishek:** Ek samosa mera. Mera chehra bhi smile maangta hai.
 
-## 469. 2027-02-10 - Sandwich kaun? (shaadi, palace E3)
+## 469. 2027-02-18 - Sandwich kaun? (shaadi, palace E3)
 - **Vidhi:** Abhishek, sab family photo mein tum beech mein kyun ho? _[Beech mein kaun?]_
 - **Abhishek:** Kyunki main sabse handsome hoon.
 - **Vidhi:** Ya kyunki tum sabse lambe ho?
@@ -5211,7 +5945,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Family photo mein tum kahan khade hote ho? Comment karo! _[Family photo spot?]_
 - **Abhishek:** Aage aa gaya. Photographer pareshan hai.
 
-## 470. 2027-02-10 - Purana ya naya? (bfgf, boutique E1)
+## 470. 2027-02-18 - Purana ya naya? (bfgf, boutique E1)
 - **Abhishek:** Vidhi, tumhari almari mein jagah hai? _[Almari full]_
 - **Vidhi:** Nahi.
 - **Abhishek:** Toh naye kapde kahan rakhogi?
@@ -5223,7 +5957,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Kiski almari pe kabza hai tumhari jodi mein? Comment karo! _[Almari kiski?]_
 - **Abhishek:** Ek kurta aur bacha. Usko bhi chhutti.
 
-## 471. 2027-02-10 - Chashma pehen ke (shaadi, palace E4)
+## 471. 2027-02-18 - Chashma pehen ke (shaadi, palace E4)
 - **Vidhi:** Abhishek, shaadi mein kaala chashma kyun? _[Shaadi mein chashma?]_
 - **Abhishek:** Dhoop hai. Aur style bhi.
 - **Vidhi:** Andar bhi pehna hai.
@@ -5235,7 +5969,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein chashma pehenna chahiye? Comment karo! _[Chashma ya nahi?]_
 - **Abhishek:** Uncle ko sorry bol diya. Ya aunty ko. Pata nahi.
 
-## 472. 2027-02-10 - Patang baazi (bfgf, palace_courtyard E1)
+## 472. 2027-02-18 - Patang baazi (bfgf, palace_courtyard E1)
 - **Abhishek:** Vidhi, patang udaoge? _[Patang baazi]_
 - **Vidhi:** Haan. Tum dor pakdo.
 - **Abhishek:** Tumhari patang toh upar ja hi nahi rahi.
@@ -5246,7 +5980,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Patang udate ho ya sirf dor pakadte ho? Comment karo! _[Patang ya dor?]_
 - **Vidhi:** Ud gayi! Tum daud ke thak gaye.
 
-## 473. 2027-02-10 - Mehendi ki khushboo (shaadi, palace E2)
+## 473. 2027-02-18 - Mehendi ki khushboo (shaadi, palace E2)
 - **Abhishek:** Vidhi, ye khushboo kahan se aa rahi hai? _[Ye khushboo kya hai?]_
 - **Vidhi:** Mehendi ki. Taza lagi hai.
 - **Abhishek:** Mujhe bahut pasand hai.
@@ -5257,7 +5991,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ki kaunsi khushboo tumhe yaad hai? Comment karo! _[Shaadi ki khushboo?]_
 - **Vidhi:** Fan ho, toh agle saal tum bhi lagwao.
 
-## 474. 2027-02-11 - Family dinner plan (bfgf, restaurant E1)
+## 474. 2027-02-19 - Family dinner plan (bfgf, restaurant E1)
 - **Vidhi:** Abhishek, agle hafte family dinner. Dono families. _[Family dinner]_
 - **Abhishek:** Dono? Ek saath?
 - **Vidhi:** Haan. Mummy ne bola.
@@ -5268,7 +6002,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Pehli family dinner pe kya hua tha? Comment karo! _[Family dinner?]_
 - **Abhishek:** Abhi se practice. Namaste uncle ji.
 
-## 475. 2027-02-11 - Ghungroo (shaadi, palace E3)
+## 475. 2027-02-19 - Ghungroo (shaadi, palace E3)
 - **Vidhi:** Abhishek, tumne ghungroo kyun pehne hain? _[Abhishek ke ghungroo]_
 - **Abhishek:** Classical dance karunga.
 - **Vidhi:** Tumhe classical aata hai?
@@ -5280,7 +6014,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Kabhi bina seekhe koi dance try kiya hai? Comment karo! _[Bina seekhe dance?]_
 - **Abhishek:** Ghungroo ki awaaz se sab ruk gaye. Dance nahi, bas awaaz.
 
-## 476. 2027-02-11 - Raat wala show (bfgf, cinema E1)
+## 476. 2027-02-19 - Raat wala show (bfgf, cinema E1)
 - **Abhishek:** Vidhi, raat ka show. Bas hum dono aur chaar log. _[Khaali hall]_
 - **Vidhi:** Poora hall humara!
 - **Abhishek:** Hum zor se has sakte hain.
@@ -5290,7 +6024,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Khaali hall mein movie dekhi hai? Comment karo! _[Khaali hall?]_
 - **Abhishek:** Chaar log bhaag gaye. Tum gaane lagi thi.
 
-## 477. 2027-02-11 - Tilak abhi bhi (shaadi, palace E4)
+## 477. 2027-02-19 - Tilak abhi bhi (shaadi, palace E4)
 - **Vidhi:** Abhishek, tumhare maathe pe abhi bhi tilak hai. _[Tilak wala hero]_
 - **Abhishek:** Haan. Gate pe lagaya tha.
 - **Vidhi:** Aur ab chawal bhi chipke hain.
@@ -5301,7 +6035,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ke baad kaunsi cheez sabse der tak saath rehti hai? Comment karo! _[Shaadi ki yaad?]_
 - **Abhishek:** Ek chawal gir gaya. Aashirwad aadha ho gaya.
 
-## 478. 2027-02-11 - Discount ka jugaad (bfgf, boutique E1)
+## 478. 2027-02-19 - Discount ka jugaad (bfgf, boutique E1)
 - **Vidhi:** Abhishek, bhaiya bolte hain student discount hai. _[Student discount]_
 - **Abhishek:** Hum student nahi hain.
 - **Vidhi:** Main toh zindagi ki student hoon.
@@ -5311,7 +6045,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Discount ke liye tumne kya jugaad kiya hai? Comment karo! _[Discount jugaad?]_
 - **Abhishek:** Main bhi zindagi ka student. Mujhe bhi do.
 
-## 479. 2027-02-11 - Baarish wali shaadi (dream, palace_courtyard E5)
+## 479. 2027-02-19 - Baarish wali shaadi (dream, palace_courtyard E5)
 - **Vidhi:** Abhishek, agar humari shaadi ke din baarish ho gayi toh? _[Baarish wali shaadi?]_
 - **Abhishek:** Toh hum baarish mein phere lenge.
 - **Vidhi:** Aur mehmaan?
@@ -5321,7 +6055,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ke din baarish ho toh lucky ya unlucky? Comment karo! _[Baarish lucky hai?]_
 - **Abhishek:** Ab chhate ki shopping bhi list mein.
 
-## 480. 2027-02-11 - Jalebi race (bfgf, palace_lawn E1)
+## 480. 2027-02-19 - Jalebi race (bfgf, palace_lawn E1)
 - **Abhishek:** Vidhi, jalebi race! Haath peeche, sirf muh se. _[Jalebi race]_
 - **Vidhi:** Main ready hoon.
 - **Abhishek:** Ek. Do. Teen.
@@ -5332,7 +6066,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Jalebi race kabhi kheli hai? Comment karo! _[Jalebi race?]_
 - **Vidhi:** Main jeet gayi. Tumhari jalebi bhi kha li.
 
-## 481. 2027-02-12 - Selfie stick (shaadi, palace E4)
+## 481. 2027-02-20 - Selfie stick (shaadi, palace E4)
 - **Vidhi:** Abhishek, ye selfie stick kahan se laaye? _[Selfie stick wala]_
 - **Abhishek:** Ghar se. Badi group photo ke liye.
 - **Vidhi:** Sab log aa jayenge?
@@ -5343,7 +6077,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein selfie stick laana cool hai ya cringe? Comment karo! _[Selfie stick?]_
 - **Abhishek:** Dulhe ne photo maangi. Credit ke saath.
 
-## 482. 2027-02-12 - Kitne match hain (bfgf, restaurant E1)
+## 482. 2027-02-20 - Kitne match hain (bfgf, restaurant E1)
 - **Vidhi:** Abhishek, internet pe couple quiz. Hum kitne percent match hain? _[Match percent]_
 - **Abhishek:** Kya aaya?
 - **Vidhi:** Teentis percent.
@@ -5354,7 +6088,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Couple quiz mein tumhara kitna match aaya? Comment karo! _[Match percent?]_
 - **Abhishek:** Quiz dobara diya. Ab nabbe percent.
 
-## 483. 2027-02-12 - Mehendi wale bhaiya (shaadi, palace E2)
+## 483. 2027-02-20 - Mehendi wale bhaiya (shaadi, palace E2)
 - **Vidhi:** Abhishek, mehendi wale bhaiya mujhe agle saal ka time de rahe hain. _[Agle saal ka time]_
 - **Abhishek:** Itni lambi line?
 - **Vidhi:** Haan. Ek haath mein ek ghanta.
@@ -5365,7 +6099,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Mehendi ke liye kitna wait kiya hai? Comment karo! _[Mehendi wait?]_
 - **Abhishek:** Jalebi ban gayi. Bhaiya ne bhi photo li.
 
-## 484. 2027-02-12 - Ticket line (bfgf, cinema E1)
+## 484. 2027-02-20 - Ticket line (bfgf, cinema E1)
 - **Abhishek:** Vidhi, ticket ki line kitni lambi hai! _[Lambi line]_
 - **Vidhi:** Online book kyun nahi kiya?
 - **Abhishek:** Line mein khade hone ka maza hai.
@@ -5376,7 +6110,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Ticket online lete ho ya line mein? Comment karo! _[Online ya line?]_
 - **Vidhi:** Housefull. Ab baatein yahin karenge.
 
-## 485. 2027-02-12 - Lifafon ki ginti (shaadi, palace E4)
+## 485. 2027-02-20 - Lifafon ki ginti (shaadi, palace E4)
 - **Vidhi:** Abhishek, dulhe ke cousin lifafe gin rahe hain. _[Lifafe ki ginti]_
 - **Abhishek:** Unka kaam hi wahi hai.
 - **Vidhi:** Unhone humara lifafa khola!
@@ -5387,7 +6121,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein lifafe kaun ginta hai tumhari family mein? Comment karo! _[Lifafe ginne wale?]_
 - **Abhishek:** Agli baar lifafe pe likhunga: pyaar shamil hai.
 
-## 486. 2027-02-12 - Bacha hua khana (bfgf, restaurant E1)
+## 486. 2027-02-20 - Bacha hua khana (bfgf, restaurant E1)
 - **Vidhi:** Abhishek, ye bacha hua khana pack karwa lein? _[Pack karwa lo]_
 - **Abhishek:** Haan. Kal ka lunch.
 - **Vidhi:** Do roti aur thodi daal.
@@ -5398,7 +6132,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Restaurant mein bacha khana pack karwate ho? Comment karo! _[Pack karwate ho?]_
 - **Abhishek:** Do dabbe. Ek paneer ka. Ek pyaar ka.
 
-## 487. 2027-02-12 - Choodiyan (shaadi, palace E2)
+## 487. 2027-02-20 - Choodiyan (shaadi, palace E2)
 - **Vidhi:** Abhishek, ye choodiyan kaisi hain? _[Choodiyan kaisi hain?]_
 - **Abhishek:** Bahut sundar. Kitne ki hain?
 - **Vidhi:** Ye mat poocho.
@@ -5410,7 +6144,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhare partner ki aankhein kya kehti hain? Comment karo! _[Aankhon wali baat]_
 - **Abhishek:** Aankhein band. Wallet bhi band.
 
-## 488. 2027-02-13 - Ticket booking (bfgf, cinema E1)
+## 488. 2027-02-21 - Ticket booking (bfgf, cinema E1)
 - **Vidhi:** Abhishek, tumne kaunsi seat book ki? _[Seat selection]_
 - **Abhishek:** Sabse aage. Pehli row.
 - **Vidhi:** Pehli row? Gardan toot jayegi.
@@ -5421,7 +6155,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Movie mein tumhari favourite row kaunsi hai? Comment karo! _[Favourite row?]_
 - **Abhishek:** Bees rupaye bachaye. Gardan ki massage pe sau lag gaye.
 
-## 489. 2027-02-13 - Naya gaana banaya (shaadi, palace E3)
+## 489. 2027-02-21 - Naya gaana banaya (shaadi, palace E3)
 - **Abhishek:** Vidhi, maine tumhare liye ek gaana banaya. _[Abhishek ka gaana]_
 - **Vidhi:** Sach mein? Sunao.
 - **Abhishek:** Vidhi, Vidhi, tum ho meri chai.
@@ -5433,7 +6167,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhare partner ne tumhare liye kya likha hai? Comment karo! _[Partner ka gaana?]_
 - **Abhishek:** Chai wale bhaiya ne gaana sun liya. Free chai mili.
 
-## 490. 2027-02-13 - Price tag dekh ke (bfgf, boutique E1)
+## 490. 2027-02-21 - Price tag dekh ke (bfgf, boutique E1)
 - **Vidhi:** Abhishek, tum har kapde ka price tag kyun dekh rahe ho? _[Price tag inspector]_
 - **Abhishek:** Bas aise hi.
 - **Vidhi:** Phir tumhara chehra kyun utar raha hai?
@@ -5444,7 +6178,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Price tag dekh ke kaun dar jaata hai? Tag karo! _[Price tag shock]_
 - **Abhishek:** Do mahine ki chai bachayi. Ek kurta mujhe chahiye.
 
-## 491. 2027-02-13 - Family group (shaadi, palace E4)
+## 491. 2027-02-21 - Family group (shaadi, palace E4)
 - **Abhishek:** Vidhi, family group pe humari photo aa gayi. _[Family group mein hum]_
 - **Vidhi:** Kya likha hai?
 - **Abhishek:** Chacha ne likha, jodi sundar hai.
@@ -5456,7 +6190,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhare family group mein sabse active kaun hai? Comment karo! _[Group pe active kaun?]_
 - **Abhishek:** Maine reply kiya. Group ne mujhe admin bana diya.
 
-## 492. 2027-02-13 - Kho kho (bfgf, palace_lawn E1)
+## 492. 2027-02-21 - Kho kho (bfgf, palace_lawn E1)
 - **Vidhi:** Abhishek, kho kho mein main tumhe pakdungi. _[Kho kho]_
 - **Abhishek:** Mujhe koi nahi pakad sakta.
 - **Vidhi:** Dekhte hain.
@@ -5467,7 +6201,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Kho kho mein kaun tez hai tumhari jodi mein? Comment karo! _[Kaun tez?]_
 - **Abhishek:** Ab main daudne ki practice sale mein karunga.
 
-## 493. 2027-02-13 - Cab cancel (shaadi, palace_gate E2)
+## 493. 2027-02-21 - Cab cancel (shaadi, palace_gate E2)
 - **Vidhi:** Abhishek, cab teesri baar cancel ho gayi. _[Cab cancel x3]_
 - **Abhishek:** Driver bol raha tha, shaadi wala area hai. Traffic hai.
 - **Vidhi:** Ab ghar kaise jayenge?
@@ -5479,7 +6213,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ke baad ghar jaane ka sabse funny kissa? Comment karo! _[Ghar kaise gaye?]_
 - **Abhishek:** Cab aa gayi. Ab driver bhi naachna chahta hai.
 
-## 494. 2027-02-13 - Bill ka hisaab (bfgf, restaurant E1)
+## 494. 2027-02-21 - Bill ka hisaab (bfgf, restaurant E1)
 - **Abhishek:** Vidhi, bill mein teen paneer tikka kyun hai? _[Bill mein galti?]_
 - **Vidhi:** Tumne do khaye. Maine ek.
 - **Abhishek:** Maine ek khaya.
@@ -5490,7 +6224,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Bill check karte ho ya seedha pay? Comment karo! _[Bill check?]_
 - **Vidhi:** Main pay kar rahi hoon. Tumhara paneer bhi.
 
-## 495. 2027-02-14 - Balcony wali baat (shaadi, corridor E3)
+## 495. 2027-02-22 - Balcony wali baat (shaadi, corridor E3)
 - **Abhishek:** Vidhi, andar bahut shor hai. Thodi der yahan baithein? _[Shor se door]_
 - **Vidhi:** Haan. Mere kaan thak gaye.
 - **Abhishek:** Shaadi mein sab kitne khush hain na.
@@ -5502,7 +6236,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein tumhara chhupne ka spot kaunsa hai? Comment karo! _[Chhupne ka spot?]_
 - **Abhishek:** Chacha ne dhoondh liya. Wapas dance floor.
 
-## 496. 2027-02-14 - Review reel (bfgf, cinema E1)
+## 496. 2027-02-22 - Review reel (bfgf, cinema E1)
 - **Vidhi:** Abhishek, movie ka review reel banate hain. _[Movie review reel]_
 - **Abhishek:** Ek line mein?
 - **Vidhi:** Haan. Tum shuru karo.
@@ -5513,7 +6247,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Pichhli movie ka ek line review do! Comment karo! _[Ek line review?]_
 - **Abhishek:** Hamara review viral. Popcorn wali line.
 
-## 497. 2027-02-14 - Return gift (shaadi, palace_gate E4)
+## 497. 2027-02-22 - Return gift (shaadi, palace_gate E4)
 - **Abhishek:** Vidhi, jaate waqt sabko return gift mil raha hai. _[Return gift time]_
 - **Vidhi:** Kya hai?
 - **Abhishek:** Ek dabba mithai.
@@ -5524,7 +6258,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ka sabse achha return gift kya mila? Comment karo! _[Best return gift?]_
 - **Vidhi:** Photo frame rakh lo. Baad mein apni photo laga denge.
 
-## 498. 2027-02-14 - Pachhtava (bfgf, boutique E1)
+## 498. 2027-02-22 - Pachhtava (bfgf, boutique E1)
 - **Abhishek:** Vidhi, ghar aake tum udaas kyun ho? _[Shopping ka pachhtava]_
 - **Vidhi:** Wo doosra wala bhi le leti.
 - **Abhishek:** Toh kal chalte hain.
@@ -5535,7 +6269,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Kabhi partner ne tumhari pasand ki cheez chupke se li? Comment karo! _[Chupke se gift?]_
 - **Vidhi:** Ab main bhi tumhe surprise dungi.
 
-## 499. 2027-02-14 - Humari mehendi (dream, palace E5)
+## 499. 2027-02-22 - Humari mehendi (dream, palace E5)
 - **Abhishek:** Vidhi, humari mehendi pe main bhi dance karunga. _[Humari mehendi]_
 - **Vidhi:** Solo?
 - **Abhishek:** Haan. Thumka bhi.
@@ -5546,7 +6280,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhari mehendi pe sabse funny dance kaun karega? Comment karo! _[Mehendi ka star?]_
 - **Abhishek:** Abhi bhi kamar ruk jaati hai. Do saal aur.
 
-## 500. 2027-02-14 - Dance charades (bfgf, palace E1)
+## 500. 2027-02-22 - Dance charades (bfgf, palace E1)
 - **Vidhi:** Abhishek, ye dance step kis gaane ka hai? _[Step pehchano]_
 - **Abhishek:** Phir se dikhao.
 - **Vidhi:** Ye dekho.
@@ -5556,7 +6290,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Dance step dekh ke gaana pehchaan sakte ho? Comment karo! _[Gaana pehchano]_
 - **Abhishek:** Ab meri baari. Ye step pehchano.
 
-## 501. 2027-02-14 - Dulhan ke liye shayari (shaadi, palace E4)
+## 501. 2027-02-22 - Dulhan ke liye shayari (shaadi, palace E4)
 - **Abhishek:** Vidhi, mujhe dulhan ke liye shayari bolni hai. _[Stage pe shayari]_
 - **Vidhi:** Likh li?
 - **Abhishek:** Ek line.
@@ -5567,7 +6301,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi pe kisne sabse funny shayari boli? Comment karo! _[Funny shayari?]_
 - **Vidhi:** Doosri line abhi sunao. Main wait nahi karungi.
 
-## 502. 2027-02-15 - Dance class ka sapna (bfgf, restaurant E1)
+## 502. 2027-02-23 - Dance class ka sapna (bfgf, restaurant E1)
 - **Abhishek:** Vidhi, ek saath dance class join karein? _[Couple dance class]_
 - **Vidhi:** Sach mein? Tum?
 - **Abhishek:** Haan. Shaadiyon mein tumhari izzat bachani hai.
@@ -5577,7 +6311,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Partner ke saath dance class join karoge? Comment karo! _[Dance class?]_
 - **Abhishek:** Teacher ne pehle din hi bola, aap dono alag alag aaiye.
 
-## 503. 2027-02-15 - Papa vs beta (shaadi, palace E3)
+## 503. 2027-02-23 - Papa vs beta (shaadi, palace E3)
 - **Abhishek:** Vidhi, mere papa mujhe dance battle ke liye bula rahe hain. _[Papa vs Abhishek]_
 - **Vidhi:** Jao! Main video banati hoon.
 - **Abhishek:** Unke steps purane hain.
@@ -5588,7 +6322,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhare papa se dance mein kaun jeetega? Comment karo! _[Papa vs beta?]_
 - **Vidhi:** Papa ne trophy maangi. Mujhse.
 
-## 504. 2027-02-15 - Chashma try (bfgf, boutique E1)
+## 504. 2027-02-23 - Chashma try (bfgf, boutique E1)
 - **Vidhi:** Abhishek, naya chashma lo. Ye bahut purana hai. _[Naya chashma]_
 - **Abhishek:** Ye mera lucky chashma hai.
 - **Vidhi:** Lucky kaise?
@@ -5599,7 +6333,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhari koi lucky cheez hai? Comment karo! _[Lucky cheez?]_
 - **Vidhi:** Theek hai. Lucky chashma rakho. Naya backup.
 
-## 505. 2027-02-15 - Sofa pe neend (shaadi, banquet_hall E3)
+## 505. 2027-02-23 - Sofa pe neend (shaadi, banquet_hall E3)
 - **Abhishek:** Vidhi, reception mein sofa mila. Bas paanch minute so jaaun? _[Sofa pe neend]_
 - **Vidhi:** Sab dekh rahe hain.
 - **Abhishek:** Main aankhein band karke dekhta hoon.
@@ -5609,7 +6343,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein kahan so gaye ho? Comment karo! _[Kahan so gaye?]_
 - **Abhishek:** Paanch minute. Uthke dekha, reception khatam.
 
-## 506. 2027-02-15 - Window seat (bfgf, restaurant E1)
+## 506. 2027-02-23 - Window seat (bfgf, restaurant E1)
 - **Abhishek:** Vidhi, tumhe hamesha window seat kyun chahiye? _[Window seat zid]_
 - **Vidhi:** Kyunki view accha hota hai.
 - **Abhishek:** Bahar sirf parking hai.
@@ -5621,7 +6355,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Tumhe restaurant mein kaunsi seat chahiye hoti hai? Comment karo! _[Favourite seat?]_
 - **Abhishek:** Ab bike ka naam bhi Vidhi rakh doon?
 
-## 507. 2027-02-15 - Seat bachao (shaadi, palace_lawn E4)
+## 507. 2027-02-23 - Seat bachao (shaadi, palace_lawn E4)
 - **Vidhi:** Abhishek, ye do kursi hum ne bachayi hain. Hilna mat. _[Kursi bachao mission]_
 - **Abhishek:** Main paani lene ja sakta hoon?
 - **Vidhi:** Nahi. Koi baith jayega.
@@ -5632,7 +6366,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein seat bachane mein kaun expert hai? Tag karo! _[Seat expert?]_
 - **Abhishek:** Aunty aa gayi. Ab main khada hoon.
 
-## 508. 2027-02-15 - Saath mein gaana (bfgf, cinema E1)
+## 508. 2027-02-23 - Saath mein gaana (bfgf, cinema E1)
 - **Abhishek:** Vidhi, tum movie ke gaane ke saath ga rahi ho? _[Cinema karaoke]_
 - **Vidhi:** Dheere se.
 - **Abhishek:** Aage wale log mud ke dekh rahe hain.
@@ -5643,7 +6377,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Cinema mein gaane ke saath kaun gaata hai? Tag karo! _[Cinema singer?]_
 - **Abhishek:** Ab poora hall ga raha hai.
 
-## 509. 2027-02-16 - Jootiyan utaari (shaadi, palace E4)
+## 509. 2027-02-24 - Jootiyan utaari (shaadi, palace E4)
 - **Vidhi:** Abhishek, tum nange pair kyun ghoom rahe ho? _[Juttiyan kahan?]_
 - **Abhishek:** Juttiyan tight thi. Utaar di.
 - **Vidhi:** Kahan rakhi?
@@ -5654,7 +6388,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein tumhare joote kabhi gaayab hue? Comment karo! _[Joote gaayab?]_
 - **Abhishek:** Saaliyon ne meri juttiyan ke bhi paise maange.
 
-## 510. 2027-02-16 - Final kaunsa? (bfgf, boutique E1)
+## 510. 2027-02-24 - Final kaunsa? (bfgf, boutique E1)
 - **Abhishek:** Vidhi, final kaunsa? Hum teen ghante se yahan hain. _[Final answer?]_
 - **Vidhi:** Ye wala.
 - **Abhishek:** Shukar hai. Chalo billing.
@@ -5665,7 +6399,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shopping mein final decision lene mein kitna time lagta hai? Comment karo! _[Final decision?]_
 - **Vidhi:** Final. Pehla wala.
 
-## 511. 2027-02-16 - Shaadi ke baad pehli subah (dream, palace E5)
+## 511. 2027-02-24 - Shaadi ke baad pehli subah (dream, palace E5)
 - **Vidhi:** Abhishek, shaadi ke baad pehli subah kya karoge? _[Pehli subah]_
 - **Abhishek:** Pehle chai.
 - **Vidhi:** Phir?
@@ -5677,7 +6411,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ke baad pehla nashta kaun banayega tumhari jodi mein? Comment karo! _[Pehla nashta?]_
 - **Vidhi:** Aur main tumhe pehla bill dungi. Shaadi ka.
 
-## 512. 2027-02-16 - Jeet ki speech (bfgf, palace_lawn E1)
+## 512. 2027-02-24 - Jeet ki speech (bfgf, palace_lawn E1)
 - **Abhishek:** Vidhi, jeetne ke baad speech dena zaroori hai? _[Jeet ki speech]_
 - **Vidhi:** Haan. Mic pe.
 - **Abhishek:** Main kya bolun?
@@ -5688,7 +6422,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Jeetne ke baad sabse pehle kisko thank you bologe? Comment karo! _[Thank you kisko?]_
 - **Vidhi:** Mic do. Ab meri speech. Lambi wali.
 
-## 513. 2027-02-16 - Balloon arch (shaadi, palace_lawn E2)
+## 513. 2027-02-24 - Balloon arch (shaadi, palace_lawn E2)
 - **Vidhi:** Abhishek, balloon arch ke neeche photo lo. _[Balloon arch]_
 - **Abhishek:** Ruko. Ek balloon phoot gaya.
 - **Vidhi:** Kaise?
@@ -5699,7 +6433,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ki decoration mein tumne kya toda? Comment karo! _[Decoration toda?]_
 - **Abhishek:** Ek balloon mila. Dil wala.
 
-## 514. 2027-02-16 - Ek word mein (bfgf, restaurant E1)
+## 514. 2027-02-24 - Ek word mein (bfgf, restaurant E1)
 - **Vidhi:** Abhishek, ek word mein mujhe describe karo. _[Ek word mein]_
 - **Abhishek:** Bas ek?
 - **Vidhi:** Haan.
@@ -5710,7 +6444,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Ek word mein apne partner ko describe karo! Comment karo! _[Ek word?]_
 - **Abhishek:** Paneer? Ye toh compliment hai.
 
-## 515. 2027-02-16 - Stage gift queue (shaadi, varmala_stage E4)
+## 515. 2027-02-24 - Stage gift queue (shaadi, varmala_stage E4)
 - **Vidhi:** Abhishek, gift dene ki line mein hum aakhri hain. _[Aakhri gift]_
 - **Abhishek:** Achha hai. Sabse zyada time milega dulha dulhan ke saath.
 - **Vidhi:** Wo thak gaye hain. Sau photo ho chuki.
@@ -5721,7 +6455,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ke stage pe gift dene mein kitni der lagti hai? Comment karo! _[Stage queue?]_
 - **Abhishek:** Dulhe ne khud paneer wala joke sunaya. Ab hum dost.
 
-## 516. 2027-02-17 - Bahar barish (bfgf, cinema E1)
+## 516. 2027-02-25 - Bahar barish (bfgf, cinema E1)
 - **Abhishek:** Vidhi, movie khatam aur bahar barish! _[Barish aur cinema]_
 - **Vidhi:** Chhata nahi hai.
 - **Abhishek:** Toh ek aur movie?
@@ -5732,7 +6466,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Barish mein kya karte ho? Ek aur movie ya bheegna? Comment karo! _[Barish plan?]_
 - **Vidhi:** Ek aur movie. Popcorn caramel.
 
-## 517. 2027-02-17 - Dulhan ki tareef (shaadi, varmala_stage E4)
+## 517. 2027-02-25 - Dulhan ki tareef (shaadi, varmala_stage E4)
 - **Vidhi:** Abhishek, stage pe dulhan ko kya bologe? _[Stage pe kya bolein?]_
 - **Abhishek:** Bahut sundar lag rahi ho.
 - **Vidhi:** Aur dulhe ko?
@@ -5743,7 +6477,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Stage pe dulha dulhan ko kya bolte ho? Comment karo! _[Stage wali line?]_
 - **Abhishek:** Photographer ne bola, aap dono bhi aaiye. Ek saath.
 
-## 518. 2027-02-17 - Tareef ka chakkar (bfgf, boutique E1)
+## 518. 2027-02-25 - Tareef ka chakkar (bfgf, boutique E1)
 - **Vidhi:** Abhishek, wo salesgirl tumse itna kyun baat kar rahi thi? _[Tareef wali baat]_
 - **Abhishek:** Wo bol rahi thi, sir, aap pe sab achha lagta hai.
 - **Vidhi:** Aur tum khush ho gaye?
@@ -5754,7 +6488,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Dukaan pe tareef sunke kitna extra liya? Comment karo! _[Tareef ka asar?]_
 - **Abhishek:** Teesra kurta liya. Commission pe.
 
-## 519. 2027-02-17 - Shaadi khatam (shaadi, palace_gate E4)
+## 519. 2027-02-25 - Shaadi khatam (shaadi, palace_gate E4)
 - **Abhishek:** Vidhi, shaadi khatam. Ab ghar? _[Shaadi khatam, ab kya?]_
 - **Vidhi:** Teen din ke baad ajeeb lagega.
 - **Abhishek:** Haan. Ab subah dhol nahi bajega.
@@ -5765,7 +6499,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi khatam hone ke baad tum kya miss karte ho? Comment karo! _[Shaadi ke baad?]_
 - **Vidhi:** Pehle agli shaadi ka card aane do.
 
-## 520. 2027-02-17 - Game khatam (bfgf, palace_lawn E1)
+## 520. 2027-02-25 - Game khatam (bfgf, palace_lawn E1)
 - **Abhishek:** Vidhi, game day khatam. Kaun jeeta? _[Final score]_
 - **Vidhi:** Points mein main.
 - **Abhishek:** Aur mehnat mein main.
@@ -5776,7 +6510,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Game day pe tumhari jodi mein kaun jeeta? Comment karo! _[Kaun jeeta?]_
 - **Vidhi:** Kal phir game day. Rematch.
 
-## 521. 2027-02-17 - Aakhri dance (shaadi, palace E3)
+## 521. 2027-02-25 - Aakhri dance (shaadi, palace E3)
 - **Abhishek:** Vidhi, shaadi ka aakhri gaana. Ek dance? _[Aakhri dance]_
 - **Vidhi:** Haan. Dheere wala.
 - **Abhishek:** Mere pair mat kuchalna.
@@ -5787,7 +6521,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi ka aakhri dance kiske saath? Comment karo! _[Last dance kiske saath?]_
 - **Vidhi:** Agla aakhri dance humari shaadi mein.
 
-## 522. 2027-02-17 - Sorry ki chit (bfgf, restaurant E1)
+## 522. 2027-02-25 - Sorry ki chit (bfgf, restaurant E1)
 - **Vidhi:** Abhishek, napkin pe kya likh rahe ho? _[Napkin pe kya?]_
 - **Abhishek:** Kuch nahi.
 - **Vidhi:** Dikhao.
@@ -5798,7 +6532,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Partner ne sorry kaise bola tha? Comment karo! _[Cute sorry?]_
 - **Abhishek:** Collection? Kitne napkin hain?
 
-## 523. 2027-02-18 - Honeymoon ki gossip (shaadi, palace E4)
+## 523. 2027-02-26 - Honeymoon ki gossip (shaadi, palace E4)
 - **Vidhi:** Abhishek, sab dulha dulhan ke honeymoon ki baat kar rahe hain. _[Honeymoon gossip]_
 - **Abhishek:** Kahan ja rahe hain?
 - **Vidhi:** Pahadon pe. Ek hafte ke liye.
@@ -5809,7 +6543,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Honeymoon pe kaun aane ki zid karega? Comment karo! _[Kaun aayega?]_
 - **Abhishek:** Bua ne already ticket dekh li hai.
 
-## 524. 2027-02-18 - Ghar chhodna (bfgf, restaurant E1)
+## 524. 2027-02-26 - Ghar chhodna (bfgf, restaurant E1)
 - **Abhishek:** Vidhi, ghar chhod deta hoon. _[Ghar tak]_
 - **Vidhi:** Dhai minute ka raasta hai.
 - **Abhishek:** Toh dhai minute aur saath.
@@ -5819,7 +6553,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Date ke baad ghar chhodne kaun jaata hai? Comment karo! _[Ghar kaun chhodta?]_
 - **Abhishek:** Paanch minute. Gate pe aur das.
 
-## 525. 2027-02-18 - Agli shaadi kiski? (shaadi, palace E2)
+## 525. 2027-02-26 - Agli shaadi kiski? (shaadi, palace E2)
 - **Vidhi:** Abhishek, sab bol rahe hain agli shaadi humari hai. _[Agli shaadi kiski?]_
 - **Abhishek:** Sab kaun?
 - **Vidhi:** Bua, maasi, chachi, aur dulhan bhi.

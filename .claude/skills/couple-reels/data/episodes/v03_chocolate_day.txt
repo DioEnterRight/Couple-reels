@@ -1,0 +1,89 @@
+# Valentine's Week, day 3 - 9 Feb, CHOCOLATE DAY. Vidhi's turn: "aadha mera" all day.
+
+= val_choco_morning | Aadha mera | gift_shop | V2
+V hook give=choco_box: Happy Chocolate Day, Abhishek! | Happy Chocolate Day!
+A excited/happy: Itna bada dabba! Sab mera?
+V p teasing/laugh: Aadha. Shart yaad hai na?
+A pout/teasing: Kaunsa aadha? Upar wala ya neeche wala?
+V p proud/laugh: Jo achha wala hai, woh mera.
+A p surprised/laugh: Toh mujhe kya milega?
+V p wink/laugh: Khaali dabba. Dil ke shape ka. Yaadgaar.
+A s love/shy: Dabba bhi sambhaal ke rakhunga. Tumne diya hai.
+V cta: Chocolate share karte ho ya akele khaate ho? Comment karo! | Share ya akele?
+A btn: Abhi dabba khola. Ek bhi nahi bachi.
+
+= val_choco_diet | Diet vs chocolate | cinema | V1
+V hook: Abhishek, main diet pe hoon. Chocolate mat dena. | Diet vs chocolate
+A surprised/smile h=choco_bar: Theek hai. Main khud kha leta hoon.
+V pout/surprised: Ruko! Ek bite. Sirf taste ke liye.
+A p teasing/laugh: Diet ka kya?
+V p proud/laugh: Chocolate Day pe diet chhutti pe hoti hai.
+A teasing/smile: Aur kal?
+V p shy/laugh: Kal Teddy Day hai. Teddy ki koi diet nahi hoti.
+A s laugh/surprised give: Poori le lo. Main popcorn kha lunga.
+V s love/shy: Isiliye tum sabse achhe ho.
+V cta: Diet aur chocolate mein kaun jeetta hai? Comment karo! | Diet ya chocolate?
+A btn: Popcorn bhi tumne kha liya. Mera kya?
+
+= val_choco_choosing | Aadha ghanta, ek chocolate | gift_shop | V2
+A hook: Vidhi, aadha ghanta ho gaya. Ek chocolate chunni hai. | Aadha ghanta, ek chocolate
+V surprised/pout ins=chocolates: Ye bahut important decision hai.
+A teasing/smile: Shaadi ka decision bhi itna time nahi lega.
+V p proud/laugh: Shaadi ke liye toh maine pehle hi chun liya.
+A surprised/shy: Kisko?
+V p wink/laugh: Tumhe. Ek second mein.
+A s love/shy: Chocolate ke liye aadha ghanta, mere liye ek second?
+V p teasing/laugh: Tum easy the. Chocolate mushkil hai.
+V cta: Chocolate chunne mein tumhe kitna time lagta hai? Comment karo! | Kitna time lagta hai?
+A btn: Ab tak nahi chuni. Dukaan band ho rahi hai.
+
+= val_choco_melted | Subah se jeb mein | rose_garden | V2
+A hook give=choco_bar: Vidhi, ye tumhare liye. Subah se jeb mein rakhi thi. | Subah se jeb mein...
+V surprised/smile: Subah se? Dhoop mein?
+A proud/smile: Haan. Dil ke paas rakhi thi.
+V p pout/laugh: Ye chocolate nahi, chocolate ka paani hai.
+A p shy/laugh m=facepalm: Dil bahut garam hai mera.
+V p laugh/teasing: Chammach lao. Peeni padegi.
+A s love/shy: Pighal gayi, par pyaar wahi hai.
+V s love/smile: Pyaar bhi pighla hua hai. Meetha.
+V cta: Tumhari chocolate kabhi pighli hai? Comment karo! | Pighli chocolate?
+A btn: Jeb abhi bhi chocolate wali hai. Mummy ko kya bolun?
+
+= val_choco_lastpiece | Aakhri piece kiska? | valentine_cafe | V1
+V hook: Abhishek, ye aakhri piece mera hai. | Aakhri piece kiska?
+A surprised/pout: Maine pehle dekha tha.
+V teasing/smile: Maine pehle socha tha.
+A p proud/laugh: Maine pehle sapne mein khaya tha.
+V p laugh/surprised: Toh sapne mein hi khao.
+A pout/teasing: Theek hai. Aadha aadha.
+V p wink/laugh: Haan. Aadha main, aadha bhi main.
+A p laugh/proud: Ye kaunsa hisaab hai?
+V s love/shy: Pyaar ka hisaab. Tum haar ke bhi jeet jaate ho.
+A cta: Aakhri piece kiska hona chahiye? Comment karo! | Aakhri piece?
+V btn: Waise woh aakhri nahi tha. Bag mein aur hain.
+
+= val_choco_homemade | Ghar ki chocolate | rooftop | V1
+A hook give=gift_box: Vidhi, maine khud chocolate banayi. Ghar pe. | Ghar ki chocolate
+V excited/surprised: Sach mein? Tumne?
+A proud/smile: Haan. Video dekh ke. Teen ghante lage.
+V p surprised/laugh: Ye chocolate hai ya eent?
+A p shy/laugh: Thodi sakht hai. Mere pyaar ki tarah.
+V p teasing/laugh: Daant toot jaayega.
+A pout/shy: Shape toh dekho. Dil hai.
+V s love/shy: Dil hai, toh khaungi. Daant ki parwah nahi.
+A s love/shy fx=hearts: Isiliye tum meri Valentine ho.
+V cta: Kisi ne tumhare liye kuch khud banaya hai? Comment karo! | Homemade gift?
+A btn: Rasoi abhi bhi saaf karni hai. Mummy wait kar rahi hain.
+
+= val_choco_tease | Mujhse bada teddy | valentine_cafe | V1
+V hook: Abhishek, kal Teddy Day hai. Bas itna bolungi. Bada. | Kal: Teddy Day
+A surprised/shy: Kitna bada?
+V p proud/laugh: Mujhse bada.
+A p shocked/laugh: Tumse bada teddy main scooter pe kaise laaunga?
+V teasing/smile: Teddy aage baithega. Tum peeche.
+A p pout/laugh: Mera scooter, meri seat, aur main peeche?
+V s love/shy: Woh mujhe hug karega jab tum busy ho.
+A s love/shy: Main tumhare liye kabhi busy nahi hoonga.
+V p wink/laugh: Toh teddy bhi lao, aur tum bhi aao.
+A cta: Kal Teddy Day ka reel dekhna. Follow karo! | Kal: Teddy Day
+V btn: Aur haan, gulabi wala.

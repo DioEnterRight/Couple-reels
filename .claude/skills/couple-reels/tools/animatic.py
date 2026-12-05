@@ -48,14 +48,55 @@ def part_img(path, k):
     return _PART[key]
 
 
-def compose_at(rig, pose, face, ppm, W, H, fx, fy):
-    """draw one character straight into a frame-sized layer, feet at (fx, fy) px; parts off-screen are skipped"""
+_PROP_H = {}
+
+
+def prop_px_height(path):
+    if path not in _PROP_H:
+        with Image.open(path) as im:
+            _PROP_H[path] = im.height
+    return _PROP_H[path]
+
+
+def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
+    """draw one character straight into a frame-sized layer, feet at (fx, fy) px; parts off-screen are skipped.
+    held = (prop meta from data/props.json, inner hand "l"/"r"): drawn at that hand (or hugged at the chest)"""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     wb = world_bones(rig, pose)
     folder = build_dir(rig["who"], rig["outfit"])
     flip = pose.get("flip", 1.0)
     k = ppm * rig["metres_per_px"]
+
+    def centre(p):
+        bx, bz, ba = wb[p["bone"]]
+        piv = rig["bones"][p["bone"]]["pivot"]
+        off = rot((p["cx"] - piv[0], p["cz"] - piv[1]), ba)
+        return bx + off[0], bz + off[1]
+
+    hold_at, hold_xy = None, None
+    if held:
+        meta, inner = held
+        hands = {p["name"]: p for p in rig["parts"] if p["name"] in ("hand_l", "hand_r")}
+        if meta.get("mode") == "chest" and len(hands) == 2:
+            (ax, az), (bx_, bz_) = centre(hands["hand_l"]), centre(hands["hand_r"])
+            hold_xy, hold_at = ((ax + bx_) / 2, (az + bz_) / 2), "upper_arm_r"
+        elif "hand_" + inner in hands:
+            hold_xy, hold_at = centre(hands["hand_" + inner]), "hand_" + inner
+
+    def draw_prop():
+        meta = held[0]
+        path = os.path.join(REPO, meta["img"])
+        kk = ppm * meta["h_m"] / prop_px_height(path)
+        im = part_img(path, kk)
+        X = fx + hold_xy[0] * ppm * flip
+        Y = fy - hold_xy[1] * ppm
+        gx, gy = meta.get("grip", (0.5, 0.8))
+        layer.alpha_composite(im, (int(round(X - gx * im.width)), int(round(Y - gy * im.height))))
+
     for p in rig["parts"]:
+        if hold_at and p["name"] == hold_at:
+            draw_prop()
+            hold_at = None
         if p["slot"] and p["name"] != "%s_%s" % (p["slot"], face[p["slot"]]):
             continue
         if p["name"] == "blush" and not face.get("blush"):
@@ -63,9 +104,7 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy):
         if "_" in p["name"] and p["name"].rsplit("_", 1)[1] in ("fist", "point", "namaste"):
             continue
         bx, bz, ba = wb[p["bone"]]
-        piv = rig["bones"][p["bone"]]["pivot"]
-        off = rot((p["cx"] - piv[0], p["cz"] - piv[1]), ba)
-        cx, cz = bx + off[0], bz + off[1]
+        cx, cz = centre(p)
         X = fx + cx * ppm * flip
         Y = fy - cz * ppm
         r = max(p["w"], p["h"]) * ppm
@@ -80,7 +119,18 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy):
         else:
             im = im.rotate(ba, resample=Image.BICUBIC, expand=True)
         layer.alpha_composite(im, (int(round(X - im.width / 2)), int(round(Y - im.height / 2))))
+    if hold_at:                                     # the hand part was not drawn (off-screen): the prop still is
+        draw_prop()
     return layer
+
+
+def held_at(c, t):
+    """the prop this character holds at time t (None = empty hands)"""
+    cur = None
+    for t0, meta in c.get("hold", []):
+        if t0 <= t + 1e-6:
+            cur = meta
+    return cur
 
 
 def shot_at(plan, t):
@@ -255,11 +305,13 @@ class Renderer:
         # and zooms, then fit the whole layer once
         ppm_q = 2 ** (round(math.log2(ppm) * 24) / 24)
         sq = ppm_q / ppm
+        hp = held_at(c, t)
+        held = (hp, "l" if c["who"] == "abhishek" else "r") if hp else None
         if abs(sq - 1) < 1e-3:
-            lay = compose_at(rig, pose, face, ppm, cam.W, cam.H, u, v)
+            lay = compose_at(rig, pose, face, ppm, cam.W, cam.H, u, v, held)
         else:
             Wq, Hq = int(round(cam.W * sq)), int(round(cam.H * sq))
-            lay = compose_at(rig, pose, face, ppm_q, Wq, Hq, u * sq, v * sq).resize((cam.W, cam.H), Image.BILINEAR)
+            lay = compose_at(rig, pose, face, ppm_q, Wq, Hq, u * sq, v * sq, held).resize((cam.W, cam.H), Image.BILINEAR)
         if couple.get("clip_y") is not None:                   # seated: the sunk legs are under the floor - hide them
             _, vc, _ = cam.project((it["x"], it["y"] + couple["clip_y"], 0.0))
             if vc < cam.H:

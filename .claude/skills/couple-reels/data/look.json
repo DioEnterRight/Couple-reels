@@ -1,5 +1,5 @@
 {
-  "_doc": "Per-event / per-set visual kit applied by tools/fx.py after rendering: colour grade, glow, vignette, light decor that floats in front of the 3D set (beams, bokeh), ambient particles. The sets themselves carry the props (garlands, bunting, lights). Casual sets use the 'sets' looks. Scripts add one-off cues per beat with \"fx\": [confetti | fireworks | petal_shower | sparkle_burst | light_sweep | hearts]. No animals anywhere (no butterflies, birds, feathers).",
+  "_doc": "Per-event / per-set visual kit applied by tools/fx.py after rendering: colour grade, glow, vignette, light decor that floats in front of the 3D set (beams, bokeh), ambient particles. The sets themselves carry the props (garlands, bunting, lights). Casual sets use the 'sets' looks. Scripts add one-off cues per beat with \"fx\": [confetti | fireworks | petal_shower | sparkle_burst | light_sweep | hearts | heart_burst | rose_rain | kiss_pop | love_frame]. No animals anywhere (no butterflies, birds, feathers).",
   "sets": {
     "restaurant": {
       "grade": {
@@ -111,6 +111,136 @@
         "#E8B64C",
         "#FFFFFF",
         "#BDE6CF"
+      ]
+    },
+    "rose_garden": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.12,
+        "warmth": 0.04,
+        "shadow_tint": [
+          10,
+          0,
+          6
+        ],
+        "lift": 10
+      },
+      "glow": 0.3,
+      "vignette": 0.16,
+      "decor": [],
+      "particles": [
+        [
+          "petals_rose",
+          22
+        ],
+        [
+          "hearts_float",
+          8
+        ]
+      ],
+      "palette": [
+        "#C8102E",
+        "#F28DB2",
+        "#FFFFFF",
+        "#FFC93C"
+      ]
+    },
+    "rooftop": {
+      "grade": {
+        "contrast": 1.1,
+        "saturation": 1.1,
+        "warmth": 0.06,
+        "shadow_tint": [
+          12,
+          0,
+          14
+        ],
+        "lift": 2
+      },
+      "glow": 0.6,
+      "vignette": 0.42,
+      "decor": [
+        "fairy_lights"
+      ],
+      "particles": [
+        [
+          "bokeh_gold",
+          14
+        ],
+        [
+          "hearts_float",
+          6
+        ]
+      ],
+      "palette": [
+        "#C8102E",
+        "#FF5FA2",
+        "#FFE29A",
+        "#FFFFFF"
+      ]
+    },
+    "gift_shop": {
+      "grade": {
+        "contrast": 1.03,
+        "saturation": 1.1,
+        "warmth": 0.03,
+        "shadow_tint": [
+          10,
+          0,
+          8
+        ],
+        "lift": 10
+      },
+      "glow": 0.3,
+      "vignette": 0.14,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          10
+        ],
+        [
+          "hearts_float",
+          6
+        ]
+      ],
+      "palette": [
+        "#F28DB2",
+        "#C8102E",
+        "#FFFFFF",
+        "#E8B64C"
+      ]
+    },
+    "valentine_cafe": {
+      "grade": {
+        "contrast": 1.08,
+        "saturation": 1.1,
+        "warmth": 0.07,
+        "shadow_tint": [
+          14,
+          2,
+          4
+        ],
+        "lift": 2
+      },
+      "glow": 0.5,
+      "vignette": 0.42,
+      "decor": [],
+      "particles": [
+        [
+          "bokeh_gold",
+          12
+        ],
+        [
+          "hearts_float",
+          5
+        ]
+      ],
+      "palette": [
+        "#C8102E",
+        "#FF8FC4",
+        "#FFB238",
+        "#FFFFFF"
       ]
     }
   },

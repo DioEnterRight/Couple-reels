@@ -1,0 +1,237 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "valentine:val_vday_letters",
+  "post_date": "2027-02-14",
+  "video_id": "2027-02-14-val_vday_letters-E1",
+  "title": "Ek saal ka surprise",
+  "beats": [
+    {
+      "line": "अभिषेक, ये क्या है? इतने सारे लेटर?",
+      "caption": "Abhishek, ye kya hai? Itne saare letter?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ek saal ka surprise",
+      "set": "rooftop",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "तीन सौ पैंसठ। हर दिन एक। एक साल से लिख रहा था।",
+      "caption": "Teen sau painsath. Har din ek. Ek saal se likh raha tha.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "letter"
+      },
+      "give": "abhishek"
+    },
+    {
+      "line": "हर दिन?",
+      "caption": "Har din?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "cheeks",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हर दिन। जिस दिन लड़ाई हुई, उस दिन भी।",
+      "caption": "Har din. Jis din ladai hui, us din bhi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "उस दिन क्या लिखा?",
+      "caption": "Us din kya likha?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "emotional",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "लिखा, आज भी प्यार है। बस थोड़ा कम।",
+      "caption": "Likha, aaj bhi pyaar hai. Bas thoda kam.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अभिषेक!",
+      "caption": "Abhishek!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "emotional"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "और आज का लेटर यही है। हैप्पी वैलेंटाइन्स डे, विधि।",
+      "caption": "Aur aaj ka letter yahi hai. Happy Valentine's Day, Vidhi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "rose_rain"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.0
+    },
+    {
+      "line": "ये मेरा सबसे प्यारा गिफ़्ट है। हमेशा।",
+      "caption": "Ye mera sabse pyaara gift hai. Hamesha.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "emotional",
+        "abhishek": "love"
+      },
+      "duet": "side_hug",
+      "move": "slow_push",
+      "fx": [
+        "love_frame"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.2
+    },
+    {
+      "line": "तुम्हारे लिए सबसे प्यारा गिफ़्ट क्या होगा? कमेंट करो!",
+      "caption": "Tumhare liye sabse pyaara gift kya hoga? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Sabse pyaara gift?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अब तीन सौ पैंसठ पढ़ने हैं। कल छुट्टी लो।",
+      "caption": "Ab teen sau painsath padhne hain. Kal chhutti lo.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "V1"
+}

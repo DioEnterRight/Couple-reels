@@ -136,7 +136,7 @@ def main():
     ap.add_argument("--seconds", type=float, default=4)
     ap.add_argument("--fps", type=int, default=15)
     a = ap.parse_args()
-    bpm = a.bpm or load("looks")["looks"][a.event]["bpm"]
+    bpm = a.bpm or load("looks")["looks"].get(a.event, {}).get("bpm", 100)
     out = a.rest[-1]
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     if a.mode == "duet":                         # both dancing together:  preview2d.py duet couple E3 twirl out/twirl.gif

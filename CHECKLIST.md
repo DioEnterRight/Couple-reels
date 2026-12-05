@@ -11,8 +11,12 @@
 
 ## Content
 - ✅ 525 Hinglish episodes (25 in `tools/content.py` + 500 in `data/episodes/`): 250 wedding gossip / dream, 275 date
-  life; posting order to 18 Feb 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 7 a day,
+  life; posting order to 26 Feb 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 7 a day,
   all validated; dialogue book `content/SCRIPTS.md`; captions + hashtags `content/<date>/captions.json`
+- ✅ Valentine's Week 7-14 Feb 2027: 56 episodes (7 a day, one story, each night teases tomorrow), 4 new sets
+  (rose garden, rooftop, gift shop, Valentine cafe), looks V1 red + V2 matching pink, 14 props held in hand (rose, bouquet,
+  ring box, chocolates, teddy, giant teddy, balloon, letters...), side hug / cheek kiss / pinky promise / propose duets,
+  heart burst / rose rain / kiss pop / love frame effects, two Valentine music moods, "Happy Rose Day!" captions
 - ⏳ Skim `content/LIBRARY.md` and say which jokes to change (edit `data/episodes/*.txt`, run `episodes.py check`)
 - ✅ Gemini voice = ONE request per reel (the whole scene as a two-voice dialogue, cut back into lines and pitch-checked),
   so the free tier's ~10 requests a day covers the 7 reels (a same-day re-run can go over:

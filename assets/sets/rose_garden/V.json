@@ -1,0 +1,270 @@
+{
+ "name": "rose_garden",
+ "variant": "V",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/val_garden_back.png",
+   "p00": [
+    -45,
+    24,
+    18
+   ],
+   "p10": [
+    45,
+    24,
+    18
+   ],
+   "p01": [
+    -45,
+    24,
+    0
+   ],
+   "order": 24
+  },
+  {
+   "img": "assets/sets/tex/val_garden_floor.png",
+   "p00": [
+    -20,
+    26,
+    0.0
+   ],
+   "p10": [
+    20,
+    26,
+    0.0
+   ],
+   "p01": [
+    -20,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/val_hedge_l.png",
+   "p00": [
+    -9,
+    -10,
+    2.2
+   ],
+   "p10": [
+    -9,
+    24,
+    2.2
+   ],
+   "p01": [
+    -9,
+    -10,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/val_hedge_r.png",
+   "p00": [
+    9,
+    24,
+    2.2
+   ],
+   "p10": [
+    9,
+    -10,
+    2.2
+   ],
+   "p01": [
+    9,
+    24,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/val_heart_frame.png",
+   "x": 0,
+   "y": 2.3,
+   "h": 3.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_bench.png",
+   "x": -2.9,
+   "y": 1.7,
+   "h": 1.05,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_cart.png",
+   "x": 3.7,
+   "y": 3.3,
+   "h": 2.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_balloons.png",
+   "x": -4.7,
+   "y": 3.8,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_balloons_2.png",
+   "x": 6.2,
+   "y": 7.5,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_0.png",
+   "x": -2.0,
+   "y": 4.6,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_1.png",
+   "x": 2.0,
+   "y": 5.2,
+   "h": 1.25,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_2.png",
+   "x": -2.2,
+   "y": 8.0,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_0.png",
+   "x": 2.2,
+   "y": 8.6,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_1.png",
+   "x": -2.2,
+   "y": 12.0,
+   "h": 1.25,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_2.png",
+   "x": 2.3,
+   "y": 12.5,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_0.png",
+   "x": -6.5,
+   "y": 1.0,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_1.png",
+   "x": 6.8,
+   "y": 1.5,
+   "h": 1.25,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_2.png",
+   "x": -7.5,
+   "y": 6.0,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/val_rose_bush_0.png",
+   "x": 7.4,
+   "y": 10.5,
+   "h": 1.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -3.3,
+   "y": 6.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 3.3,
+   "y": 6.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": -3.3,
+   "y": 13.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 3.3,
+   "y": 13.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -8,
+    -3.2
+   ],
+   "y": [
+    4.5,
+    15
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    3.4,
+    8
+   ],
+   "y": [
+    5.5,
+    15
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

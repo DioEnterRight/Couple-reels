@@ -25,7 +25,8 @@ X = {"vidhi": 0.42, "abhishek": -0.42}      # bride on the groom's left = viewer
 #   soft    - portrait look, crowd melts away (emotional close-ups, vows)
 CROWD_FOCUS = {"sharp": 2.5, "natural": 1.0, "soft": 0.25}
 # motions that are directional: which way they point when not mirrored (+1 viewer-right, -1 viewer-left)
-TOWARD = {"couple_sway": +1, "high_five": +1, "look_at_partner": -1}
+TOWARD = {"couple_sway": +1, "high_five": +1, "look_at_partner": -1, "hold": +1, "hold_talk": +1, "offer": +1, "smell": +1,
+          "blow_kiss": +1, "phone": +1}
 GAZE = {"vidhi": "look_right", "abhishek": "look_left"}     # eyes toward the partner (character's right/left)
 END_CARD_S = 2.5          # trailing end card (wide pull-out); 1.2 s when a `button` gag already carries the card
 END_CARD_BUTTON_S = 1.2
@@ -155,6 +156,33 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         plan_sets[key] = {"json": path, "kind": kind}
     location = {"sets": sorted(plan_sets), "time_of_day": tod}
 
+    # what each one holds (Valentine's Week props): "hold" carries over beat to beat, "give" hands it over at 70 %
+    props = load("props")["props"] if any(b.get("hold") or b.get("give") for b in script["beats"]) else {}
+    cur_hold, hold_tl, beat_hold, gives = {"abhishek": None, "vidhi": None}, {"abhishek": [], "vidhi": []}, [], {}
+    for i, b in enumerate(script["beats"]):
+        s0, e0 = times[i]
+        for who_, pr in (b.get("hold") or {}).items():
+            if pr is not None and pr not in props:
+                raise PlanError("beat %d: %s holds %r, not in data/props.json" % (i + 1, who_, pr))
+            cur_hold[who_] = pr
+            hold_tl[who_].append([round(s0, 3), pr])
+        beat_hold.append(dict(cur_hold))
+        if b.get("give"):
+            g = b["give"]
+            if not cur_hold.get(g):
+                raise PlanError("beat %d: %s gives but holds nothing" % (i + 1, g))
+            tg = round(s0 + 0.7 * (e0 - s0), 3)
+            gives[i] = (g, OTHER[g], tg, cur_hold[g])
+            cur_hold[OTHER[g]], cur_hold[g] = cur_hold[g], None
+            hold_tl[g].append([tg, None])
+            hold_tl[OTHER[g]].append([tg, gives[i][3]])
+
+    def held_motion(mo, prop_name):
+        """idle / talk become the prop's holding motions while the hands are full"""
+        if not prop_name or mo not in ("idle", "talk"):
+            return mo
+        return props[prop_name]["motion"] if mo == "idle" else props[prop_name].get("talk", "hold_talk")
+
     chars = []
     for who in ("abhishek", "vidhi"):
         rig = os.path.join("assets", "characters", who, "build", eid, "rig.json")      # <- the wardrobe lock
@@ -166,10 +194,21 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         for i, b in enumerate(script["beats"]):
             s, e = times[i]
             mo = (b.get("motion") or {}).get(who) or ("duet_%s@%s" % (b["duet"], who) if b.get("duet") else "idle")
+            if b.get("give") == who and mo in ("idle", "talk"):
+                mo = "offer"
+            else:
+                mo = held_motion(mo, beat_hold[i][who])
             seg = {"start": round(s, 3), "motion": mo}
             if mo in TOWARD and TOWARD[mo] != side:
                 seg["mirror"] = True
             track.append(seg)
+            if i in gives and gives[i][1] == who and not b.get("duet"):      # takes it: holds it for the rest of the beat
+                m2 = held_motion("idle", gives[i][3])
+                if mo in ("idle", "talk", "cheeks", "shy_smile"):
+                    seg2 = {"start": gives[i][2], "motion": m2}
+                    if m2 in TOWARD and TOWARD[m2] != side:
+                        seg2["mirror"] = True
+                    track.append(seg2)
             ex = (b.get("expr") or {}).get(who, "smile")
             if mo == "look_at_partner":
                 ex = GAZE[who]
@@ -183,8 +222,11 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         expr.append({"start": round(last, 3), "expr": "smile"})
         warp = [[round(times[i][0], 3), round(times[i][1], 3), float(b["slowmo"])]
                 for i, b in enumerate(script["beats"]) if b.get("slowmo")]
-        chars.append({"who": who, "rig": rig, "rigs": rigs, "x": X[who], "y": 0.0, "track": track, "expr": expr,
-                      "speaking": speaking, "visemes": vis, "seed": 1.3 if who == "vidhi" else 0.4, "timewarp": warp})
+        ch = {"who": who, "rig": rig, "rigs": rigs, "x": X[who], "y": 0.0, "track": track, "expr": expr,
+              "speaking": speaking, "visemes": vis, "seed": 1.3 if who == "vidhi" else 0.4, "timewarp": warp}
+        if hold_tl[who]:
+            ch["hold"] = [[t0, ({"name": pr, **props[pr]} if pr else None)] for t0, pr in hold_tl[who]]
+        chars.append(ch)
 
     inserts = setsdata.get("inserts", {})
     shots = []

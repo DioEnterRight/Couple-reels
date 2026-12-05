@@ -1,0 +1,92 @@
+# Valentine's Week, day 5 - 11 Feb, PROMISE DAY. The jar of a hundred promises, the pinky promise, the papa question.
+
+= val_promise_jar | Sau promise, ek jar | rose_garden | V2
+A hook give=promise_jar: Happy Promise Day, Vidhi! Sau promise, ek jar mein. | Sau promise, ek jar
+V excited/surprised: Pehla padho!
+A proud/smile: Pehla. Tumhari har photo mein main achha dikhunga.
+V p pout/laugh: Ye promise mere liye hai ya tumhare liye?
+A p shy/laugh: Dono ke liye. Couple photo hai.
+V teasing/smile: Doosra?
+A s love/shy: Doosra. Har ladai ke baad pehle main sorry bolunga.
+V s love/shy: Ye wala frame karwaungi.
+A cta: Tumhara pehla promise kya hoga? Comment karo! | Pehla promise?
+V btn: Bache hue atthanve bhi padhne hain. Shuru karo.
+
+= val_promise_pinky | Pinky promise | rose_garden | V2
+V hook: Abhishek, pinky promise karo. Kabhi jhooth nahi bologe. | Pinky promise?
+A shy/surprised: Kabhi bhi nahi?
+V teasing/smile: Kabhi bhi nahi.
+A p shy/laugh: Toh pehle ek sach bata doon?
+V surprised/teasing: Kya?
+A p shy/laugh m=facepalm: Tumhari banayi chai mujhe kabhi pasand nahi aayi.
+V p shocked/laugh: Teen saal se pi rahe ho!
+A s love/shy: Kyunki tumne banayi thi.
+V s love/shy d=pinky_promise fx=hearts lo=3.2: Chalo. Pinky promise. Ab se chai tum banaoge.
+A cta: Pinky promise todna sabse bada paap hai? Comment karo! | Pinky promise?
+V btn: Aur haan, cheeni do chammach.
+
+= val_promise_real | Realistic promises only | valentine_cafe | V1
+V q: Abhishek, chaand taare wale promise nahi. Realistic promise do. | Realistic promises only
+A proud/smile: Theek hai. Main kabhi late nahi aaunga.
+V p teasing/laugh: Realistic bola maine.
+A p shy/laugh: Achha. Late aaunga, par khana leke aaunga.
+V proud/smile: Ye achha hai. Aur?
+A p proud/laugh: Tumhari shopping mein bag main uthaunga. Bina shikayat.
+V p surprised/laugh: Bina shikayat? Ye chaand taaron se bhi mushkil hai.
+A s love/shy: Aur jab tum udaas hogi, main bina pooche samajh jaunga.
+V s emotional/love fx=hearts: Bas yahi chahiye tha.
+V cta: Tumhe kaunsa realistic promise chahiye? Comment karo! | Realistic promise?
+A btn: Shikayat nahi karunga. Bas aankhon se karunga.
+
+= val_promise_phone | Promise toota? | gift_shop | V2
+V hook oh=phone: Abhishek, ek ghante pehle promise kiya tha. Phone nahi. | Promise toota?
+A shy/surprised m=phone: Ye phone nahi hai.
+V p teasing/laugh: Toh kya hai?
+A p proud/laugh: Ye calculator hai. Tumhare gifts ka budget.
+V pout/surprised: Budget kitna aaya?
+A p shy/laugh: Calculator ne batane se mana kar diya.
+V p laugh/teasing: Ek promise aur. Budget ka rona nahi.
+A s love/shy h=-: Ye promise rakh sakta hoon. Tum budget se bahar ho.
+V cta: Kaunsa promise sabse jaldi toot jaata hai? Comment karo! | Sabse jaldi kaunsa toota?
+A btn: Calculator abhi bhi ro raha hai.
+
+= val_promise_future | Bees saal baad | rooftop | V1
+V hook: Abhishek, bees saal baad bhi aise hi rahoge? | Bees saal baad...
+A proud/smile: Nahi. Aur achha rahunga.
+V surprised/teasing: Kaise?
+A p proud/laugh: Tab tak cooking seekh lunga.
+V p laugh/teasing: Bees saal lagenge?
+A p shy/laugh: Tumhari chai dekh ke? Haan.
+V p shocked/laugh: Abhishek!
+A s love/shy: Par ek cheez nahi badlegi. Har subah tumhe dekh ke wahi muskaan.
+V s emotional/love d=heart: Promise?
+A s love/shy fx=hearts: Promise. Bees kya, pachaas saal.
+V cta: Bees saal baad tum kaise hoge? Comment karo! | Bees saal baad?
+A btn: Aur chai tab bhi main banaunga.
+
+= val_promise_papa | Papa ka sawaal | cinema | V1
+A hook: Vidhi, papa ne poocha, ladki kaisi hai. | Papa ka sawaal
+V surprised/shy: Tumne kya bola?
+A proud/smile: Bola, bilkul mummy jaisi. Daantti hai, par pyaar se.
+V p pout/laugh: Main daantti hoon?
+A p shy/laugh: Abhi bhi daant rahi ho.
+V teasing/smile: Aur papa ne kya bola?
+A p proud/laugh: Bole, phir toh tu kabhi nahi jeetega.
+V p laugh/proud: Papa smart hain.
+A s love/shy: Maine promise kiya, haar ke bhi khush rahunga.
+V s love/shy: Aur main promise karti hoon, jeet ke bhi pyaar se daantungi.
+A cta: Kya tumhare papa ko tumhara partner pasand hai? Comment karo! | Papa approved?
+V btn: Papa ka number do. Seedha baat karungi.
+
+= val_promise_tease | Jab tak main na chhodun | valentine_cafe | V1
+V hook: Abhishek, kal Hug Day hai. Taiyaar ho? | Kal: Hug Day
+A proud/smile: Main hamesha taiyaar hoon.
+V teasing/smile: Ek shart. Hug tab tak, jab tak main na chhodun.
+A p surprised/laugh: Aur agar office jaana ho?
+V p proud/laugh: Toh hug ke saath office jaana.
+A p shy/laugh: Boss kya bolega?
+V p wink/laugh: Boss ko bhi ek hug de dena.
+A s love/shy: Tumhare liye toh poore din ki chhutti le lunga.
+V s love/shy fx=hearts: Bas yahi sunna tha.
+A cta: Kal Hug Day ka reel dekhna. Follow karo! | Kal: Hug Day
+V btn: Aur haan, mera teddy bhi hug mein aayega.

@@ -1,0 +1,91 @@
+# Valentine's Week, day 6 - 12 Feb, HUG DAY. Side hugs, a hug coupon, the teddy in the middle, a hug for a bad day.
+
+= val_hug_morning | Lambi wali jhappi | rose_garden | V2
+V hook: Happy Hug Day, Abhishek! Ek jhappi chahiye. | Happy Hug Day!
+A proud/smile: Sirf ek?
+V teasing/smile: Ek, par lambi wali.
+A p teasing/laugh: Kitni lambi?
+V p proud/laugh: Jitni der tumhari mummy ka phone chalta hai.
+A p shocked/laugh: Woh toh do ghante hai!
+V s love/shy d=side_hug fx=hearts lo=3.2: Toh shuru karo. Ghadi chal rahi hai.
+A s love/shy: Ye ghadi kabhi na ruke.
+V cta: Tumhe jhappi kitni der ki chahiye? Comment karo! | Kitni lambi jhappi?
+A btn: Mummy ka phone aa raha hai. Jhappi ke beech mein.
+
+= val_hug_kinds | Teen tarah ke hug | gift_shop | V2
+V q: Abhishek, hug teen tarah ke hote hain. Pata hai? | Teen tarah ke hug
+A surprised/smile: Hug bhi teen tarah ke?
+V teasing/smile: Ek, peeth pe thap thap wala. Matlab bas dost ho.
+A p shy/laugh: Do?
+V p proud/laugh: Do, kas ke wala. Matlab bahut miss kiya.
+A teasing/smile: Aur teen?
+V p shy/laugh: Teen, jo tum shopping ke baad dete ho. Bag pakde pakde.
+A p laugh/proud: Woh hug nahi, majboori hai.
+V s love/shy d=side_hug lo=3.0: Toh aaj wala bina bag ke.
+A cta: Tumhara favourite hug kaunsa hai? Comment karo! | Favourite hug?
+V btn: Thap thap kiya toh breakup.
+
+= val_hug_coupon | Hug coupon | valentine_cafe | V1
+V hook: Main tumse baat nahi kar rahi. | Naraz Vidhi
+A shy/pout: Toh main akela baat kar leta hoon.
+V pout/teasing: Karo. Main sun bhi nahi rahi.
+A s teasing/surprised give=hug_card: Ye hug coupon hai. Hamesha ke liye valid.
+V p surprised/shy: Ye kahan se laaye?
+A p proud/laugh: Khud banaya. Teen ghante. Glitter bhi lagaya.
+V s love/shy: Ek coupon se naraazgi khatam nahi hoti.
+A s love/shy: Isiliye maine das banaye hain.
+V p laugh/love: Theek hai. Ek abhi use kar rahi hoon.
+A cta: Ladai ke baad hug se sab theek hota hai? Comment karo! | Hug se sab theek?
+V btn: Baaki nau ke liye ladai bacha ke rakhungi.
+
+= val_hug_emoji | Emoji wala hug | cinema | V1
+V hook: Abhishek, kal raat tumne sirf hug wala emoji bheja. | Emoji wala hug?
+A proud/smile: Haan. Pyaar se bheja tha.
+V pout/teasing: Emoji se garmi nahi milti.
+A p teasing/laugh: Maine teen bheje the. Teen guna garmi.
+V p laugh/pout: Ye hisaab sirf tumhe aata hai.
+A shy/surprised: Toh kya karun?
+V s love/shy: Agli baar emoji nahi, khud aa jaana.
+A s love/shy: Raat ke gyarah baje?
+V p wink/laugh: Haan. Mummy ko main sambhaal lungi.
+A cta: Emoji wala hug count hota hai? Comment karo! | Emoji hug count?
+V btn: Aur do samose le aana. Hug ke saath.
+
+= val_hug_teddy_middle | Hug ke beech mein teddy | rose_garden | V2
+A hook oh=teddy_big: Vidhi, Hug Day pe teddy ko bhi laayi ho? | Hug mein teddy?!
+V proud/smile: Ye bhi family hai.
+A pout/surprised: Ab hug kaise karun? Ye beech mein hai.
+V p teasing/laugh: Pehle teddy ko hug karo.
+A p shocked/laugh: Main teddy ko hug karun?
+V p proud/laugh: Haan. Phir woh tumhe hug karega.
+A p shy/laugh: Ye toh triangle love story hai.
+V s love/shy h=-: Theek hai. Teddy side mein. Aaj sirf tum.
+A s love/shy d=side_hug fx=hearts lo=3.0: Bas yahi sunna tha.
+V cta: Tumhare hug ke beech mein kaun aata hai? Comment karo! | Beech mein kaun?
+A btn: Teddy dekh raha hai. Jealous lag raha hai.
+
+= val_hug_badday | Bura din, ek jhappi | rooftop | V1
+A hook: Vidhi, aaj chup chup kyun ho? | Bura din?
+V emotional/love: Office mein bahut bura din tha.
+A s love/shy: Kya hua?
+V emotional/love: Sab kuch galat. Kaam bhi, boss bhi.
+A s love/shy: Kuch mat bolo. Bas idhar aao.
+A s love/shy d=side_hug fx=hearts lo=3.4: Jhappi pehle. Baatein baad mein.
+V s love/shy: Pata hai, ab sab theek lag raha hai.
+A p proud/laugh: Jaadu ki jhappi. Doctor ki fees nahi.
+V p laugh/love: Aur fees kya hai?
+A p wink/laugh: Kal ki chai tum banaogi.
+V cta: Ek hug se bura din theek hota hai? Comment karo! | Ek jhappi kaafi hai?
+A btn: Waise cheeni kam. Pichhli baar wali yaad hai.
+
+= val_hug_tease | Kal Kiss Day hai | valentine_cafe | V1
+V hook: Abhishek, kal Kiss Day hai. | Kal: Kiss Day
+A shocked/shy m=facepalm: Kal main shehar se bahar hoon.
+V p teasing/laugh: Achha? Kahan?
+A p shy/laugh: Pata nahi. Bas bahar.
+V p laugh/teasing: Itna sharmaate kyun ho?
+A shy/love: Main sharmata nahi. Bas practice nahi hai.
+V s wink/shy m=blow_kiss fx=kiss_pop lo=2.6: Toh practice karo. Ye lo, flying kiss.
+A s love/shy: Pakad liya. Jeb mein rakh liya.
+A cta: Kal Kiss Day ka reel dekhna. Follow karo! | Kal: Kiss Day
+V btn: Kal ke liye ek aur bhej dungi. Backup.

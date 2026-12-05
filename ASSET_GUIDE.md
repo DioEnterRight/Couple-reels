@@ -125,6 +125,10 @@ Full list and rules: `.claude/skills/couple-reels/references/03_SETS.md`. No ani
 Casual looks C1 / C2 for both (story skits only): `python3 art/chibi/vidhi.py C1 C2 && python3 art/chibi/abhishek.py C1 C2`,
 casual guests: `python3 art/chibi/crowd.py C`.
 
+Valentine's Week (`art/sets/valentine.py`): sets rose_garden, rooftop, gift_shop, valentine_cafe and the props they
+hold in their hands (`assets/sets/props/hand/`, sizes and grip points in `data/props.json`); looks V1 / V2 are in
+`vidhi.py` / `abhishek.py`. Rebuild: `python3 art/sets/build_sets.py valentine` and `python3 art/chibi/vidhi.py V1 V2`.
+
 ---
 
 ## Part E — Music and voice

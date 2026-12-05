@@ -178,6 +178,24 @@ def flower(x, y, r, petal, centre, n=5, rot=0.0):
     return "".join(s)
 
 
+def heart_d(x, y, r):
+    """heart path centred at (x, y), r = half width"""
+    return ("M %.1f %.1f C %.1f %.1f %.1f %.1f %.1f %.1f C %.1f %.1f %.1f %.1f %.1f %.1f C %.1f %.1f %.1f %.1f %.1f %.1f "
+            "C %.1f %.1f %.1f %.1f %.1f %.1f Z"
+            % (x, y + r * 0.95, x - r * 0.55, y + r * 0.55, x - r * 1.05, y + r * 0.15, x - r * 1.0, y - r * 0.35,
+               x - r * 0.95, y - r * 0.95, x - r * 0.15, y - r * 1.0, x, y - r * 0.45,
+               x + r * 0.15, y - r * 1.0, x + r * 0.95, y - r * 0.95, x + r * 1.0, y - r * 0.35,
+               x + r * 1.05, y + r * 0.15, x + r * 0.55, y + r * 0.55, x, y + r * 0.95))
+
+
+def heart(x, y, r, fill, lw=5, shine=True):
+    out = '<path d="%s" fill="%s" stroke="%s" stroke-width="%d" stroke-linejoin="round"/>' % (heart_d(x, y, r), fill, INK, lw)
+    if shine:
+        out += '<path d="M %.1f %.1f q %.1f %.1f %.1f %.1f" stroke="#ffffff" stroke-width="%.1f" fill="none" stroke-linecap="round" opacity="0.6"/>' % (
+            x - r * 0.62, y - r * 0.2, r * 0.05, -r * 0.4, r * 0.35, -r * 0.5, max(2.0, r * 0.12))
+    return out
+
+
 def scatter(box, n, fn, seed):
     rnd = random.Random(seed)
     x0, y0, x1, y1 = box
