@@ -462,6 +462,74 @@ def room_tone(r, sec):
     return lp(r.noise(int(sec * SR)), 300) * 0.4
 
 
+def surf(r, sec):
+    """waves: slow swells of filtered noise, each with a soft hiss as it breaks"""
+    n = int(sec * SR)
+    y = lp(r.noise(n), 500) * 0.3
+    t = r.u(0, 2.0)
+    while t < sec:
+        d = r.u(3.0, 5.5)
+        m = int(d * SR)
+        a = int(t * SR)
+        k = np.linspace(0, 1, m)
+        e = np.sin(np.pi * k) ** 2
+        w = (lp(r.noise(m), 900) * 0.8 + hp(r.noise(m), 2500) * 0.25 * np.clip((k - 0.4) * 3, 0, 1)) * e
+        y[a:a + m] += w[:n - a]
+        t += d * r.u(0.6, 0.9)
+    return y
+
+
+def traffic(r, sec):
+    n = int(sec * SR)
+    y = lp(r.noise(n), 140) * 0.5
+    t = r.u(0.5, 3.0)
+    while t < sec - 1:
+        m = int(2.5 * SR)
+        a = int(t * SR)
+        k = np.linspace(-1, 1, m)
+        y[a:a + m] += (bp(r.noise(m), 150, 900) * np.exp(-k * k * 6) * 0.9)[:n - a]
+        t += r.u(2.5, 6.0)
+    return y
+
+
+def simmer(r, sec):
+    n = int(sec * SR)
+    y = lp(r.noise(n), 300) * 0.2
+    t = 0.0
+    while t < sec:
+        b = pop(r, r.u(500, 900), r.u(200, 400), 0.05) * r.u(0.03, 0.12)
+        a = int(t * SR)
+        y[a:a + len(b)] += b[:n - a]
+        t += r.u(0.05, 0.35)
+    return y
+
+
+def keys(r, sec):
+    n = int(sec * SR)
+    y = np.zeros(n)
+    t = r.u(0.5, 2.0)
+    while t < sec - 0.5:
+        for k in range(int(r.u(4, 14))):                       # a burst of typing
+            c = bp(r.noise(int(0.012 * SR)), 1500, 5000) * env_ad(int(0.012 * SR), 0.0005, 0.004) * r.u(0.1, 0.3)
+            a = int(t * SR)
+            y[a:a + len(c)] += c[:n - a]
+            t += r.u(0.07, 0.18)
+        t += r.u(1.0, 3.5)
+    return y
+
+
+def temple_bell(r, sec):
+    n = int(sec * SR)
+    y = np.zeros(n)
+    t = r.u(1.0, 3.0)
+    while t < sec - 2:
+        b = bell(r.u(820, 900), 2.5, 0.8) * 0.4
+        a = int(t * SR)
+        y[a:a + len(b)] += b[:n - a]
+        t += r.u(5.0, 9.0)
+    return y
+
+
 def ambience(kind, sec, seed):
     r = Rnd("amb-%s-%s" % (kind, seed))
     if kind == "cafe":
@@ -476,6 +544,19 @@ def ambience(kind, sec, seed):
         y = crackle(r, sec) + room_tone(r, sec)
     elif kind == "shop":
         y = room_tone(r, sec) + babble(r, sec, 4, 0.5) + clinks(r, sec, 3.0) * 0.2
+    elif kind == "stadium":                          # a big crowd far away, swelling now and then
+        k = np.arange(int(sec * SR)) / SR
+        y = babble(r, sec, 18, 1.0) * (0.8 + 0.3 * np.sin(2 * np.pi * 0.07 * k)) + lp(r.noise(int(sec * SR)), 1200) * 0.15
+    elif kind == "waves":
+        y = surf(r, sec) + wind(r, sec) * 0.25
+    elif kind == "road":
+        y = traffic(r, sec) + wind(r, sec) * 0.3
+    elif kind == "kitchen":
+        y = room_tone(r, sec) + simmer(r, sec) + clinks(r, sec, 3.5) * 0.25
+    elif kind == "temple":
+        y = room_tone(r, sec) + temple_bell(r, sec)
+    elif kind == "office":
+        y = room_tone(r, sec) + keys(r, sec) + babble(r, sec, 5, 0.35)
     else:
         y = room_tone(r, sec)
     n = len(y)
@@ -638,7 +719,7 @@ def main(argv):
         for who in PITCH:
             for kind in ("laugh", "giggle", "chuckle", "gasp", "sigh", "hmm", "aww"):
                 sf.write(os.path.join(a.out, "%s_%s.wav" % (who, kind)), vocal(kind, who, r).astype(np.float32), SR)
-        for kind in ("cafe", "crowd", "street", "outdoor", "fireplace", "shop", "room"):
+        for kind in ("cafe", "crowd", "street", "outdoor", "fireplace", "shop", "room", "stadium", "waves", "road", "kitchen", "temple", "office"):
             sf.write(os.path.join(a.out, "amb_%s.wav" % kind), ambience(kind, 6.0, 1).astype(np.float32), SR)
         print("demo ->", a.out)
         return 0

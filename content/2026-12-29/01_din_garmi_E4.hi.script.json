@@ -1,0 +1,184 @@
+{
+  "outfit": "E4",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:din_garmi",
+  "post_date": "2026-12-29",
+  "video_id": "2026-12-29-din_garmi-E4",
+  "title": "Dhoop aur sherwani",
+  "beats": [
+    {
+      "line": "अभिषेक, तुम्हें इतना पसीना क्यों आ रहा है?",
+      "caption": "Abhishek, tumhe itna paseena kyun aa raha hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Dhoop vs sherwani",
+      "set": "palace_lawn",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "ये कुर्ता मोटे कपड़े का है।",
+      "caption": "Ye kurta mote kapde ka hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैंने बोला था हल्का पहनो।",
+      "caption": "Maine bola tha halka pehno.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "हल्का वाला तुम्हें पसंद नहीं आया था।",
+      "caption": "Halka wala tumhe pasand nahi aaya tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "तो तुम मेरे लिए गर्मी सह रहे हो?",
+      "caption": "Toh tum mere liye garmi seh rahe ho?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "हाँ। ये प्यार है या गर्मी, अब पता नहीं।",
+      "caption": "Haan. Ye pyaar hai ya garmi, ab pata nahi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "प्यार है। गर्मी भी।",
+      "caption": "Pyaar hai. Garmi bhi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी में फ़ैशन या कम्फ़र्ट? कमेंट करो!",
+      "caption": "Shaadi mein fashion ya comfort? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Fashion ya comfort?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पानी की तीन बोतल ख़त्म। प्यार अभी भी है।",
+      "caption": "Paani ki teen bottle khatam. Pyaar abhi bhi hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:bout_mom_gift",
+  "post_date": "2027-01-07",
+  "video_id": "2027-01-07-bout_mom_gift-E1",
+  "title": "Mummy ke liye gift",
+  "beats": [
+    {
+      "line": "अभिषेक, तुम्हारी मम्मी के लिए एक सुंदर सा पर्स लेते हैं।",
+      "caption": "Abhishek, tumhari mummy ke liye ek sundar sa purse lete hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.3,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Mummy ka gift",
+      "set": "boutique",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "मेरे घर वालों के लिए?",
+      "caption": "Mere ghar walon ke liye?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाँ। उन्हें इम्प्रेस करना है।",
+      "caption": "Haan. Unhe impress karna hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "वो पहले से इम्प्रेस्ड हैं।",
+      "caption": "Wo pehle se impressed hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "सच में?",
+      "caption": "Sach mein?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "हाँ। तुम उनकी बातें सुनती हो। मैं नहीं सुनता।",
+      "caption": "Haan. Tum unki baatein sunti ho. Main nahi sunta.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो पर्स भी मेरी तरफ़ से। तुम सिर्फ़ दे देना।",
+      "caption": "Toh purse bhi meri taraf se. Tum sirf de dena.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "पार्टनर की फ़ैमिली के लिए तुमने क्या गिफ़्ट लिया? कमेंट करो!",
+      "caption": "Partner ki family ke liye tumne kya gift liya? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Family gift?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "मम्मी ने पूछा, विधि की पसंद है ना?",
+      "caption": "Mummy ne pucha, Vidhi ki pasand hai na?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

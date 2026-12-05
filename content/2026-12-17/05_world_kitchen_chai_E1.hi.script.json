@@ -1,0 +1,177 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_kitchen_chai",
+  "post_date": "2026-12-17",
+  "video_id": "2026-12-17-world_kitchen_chai-E1",
+  "title": "Adrak wali chai",
+  "beats": [
+    {
+      "line": "अभिषेक, चाय बना दो ना। अदरक वाली।",
+      "caption": "Abhishek, chai bana do na. Adrak wali.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Adrak wali chai",
+      "set": "kitchen",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "अभी लो। मैं चाय का एक्सपर्ट हूँ।",
+      "caption": "Abhi lo. Main chai ka expert hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "stir_cook",
+        "vidhi": "idle"
+      },
+      "move": "push_in",
+      "hold": {
+        "abhishek": "ladle"
+      }
+    },
+    {
+      "line": "दूध उबल रहा है! देखो!",
+      "caption": "Doodh ubal raha hai! Dekho!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "उबल गया! गैस बंद करो!",
+      "caption": "Ubal gaya! Gas band karo!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "wipe_sweat",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "एक्सपर्ट जी, चाय कहाँ है?",
+      "caption": "Expert ji, chai kahan hai?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "चाय की जगह किचन साफ़ कर देता हूँ। प्यार से।",
+      "caption": "Chai ki jagah kitchen saaf kar deta hoon. Pyaar se.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "चाय बनाते वक़्त दूध किसका उबलता है? कमेंट करो!",
+      "caption": "Chai banate waqt doodh kiska ubalta hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Doodh kiska ubla?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "चाय मैंने बना ली। किचन तुम साफ़ करो। डील।",
+      "caption": "Chai maine bana li. Kitchen tum saaf karo. Deal.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "sip",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true,
+      "hold": {
+        "vidhi": "chai_cup"
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C2"
+}

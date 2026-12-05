@@ -1,0 +1,171 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_stands_wave",
+  "post_date": "2026-12-08",
+  "video_id": "2026-12-08-world_stands_wave-E1",
+  "title": "Stadium wave",
+  "beats": [
+    {
+      "line": "अभिषेक, वेव आ रही है! हाथ ऊपर!",
+      "caption": "Abhishek, wave aa rahi hai! Haath upar!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "fan_cheer",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Stadium wave",
+      "set": "stadium_stands",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "कौन-सी वेव?",
+      "caption": "Kaunsi wave?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाथ ऊपर! पूरा स्टेडियम कर रहा है।",
+      "caption": "Haath upar! Poora stadium kar raha hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "cheer_jump",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "मैं लेट उठा। अब वेव मुझसे शुरू हो गई।",
+      "caption": "Main late utha. Ab wave mujhse shuru ho gayi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "fan_cheer",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुमने नई वेव शुरू कर दी। उल्टी।",
+      "caption": "Tumne nayi wave shuru kar di. Ulti.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मैं ट्रेंड शुरू करता हूँ। फ़ॉलो नहीं।",
+      "caption": "Main trend shuru karta hoon. Follow nahi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "स्टेडियम में वेव किया है कभी? कमेंट करो!",
+      "caption": "Stadium mein wave kiya hai kabhi? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Wave kiya hai?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पीछे वाले अंकल भी तुम्हारी उल्टी वेव में आ गए।",
+      "caption": "Peeche wale uncle bhi tumhari ulti wave mein aa gaye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "S1"
+}

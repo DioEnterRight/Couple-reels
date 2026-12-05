@@ -1,0 +1,189 @@
+{
+  "outfit": "E2",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:mehendi_drone",
+  "post_date": "2027-01-03",
+  "video_id": "2027-01-03-mehendi_drone-E2",
+  "title": "Drone camera",
+  "beats": [
+    {
+      "line": "विधि, ऊपर ड्रोन कब से हमें फ़ॉलो कर रहा है।",
+      "caption": "Vidhi, upar drone kab se humein follow kar raha hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Drone follow kar raha hai",
+      "set": "palace_lawn",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "शायद हमारी जोड़ी अच्छी लग रही है।",
+      "caption": "Shayad humari jodi achhi lag rahi hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "या मेरा कुर्ता।",
+      "caption": "Ya mera kurta.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "या तुम्हारा स्नैक्स वाला प्लेट।",
+      "caption": "Ya tumhara snacks wala plate.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "हेलो ड्रोन! प्लेट शेयर नहीं करूँगा।",
+      "caption": "Hello drone! Plate share nahi karunga.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "wave",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ड्रोन खाना नहीं खाता, अभिषेक।",
+      "caption": "Drone khana nahi khata, Abhishek.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "पता है। बस तुम्हें हँसाना था।",
+      "caption": "Pata hai. Bas tumhe hasaana tha.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी के ड्रोन वीडियो में तुम क्या कर रहे थे? कमेंट करो!",
+      "caption": "Shaadi ke drone video mein tum kya kar rahe the? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Drone mein pakde gaye?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "ड्रोन वाले ने मेरा क्लोज़ अप ले लिया। मुँह में समोसा।",
+      "caption": "Drone wale ne mera close up le liya. Mooh mein samosa.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true,
+      "hold": {
+        "abhishek": "samosa_plate"
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

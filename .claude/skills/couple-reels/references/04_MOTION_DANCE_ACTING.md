@@ -10,6 +10,11 @@ idle, sway, couple_sway, clap, wave, namaste, thumka, bhangra_shoulders, twirl, 
 victory_jump, challenge_point, hand_heart, point_cam, retro_twist, shoulder_shimmy, baraat_dance, varmala_raise,
 shy_smile, bow, toast, look_at_partner, hop_back, laugh_bounce, walk_in_place — plus every recorded clip in
 `assets/motions/`.
+Person moments (the wide world): bat_swing, bowl, kick_ball, fan_cheer, cheer_jump, type_laptop, stir_cook, taste,
+aarti, pray, yawn_stretch, sleepy_nod, phone_call, selfie, shiver, rub_hands, throw_snowball, hike, steer, ride_bike,
+shuffle_cards, check_watch, wipe_sweat, point_far, shield_eyes, sip, eat_bite, pillow_fight. The prop hand is the inner
+arm (mirrored for Vidhi, `make_plan.TOWARD`); hand-to-face targets (lips, ear, brow, heart) were solved on the rigs -
+chibi arms are short, so the lips need the elbow up and namaste palms meet at the heart (not crossed).
 Suggested per look: `data/looks.json → suggested_motions`.
 
 - Limb directions are absolute in the body frame (0 = out to the side, +90 up, -90 down, below -90 = across the

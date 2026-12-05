@@ -1,0 +1,174 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_mandir_modak",
+  "post_date": "2026-12-18",
+  "video_id": "2026-12-18-world_mandir_modak-E1",
+  "title": "Ghar ke modak",
+  "beats": [
+    {
+      "line": "विधि, देखो, मैंने मोदक बनाए। पहली बार।",
+      "caption": "Vidhi, dekho, maine modak banaye. Pehli baar.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ghar ke modak",
+      "set": "prayer_room",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "modak_plate"
+      }
+    },
+    {
+      "line": "तुमने? कितने सुंदर बने हैं!",
+      "caption": "Tumne? Kitne sundar bane hain!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तीन टूट गए। ये पाँच बचे।",
+      "caption": "Teen toot gaye. Ye paanch bache.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "टूटे वाले कहाँ गए?",
+      "caption": "Toote wale kahan gaye?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अलग रख दिए। पहले भोग, फिर बाक़ी सब।",
+      "caption": "Alag rakh diye. Pehle bhog, phir baaki sab.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "बिल्कुल। पहले गणपति जी को भोग, फिर प्रसाद सबको।",
+      "caption": "Bilkul. Pehle Ganpati ji ko bhog, phir prasad sabko.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारा फ़ेवरेट प्रसाद कौन-सा है? कमेंट करो!",
+      "caption": "Tumhara favourite prasad kaunsa hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Favourite prasad?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अगले साल हम दोनों मिलके बनाएँगे।",
+      "caption": "Agle saal hum dono milke banayenge.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "namaste",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "F1"
+}

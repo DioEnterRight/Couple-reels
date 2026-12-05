@@ -1513,6 +1513,54 @@ def santa_hat(b, lean=1):
     return "".join(out)
 
 
+def beanie(b, col="#2E6B8A", band="#F4F1EC", pom="#F4F1EC"):
+    """a knitted winter beanie over the hair: ribbed band, knit lines, a pompom (winter / trek looks)"""
+    T, R = b.T, b.R
+    cap = ("M %d %d C %d %d %d %d %d %d C %d %d %d %d %d %d Z"
+           % (CX - R * 0.98, T + 210, CX - R * 1.0, T - 170, CX - R * 0.3, T - 250, CX, T - 250,
+              CX + R * 0.3, T - 250, CX + R * 1.0, T - 170, CX + R * 0.98, T + 210))
+    out = ['<path d="%s" fill="%s" stroke="%s" stroke-width="%d" stroke-linejoin="round"/>' % (cap, col, INK, LW)]
+    for k in range(-5, 6):
+        x = CX + k * R * 0.17
+        if abs(k) > 3:
+            continue
+        out.append('<path d="M %.1f %d Q %.1f %d %.1f %d" stroke="%s" stroke-width="10" fill="none" opacity="0.5"/>'
+                   % (x, T + 120, x * 0.98 + CX * 0.02, T - 40, x * 0.92 + CX * 0.08, T - 150, darker(col, 0.25)))
+    out.append('<path d="M %d %d C %d %d %d %d %d %d L %d %d C %d %d %d %d %d %d Z" fill="%s" stroke="%s" stroke-width="%d"/>'
+               % (CX - R * 1.02, T + 120, CX - R * 0.4, T + 80, CX + R * 0.4, T + 80, CX + R * 1.02, T + 120,
+                  CX + R * 1.0, T + 250, CX + R * 0.4, T + 215, CX - R * 0.4, T + 215, CX - R * 1.0, T + 250, band, INK, LW))
+    for k in range(-9, 10):
+        x = CX + k * R * 0.105
+        out.append('<path d="M %.1f %d L %.1f %d" stroke="%s" stroke-width="8" opacity="0.35"/>' % (x, T + 120, x, T + 225, darker(band, 0.3)))
+    out.append('<circle cx="%d" cy="%d" r="95" fill="%s" stroke="%s" stroke-width="7"/>' % (CX, T - 290, pom, INK))
+    return "".join(out)
+
+
+def sun_hat(b, col="#E8CFA0", ribbon="#E8467C"):
+    """a wide-brim straw sun hat with a ribbon (beach look)"""
+    T, R = b.T, b.R
+    out = ['<ellipse cx="%d" cy="%d" rx="%d" ry="%d" fill="%s" stroke="%s" stroke-width="%d"/>' % (CX, T + 40, R * 1.65, 150, col, INK, LW),
+           '<path d="M %d %d C %d %d %d %d %d %d Z" fill="%s" stroke="%s" stroke-width="%d"/>'
+           % (CX - R * 0.85, T + 40, CX - R * 0.8, T - 330, CX + R * 0.8, T - 330, CX + R * 0.85, T + 40, col, INK, LW),
+           '<path d="M %d %d C %d %d %d %d %d %d" stroke="%s" stroke-width="70" fill="none"/>'
+           % (CX - R * 0.84, T - 20, CX - R * 0.3, T - 70, CX + R * 0.3, T - 70, CX + R * 0.84, T - 20, ribbon)]
+    for k in range(10):
+        a = k * math.pi / 5
+        out.append('<path d="M %.1f %.1f L %.1f %.1f" stroke="%s" stroke-width="6" opacity="0.35"/>'
+                   % (CX + math.cos(a) * R * 0.95, T + 40 + math.sin(a) * 90, CX + math.cos(a) * R * 1.55, T + 40 + math.sin(a) * 140, darker(col, 0.3)))
+    return "".join(out)
+
+
+def lanyard(b, col="#2E6B8A"):
+    """an office ID card on a lanyard"""
+    nb = b.nb
+    return ('<path d="M %d %d L %d %d L %d %d" stroke="%s" stroke-width="22" fill="none" stroke-linejoin="round"/>'
+            % (CX - 150, nb + 20, CX, nb + 420, CX + 150, nb + 20, col)
+            + '<rect x="%d" y="%d" width="170" height="230" rx="18" fill="#FFFFFF" stroke="%s" stroke-width="7"/>' % (CX - 85, nb + 400, INK)
+            + '<rect x="%d" y="%d" width="120" height="70" rx="10" fill="%s"/>' % (CX - 60, nb + 430, col)
+            + '<path d="M %d %d L %d %d M %d %d L %d %d" stroke="#9AA0AA" stroke-width="10"/>' % (CX - 60, nb + 540, CX + 60, nb + 540, CX - 60, nb + 575, CX + 30, nb + 575))
+
+
 def santa_hat_mirrored(b):
     """the same hat with the tip flopping to the other side (the art is mirrored, the face is not touched)"""
     return '<g transform="translate(%d 0) scale(-1 1)">%s</g>' % (2 * CX, santa_hat(b, lean=1))

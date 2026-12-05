@@ -40,6 +40,10 @@
   the music (choir ooh/aah, 'ah' chops), Gemini inline laughs / gasps / sighs
 - ⏳ Run **Actions -> reactions pack** once (or let the daily job do it): real laughs in their Gemini voices
 - ✅ 2 new places (chai tapri, park) + 14 new props, the prop director gives them what they talk about
+- ✅ The wide world: 14 places (cricket, football, stands, beach, cruise, bus stop, road trip with car + sports bike,
+  trek, glacier, kitchen, room, home mandir with Ganpati ji, office, game night) + the hall, 4 looks, 25 props, 28
+  person moments, 74 episodes woven in from 7 Dec (test `wide_world_pack`)
+- ⏳ Skim the `world_*` scripts in `content/LIBRARY.md` (especially the mandir ones) and say what to change
 - ✅ Backup plan: runway alert (GitHub issue under 30 days), Gemini writer under 21 days, remixed reruns otherwise
 
 ## Voice + text

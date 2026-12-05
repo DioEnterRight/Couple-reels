@@ -1,0 +1,171 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_cruise_dizzy",
+  "post_date": "2026-12-15",
+  "video_id": "2026-12-15-world_cruise_dizzy-E1",
+  "title": "Ship hil rahi hai",
+  "beats": [
+    {
+      "line": "अभिषेक, तुम्हारा चेहरा हरा क्यों हो गया?",
+      "caption": "Abhishek, tumhara chehra hara kyun ho gaya?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ship pe chakkar",
+      "set": "cruise_deck",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "शिप हिल रही है। मैं भी हिल रहा हूँ।",
+      "caption": "Ship hil rahi hai. Main bhi hil raha hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "wipe_sweat",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तुम ही बोले थे, मुझे कुछ नहीं होता।",
+      "caption": "Tum hi bole the, mujhe kuch nahi hota.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मुझे कुछ नहीं होता। बस दुनिया घूम रही है।",
+      "caption": "Mujhe kuch nahi hota. Bas duniya ghoom rahi hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "दुनिया नहीं, शिप घूम रही है। नींबू पानी लो।",
+      "caption": "Duniya nahi, ship ghoom rahi hai. Neembu paani lo.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम साथ हो तो सब ठीक है।",
+      "caption": "Tum saath ho toh sab theek hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शिप या बोट पे किसको चक्कर आते हैं? कमेंट करो!",
+      "caption": "Ship ya boat pe kisko chakkar aate hain? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Chakkar kisko?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "नींबू पानी पी लिया। अब शिप भी सीढ़ी लग रही है।",
+      "caption": "Neembu paani pi liya. Ab ship bhi seedhi lag rahi hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "B1"
+}

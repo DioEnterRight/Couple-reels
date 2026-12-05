@@ -92,6 +92,20 @@ Hand shapes: `art/chibi/kit.py` (relax, palm, point, fist, aim + the open hand);
 generic restaurant talks play there (`data/sets.json` relocate). The prop director (`content.auto_props`,
 `data/props.json` auto) hands the speaker what they talk about (chai, popcorn, samose, the bill, mehendi, kulfi, mic...).
 
+**The wide world (Dec 2026):** 14 more places (`art/sets/world_out.py`, `world_in.py`): cricket_ground,
+football_ground, stadium_stands, beach, cruise_deck, bus_stop, road_trip (car, sports bike, dhaba), mountain_trail,
+glacier, kitchen, bedroom, prayer_room (home mandir, Ganpati ji's murti), office, casino_lounge (game night: play chips
+only); four looks W1 (mountain), B1 (beach), O1 (office), S1 (fan jerseys, no team / logo); 25 hand props (bat, ball,
+football, foam finger, helmet, keys, backpack, trek pole, snowball, coconut, beach ball, mocktail, play chips, cards,
+camera, map, laptop, mug, file, ladle, thali, aarti thali, modak plate, pillow, alarm clock - the bat, ladle and pole
+turn with the hand, `rotate`); 28 person moments (`motions.py`: bat_swing, bowl, kick_ball, fan_cheer, type_laptop,
+stir_cook, taste, aarti, pray, yawn_stretch, phone_call, selfie, shiver, throw_snowball, hike, steer, ride_bike,
+shuffle_cards, check_watch, wipe_sweat, point_far, shield_eyes, rub_hands, sip, eat_bite, sleepy_nod, pillow_fight,
+cheer_jump - arm angles solved on the rigs: chibi arms are short, so a hand reaches the lips with the elbow up);
+74 episodes (`data/episodes/n*.txt`, `world_*`) woven into the order from `content.WORLD_FROM`. Rules: generic only (no
+league, team, brand, ship line or real place - "pahaad", "barf wale pahaad"), the mandir is always respectful (the
+humour is about the couple, never the murti, puja or prasad), game night is play chips for fun - never real money.
+
 **When the scripts run out (`tools/writer.py`):** runway = days of new episodes left (printed daily; a GitHub issue under
 30); under 21 days Gemini writes new episodes, each checked like a hand-written one, appended to the END of the order
 (`data/episodes/auto_*.txt`); without new ones the order repeats, remixed (other look, other place, new music).

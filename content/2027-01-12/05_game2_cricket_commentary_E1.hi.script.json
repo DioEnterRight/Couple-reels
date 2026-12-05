@@ -1,0 +1,170 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:game2_cricket_commentary",
+  "post_date": "2027-01-12",
+  "video_id": "2027-01-12-game2_cricket_commentary-E1",
+  "title": "Commentary",
+  "beats": [
+    {
+      "line": "अभिषेक, आज तुम कमेंट्री करोगे?",
+      "caption": "Abhishek, aaj tum commentary karoge?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Commentator Abhishek",
+      "set": "palace_lawn",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "और ये रहा बॉल, और ये गया!",
+      "caption": "Aur ye raha ball, aur ye gaya!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "कहाँ गया?",
+      "caption": "Kahan gaya?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "पता नहीं। मैं तुम्हें देख रहा था।",
+      "caption": "Pata nahi. Main tumhe dekh raha tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "कमेंट्री में मुझे देखोगे?",
+      "caption": "Commentary mein mujhe dekhoge?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हाँ। सबसे अच्छा प्लेयर तो तुम हो। चीयर लीडर।",
+      "caption": "Haan. Sabse achha player toh tum ho. Cheer leader.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "गेम में तुम प्लेयर हो या कमेंटेटर? कमेंट करो!",
+      "caption": "Game mein tum player ho ya commentator? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Player ya commentator?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "और विधि ने स्माइल मारी। छक्का!",
+      "caption": "Aur Vidhi ne smile maari. Chhakka!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

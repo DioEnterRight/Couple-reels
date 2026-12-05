@@ -1,0 +1,174 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_cricket_first_ball",
+  "post_date": "2026-12-07",
+  "video_id": "2026-12-07-world_cricket_first_ball-E1",
+  "title": "Pehli ball",
+  "beats": [
+    {
+      "line": "विधि, आज देखना। पहली बॉल पे छक्का!",
+      "caption": "Vidhi, aaj dekhna. Pehli ball pe chakka!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "bat_swing",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Pehli ball pe chakka?",
+      "set": "cricket_ground",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "cricket_bat"
+      }
+    },
+    {
+      "line": "पिछली बार पहली बॉल पे क्या हुआ था?",
+      "caption": "Pichhli baar pehli ball pe kya hua tha?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "वो बॉल थोड़ी तेज़ थी।",
+      "caption": "Wo ball thodi tez thi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "बॉल नहीं। तुम्हारा चश्मा गिरा था।",
+      "caption": "Ball nahi. Tumhara chashma gira tha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "आज चश्मा भी टाइट है, इरादा भी।",
+      "caption": "Aaj chashma bhi tight hai, irada bhi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "determined",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "bat_swing",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "चलो। मैं बॉलिंग करती हूँ। धीरे से।",
+      "caption": "Chalo. Main bowling karti hoon. Dheere se.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "गली क्रिकेट में तुम बैटिंग करते हो या बॉलिंग? कमेंट करो!",
+      "caption": "Gully cricket mein tum batting karte ho ya bowling? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Batting ya bowling?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "छक्का लगा! बस बॉल अभी तक मिली नहीं।",
+      "caption": "Chakka laga! Bas ball abhi tak mili nahi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "S1"
+}

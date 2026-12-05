@@ -469,23 +469,38 @@ def _library():
     eps = [e for e in eps if episodes.kind_of(e) not in ("valentine", "festival")]   # those post on their own day
     auto = [e["key"] for e in eps if e["key"].startswith("auto_")]                   # tools/writer.py: appended LAST,
     eps = [e for e in eps if not e["key"].startswith("auto_")]                       # so no planned day ever moves
+    world = rotate([e for e in eps if e["key"].startswith(WORLD_PREFIX)])            # the wide-world pack: woven in
+    eps = [e for e in eps if not e["key"].startswith(WORLD_PREFIX)]                  # from WORLD_FROM (below)
     shaadi = rotate([e for e in eps if episodes.kind_of(e) != "bfgf"])
     bfgf = rotate([e for e in eps if episodes.kind_of(e) == "bfgf"])
     order = []
     for k in range(max(len(shaadi), len(bfgf))):       # after the 25 hand-made ones (odd count): date life first,
         order += bfgf[k:k + 1] + shaadi[k:k + 1]       # so the two kinds keep taking turns
-    return reg, order + auto
+    return reg, order + auto, world
 
 
+WORLD_PREFIX = "world_"            # data/episodes/n*.txt: sport, travel, home, office, mandir, game night
+WORLD_FROM = dt.date(2026, 12, 7)  # they join the posting order from this day: one after every two planned reels
+WORLD_EVERY = 2
 EPISODES = dict(HAND_EPISODES)
 ORDER = list(HAND_ORDER)
-_reg, _ord = _library()
+_reg, _ord, _world = _library()
 EPISODES.update(_reg)
 ORDER += _ord
 ORDER_INDEX = {k: i for i, k in enumerate(ORDER)}
 EXTRA_TAGS = {"shaadi": ["#ShaadiGossip", "#IndianWedding", "#WeddingSeason"], "bfgf": ["#BfGfGoals", "#DateNight"],
               "dream": ["#DreamWedding", "#FutureGoals"], "valentine": ["#ValentinesWeek", "#ValentinesDay", "#CoupleGoals"],
               "festival": ["#FestiveSeason", "#IndianFestivals"]}
+
+
+# the wide-world places get their own tags (generic only - no league, team, brand or real place)
+PLACE_TAGS = {"cricket_ground": ["#Cricket", "#GullyCricket"], "football_ground": ["#Football", "#Sunday"],
+              "stadium_stands": ["#MatchDay", "#CricketFever"], "beach": ["#BeachVibes", "#BeachDay"],
+              "cruise_deck": ["#CruiseLife", "#SeaView"], "bus_stop": ["#BusStop", "#DailyLife"],
+              "road_trip": ["#RoadTrip", "#BikeRide"], "mountain_trail": ["#Trekking", "#Mountains"],
+              "glacier": ["#SnowMountains", "#Glacier"], "kitchen": ["#KitchenComedy", "#GharKaKhana"],
+              "bedroom": ["#LazyDay", "#RelatableLife"], "prayer_room": ["#GanpatiBappa", "#Bhakti"],
+              "office": ["#OfficeLife", "#OfficeComedy"], "casino_lounge": ["#GameNight", "#ThemeParty"]}
 
 
 def _festivals():
@@ -749,6 +764,22 @@ def plan_day(day, per_day=None):
     return out
 
 
+def _weave(order, new, cut, every=WORLD_EVERY):
+    """the order up to `cut` stays exactly as it was (days already planned / posted keep their reels); after it, one new
+    episode after every `every` planned ones - the new places arrive steadily, nothing planned is skipped"""
+    out, j = list(order[:cut]), 0
+    for i, key in enumerate(order[cut:]):
+        out.append(key)
+        if (i + 1) % every == 0 and j < len(new):
+            out.append(new[j])
+            j += 1
+    return out + list(new[j:])
+
+
+ORDER = _weave(ORDER, _world, max(0, day_start(WORLD_FROM)))
+ORDER_INDEX = {k: i for i, k in enumerate(ORDER)}
+
+
 def post_caption(s):
     """the Instagram caption: hook, the question / CTA, the page line, hashtags"""
     brand = load("brand")
@@ -756,7 +787,8 @@ def post_caption(s):
     b0 = s["beats"][0]
     last = next((b.get("caption", "") for b in s["beats"] if b.get("card") == "cta"), s["beats"][-1].get("caption", ""))
     hook = b0.get("card_text") or s["title"]
-    tags = list(dict.fromkeys(brand["hashtags"][:9] + EXTRA_TAGS.get(kind, [])))
+    tags = list(dict.fromkeys(brand["hashtags"][:9] + EXTRA_TAGS.get(kind, []) +
+                              PLACE_TAGS.get((b0.get("set") or "").split("/")[0], [])))
     emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍", "valentine": "❤️😂", "festival": "✨"}.get(kind, "😂")
     occ = OCCASION.get(s["series"].split(":", 1)[1]) if ":" in s["series"] else None
     if occ:

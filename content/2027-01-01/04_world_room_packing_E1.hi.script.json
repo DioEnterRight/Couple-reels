@@ -1,0 +1,174 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_room_packing",
+  "post_date": "2027-01-01",
+  "video_id": "2027-01-01-world_room_packing-E1",
+  "title": "Trip ki packing",
+  "beats": [
+    {
+      "line": "अभिषेक, कल ट्रिप है। बैग में सिर्फ़ चिप्स?",
+      "caption": "Abhishek, kal trip hai. Bag mein sirf chips?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Trip ki packing",
+      "set": "bedroom",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "backpack"
+      }
+    },
+    {
+      "line": "ज़रूरी चीज़ें। चिप्स, चार्जर, और चिप्स।",
+      "caption": "Zaroori cheezein. Chips, charger, aur chips.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "कपड़े? टूथब्रश?",
+      "caption": "Kapde? Toothbrush?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "वो… वहाँ मिल जाएँगे?",
+      "caption": "Wo... wahan mil jaayenge?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "चलो, मैं लिस्ट बनाती हूँ। तुम बस हाँ बोलो।",
+      "caption": "Chalo, main list banati hoon. Tum bas haan bolo.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "हाँ। हाँ। और हाँ। तुम लिस्ट, मैं चिप्स।",
+      "caption": "Haan. Haan. Aur haan. Tum list, main chips.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "ट्रिप की पैकिंग आख़िरी रात को कौन करता है? कमेंट करो!",
+      "caption": "Trip ki packing aakhri raat ko kaun karta hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Aakhri raat packing?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "बैग पैक। चिप्स तीन पैकेट। कपड़े एक।",
+      "caption": "Bag pack. Chips teen packet. Kapde ek.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

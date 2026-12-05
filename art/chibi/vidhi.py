@@ -509,8 +509,90 @@ def D1():
     return L, ["thigh_l", "thigh_r", "shin_l", "shin_r"]
 
 
+# ============================================================ everyday-world looks (Dec 2026): trek, beach, office, stadium
+def quilt(box, step=110, col="#000000", op=0.22):
+    """puffer-jacket quilting: soft horizontal seams"""
+    x0, y0, x1, y1 = box
+    return "".join('<path d="M %d %d Q %d %d %d %d" stroke="%s" stroke-width="9" fill="none" opacity="%.2f"/>'
+                   % (x0, y, (x0 + x1) / 2, y + 26, x1, y, col, op) for y in range(int(y0), int(y1), step))
+
+
+def W1():
+    """mountains / snow / trek: teal puffer jacket with quilted seams and a cream collar, charcoal trek pants, brown
+    hiking shoes, a maroon knitted beanie with a pompom over the bob"""
+    teal, cream, pants = "#2A9D8F", "#F4F1EC", "#3A3D46"
+    L = {"torso": K.top_layer(B, teal, neck="round", neck_trim=cream, pattern=quilt(B.torso_box, 120), skin_to=None,
+                              over='<path d="M %d %d L %d %d" stroke="%s" stroke-width="12"/>' % (CX, B.nb + 60, CX, B.waist_y + 60, K.darker(teal, 0.3)))}
+    L.update(K.arm_layers(B, teal, teal, sleeve_to=1.0, fore_to=0.96, fore_cuff=K.darker(teal, 0.25),
+                          pattern_fn=lambda a, b, s: quilt(limb_box(a, b), 100)))
+    L["pelvis"] = K.pelvis_layer(B, pants)
+    L.update(K.leg_layers(B, pants))
+    L.update(K.shoe_layers(B, "sneaker", "#7A5235", "#FF7A3D"))
+    L["jewellery_head"] = (K.earrings(B, "stud", "#F6F1E7"), "")
+    L["hand_r"] = K.hand_layer(B, "r")
+    L.update(bob(K.beanie(B, "#8B1E3F", cream, cream)))
+    return L, []
+
+
+def B1():
+    """beach / cruise: a sunny yellow sleeveless sundress with white flowers, tan sandals, a wide-brim straw hat with
+    a pink ribbon, shell-white earrings"""
+    yel, wht = "#FFD166", "#FFFFFF"
+    fl = lambda box, n, seed: scatter(box, n, lambda x, y, r: flower(x, y, 26, wht, "#FFB238", 5, r.uniform(0, 6)), seed)  # noqa: E731
+    L = {"torso": K.top_layer(B, yel, neck="sweetheart", skin_to=SKIN_TO, pattern=fl(B.torso_box, 26, 171))}
+    L.update(K.arm_layers(B, None, None))
+    L["pelvis"] = K.pelvis_layer(B, yel, fly=False)
+    hem = B.J["knee_l"][1] + 160
+    L["skirt"] = midi_skirt(yel, hem, 450, kalis=12, pattern=fl((CX - 470, B.waist_y - 20, CX + 470, hem + 60), 60, 172))
+    L.update(K.leg_layers(B, None))
+    L.update(K.shoe_layers(B, ("#C98B5A", "#E8467C")))
+    L["jewellery_head"] = (K.earrings(B, "stud", "#FFFFFF"), "")
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[("#E8467C", 50, 8), ("#FFFFFF", 50, 6)])
+    L.update(bob(K.sun_hat(B)))
+    return L, ["thigh_l", "thigh_r"]
+
+
+def O1():
+    """office: a navy blazer over a white blouse, grey formal trousers, black loafers, an ID card on a lanyard, a small
+    silver clip in the bob"""
+    navy, grey = "#24344F", "#6B7280"
+    body, defs = K.jacket_layer(B, navy, lapel=K.darker(navy, 0.15), lapel_kind="notch", shirt="#FBFAF6", buttons=1, button_col="#C9CED8")
+    L = {"torso": (body + K.lanyard(B, "#E8467C"), defs)}
+    L.update(K.arm_layers(B, navy, navy, sleeve_to=1.0, fore_to=0.9, fore_cuff="#FBFAF6"))
+    L["pelvis"] = K.pelvis_layer(B, grey)
+    L.update(K.leg_layers(B, grey, crease=True))
+    L.update(K.shoe_layers(B, "loafer", "#1E1B1E", "#3a3540"))
+    L["jewellery_head"] = (K.earrings(B, "stud", "#E3E6EB"), "")
+    L["jewellery_neck"] = K.necklace(B, "chain")
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[("#C9CED8", 50, 8)])
+    L.update(bob(side_clip("#C9CED8")))
+    return L, []
+
+
+def S1():
+    """stadium / match day: a royal-blue fan jersey with orange side panels and a big 7 (no team, no logo), white
+    jeans, white sneakers with orange stripes, an orange sweatband over the bob, a painted heart on her cheek"""
+    blue, orange, wht = "#2B59C3", "#FF7A3D", "#FBFAF6"
+    panels = ('<rect x="%d" y="%d" width="120" height="1400" fill="%s"/><rect x="%d" y="%d" width="120" height="1400" fill="%s"/>'
+              % (CX - 470, B.nb - 100, orange, CX + 350, B.nb - 100, orange))
+    seven = '<text x="%d" y="%d" font-family="Poppins" font-weight="800" font-size="330" text-anchor="middle" fill="%s" stroke="%s" stroke-width="8">7</text>' % (
+        CX, B.nb + 520, wht, INK)
+    L = {"torso": K.top_layer(B, blue, hem=B.waist_y - 10, neck="v", neck_trim=orange, pattern=panels, over=seven)}
+    L.update(K.arm_layers(B, blue, None, sleeve_to=0.45, cuff=orange))
+    L["pelvis"] = K.pelvis_layer(B, wht)
+    L.update(K.leg_layers(B, wht))
+    L.update(K.shoe_layers(B, "sneaker", wht, orange))
+    L["jewellery_head"] = (K.earrings(B, "stud", "#FFFFFF"), "")
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[(orange, 50, 10)])
+    band = ('<path d="M %d %d C %d %d %d %d %d %d" stroke="%s" stroke-width="70" fill="none"/>'
+            % (CX - B.R * 0.95, B.T + 150, CX - B.R * 0.4, B.T + 60, CX + B.R * 0.4, B.T + 60, CX + B.R * 0.95, B.T + 150, orange))
+    L.update(bob(band))
+    return L, []
+
+
 EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2), ("V1", V1), ("V2", V2),
-          ("X1", X1), ("N1", N1), ("F1", F1), ("R1", R1), ("H1", H1), ("D1", D1))
+          ("X1", X1), ("N1", N1), ("F1", F1), ("R1", R1), ("H1", H1), ("D1", D1),
+          ("W1", W1), ("B1", B1), ("O1", O1), ("S1", S1))
 
 
 def main(only=None):

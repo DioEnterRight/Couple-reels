@@ -1,0 +1,41 @@
+# The wide world - the hall (living room) at home: the TV remote, guests, the phone, dinner (casual looks).
+
+= world_hall_remote | Remote ki ladai | home | C1
+A hook: Vidhi, remote do. Match aa raha hai. | Remote ki ladai
+V teasing/smile: Mera serial aa raha hai. Remote mera.
+A p proud/laugh: Match live hai. Serial ka repeat aayega.
+V p laugh/teasing: Match ke bhi highlights aayenge.
+A shy/love: Theek hai. Aadha match, aadha serial.
+V s love/smile: Aur break mein? Hum dono chai.
+V cta: Ghar mein remote kiske haath mein rehta hai? Comment karo! | Remote kiske paas?
+A btn surprised/laugh: Break mein switch kiya. Match khatam. Serial bhi.
+
+= world_hall_guests | Mehmaan aa rahe hain | home | C2
+V hook: Abhishek, mehmaan aa rahe hain! Hall saaf karo, jaldi! | Mehmaan aa rahe hain
+A surprised/pout: Abhi? Paanch minute mein?
+V p teasing/laugh: Sofa pe tumhare kapde, table pe tumhare chips.
+A p shy/laugh m=wipe_sweat: Sab almari mein daal diya. Done.
+V laugh/love: Almari khulegi toh?
+A s love/smile: Toh mehmaanon ko bolenge, ye modern art hai.
+V cta: Mehmaan aane se pehle ghar kaise saaf karte ho? Comment karo! | Paanch minute safai?
+V btn surprised/laugh: Aunty ne almari khol di. Modern art gir gaya.
+
+= world_hall_phone | Phone neeche | home | C1
+V hook: Abhishek, main kuch bol rahi hoon. Phone neeche rakho. | Phone neeche
+A neutral/shy h=phone m=phone: Haan, sun raha hoon. Bolo.
+V p teasing/pout: Maine kya bola?
+A p shy/surprised: Tumne... kuch bahut zaroori bola.
+V laugh/love: Maine kaha, aaj shopping jaayenge.
+A s love/smile h=-: Phone band. Shopping chalte hain. Bag main uthaunga.
+V cta: Baat karte waqt phone kaun dekhta hai? Comment karo! | Phone kaun dekhta?
+V btn proud/laugh: Ab suno. Teen jagah jaana hai. Aur do dukaan.
+
+= world_hall_dinner | Kya khaogi | home | C2
+A hook h=phone m=phone: Vidhi, dinner order karte hain. Kya khaogi? | Kya khaogi?
+V neutral/smile: Kuch bhi.
+A p teasing/laugh: Pizza?
+V p pout/teasing: Nahi, kal khaya tha.
+A shy/surprised: Biryani? Dosa? Chhole?
+V s love/smile: Jo tum chuno. Bas wo mat chuno jo main nahi chahti.
+V cta: Kuch bhi ka sahi matlab kya hai? Comment karo! | Kuch bhi ka matlab?
+A btn shy/laugh: Ghar ka khana. Main banaunga. Ab sab haan bolte hain.

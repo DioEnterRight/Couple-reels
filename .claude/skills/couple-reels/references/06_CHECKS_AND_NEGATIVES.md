@@ -87,5 +87,10 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
   word-timed strokes, a lead hand per line, wrist drag, point-at-lens. Tests check every line and listening stretch.
 - M35 Reels were voice + music only → original synthesised SFX, listener reactions, room beds, a sung music layer.
   Reactions never sit on a word; quiet days get none; no animal sound, ever (no birds in the park).
+- M37 Wide-world pack review (pose sheets + storyboards): namaste / pray crossed the forearms to the other shoulder
+  (palms never met) → angles solved on the rigs; a raised-arm stretch covered the face (chibi arms end at the eyes) →
+  a V over the head; a phone at the ear sat on the cheek → elbow out; a tasting spoon poked the eye (the ladle turns
+  with the hand) → the free hand tastes; the bat's drive left the frame → it ends low; thali plates were cropped →
+  redrawn; "cricket_ground" tripped the animal-sound check → the check reads whole set names.
 - M36 "What if the scripts run out?" → runway count + alert, a checked Gemini writer that appends to the END of the
   order (no planned day moves), remixed reruns as the last resort. Never a missed day.

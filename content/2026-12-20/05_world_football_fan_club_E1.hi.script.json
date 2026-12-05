@@ -1,0 +1,171 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_football_fan_club",
+  "post_date": "2026-12-20",
+  "video_id": "2026-12-20-world_football_fan_club-E1",
+  "title": "Fan number one",
+  "beats": [
+    {
+      "line": "गो अभिषेक गो! गोल मारो!",
+      "caption": "Go Abhishek go! Goal maaro!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "fan_cheer",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Fan number one",
+      "set": "football_ground",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "विधि, इतना ज़ोर से मत चीख़ो। सब देख रहे हैं।",
+      "caption": "Vidhi, itna zor se mat cheekho. Sab dekh rahe hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "देखने दो। मैं तुम्हारे फ़ैन क्लब की प्रेसिडेंट हूँ।",
+      "caption": "Dekhne do. Main tumhare fan club ki president hoon.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "फ़ैन क्लब में कितने लोग हैं?",
+      "caption": "Fan club mein kitne log hain?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "एक। मैं। और वो भी फुल टाइम।",
+      "caption": "Ek. Main. Aur wo bhi full time.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो ये गोल फ़ैन क्लब के नाम!",
+      "caption": "Toh ye goal fan club ke naam!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "kick_ball",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारा सबसे बड़ा फ़ैन कौन है? कमेंट करो!",
+      "caption": "Tumhara sabse bada fan kaun hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Sabse bada fan?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "गोल हुआ? हाँ! पर अपनी ही टीम पे।",
+      "caption": "Goal hua? Haan! Par apni hi team pe.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "S1"
+}

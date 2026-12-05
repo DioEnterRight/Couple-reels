@@ -1,0 +1,53 @@
+# The wide world - cricket at a club ground (sporty look S1: fan jerseys, no team, no logo). Format: tools/episodes.py
+# Generic "league / T20 / gully" cricket only: no real league, team, player or ground names.
+
+= world_cricket_first_ball | Pehli ball | cricket_ground | S1
+A hook h=cricket_bat m=bat_swing: Vidhi, aaj dekhna. Pehli ball pe chakka! | Pehli ball pe chakka?
+V teasing/proud: Pichhli baar pehli ball pe kya hua tha?
+A shy/pout: Wo ball thodi tez thi.
+V p laugh/shy: Ball nahi. Tumhara chashma gira tha.
+A p determined/laugh m=bat_swing: Aaj chashma bhi tight hai, irada bhi.
+V s love/smile: Chalo. Main bowling karti hoon. Dheere se.
+V cta: Gully cricket mein tum batting karte ho ya bowling? Comment karo! | Batting ya bowling?
+A btn proud/laugh: Chakka laga! Bas ball abhi tak mili nahi.
+
+= world_cricket_umpire | Out ya not out | cricket_ground | S1
+V hook h=cricket_ball m=bowl: Howzat! Abhishek, ye toh pakka out hai! | Out ya not out?
+A surprised/teasing: Kaise? Ball toh bahar ja rahi thi.
+V: Umpire bhaiya, ungli uthao na!
+A p proud/laugh: Umpire main hoon. Aur main not out hoon.
+V p surprised/laugh m=facepalm: Batsman bhi tum, umpire bhi tum?
+A shy/smile: Gully cricket ka rule. Bat jiska, faisla uska.
+V s love/teasing: Theek hai. Agli baar bat main laungi.
+V cta: Gully cricket mein sabse bada cheater kaun tha? Comment karo! | Gully ka cheater?
+A btn shy/laugh: Phir umpire bhi tum. Samajh gaya.
+
+= world_cricket_coach | Coach Vidhi | cricket_ground | S1
+V hook: Abhishek, bat aise nahi pakadte. Main sikhati hoon. | Coach Vidhi
+A surprised/smile: Tumhe cricket aata hai?
+V proud/teasing h=cricket_bat m=bat_swing: School team ki captain thi. Seedha bat, aankh ball pe.
+A p shy/laugh: Main aankh tum pe rakhta hoon. Isliye out hota hoon.
+V p laugh/shy: Ye line ball pe chalegi?
+A s love/smile: Ball pe nahi. Tum pe chal gayi na.
+V cta: Tumhari jodi mein cricket ka coach kaun hai? Comment karo! | Coach kaun?
+A btn proud/laugh: Coach ne aaj practice cancel ki. Line ke chakkar mein.
+
+= world_cricket_clouds | Baadal aa gaye | cricket_ground | S1
+A hook: Vidhi, match shuru hote hi baadal aa gaye! | Baadal ka khel
+V pout/smile: Haan, aur main abhi batting pe aane wali thi.
+A p teasing/laugh: Baadal bhi tumse darte hain.
+V p proud/laugh: Nahi. Baadal ko pata hai, main chakke maarungi.
+A love/smile m=point_far: Dekho, wahan dhoop nikal rahi hai.
+V s excited/love m=cheer_jump: Match on! Ab koi bahana nahi.
+V cta: Baarish ne tumhara kaunsa match roka tha? Comment karo! | Baarish wala match?
+A btn shy/laugh: Mera bahana tha. Baadal nahi, main darr gaya tha.
+
+= world_cricket_last_over | Aakhri over | cricket_ground | S1
+V hook h=cricket_ball m=bowl: Last over. Chhe ball, das run. Taiyaar? | Last over thriller
+A determined/smile h=cricket_bat: Das run? Do chakke bas.
+V p teasing/laugh: Ya do ball mein ghar wapas.
+A p determined/surprised m=bat_swing: Chauka! Ab sirf chhe chahiye.
+V surprised/love m=wipe_sweat: Ab mera bhi pasina chhoot gaya.
+A s love/proud m=cheer_jump: Chakka! Match jeet gaye!
+V cta: Tumhara sabse yaadgaar last over kaunsa tha? Comment karo! | Yaadgaar over?
+V btn laugh/shy: Jeet gaye? Hum dono ek hi team mein the.

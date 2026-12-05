@@ -1,0 +1,171 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_cricket_clouds",
+  "post_date": "2026-12-27",
+  "video_id": "2026-12-27-world_cricket_clouds-E1",
+  "title": "Baadal aa gaye",
+  "beats": [
+    {
+      "line": "विधि, मैच शुरू होते ही बादल आ गए!",
+      "caption": "Vidhi, match shuru hote hi baadal aa gaye!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Baadal ka khel",
+      "set": "cricket_ground",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "हाँ, और मैं अभी बैटिंग पे आने वाली थी।",
+      "caption": "Haan, aur main abhi batting pe aane wali thi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "बादल भी तुमसे डरते हैं।",
+      "caption": "Baadal bhi tumse darte hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "नहीं। बादल को पता है, मैं छक्के मारूँगी।",
+      "caption": "Nahi. Baadal ko pata hai, main chakke maarungi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "देखो, वहाँ धूप निकल रही है।",
+      "caption": "Dekho, wahan dhoop nikal rahi hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_far",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मैच ऑन! अब कोई बहाना नहीं।",
+      "caption": "Match on! Ab koi bahana nahi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "cheer_jump",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "बारिश ने तुम्हारा कौन-सा मैच रोका था? कमेंट करो!",
+      "caption": "Baarish ne tumhara kaunsa match roka tha? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Baarish wala match?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "मेरा बहाना था। बादल नहीं, मैं डर गया था।",
+      "caption": "Mera bahana tha. Baadal nahi, main darr gaya tha.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "S1"
+}

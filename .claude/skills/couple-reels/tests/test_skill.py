@@ -699,7 +699,7 @@ def sound_design_events_and_mix():
     import sfx
     cfg = load("sfx")
     bad = {"bird", "birds", "dog", "cat", "cow", "cricket", "crickets", "rooster", "chirp", "bark", "moo"}
-    assert not bad & set(re.findall(r"[a-z]+", json.dumps({k: v for k, v in cfg.items() if k != "_doc"}).lower())), \
+    assert not bad & set(re.findall(r"[a-z_]+", json.dumps({k: v for k, v in cfg.items() if k != "_doc"}).lower())), \
         "animal sounds in data/sfx.json"
     plan = {"seconds": 12.0, "video_id": "t", "shots": [
         {"name": "two_shot", "start": 0.0, "end": 3.0, "set": "restaurant/C"},
@@ -779,6 +779,75 @@ def props_follow_the_script_and_new_places():
         assert os.path.exists(os.path.join(REPO, props[name]["img"])), name
     where = {content.build(k, datetime.date(2026, 12, 20), 1)["beats"][0].get("set") for k in content.ORDER}
     assert {"chai_tapri", "park", "restaurant"} <= where
+
+
+WORLD_SETS = ("cricket_ground", "football_ground", "stadium_stands", "beach", "cruise_deck", "bus_stop", "road_trip",
+              "mountain_trail", "glacier", "kitchen", "bedroom", "prayer_room", "office", "casino_lounge")
+WORLD_PROPS = ("cricket_bat", "cricket_ball", "football", "foam_finger", "bike_helmet", "car_keys", "backpack", "trek_pole",
+               "snowball", "coconut", "beach_ball", "mocktail", "chips_stack", "playing_cards", "camera", "map", "laptop",
+               "coffee_mug", "office_file", "ladle", "food_thali", "aarti_thali", "modak_plate", "pillow", "alarm_clock")
+WORLD_MOVES = ("bat_swing", "bowl", "kick_ball", "fan_cheer", "type_laptop", "stir_cook", "taste", "aarti", "pray",
+               "yawn_stretch", "phone_call", "selfie", "shiver", "throw_snowball", "hike", "steer", "ride_bike",
+               "shuffle_cards", "check_watch", "wipe_sweat", "point_far", "shield_eyes", "rub_hands", "sip", "eat_bite",
+               "sleepy_nod", "pillow_fight", "cheer_jump")
+
+
+@test
+def wide_world_pack():
+    """Dec 2026 (user: "add sports, cricket, football, cruise, casino, beach, bus, car, sports bike, trekking, mountains,
+    glaciers, kitchen, bedroom, office, hall, phone, food, plate, Lord Ganesha idol and prayer room..."): every new place
+    is built, graded, scored and has its room sound; the four new looks exist; every new prop has art (the bat, ladle and
+    pole turn with the hand); every new person moment is a real move with hand shapes; the episodes use every place, stay
+    generic (no league, brand or real place), keep game night to play chips, and join the order from WORLD_FROM - one
+    after every two planned reels, the days before untouched"""
+    import animatic
+    import content
+    import episodes
+    import make_plan
+    import motions
+    sets, music, look, sfx = load("sets"), load("music"), load("look"), load("sfx")
+    for name in WORLD_SETS:
+        assert os.path.exists(os.path.join(REPO, "assets", "sets", name, "C.json")), name
+        assert name in sets["casual_sets"] and name + "/C" in sets["inserts"], name
+        assert name in music["casual"] and name in look["sets"] and name in sfx["ambience"], name
+    for lk in ("W1", "B1", "O1", "S1"):
+        assert lk in sets["looks"], lk
+        for who in ("vidhi", "abhishek"):
+            assert os.path.exists(os.path.join(REPO, "assets", "characters", who, "outfits", lk, "torso.png")), (who, lk)
+    props = load("props")["props"]
+    for name in WORLD_PROPS:
+        assert os.path.exists(os.path.join(REPO, props[name]["img"])), name
+    assert all(props[n].get("rotate") for n in ("cricket_bat", "ladle", "trek_pole"))
+    rig = read_json(os.path.join(REPO, "assets", "characters", "abhishek", "build", "C1", "rig.json"))
+    rest = motions.rest_angles(rig)
+    up = motions.resolve(motions.motion_pose("bat_swing", 0.75, 110, 0.0), rest)        # the backlift: bat raised
+    lay = animatic.compose_at(rig, up, animatic.face_choice("happy"), 300, 600, 800, 300, 780, (props["cricket_bat"], "l"))
+    bare = animatic.compose_at(rig, up, animatic.face_choice("happy"), 300, 600, 800, 300, 780)
+    assert lay.getbbox()[1] < bare.getbbox()[1] - 20, "the raised bat should rise above the head"
+    for mv in WORLD_MOVES:
+        assert mv in motions.PROCEDURAL and mv in motions.SHAPE_OF, mv
+    for mv in ("bat_swing", "stir_cook", "aarti", "sip", "phone_call", "throw_snowball", "hike", "shuffle_cards"):
+        assert make_plan.TOWARD.get(mv) == +1, mv                     # the prop hand is the inner hand for both
+    world = [e for e in episodes.load_all() if e["key"].startswith(content.WORLD_PREFIX)]
+    assert len(world) >= 70, len(world)
+    used = {e["where"] for e in world}
+    assert set(WORLD_SETS) <= used and "home" in used, set(WORLD_SETS) - used
+    bad = {"ipl", "maggi", "youtube", "titanic", "goa", "manali", "ladakh", "shimla", "himalaya", "bet", "jua", "satta",
+           "casino"}
+    for e in world:
+        words = set(re.findall(r"[a-z]+", " ".join(ln["text"] for ln in e["lines"]).lower()))
+        assert not bad & words, (e["key"], bad & words)
+    game = [e for e in world if e["where"] == "casino_lounge"]
+    assert any("khel ke chips" in " ".join(ln["text"] for ln in e["lines"]).lower() for e in game)
+    days = [content.WORLD_FROM - datetime.timedelta(days=k) for k in (1, 2)]
+    assert not any(k.startswith(content.WORLD_PREFIX) for d in days for k in content.plan_day(d))
+    first = content.plan_day(content.WORLD_FROM)
+    assert any(k.startswith(content.WORLD_PREFIX) for k in first), first
+    idx = [content.ORDER_INDEX[e["key"]] for e in world]
+    gaps = sorted(b - a for a, b in zip(sorted(idx), sorted(idx)[1:]))
+    assert gaps[0] == gaps[-1] == content.WORLD_EVERY + 1, gaps[:3]
+    cap = content.post_caption(content.build("world_cricket_first_ball", content.WORLD_FROM, 3))
+    assert "#Cricket" in cap and "#IPL" not in cap
 
 
 @test

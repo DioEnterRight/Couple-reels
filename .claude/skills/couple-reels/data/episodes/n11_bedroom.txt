@@ -1,0 +1,52 @@
+# The wide world - Abhishek's room at his family home, in the day: alarm, pillow fight, packing (casual looks).
+# Family-friendly: a visit, a wake-up call for a trip, a messy room - never a shared night.
+
+= world_room_alarm | Alarm teen baar | bedroom | C2
+V hook h=alarm_clock: Abhishek, utho! Aunty ne bheja hai. Alarm teen baar baj chuka. | Alarm teen baar
+A neutral/pout m=sleepy_nod: Paanch minute aur.
+V teasing/laugh: Ye paanch minute ek ghante se chal rahe hain.
+A p shy/laugh m=yawn_stretch: Main sapne mein trip pe pahunch gaya tha.
+V p laugh/teasing: Aur sapne mein train bhi pakdi?
+A s love/smile: Sapne mein tum chai laayi thi.
+V cta: Alarm ke baad kitni der mein uthte ho? Comment karo! | Alarm ke baad?
+V btn love/laugh: Chai laayi hoon. Asli wali. Ab utho.
+
+= world_room_pillow_fight | Takiye ki ladai | bedroom | C1
+A hook h=pillow m=pillow_fight: Vidhi, takiye ki ladai! Taiyaar ho jao! | Pillow fight
+V surprised/laugh: Abhishek! Mere baal kharab ho gaye!
+A p proud/laugh: Ek zero. Champion yahan hai.
+V p determined/teasing h=pillow m=pillow_fight: Champion ko dikhati hoon!
+A shy/laugh: Ruko, ruko! Takiya phat gaya! Rui har jagah!
+V s love/laugh: Ab dono saaf karenge. Champion bhi.
+V cta: Bachpan mein pillow fight kiske saath karte the? Comment karo! | Pillow fight kiske saath?
+A btn laugh/love: Saaf kar diya. Bas ek takiya kam ho gaya.
+
+= world_room_messy | Kamra dekho | bedroom | C2
+V hook: Abhishek, ye tumhara kamra hai ya kabaadi ki dukaan? | Kamra dekho
+A shy/surprised: Ye organised mess hai. Mujhe sab pata hai kahan hai.
+V p teasing/laugh: Achha? Toh mera gift kahan hai? Jo pichhle mahine diya tha.
+A p surprised/shy m=facepalm: Wo... sambhaal ke rakha hai. Kahin.
+V laugh/love: Takiye ke neeche hai. Maine dekh liya.
+A s love/smile: Dekha? Sabse safe jagah. Sapnon ke paas.
+V cta: Tumhara kamra organised hai ya organised mess? Comment karo! | Kamra kaisa hai?
+V btn teasing/laugh: Line se kamra saaf nahi hoga. Jhaadu uthao.
+
+= world_room_packing | Trip ki packing | bedroom | C1
+V hook h=backpack: Abhishek, kal trip hai. Bag mein sirf chips? | Trip ki packing
+A proud/smile: Zaroori cheezein. Chips, charger, aur chips.
+V p teasing/laugh: Kapde? Toothbrush?
+A p shy/surprised: Wo... wahan mil jaayenge?
+V laugh/love: Chalo, main list banati hoon. Tum bas haan bolo.
+A s love/smile: Haan. Haan. Aur haan. Tum list, main chips.
+V cta: Trip ki packing aakhri raat ko kaun karta hai? Comment karo! | Aakhri raat packing?
+A btn proud/laugh: Bag pack. Chips teen packet. Kapde ek.
+
+= world_room_laptop | Sunday ko bhi kaam | bedroom | C2
+V hook: Abhishek, Sunday hai. Laptop band karo! | Sunday ko bhi kaam
+A neutral/shy h=laptop m=type_laptop: Bas ek mail. Paanch minute.
+V p teasing/laugh: Ye teesra paanch minute hai.
+A p shy/laugh: Boss ka mail tha. Urgent.
+V pout/love: Aur main? Main urgent nahi?
+A s love/smile h=-: Laptop band. Tum sabse urgent ho.
+V cta: Chhutti ke din kaam karna sahi hai? Comment karo! | Chhutti pe kaam?
+V btn love/laugh: Ab chalo. Chai aur movie. Phone bhi band.

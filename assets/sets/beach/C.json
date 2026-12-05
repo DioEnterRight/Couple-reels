@@ -1,0 +1,134 @@
+{
+ "name": "beach",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_sea_back.png",
+   "p00": [
+    -45,
+    30,
+    16
+   ],
+   "p10": [
+    45,
+    30,
+    16
+   ],
+   "p01": [
+    -45,
+    30,
+    -6
+   ],
+   "order": 30
+  },
+  {
+   "img": "assets/sets/tex/w_sand.png",
+   "p00": [
+    -20,
+    30,
+    0.0
+   ],
+   "p10": [
+    20,
+    30,
+    0.0
+   ],
+   "p01": [
+    -20,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_palm_a.png",
+   "x": -5.5,
+   "y": 5.0,
+   "h": 5.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_palm_b.png",
+   "x": 6.0,
+   "y": 6.5,
+   "h": 5.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_palm_a.png",
+   "x": -9.0,
+   "y": 11.0,
+   "h": 5.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_umbrella.png",
+   "x": 3.2,
+   "y": 2.4,
+   "h": 2.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_deck_chair.png",
+   "x": 3.6,
+   "y": 2.0,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_deck_chair_2.png",
+   "x": 2.4,
+   "y": 2.6,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_beach_shack.png",
+   "x": -4.0,
+   "y": 9.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -9,
+    -4.5
+   ],
+   "y": [
+    8,
+    16
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    4.5,
+    9
+   ],
+   "y": [
+    9,
+    16
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

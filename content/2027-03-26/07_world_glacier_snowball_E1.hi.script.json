@@ -1,0 +1,177 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_glacier_snowball",
+  "post_date": "2027-03-26",
+  "video_id": "2027-03-26-world_glacier_snowball-E1",
+  "title": "Barf ki ladai",
+  "beats": [
+    {
+      "line": "विधि, बचो! बर्फ़ का गोला आ रहा है!",
+      "caption": "Vidhi, bacho! Barf ka gola aa raha hai!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "throw_snowball",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Snowball fight",
+      "set": "glacier",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "snowball"
+      }
+    },
+    {
+      "line": "अभिषेक! मेरी टोपी में बर्फ़ चली गई!",
+      "caption": "Abhishek! Meri topi mein barf chali gayi!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "एक ज़ीरो। मैं आगे।",
+      "caption": "Ek zero. Main aage.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अभी देखो। दो एक!",
+      "caption": "Abhi dekho. Do ek!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "throw_snowball",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true,
+      "hold": {
+        "vidhi": "snowball"
+      }
+    },
+    {
+      "line": "सीधा चश्मे पे! कुछ नहीं दिख रहा।",
+      "caption": "Seedha chashme pe! Kuch nahi dikh raha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "रुको, मैं साफ़ करती हूँ। अब बराबर।",
+      "caption": "Ruko, main saaf karti hoon. Ab barabar.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "बर्फ़ में कभी स्नोबॉल फ़ाइट की है? कमेंट करो!",
+      "caption": "Barf mein kabhi snowball fight ki hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Snowball fight?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "बराबर? तीन दो!",
+      "caption": "Barabar? Teen do!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "throw_snowball",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "W1"
+}

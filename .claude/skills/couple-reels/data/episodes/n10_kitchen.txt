@@ -1,0 +1,51 @@
+# The wide world - the home kitchen: cooking, chai, thali, dishes (casual looks).
+
+= world_kitchen_chef | Chef Abhishek | kitchen | C1
+A hook h=ladle m=stir_cook: Vidhi, aaj khana main banaunga. Dal chawal. | Chef Abhishek
+V surprised/teasing: Tum? Kitchen mein? Gas jalana aata hai?
+A p proud/laugh: Video dekh ke seekha hai. Bas namak kitna, ye nahi pata.
+V p laugh/teasing: Toh chakh ke dekho.
+A shy/surprised m=taste: Mmm. Thoda zyada. Bahut zyada.
+V s love/smile: Paani daalo. Dal bach jaayegi. Tum bhi.
+V cta: Tumhare ghar mein khana kaun banata hai? Comment karo! | Khana kaun banata?
+A btn proud/laugh: Dal bach gayi. Ab soup hai. Naya dish.
+
+= world_kitchen_chai | Adrak wali chai | kitchen | C2
+V hook: Abhishek, chai bana do na. Adrak wali. | Adrak wali chai
+A proud/smile h=ladle m=stir_cook: Abhi lo. Main chai ka expert hoon.
+V teasing/laugh: Doodh ubal raha hai! Dekho!
+A p surprised/laugh m=wipe_sweat: Ubal gaya! Gas band karo!
+V p laugh/teasing: Expert ji, chai kahan hai?
+A s shy/love: Chai ki jagah kitchen saaf kar deta hoon. Pyaar se.
+V cta: Chai banate waqt doodh kiska ubalta hai? Comment karo! | Doodh kiska ubla?
+V btn love/laugh h=chai_cup m=sip: Chai maine bana li. Kitchen tum saaf karo. Deal.
+
+= world_kitchen_thali | Ghar ki thali | kitchen | C1
+V hook h=food_thali: Abhishek, dekho, poori thali maine sajayi. | Ghar ki thali
+A surprised/love: Wah! Dal, sabzi, raita, roti, aur kheer bhi!
+V proud/smile: Aaj tumhara din hai. Promotion ki khushi mein.
+A p shy/love: Promotion? Mujhe toh mila nahi.
+V p laugh/teasing: Mil jaayega. Thali advance mein hai.
+A s love/smile m=hand_heart: Itni achhi thali ke baad boss ko bhi dena padega.
+V cta: Tumhari favourite ghar ki thali mein kya hota hai? Comment karo! | Favourite thali?
+A btn proud/laugh: Promotion mil gaya. Ghar mein. Head chef ka.
+
+= world_kitchen_dishes | Bartan ki duty | kitchen | C2
+A hook: Vidhi, khana tumne banaya, toh bartan main dho dunga. | Bartan ki duty
+V surprised/love: Sach mein? Itne achhe kab se ho gaye?
+A p proud/teasing: Hamesha se. Bas aaj dikh raha hai.
+V p laugh/teasing: Sink mein bartan ka pahaad hai.
+A shy/surprised m=wipe_sweat: Pahaad? Ye toh trek ho gaya.
+V s love/smile: Chalo, main sukhati hoon. Tum dho. Team work.
+V cta: Ghar mein bartan kaun dhota hai? Comment karo! | Bartan kaun dhota?
+A btn laugh/love: Team work. Tum sukhao, main gaana gaata hoon.
+
+= world_kitchen_coffee | Subah ki coffee | kitchen | C1
+V hook h=coffee_mug m=sip: Abhishek, coffee pi lo. Phir baat karna. | Subah ki coffee
+A neutral/smile m=sleepy_nod: Main... jaag raha hoon.
+V teasing/laugh: Tumne ulti chappal pehni hai.
+A p shy/surprised: Ye naya fashion hai.
+V p laugh/teasing: Aur shirt bhi ulti.
+A s love/smile: Coffee do. Duniya seedhi ho jaayegi.
+V cta: Subah coffee ke bina kaun nahi uthta? Comment karo! | Coffee ke bina?
+A btn proud/laugh h=coffee_mug m=sip: Ab sab seedha hai. Bas chappal abhi bhi ulti.

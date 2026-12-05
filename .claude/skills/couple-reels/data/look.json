@@ -485,6 +485,398 @@
         "#7EC3F0",
         "#FFC93C"
       ]
+    },
+    "cricket_ground": {
+      "grade": {
+        "contrast": 1.05,
+        "saturation": 1.12,
+        "warmth": 0.03,
+        "shadow_tint": [
+          0,
+          6,
+          12
+        ],
+        "lift": 8
+      },
+      "glow": 0.2,
+      "vignette": 0.12,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          3
+        ]
+      ],
+      "palette": [
+        "#2B59C3",
+        "#FF7A3D",
+        "#6CBF5A",
+        "#FFFFFF"
+      ]
+    },
+    "football_ground": {
+      "grade": {
+        "contrast": 1.05,
+        "saturation": 1.12,
+        "warmth": 0.02,
+        "shadow_tint": [
+          0,
+          6,
+          12
+        ],
+        "lift": 8
+      },
+      "glow": 0.2,
+      "vignette": 0.12,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          3
+        ]
+      ],
+      "palette": [
+        "#2B59C3",
+        "#FF7A3D",
+        "#6CBF5A",
+        "#FFFFFF"
+      ]
+    },
+    "stadium_stands": {
+      "grade": {
+        "contrast": 1.08,
+        "saturation": 1.12,
+        "warmth": 0.0,
+        "shadow_tint": [
+          0,
+          4,
+          16
+        ],
+        "lift": 6
+      },
+      "glow": 0.35,
+      "vignette": 0.22,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          8
+        ]
+      ],
+      "palette": [
+        "#2B59C3",
+        "#FF7A3D",
+        "#FFF6D6",
+        "#5DBB63"
+      ]
+    },
+    "beach": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.15,
+        "warmth": 0.06,
+        "shadow_tint": [
+          0,
+          8,
+          12
+        ],
+        "lift": 10
+      },
+      "glow": 0.25,
+      "vignette": 0.1,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          4
+        ]
+      ],
+      "palette": [
+        "#5BC0EB",
+        "#F2DDB0",
+        "#E63946",
+        "#6DAF4B"
+      ]
+    },
+    "cruise_deck": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.12,
+        "warmth": 0.04,
+        "shadow_tint": [
+          0,
+          8,
+          14
+        ],
+        "lift": 10
+      },
+      "glow": 0.22,
+      "vignette": 0.1,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          4
+        ]
+      ],
+      "palette": [
+        "#2E8FC7",
+        "#FFFFFF",
+        "#FF7A3D",
+        "#C98B5A"
+      ]
+    },
+    "bus_stop": {
+      "grade": {
+        "contrast": 1.03,
+        "saturation": 1.06,
+        "warmth": 0.03,
+        "shadow_tint": [
+          0,
+          4,
+          10
+        ],
+        "lift": 8
+      },
+      "glow": 0.15,
+      "vignette": 0.14,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          2
+        ]
+      ],
+      "palette": [
+        "#FFB238",
+        "#E63946",
+        "#8FD3FF",
+        "#B8A68E"
+      ]
+    },
+    "road_trip": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.1,
+        "warmth": 0.04,
+        "shadow_tint": [
+          0,
+          6,
+          12
+        ],
+        "lift": 10
+      },
+      "glow": 0.2,
+      "vignette": 0.12,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          3
+        ]
+      ],
+      "palette": [
+        "#E63946",
+        "#FF7A3D",
+        "#7C9AC4",
+        "#5F8E5A"
+      ]
+    },
+    "mountain_trail": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.08,
+        "warmth": -0.02,
+        "shadow_tint": [
+          0,
+          8,
+          16
+        ],
+        "lift": 10
+      },
+      "glow": 0.2,
+      "vignette": 0.12,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          3
+        ]
+      ],
+      "palette": [
+        "#2F6B4F",
+        "#FFFFFF",
+        "#7C9AC4",
+        "#E63946"
+      ]
+    },
+    "glacier": {
+      "grade": {
+        "contrast": 1.03,
+        "saturation": 1.0,
+        "warmth": -0.06,
+        "shadow_tint": [
+          0,
+          10,
+          20
+        ],
+        "lift": 12
+      },
+      "glow": 0.3,
+      "vignette": 0.1,
+      "decor": [],
+      "particles": [
+        [
+          "snow",
+          14
+        ]
+      ],
+      "palette": [
+        "#FFFFFF",
+        "#CFEFFC",
+        "#7C9AC4",
+        "#FF7A3D"
+      ]
+    },
+    "kitchen": {
+      "grade": {
+        "contrast": 1.03,
+        "saturation": 1.06,
+        "warmth": 0.05,
+        "shadow_tint": [
+          10,
+          4,
+          0
+        ],
+        "lift": 10
+      },
+      "glow": 0.2,
+      "vignette": 0.16,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          2
+        ]
+      ],
+      "palette": [
+        "#7FB7A4",
+        "#FFF3DC",
+        "#E63946",
+        "#FFC93C"
+      ]
+    },
+    "bedroom": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.04,
+        "warmth": 0.05,
+        "shadow_tint": [
+          8,
+          0,
+          14
+        ],
+        "lift": 8
+      },
+      "glow": 0.35,
+      "vignette": 0.22,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          6
+        ]
+      ],
+      "palette": [
+        "#C9C2E8",
+        "#E8A0A8",
+        "#FFE29A",
+        "#3B2F6E"
+      ]
+    },
+    "prayer_room": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.1,
+        "warmth": 0.1,
+        "shadow_tint": [
+          12,
+          4,
+          0
+        ],
+        "lift": 10
+      },
+      "glow": 0.4,
+      "vignette": 0.2,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          6
+        ]
+      ],
+      "palette": [
+        "#FFB238",
+        "#F39C1F",
+        "#E63946",
+        "#FFE9C7"
+      ]
+    },
+    "office": {
+      "grade": {
+        "contrast": 1.02,
+        "saturation": 1.02,
+        "warmth": 0.0,
+        "shadow_tint": [
+          0,
+          4,
+          10
+        ],
+        "lift": 10
+      },
+      "glow": 0.15,
+      "vignette": 0.12,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          2
+        ]
+      ],
+      "palette": [
+        "#2B59C3",
+        "#EEF2F7",
+        "#5FA35A",
+        "#FFE066"
+      ]
+    },
+    "casino_lounge": {
+      "grade": {
+        "contrast": 1.08,
+        "saturation": 1.12,
+        "warmth": 0.06,
+        "shadow_tint": [
+          10,
+          0,
+          10
+        ],
+        "lift": 6
+      },
+      "glow": 0.4,
+      "vignette": 0.24,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          10
+        ]
+      ],
+      "palette": [
+        "#5A1420",
+        "#E3B94F",
+        "#FF5FA2",
+        "#1E6B46"
+      ]
     }
   },
   "outfits": {

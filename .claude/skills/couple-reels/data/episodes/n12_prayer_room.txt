@@ -1,0 +1,51 @@
+# The wide world - the home mandir with Ganpati ji's murti: aarti, diya, modak, rangoli (festive / casual looks).
+# Always respectful: the gentle humour is only ever about the couple - never about the murti, the puja or the prasad.
+
+= world_mandir_aarti | Shaam ki aarti | prayer_room | F1
+V hook h=aarti_thali m=aarti: Abhishek, aarti ka samay hai. Ghanti tum bajao. | Shaam ki aarti
+A smile/love: Haan. Aaj main bhi poori aarti gaaunga.
+V surprised/smile: Poori? Tumhe yaad hai?
+A p shy/smile: Aadhi yaad hai. Aadhi tumhare saath gaa lunga.
+V s love/smile: Bhagwan ke saamne saath gaana hi sabse sundar hai.
+A love/smile m=pray: Ganpati Bappa sabko khush rakhein.
+V cta: Tumhare ghar mein aarti kaun karta hai? Comment karo! | Ghar ki aarti?
+V btn love/smile m=namaste: Ganpati Bappa Morya!
+
+= world_mandir_modak | Ghar ke modak | prayer_room | F1
+A hook h=modak_plate: Vidhi, dekho, maine modak banaye. Pehli baar. | Ghar ke modak
+V surprised/love: Tumne? Kitne sundar bane hain!
+A p proud/shy: Teen toot gaye. Ye paanch bache.
+V p laugh/smile: Toote wale kahan gaye?
+A shy/smile: Alag rakh diye. Pehle bhog, phir baaki sab.
+V s love/smile: Bilkul. Pehle Ganpati ji ko bhog, phir prasad sabko.
+V cta: Tumhara favourite prasad kaunsa hai? Comment karo! | Favourite prasad?
+V btn love/smile m=namaste: Agle saal hum dono milke banayenge.
+
+= world_mandir_wish | Kya maanga | prayer_room | F1
+V hook m=pray: Abhishek, tumne Bappa se kya maanga? | Kya maanga?
+A shy/smile: Batane se poora nahi hota.
+V pout/teasing: Thoda sa bata do. Ek shabd.
+A p love/shy: Ek shabd? Tum.
+V p shy/love: Aur kya maanga?
+A s love/smile m=namaste: Ki tum hamesha aise hi muskurati raho.
+V cta: Bhagwan se tum sabse pehle kya maangte ho? Comment karo! | Sabse pehle kya maanga?
+V btn love/shy m=pray: Maine bhi wahi maanga. Tumhare liye.
+
+= world_mandir_diya | Diya jalao | prayer_room | C2
+A hook h=diya: Vidhi, aaj diya main jalaunga. Meri baari. | Diya jalao
+V smile/love: Dhyaan se. Hawa tez hai, khidki band karo.
+A p proud/smile: Ho gaya. Dekho, kitni pyaari roshni hai.
+V s love/smile: Ghar mein diya jalta hai toh mann bhi shaant ho jaata hai.
+A love/smile: Aur tum saath ho toh dil bhi.
+V cta: Tumhare ghar mein roz diya kaun jalata hai? Comment karo! | Roz diya kaun?
+V btn love/smile m=namaste: Roz shaam ko. Hum dono. Pakka?
+
+= world_mandir_rangoli | Phoolon ki rangoli | prayer_room | F1
+V hook: Abhishek, mandir ke saamne rangoli banate hain. Phoolon wali. | Phoolon ki rangoli
+A excited/smile: Main gende ke phool laata hoon.
+V proud/smile: Main design banati hoon. Tum rang bharo.
+A p shy/laugh: Mera rang line ke bahar chala gaya.
+V p love/laugh: Koi baat nahi. Bappa ko pyaar dikhta hai, line nahi.
+A s love/smile m=namaste: Toh ye rangoli sabse pyaari hai.
+V cta: Tum rangoli mein design banate ho ya rang bharte ho? Comment karo! | Rangoli mein kya karte ho?
+A btn proud/smile: Agli baar line ke andar. Promise.

@@ -133,6 +133,11 @@ Hands: every hand is drawn in six shapes (`art/chibi/kit.py` hand_layer shape=op
 `kit.save()` writes `hand_l_relax.png` ... next to each hand automatically. Everyday (`art/sets/everyday.py`): sets
 chai_tapri, park + 14 hand props; `python3 art/sets/build_sets.py everyday`.
 
+The wide world (`art/sets/world_out.py`, `art/sets/world_in.py`): sets cricket_ground, football_ground, stadium_stands,
+beach, cruise_deck, bus_stop, road_trip, mountain_trail, glacier, kitchen, bedroom, prayer_room, office, casino_lounge
+and 25 hand props; looks W1 B1 O1 S1. Rebuild: `python3 art/sets/build_sets.py world hand_props` and
+`python3 art/chibi/vidhi.py W1 B1 O1 S1` (same for abhishek.py), then `tools/prep_assets.py`.
+
 Festivals (`art/sets/festive.py`): sets home, christmas_home, kite_terrace, holi_gali, party_terrace, eid_lane and the
 festive hand props; looks X1 N1 F1 R1 H1 D1 in `vidhi.py` / `abhishek.py`. Rebuild: `python3 art/sets/build_sets.py
 home christmas kite holi party eid` and `python3 art/chibi/vidhi.py X1 N1 F1 R1 H1 D1` (same for abhishek.py), then

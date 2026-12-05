@@ -81,7 +81,7 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
         x, z, _, _, _ = part_xform(rig, pose, wb, p)
         return x, z
 
-    hold_at, hold_xy = None, None
+    hold_at, hold_xy, hold_ang = None, None, None
     if held:
         meta, inner = held
         hands = {p["name"][:6]: p for p in rig["parts"] if p["name"] in shown_hands}
@@ -90,6 +90,7 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
             hold_xy, hold_at = ((ax + bx_) / 2, (az + bz_) / 2), "upper_arm_r"
         elif "hand_" + inner in hands:
             hold_xy, hold_at = centre(hands["hand_" + inner]), "hand_" + inner
+            hold_ang = part_xform(rig, pose, wb, hands["hand_" + inner])[2]
 
     def draw_prop():
         meta = held[0]
@@ -102,6 +103,14 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
         if meta.get("points") and held[1] == "r":      # drawn pointing at the partner on the right: she points it left
             im = im.transpose(Image.FLIP_LEFT_RIGHT)
             gx = 1.0 - gx
+        if meta.get("rotate") and hold_ang is not None:   # a bat / ladle / pole turns with the hand around the grip
+            a = (hold_ang + meta.get("rot0", 0.0)) * (1 if flip > 0 else -1)
+            dx, dy = (gx - 0.5) * im.width, (gy - 0.5) * im.height
+            im = im.rotate(a, resample=Image.BICUBIC, expand=True)
+            c, s_ = math.cos(math.radians(a)), math.sin(math.radians(a))
+            px, py = im.width / 2 + dx * c + dy * s_, im.height / 2 - dx * s_ + dy * c
+            layer.alpha_composite(im, (int(round(X - px)), int(round(Y - py))))
+            return
         layer.alpha_composite(im, (int(round(X - gx * im.width)), int(round(Y - gy * im.height))))
 
     for p in rig["parts"]:

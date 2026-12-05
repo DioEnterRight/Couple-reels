@@ -1,0 +1,51 @@
+# The wide world - in the stands at a big T20 / league match (sporty look S1). No real league, team or stadium.
+
+= world_stands_wave | Stadium wave | stadium_stands | S1
+V hook m=fan_cheer: Abhishek, wave aa rahi hai! Haath upar! | Stadium wave
+A surprised/smile: Kaunsi wave?
+V p laugh/teasing m=cheer_jump: Haath upar! Poora stadium kar raha hai.
+A p shy/laugh m=fan_cheer: Main late utha. Ab wave mujhse shuru ho gayi.
+V laugh/love: Tumne nayi wave shuru kar di. Ulti.
+A s proud/love: Main trend shuru karta hoon. Follow nahi.
+V cta: Stadium mein wave kiya hai kabhi? Comment karo! | Wave kiya hai?
+V btn laugh/shy: Peeche wale uncle bhi tumhari ulti wave mein aa gaye.
+
+= world_stands_big_screen | Big screen pe hum | stadium_stands | S1
+A hook: Vidhi, big screen dekho! Hum dono dikh rahe hain! | Big screen pe hum
+V surprised/shy: Arre! Ab kya karein?
+A p teasing/laugh: Dil bana do. Sab yahi karte hain.
+V p shy/love m=hand_heart: Aise?
+A love/smile m=hand_heart: Aur aise. Ab poora dil.
+V s love/shy: Poora stadium taali baja raha hai.
+V cta: Kabhi big screen pe aaye ho? Comment karo! | Big screen moment?
+A btn proud/laugh: Camera wale bhaiya ne bhi taali bajayi. Maine dekha.
+
+= world_stands_popcorn | Popcorn chor | stadium_stands | S1
+V hook h=popcorn_tub m=eat_popcorn: Abhishek, match dekh rahe ho ya mera popcorn? | Popcorn chor
+A shy/surprised: Dono. Ek aankh match pe, ek popcorn pe.
+V teasing/laugh: Aur haath?
+A p proud/laugh: Haath popcorn pe hai. Score karna hai.
+V p laugh/teasing: Popcorn khatam. Ab score kaun karega?
+A s love/smile: Main naya laata hoon. Bada wala. Tumhare liye.
+V cta: Match mein tumhara favourite snack kya hai? Comment karo! | Match snack?
+A btn shy/laugh: Laane gaya, wicket gir gaya. Main miss.
+
+= world_stands_lucky_spot | Lucky jagah | stadium_stands | S1
+A hook: Vidhi, hilna mat! Tum jab se aise khadi ho, chakke lag rahe hain. | Lucky jagah
+V surprised/laugh: Mera pair so gaya hai, Abhishek.
+A p determined/teasing: Pair so jaaye. Team jeetni chahiye.
+V p pout/laugh: Aur main?
+A love/shy: Tum toh pehle se jeet chuki ho. Mujhe.
+V s shy/love: Theek hai. Par match ke baad chai tum laoge.
+V cta: Match mein tumhara koi totka hai? Comment karo! | Match totka?
+V btn laugh/teasing m=cheer_jump: Jeet gaye! Ab pair bhi jaag gaya.
+
+= world_stands_foam_finger | Number one ungli | stadium_stands | S1
+V hook h=foam_finger m=fan_cheer: Dekho, maine kya liya! Number one ungli! | Foam finger
+A surprised/laugh: Ye ungli tumhare haath se badi hai.
+V proud/teasing: Isliye toh liya. Team ko dikhna chahiye.
+A p teasing/laugh: Team ko ya camera ko?
+V p shy/laugh: Dono. Camera mein aaye toh reel banegi.
+A s love/smile h=phone m=selfie: Toh selfie lete hain. Ungli bhi aayegi.
+V cta: Stadium jaate ho toh kya le jaate ho? Comment karo! | Stadium kit?
+V btn laugh/proud: Selfie mein sirf ungli aayi. Hum nahi.

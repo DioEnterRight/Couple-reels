@@ -1,0 +1,118 @@
+{
+ "name": "football_ground",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_stands_day_2.png",
+   "p00": [
+    -30,
+    28,
+    12
+   ],
+   "p10": [
+    30,
+    28,
+    12
+   ],
+   "p01": [
+    -30,
+    28,
+    0
+   ],
+   "order": 28
+  },
+  {
+   "img": "assets/sets/tex/w_turf_football.png",
+   "p00": [
+    -20,
+    28,
+    0.0
+   ],
+   "p10": [
+    20,
+    28,
+    0.0
+   ],
+   "p01": [
+    -20,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_goalpost.png",
+   "x": 0.0,
+   "y": 6.0,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_corner_flag.png",
+   "x": -7.0,
+   "y": 4.0,
+   "h": 1.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_corner_flag.png",
+   "x": 7.0,
+   "y": 4.0,
+   "h": 1.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_small_stand.png",
+   "x": -10.0,
+   "y": 14.0,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_boards_fb.png",
+   "x": 6.5,
+   "y": 16.0,
+   "h": 0.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -9,
+    -4
+   ],
+   "y": [
+    9,
+    18
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    4,
+    9
+   ],
+   "y": [
+    9,
+    18
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

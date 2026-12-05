@@ -1,0 +1,102 @@
+{
+ "name": "bus_stop",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_city_back.png",
+   "p00": [
+    -20,
+    14,
+    10
+   ],
+   "p10": [
+    20,
+    14,
+    10
+   ],
+   "p01": [
+    -20,
+    14,
+    0
+   ],
+   "order": 14
+  },
+  {
+   "img": "assets/sets/tex/w_road_city.png",
+   "p00": [
+    -15,
+    14,
+    0.0
+   ],
+   "p10": [
+    15,
+    14,
+    0.0
+   ],
+   "p01": [
+    -15,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_bus_shelter.png",
+   "x": -2.6,
+   "y": 2.2,
+   "h": 2.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_city_bus.png",
+   "x": 3.5,
+   "y": 8.0,
+   "h": 3.1,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/lamp_post_day.png",
+   "x": 4.6,
+   "y": 2.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -8,
+    -4.5
+   ],
+   "y": [
+    2,
+    5
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    4.8,
+    8
+   ],
+   "y": [
+    1.5,
+    4
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

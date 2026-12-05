@@ -28,10 +28,14 @@ CROWD_FOCUS = {"sharp": 2.5, "natural": 1.0, "soft": 0.25}
 # gestures that lift a hand to the face / chest, by the arm they use (rig sides: Abhishek holds props in "l", Vidhi in
 # "r" - the inner hands). With a prop in that hand the prop would sweep over the face: the hands stay on the prop.
 FACE_ARMS = {"facepalm": "r", "whisper": "r", "salute": "r", "shy_smile": "r", "think": "lr", "eat_popcorn": "lr",
-             "cheeks": "lr", "blow_kiss": "lr", "phone": "lr"}
+             "cheeks": "lr", "blow_kiss": "lr", "phone": "lr", "wipe_sweat": "r", "shield_eyes": "r", "rub_hands": "lr",
+             "pray": "lr", "yawn_stretch": "lr", "check_watch": "r"}
 PROP_HAND = {"abhishek": "l", "vidhi": "r"}
 TOWARD = {"couple_sway": +1, "high_five": +1, "look_at_partner": -1, "hold": +1, "hold_talk": +1, "offer": +1, "smell": +1,
-          "blow_kiss": +1, "phone": +1, "hold_up": +1, "fly_kite": +1}
+          "blow_kiss": +1, "phone": +1, "hold_up": +1, "fly_kite": +1,
+          # person moments with the prop hand (bat, ball, ladle, aarti thali, phone, cup, plate, snowball, pole, cards)
+          "bat_swing": +1, "bowl": +1, "kick_ball": +1, "fan_cheer": +1, "stir_cook": +1, "taste": +1, "aarti": +1,
+          "phone_call": +1, "selfie": +1, "throw_snowball": +1, "hike": +1, "shuffle_cards": +1, "sip": +1, "eat_bite": +1}
 GAZE = {"vidhi": "look_right", "abhishek": "look_left"}     # eyes toward the partner (character's right/left)
 END_CARD_S = 2.5          # trailing end card (wide pull-out); 1.2 s when a `button` gag already carries the card
 END_CARD_BUTTON_S = 1.2
@@ -203,7 +207,7 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         if not prop_name or mo.startswith("duet_"):
             return mo
         pm = props[prop_name]
-        if pm["motion"] == "hold_up" and mo not in ("hold_up", "fly_kite"):
+        if pm["motion"] == "hold_up" and mo not in ("hold_up", "fly_kite", "fan_cheer"):
             return "hold_up"
         if mo in ("idle", "talk") or PROP_HAND[who] in FACE_ARMS.get(mo, ""):
             return pm["motion"] if mo == "idle" else pm.get("talk", "hold_talk")

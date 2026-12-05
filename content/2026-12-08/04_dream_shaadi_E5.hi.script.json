@@ -1,0 +1,159 @@
+{
+  "outfit": "E5",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "dream:dream_shaadi",
+  "post_date": "2026-12-08",
+  "video_id": "2026-12-08-dream_shaadi-E5",
+  "title": "Hamari dream shaadi",
+  "beats": [
+    {
+      "line": "सोचो, हमारी शादी कैसी होगी?",
+      "caption": "Socho, hamari shaadi kaisi hogi?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Hamari dream shaadi…",
+      "set": "chai_tapri",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "सिंपल। छोटी सी।",
+      "caption": "Simple. Chhoti si.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.9,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाँ। बस तीन सौ लोग।",
+      "caption": "Haan. Bas teen sau log.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तीन सौ?!",
+      "caption": "Teen sau?!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.6,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "wink"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "और मैं ऐसी दिखूँगी।",
+      "caption": "Aur main aisi dikhungi.",
+      "speaker": "vidhi",
+      "shot": "low_hero",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "surprised"
+      },
+      "duet": "twirl",
+      "card": "reveal",
+      "card_text": "Dream look",
+      "set": "mandap",
+      "move": "arc_reveal",
+      "trans": "spin",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "slowmo": 0.6,
+      "crowd_focus": "sharp",
+      "min_s": 3.6
+    },
+    {
+      "line": "…तीन सौ कम हैं।",
+      "caption": "…Teen sau kam hain.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारी ड्रीम शादी में कितने लोग? कमेंट करो!",
+      "caption": "Tumhari dream shaadi mein kitne log? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kitne log?",
+      "move": "pull_out",
+      "fx": [
+        "fireworks"
+      ],
+      "min_s": 3.0
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "fireworks"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

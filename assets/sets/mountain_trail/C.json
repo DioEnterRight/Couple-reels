@@ -1,0 +1,139 @@
+{
+ "name": "mountain_trail",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_himalaya.png",
+   "p00": [
+    -45,
+    36,
+    18
+   ],
+   "p10": [
+    45,
+    36,
+    18
+   ],
+   "p01": [
+    -45,
+    36,
+    -6
+   ],
+   "order": 36
+  },
+  {
+   "img": "assets/sets/tex/w_trail.png",
+   "p00": [
+    -20,
+    36,
+    0.0
+   ],
+   "p10": [
+    20,
+    36,
+    0.0
+   ],
+   "p01": [
+    -20,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_pine_0.png",
+   "x": -4.5,
+   "y": 3.0,
+   "h": 4.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_pine_1.png",
+   "x": 5.0,
+   "y": 4.0,
+   "h": 4.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_pine_0.png",
+   "x": -7.0,
+   "y": 8.0,
+   "h": 4.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_pine_1.png",
+   "x": 7.5,
+   "y": 10.0,
+   "h": 4.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_pine_0.png",
+   "x": -10,
+   "y": 14,
+   "h": 4.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_pine_1.png",
+   "x": 10,
+   "y": 16,
+   "h": 4.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_prayer_flags.png",
+   "x": 0.0,
+   "y": 6.0,
+   "h": 1.4,
+   "z": 1.6,
+   "anchor": "bottom",
+   "shadow": false
+  },
+  {
+   "img": "assets/sets/props/w_signpost.png",
+   "x": 2.4,
+   "y": 1.8,
+   "h": 2.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_rest_rock.png",
+   "x": -2.6,
+   "y": 1.6,
+   "h": 0.7,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -9,
+    -5
+   ],
+   "y": [
+    8,
+    16
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

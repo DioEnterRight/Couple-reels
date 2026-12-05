@@ -1,0 +1,52 @@
+# The wide world - road trip on a mountain highway: the car, the sports bike, a dhaba (casual looks).
+# Helmets on the bike, slow and safe. No real highway, town or vehicle brand names.
+
+= world_road_map | Kaagaz ka naksha | road_trip | C1
+V hook h=map: Abhishek, network gaya. Ab naksha dekho. | Kaagaz ka naksha
+A surprised/smile: Kaagaz wala naksha? Ye kaise padhte hain?
+V p teasing/laugh: Ulta pakda hai tumne.
+A p shy/laugh: Isliye pahaad neeche dikh rahe the.
+V proud/smile: Main dekhti hoon. Seedha jao, phir daayen.
+A s love/smile m=steer: Tum naksha, main driver. Perfect jodi.
+V cta: Road trip pe raasta kaun dhoondhta hai? Comment karo! | Raasta kaun dhoondhta?
+V btn surprised/laugh: Daayen bola tha. Tum baayen gaye. Phir se!
+
+= world_road_bike | Bike ki sawaari | road_trip | C2
+A hook h=bike_helmet: Vidhi, helmet pehno. Aaj bike se chalenge. | Bike ride
+V excited/smile: Sach mein? Pahaadon tak?
+A p proud/laugh: Haan. Main, tum, aur khula raasta.
+V p teasing/laugh: Aur pichhli baar wala puncture?
+A shy/surprised: Wo raaste ka kasoor tha. Bike ka nahi.
+V s love/smile: Chalo. Par dheere. Hawa ka maza lena hai, darr ka nahi.
+V cta: Bike pe lambi sawaari kiske saath ki hai? Comment karo! | Bike ride kiske saath?
+A btn proud/laugh m=ride_bike: Dheere. Bilkul dheere. Cycle se bhi dheere.
+
+= world_road_playlist | Humara gaana | road_trip | C1
+V hook: Abhishek, gaana main chalaungi. Tumhari playlist mein sirf purane gaane hain. | Road trip playlist
+A proud/smile m=steer: Purane gaane hi asli gaane hain.
+V teasing/laugh: Ek hi gaana teen baar?
+A p shy/laugh: Wo humara gaana hai.
+V p surprised/love: Humara gaana? Kab se?
+A s love/smile: Jab pehli baar tumhe gaadi mein ghar chhoda tha.
+V cta: Road trip ka tumhara favourite gaana kaunsa hai? Comment karo! | Trip ka gaana?
+V btn love/laugh: Chalo, chauthi baar. Humara gaana hai.
+
+= world_road_dhaba | Dhabe pe rukein | road_trip | C2
+A hook: Vidhi, aage dhaba hai. Paranthe aur chai. Rukein? | Dhaba stop
+V excited/smile: Pakka! Bhookh se haalat kharab hai.
+A p proud/laugh: Main chaar paranthe khaunga.
+V p teasing/laugh: Phir gaadi main chalaungi. Tum so jaoge.
+A shy/love: Toh do. Aur ek tumhara bhi khaunga.
+V s love/smile: Mera ek? Bilkul nahi.
+V cta: Road trip pe dhabe ka favourite khana kya hai? Comment karo! | Dhaba favourite?
+A btn proud/laugh h=chai_cup m=sip: Chai aa gayi. Paranthe ka order chaar hi gaya.
+
+= world_road_keys | Chaabi kahan hai | road_trip | C1
+V hook: Abhishek, gaadi ki chaabi kahan hai? | Chaabi gum
+A surprised/shy: Meri jeb mein. Nahi. Tumhare bag mein?
+V pout/teasing: Tumne kaha tha, chaabi tumhari zimmedari.
+A p shy/laugh m=facepalm: Zimmedari yaad thi. Chaabi bhool gaya.
+V p laugh/teasing h=car_keys: Ye lo. Gaadi mein hi lagi thi.
+A s love/smile: Isliye tum meri life ki chaabi ho.
+V cta: Tumhari jodi mein chaabi kaun khota hai? Comment karo! | Chaabi kaun khota?
+V btn teasing/laugh: Line achhi hai. Gaadi ab main chalaungi.

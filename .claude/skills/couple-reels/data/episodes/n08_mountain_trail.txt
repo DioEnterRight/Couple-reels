@@ -1,0 +1,52 @@
+# The wide world - trekking in the snow mountains: pine trail, prayer flags, a tent (mountain look W1).
+# "pahaad / barf wale pahaad" only - no real peak, range, trek or town names. Safety first on every trek.
+
+= world_trek_how_far | Aur kitna door | mountain_trail | W1
+A hook h=trek_pole m=hike: Vidhi, aur kitna? Upar pahunch ke chai milegi na? | Aur kitna door?
+V teasing/laugh: Bas do kilometre.
+A p pout/surprised: Pichhle do kilometre se do kilometre hi bol rahi ho.
+V p laugh/teasing: Motivation hai. Kaam kar raha hai na?
+A shy/smile m=wipe_sweat: Pair kaam nahi kar rahe. Dil kar raha hai.
+V s love/smile m=point_far: Wo dekho. Barf wale pahaad. Bas wahan tak.
+V cta: Trek pe sabse pehle kaun thakta hai? Comment karo! | Kaun thakta hai?
+A btn proud/laugh: Pahaad bhi bol raha hai. Bas do kilometre.
+
+= world_trek_view | Badalon se upar | mountain_trail | W1
+V hook m=point_far: Abhishek, dekho. Badal humse neeche hain! | Badalon se upar
+A surprised/love: Wah. Itna sundar nazara pehle kabhi nahi dekha.
+V proud/smile: Kaha tha na? Mehnat ka phal.
+A p teasing/laugh: Phal kahan hai? Bhookh lagi hai.
+V p laugh/teasing h=backpack: Bag mein noodles hain. Paani garam karo.
+A s love/smile: Badal, pahaad, noodles aur tum. Bas aur kya chahiye.
+V cta: Tumhara sabse sundar pahaad wala nazara kaunsa tha? Comment karo! | Pahaad ka nazara?
+A btn shy/laugh: Ek cheez. Stove neeche bhool aaye.
+
+= world_trek_tent | Tent lagao | mountain_trail | W1
+A hook: Vidhi, tent main lagaunga. Do minute ka kaam hai. | Tent lagao
+V teasing/smile: Do minute? Pakka?
+A p proud/laugh: Video mein dekha hai.
+V p laugh/teasing: Aadha ghanta ho gaya. Tent ab bhi zameen pe hai.
+A shy/pout m=wipe_sweat: Ye tent naya model hai. Instructions ulte hain.
+V s love/smile: Chalo saath mein lagate hain. Ek rassi tum, ek main.
+V cta: Camping mein tent kaun lagata hai? Comment karo! | Tent kaun lagata?
+A btn surprised/laugh: Lag gaya! Bas ulta lag gaya.
+
+= world_trek_stairs | Pahaad ki hawa | mountain_trail | W1
+V hook: Abhishek, dheere chalo. Upar hawa kam hoti hai. | Pahaad ki hawa
+A proud/smile h=trek_pole m=hike: Main fit hoon. Roz seedhiyaan chadhta hoon.
+V teasing/laugh: Roz lift se jaate ho. Mujhe pata hai.
+A p shy/surprised: Lift kharab thi ek din. Tab chadha tha.
+V p laugh/love: Ek din? Wahi tumhari training thi?
+A s love/smile: Training nahi. Tumhare saath chalna hai, bas yahi kaafi hai.
+V cta: Trekking ke liye kya taiyaari karte ho? Comment karo! | Trek ki taiyaari?
+V btn teasing/laugh: Theek hai. Par paani piyo. Har aadhe ghante.
+
+= world_trek_photo_point | Photo point | mountain_trail | W1
+A hook h=camera: Vidhi, us chattan pe khadi ho jao. Perfect photo! | Photo point
+V surprised/pout: Chattan pe? Wo kinare pe hai.
+A p teasing/laugh: Kuch nahi hoga. Main hoon na.
+V p laugh/teasing: Tum yahan neeche ho. Wo wahan upar hai.
+A shy/smile: Theek hai. Photo yahin. Zameen pe. Safe.
+V s love/smile: Ab sahi. Photo baad mein, pehle safety.
+V cta: Trek pe photo ke liye kitna risk lete ho? Comment karo! | Photo ya safety?
+A btn proud/laugh: Photo aayi. Peeche pahaad, aage tum. Best.

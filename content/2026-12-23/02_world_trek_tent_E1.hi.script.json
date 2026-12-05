@@ -1,0 +1,171 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_trek_tent",
+  "post_date": "2026-12-23",
+  "video_id": "2026-12-23-world_trek_tent-E1",
+  "title": "Tent lagao",
+  "beats": [
+    {
+      "line": "विधि, टेंट मैं लगाऊँगा। दो मिनट का काम है।",
+      "caption": "Vidhi, tent main lagaunga. Do minute ka kaam hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Tent lagao",
+      "set": "mountain_trail",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "दो मिनट? पक्का?",
+      "caption": "Do minute? Pakka?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "वीडियो में देखा है।",
+      "caption": "Video mein dekha hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.9,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "आधा घंटा हो गया। टेंट अब भी ज़मीन पे है।",
+      "caption": "Aadha ghanta ho gaya. Tent ab bhi zameen pe hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ये टेंट नया मॉडल है। इंस्ट्रक्शन्स उल्टे हैं।",
+      "caption": "Ye tent naya model hai. Instructions ulte hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "wipe_sweat",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "चलो साथ में लगाते हैं। एक रस्सी तुम, एक मैं।",
+      "caption": "Chalo saath mein lagate hain. Ek rassi tum, ek main.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "कैंपिंग में टेंट कौन लगाता है? कमेंट करो!",
+      "caption": "Camping mein tent kaun lagata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Tent kaun lagata?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "लग गया! बस उल्टा लग गया।",
+      "caption": "Lag gaya! Bas ulta lag gaya.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "W1"
+}

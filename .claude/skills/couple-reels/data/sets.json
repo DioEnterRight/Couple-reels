@@ -116,6 +116,62 @@
     "park": {
       "variant": "C",
       "use": "date life (day): a city park - trees, a fountain, flower beds, a kulfi cart, a bench - walks, ice cream, long talks"
+    },
+    "cricket_ground": {
+      "variant": "C",
+      "use": "a club cricket ground (day): stumps, a sightscreen, a scoreboard, small stands, boundary boards - batting, bowling, 'out ya not out'"
+    },
+    "football_ground": {
+      "variant": "C",
+      "use": "a football turf (day): a goal with a net, corner flags, white lines, a small stand - penalties, goal celebrations"
+    },
+    "stadium_stands": {
+      "variant": "C",
+      "use": "in the stands at a floodlit match (night): a railing, blue and orange seats, the bright field and the far stands - watching a cricket or football match, fan moments"
+    },
+    "beach": {
+      "variant": "C",
+      "use": "a beach (day): sand, the sea, palm trees, an umbrella and deck chairs, a coconut shack - holidays, sunsets, coconut water"
+    },
+    "cruise_deck": {
+      "variant": "C",
+      "use": "a cruise ship deck at sea (day): railing, a pool, deck chairs, lifebuoys, the funnel - the cruise holiday"
+    },
+    "bus_stop": {
+      "variant": "C",
+      "use": "a city bus stop (day): the shelter, a bus pulling in, the road, buildings - commutes, waiting, 'bus chhoot gayi'"
+    },
+    "road_trip": {
+      "variant": "C",
+      "use": "a highway pull-over (day): their red car, a sports bike, hills and far snow peaks, a milestone, a dhaba board - road trips, long drives, bike rides"
+    },
+    "mountain_trail": {
+      "variant": "C",
+      "use": "a Himalayan-style trail (day): pines, snow peaks, prayer flags, a signpost, a rest rock - trekking, the view, 'aur kitna?'"
+    },
+    "glacier": {
+      "variant": "C",
+      "use": "a snowfield under ice peaks (day): a tent, ice blocks, a snowman - snow fights, the cold, the summit"
+    },
+    "kitchen": {
+      "variant": "C",
+      "use": "the home kitchen (day): a stove with a pressure cooker and kettle, a sink, cabinets, a fridge, a spice rack, a small dining table - cooking, chai, 'namak kitna?'"
+    },
+    "bedroom": {
+      "variant": "C",
+      "use": "Abhishek's room at the family home (early morning / evening): a bed, bedside lamps, a wardrobe, fairy lights, a dark window - the alarm before an early trip, packing, a messy room, pillow fights (a visit - never a shared night)"
+    },
+    "prayer_room": {
+      "variant": "C",
+      "use": "the home mandir (day): Ganpati Bappa's murti, diyas, marigold torans, a bell, a rangoli - morning pooja, blessings, aarti (always respectful)"
+    },
+    "office": {
+      "variant": "C",
+      "use": "an open office (day): desks with monitors, plants, a whiteboard, a coffee machine, a city window - work, meetings, appraisals, deadlines"
+    },
+    "casino_lounge": {
+      "variant": "C",
+      "use": "a game lounge on a cruise (night, no brand, play chips only): a card table, a roulette table, light columns, neon - 'beginner's luck', never real betting"
     }
   },
   "inserts": {
@@ -707,6 +763,376 @@
         "dist": 2.0,
         "lens": 38
       }
+    },
+    "cricket_ground/C": {
+      "stumps": {
+        "look": [
+          0.0,
+          1.4,
+          0.5
+        ],
+        "dist": 2.2,
+        "lens": 35
+      },
+      "scoreboard": {
+        "look": [
+          -8.5,
+          20.0,
+          2.2
+        ],
+        "dist": 7.0,
+        "lens": 30
+      },
+      "stands": {
+        "look": [
+          0.0,
+          26.0,
+          4.0
+        ],
+        "dist": 12.0,
+        "lens": 26
+      }
+    },
+    "football_ground/C": {
+      "goal": {
+        "look": [
+          0.0,
+          6.0,
+          1.2
+        ],
+        "dist": 5.5,
+        "lens": 28
+      },
+      "flag": {
+        "look": [
+          -7.0,
+          4.0,
+          0.8
+        ],
+        "dist": 2.4,
+        "lens": 35
+      }
+    },
+    "stadium_stands/C": {
+      "field": {
+        "look": [
+          0.0,
+          30.0,
+          2.0
+        ],
+        "dist": 14.0,
+        "lens": 30
+      },
+      "screen": {
+        "look": [
+          9.6,
+          40.0,
+          8.0
+        ],
+        "dist": 16.0,
+        "lens": 32
+      }
+    },
+    "beach/C": {
+      "sea": {
+        "look": [
+          0.0,
+          30.0,
+          1.5
+        ],
+        "dist": 12.0,
+        "lens": 26
+      },
+      "umbrella": {
+        "look": [
+          3.2,
+          2.4,
+          1.0
+        ],
+        "dist": 3.0,
+        "lens": 32
+      },
+      "shack": {
+        "look": [
+          -4.0,
+          9.0,
+          1.6
+        ],
+        "dist": 5.0,
+        "lens": 30
+      }
+    },
+    "cruise_deck/C": {
+      "sea": {
+        "look": [
+          0.0,
+          30.0,
+          1.5
+        ],
+        "dist": 12.0,
+        "lens": 26
+      },
+      "pool": {
+        "look": [
+          4.0,
+          4.0,
+          0.2
+        ],
+        "dist": 3.5,
+        "lens": 30
+      },
+      "buoy": {
+        "look": [
+          6.5,
+          6.8,
+          0.9
+        ],
+        "dist": 2.4,
+        "lens": 35
+      }
+    },
+    "bus_stop/C": {
+      "bus": {
+        "look": [
+          3.5,
+          8.0,
+          1.5
+        ],
+        "dist": 6.0,
+        "lens": 28
+      },
+      "shelter": {
+        "look": [
+          -2.6,
+          2.2,
+          1.3
+        ],
+        "dist": 3.0,
+        "lens": 32
+      }
+    },
+    "road_trip/C": {
+      "car": {
+        "look": [
+          3.4,
+          3.4,
+          0.8
+        ],
+        "dist": 4.0,
+        "lens": 30
+      },
+      "bike": {
+        "look": [
+          -2.8,
+          2.6,
+          0.6
+        ],
+        "dist": 2.6,
+        "lens": 35
+      },
+      "mountains": {
+        "look": [
+          0.0,
+          34.0,
+          6.0
+        ],
+        "dist": 14.0,
+        "lens": 26
+      }
+    },
+    "mountain_trail/C": {
+      "peaks": {
+        "look": [
+          0.0,
+          36.0,
+          8.0
+        ],
+        "dist": 14.0,
+        "lens": 26
+      },
+      "sign": {
+        "look": [
+          2.4,
+          1.8,
+          1.1
+        ],
+        "dist": 2.4,
+        "lens": 35
+      },
+      "flags": {
+        "look": [
+          0.0,
+          6.0,
+          2.2
+        ],
+        "dist": 4.0,
+        "lens": 30
+      }
+    },
+    "glacier/C": {
+      "peaks": {
+        "look": [
+          0.0,
+          34.0,
+          8.0
+        ],
+        "dist": 14.0,
+        "lens": 26
+      },
+      "snowman": {
+        "look": [
+          -2.6,
+          2.0,
+          0.9
+        ],
+        "dist": 2.6,
+        "lens": 35
+      },
+      "tent": {
+        "look": [
+          3.6,
+          3.6,
+          0.9
+        ],
+        "dist": 3.0,
+        "lens": 32
+      }
+    },
+    "kitchen/C": {
+      "stove": {
+        "look": [
+          -1.3,
+          5.4,
+          1.1
+        ],
+        "dist": 2.4,
+        "lens": 35
+      },
+      "fridge": {
+        "look": [
+          4.6,
+          5.0,
+          1.0
+        ],
+        "dist": 3.0,
+        "lens": 32
+      },
+      "table": {
+        "look": [
+          -3.8,
+          2.6,
+          0.7
+        ],
+        "dist": 2.4,
+        "lens": 35
+      }
+    },
+    "bedroom/C": {
+      "bed": {
+        "look": [
+          -0.2,
+          3.6,
+          0.7
+        ],
+        "dist": 3.0,
+        "lens": 32
+      },
+      "window": {
+        "look": [
+          2.6,
+          6.0,
+          2.2
+        ],
+        "dist": 3.6,
+        "lens": 30
+      }
+    },
+    "prayer_room/C": {
+      "mandir": {
+        "look": [
+          0.0,
+          4.6,
+          1.5
+        ],
+        "dist": 3.0,
+        "lens": 32
+      },
+      "diya": {
+        "look": [
+          -0.65,
+          4.6,
+          1.7
+        ],
+        "dist": 1.6,
+        "lens": 40
+      },
+      "rangoli": {
+        "look": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "dist": 2.6,
+        "lens": 32
+      }
+    },
+    "office/C": {
+      "desk": {
+        "look": [
+          -3.6,
+          2.4,
+          0.9
+        ],
+        "dist": 2.6,
+        "lens": 35
+      },
+      "whiteboard": {
+        "look": [
+          0.0,
+          5.4,
+          1.4
+        ],
+        "dist": 3.0,
+        "lens": 32
+      },
+      "coffee": {
+        "look": [
+          -5.2,
+          1.0,
+          1.0
+        ],
+        "dist": 2.0,
+        "lens": 38
+      }
+    },
+    "casino_lounge/C": {
+      "cards": {
+        "look": [
+          -2.6,
+          2.6,
+          0.5
+        ],
+        "dist": 2.6,
+        "lens": 35
+      },
+      "wheel": {
+        "look": [
+          2.2,
+          3.4,
+          0.9
+        ],
+        "dist": 2.6,
+        "lens": 35
+      },
+      "neon": {
+        "look": [
+          0.0,
+          6.0,
+          3.2
+        ],
+        "dist": 4.5,
+        "lens": 30
+      }
     }
   },
   "looks": {
@@ -757,6 +1183,26 @@
       "vidhi": "mint anarkali with gold embroidery, sheer gold-edged dupatta, gold jhumkas and bangles",
       "abhishek": "off-white pathani kurta, mint embroidered waistcoat, white salwar, tan juttis",
       "use": "Ramzan iftar, Chand Raat, Eid"
+    },
+    "W1": {
+      "vidhi": "teal puffer jacket with quilted seams and a cream collar, charcoal trek pants, brown hiking shoes, maroon knitted beanie with a pompom",
+      "abhishek": "navy puffer jacket with an orange zip, olive cargo trek pants, brown hiking shoes, mustard knitted beanie",
+      "use": "mountains, trek, snow, glacier, a cold road trip"
+    },
+    "B1": {
+      "vidhi": "yellow sleeveless sundress with white flowers, tan sandals, wide-brim straw sun hat with a pink ribbon",
+      "abhishek": "turquoise short-sleeve shirt with white hibiscus flowers, light beige linen trousers, tan sandals",
+      "use": "beach, cruise deck, holidays"
+    },
+    "O1": {
+      "vidhi": "navy blazer over a white blouse, grey formal trousers, black loafers, ID card on a lanyard",
+      "abhishek": "light-blue formal shirt with a navy tie, charcoal trousers, black oxfords, ID card on a lanyard",
+      "use": "office, meetings, the work day"
+    },
+    "S1": {
+      "vidhi": "royal-blue fan jersey with orange panels and a 7 (no team, no logo), white jeans, white sneakers, orange sweatband",
+      "abhishek": "matching royal-blue fan jersey with orange panels and a 10, navy track pants with a white stripe, white sneakers",
+      "use": "cricket and football matches, the stadium, playing sport"
     }
   },
   "relocate": {

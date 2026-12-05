@@ -1,0 +1,152 @@
+{
+ "name": "stadium_stands",
+ "variant": "C",
+ "time_of_day": "night",
+ "kind": "casual",
+ "clear": "#0E1033",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_stadium_field.png",
+   "p00": [
+    -40,
+    40,
+    22
+   ],
+   "p10": [
+    40,
+    40,
+    22
+   ],
+   "p01": [
+    -40,
+    40,
+    -12
+   ],
+   "order": 40
+  },
+  {
+   "img": "assets/sets/tex/w_railing_blue.png",
+   "p00": [
+    -10,
+    1.6,
+    1.1
+   ],
+   "p10": [
+    10,
+    1.6,
+    1.1
+   ],
+   "p01": [
+    -10,
+    1.6,
+    0
+   ],
+   "order": 1.6
+  },
+  {
+   "img": "assets/sets/tex/w_seats.png",
+   "p00": [
+    -10,
+    1.6,
+    0.0
+   ],
+   "p10": [
+    10,
+    1.6,
+    0.0
+   ],
+   "p01": [
+    -10,
+    -6,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [],
+ "glows": [
+  {
+   "p": [
+    -8,
+    30,
+    9.0
+   ],
+   "r": 1.4,
+   "color": "#FFF6D6",
+   "k": 0.6,
+   "flicker": 0.0
+  },
+  {
+   "p": [
+    -4,
+    30,
+    9.0
+   ],
+   "r": 1.4,
+   "color": "#FFF6D6",
+   "k": 0.6,
+   "flicker": 0.0
+  },
+  {
+   "p": [
+    0,
+    30,
+    9.0
+   ],
+   "r": 1.4,
+   "color": "#FFF6D6",
+   "k": 0.6,
+   "flicker": 0.0
+  },
+  {
+   "p": [
+    4,
+    30,
+    9.0
+   ],
+   "r": 1.4,
+   "color": "#FFF6D6",
+   "k": 0.6,
+   "flicker": 0.0
+  },
+  {
+   "p": [
+    8,
+    30,
+    9.0
+   ],
+   "r": 1.4,
+   "color": "#FFF6D6",
+   "k": 0.6,
+   "flicker": 0.0
+  }
+ ],
+ "crowd_zones": [
+  {
+   "x": [
+    -8,
+    -2.0
+   ],
+   "y": [
+    -3.5,
+    1.2
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    2.0,
+    8
+   ],
+   "y": [
+    -3.5,
+    1.2
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

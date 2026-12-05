@@ -17,6 +17,8 @@ import props as PR  # noqa: E402
 import valentine as VA  # noqa: E402
 import festive as FE  # noqa: E402
 import everyday as EV  # noqa: E402
+import world_in as WI  # noqa: E402
+import world_out as WO  # noqa: E402
 from setkit import OUT, REPO  # noqa: E402
 
 _done = {}
@@ -705,10 +707,110 @@ def park(variant="C", tod="day"):
     S.write()
 
 
+# ---------------------------------------------------------------------- the wide world (Dec 2026): world_out / world_in
+def cricket_ground(variant="C", tod="day"):
+    """a club cricket ground (day): stumps, sightscreen, scoreboard, small stands"""
+    S = Set("cricket_ground", variant, tod, kind="casual", clear="#7EC3F0")
+    WO.cricket_ground(S, tex, prop, VA, PR)
+    S.write()
+
+
+def football_ground(variant="C", tod="day"):
+    """a football turf (day): a goal with a net, corner flags, lines, a stand"""
+    S = Set("football_ground", variant, tod, kind="casual", clear="#7EC3F0")
+    WO.football_ground(S, tex, prop, VA, PR)
+    S.write()
+
+
+def stadium_stands(variant="C", tod="night"):
+    """in the stands at a floodlit match (night): railing, seats, the bright field"""
+    S = Set("stadium_stands", variant, tod, kind="casual", clear="#0E1033")
+    WO.stadium_stands(S, tex, prop, VA, PR)
+    S.write()
+
+
+def beach(variant="C", tod="day"):
+    """a beach (day): sand, sea, palms, umbrella, deck chairs, a coconut shack"""
+    S = Set("beach", variant, tod, kind="casual", clear="#7EC3F0")
+    WO.beach(S, tex, prop, VA, PR)
+    S.write()
+
+
+def cruise_deck(variant="C", tod="day"):
+    """a cruise ship deck (day): railing, pool, deck chairs, lifebuoys, the funnel"""
+    S = Set("cruise_deck", variant, tod, kind="casual", clear="#7EC3F0")
+    WO.cruise_deck(S, tex, prop, VA, PR)
+    S.write()
+
+
+def bus_stop(variant="C", tod="day"):
+    """a city bus stop (day): the shelter, a bus pulling in, the road"""
+    S = Set("bus_stop", variant, tod, kind="casual", clear="#7EC3F0")
+    WO.bus_stop(S, tex, prop, VA, PR)
+    S.write()
+
+
+def road_trip(variant="C", tod="day"):
+    """a highway pull-over (day): their car, a sports bike, hills, far snow peaks"""
+    S = Set("road_trip", variant, tod, kind="casual", clear="#7EC3F0")
+    WO.road_trip(S, tex, prop, VA, PR)
+    S.write()
+
+
+def mountain_trail(variant="C", tod="day"):
+    """a Himalayan-style trail (day): pines, snow peaks, prayer flags, signpost"""
+    S = Set("mountain_trail", variant, tod, kind="casual", clear="#7EC3F0")
+    WO.mountain_trail(S, tex, prop, VA, PR)
+    S.write()
+
+
+def glacier(variant="C", tod="day"):
+    """a snowfield under ice peaks (day): tent, ice blocks, a snowman"""
+    S = Set("glacier", variant, tod, kind="casual", clear="#BFE4F7")
+    WO.glacier(S, tex, prop, VA, PR)
+    S.write()
+
+
+def kitchen(variant="C", tod="day"):
+    """their kitchen (day): stove, pressure cooker, fridge, spice rack"""
+    S = Set("kitchen", variant, tod, kind="casual", clear="#f3e6d3")
+    WI.kitchen(S, tex, prop, CA)
+    S.write()
+
+
+def bedroom(variant="C", tod="night"):
+    """their bedroom (night): bed, lamps, wardrobe, fairy lights"""
+    S = Set("bedroom", variant, tod, kind="casual", clear="#1a0f0c")
+    WI.bedroom(S, tex, prop, CA)
+    S.write()
+
+
+def prayer_room(variant="C", tod="day"):
+    """the home mandir (day): Ganpati Bappa's murti, diyas, torans, rangoli"""
+    S = Set("prayer_room", variant, tod, kind="casual", clear="#f3e6d3")
+    WI.prayer_room(S, tex, prop, CA)
+    S.write()
+
+
+def office(variant="C", tod="day"):
+    """an open office (day): desks, monitors, whiteboard, coffee machine"""
+    S = Set("office", variant, tod, kind="casual", clear="#EEF2F7")
+    WI.office(S, tex, prop, CA)
+    S.write()
+
+
+def casino_lounge(variant="C", tod="night"):
+    """a game lounge on a cruise (night): card table, roulette, neon"""
+    S = Set("casino_lounge", variant, tod, kind="casual", clear="#1a0f0c")
+    WI.casino_lounge(S, tex, prop, CA)
+    S.write()
+
+
 def hand_props():
     """the props they hold (rose, bouquet, ring box, chocolates, teddy, kite, pichkari, diya...) -> assets/sets/props/hand/"""
     out = {}
-    for name, (fn, kw) in list(VA.HAND_PROPS.items()) + list(FE.HAND_PROPS.items()) + list(EV.HAND_PROPS.items()):
+    for name, (fn, kw) in (list(VA.HAND_PROPS.items()) + list(FE.HAND_PROPS.items()) + list(EV.HAND_PROPS.items()) +
+                           list(WO.HAND_PROPS.items()) + list(WI.HAND_PROPS.items())):
         sp = fn(**kw)
         path = os.path.join(OUT, "props", "hand", name + ".png")
         if not os.path.exists(path) or REBUILD:
@@ -732,10 +834,11 @@ def main(args):
             ("varmala", lambda: varmala("E4", "day")), ("mandap", lambda: mandap("E5", "night")),
             ("restaurant", restaurant), ("cinema", cinema), ("cinema", cinema_screen), ("boutique", boutique),
             ("valentine rose_garden", rose_garden), ("valentine rooftop", rooftop), ("valentine gift_shop", gift_shop),
-            ("valentine cafe", valentine_cafe), ("valentine festival everyday hand_props", hand_props),
+            ("valentine cafe", valentine_cafe), ("valentine festival everyday world hand_props", hand_props),
             ("festival home", home), ("festival christmas", christmas_home), ("festival kite", kite_terrace),
             ("festival holi", holi_gali), ("festival party", party_terrace), ("festival eid", eid_lane),
-            ("everyday chai_tapri", chai_tapri), ("everyday park", park)]
+            ("everyday chai_tapri", chai_tapri), ("everyday park", park),
+            ("world cricket_ground", cricket_ground), ("world football_ground", football_ground), ("world stadium_stands", stadium_stands), ("world beach", beach), ("world cruise_deck", cruise_deck), ("world bus_stop", bus_stop), ("world road_trip", road_trip), ("world mountain_trail", mountain_trail), ("world glacier", glacier), ("world kitchen", kitchen), ("world bedroom", bedroom), ("world prayer_room", prayer_room), ("world office", office), ("world casino_lounge", casino_lounge)]
     for key, fn in jobs:
         if not only or any(o in key for o in only):
             fn()

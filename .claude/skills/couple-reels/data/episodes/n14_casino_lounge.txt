@@ -1,0 +1,52 @@
+# The wide world - a "game night" theme party in a casino-style lounge (party look N1).
+# Play chips only, games for fun - never real money, never a real bet, never a real casino or brand name.
+
+= world_game_night_chips | Game night chips | casino_lounge | N1
+A hook h=chips_stack: Vidhi, dekho, kitne chips! Aaj main jeetunga. | Game night chips
+V teasing/smile: Ye khel ke chips hain. Asli paisa nahi.
+A p proud/laugh: Haan, par izzat asli hai.
+V p laugh/teasing: Izzat bhi do round mein chali gayi.
+A shy/pout m=facepalm: Ek round aur. Bas.
+V s love/smile: Ek round. Phir mocktail aur dance. Khel sirf mazze ke liye.
+V cta: Game night mein kaunsa game khelte ho? Comment karo! | Game night favourite?
+A btn proud/laugh: Jeet gaya! Teen chips. Bas teen.
+
+= world_game_night_cards | Patte kaun baante | casino_lounge | N1
+V hook h=playing_cards m=shuffle_cards: Abhishek, patte main baantungi. Tum shuffle mein cheating karte ho. | Patte kaun baante?
+A surprised/shy: Main? Kabhi nahi.
+V p teasing/laugh: Toh tumhari aasteen mein ikka kyun hai?
+A p shy/laugh m=facepalm: Wo... wahan apne aap chala gaya.
+V laugh/love: Apne aap? Jaadu hai kya?
+A s love/smile: Jaadu toh tum ho. Har game jeet jaati ho.
+V cta: Patton ke khel mein cheating kaun karta hai? Comment karo! | Cheating kaun karta?
+V btn proud/laugh: Line se nahi jeetoge. Ikka wapas do.
+
+= world_game_night_wheel | Laal ya kaala | casino_lounge | N1
+A hook m=point_far: Vidhi, wo ghoomta pahiya dekho! Laal ya kaala? | Laal ya kaala?
+V teasing/smile: Laal. Tumhari pasand nahi, meri.
+A p proud/laugh: Theek hai. Laal pe saare khel ke chips!
+V p surprised/laugh: Saare? Nakli chips bhi sambhaal ke!
+A shy/laugh m=fan_cheer: Laal aaya! Laal aaya!
+V s love/laugh m=cheer_jump: Dekha? Meri pasand hamesha sahi.
+V cta: Tumhari jodi mein lucky kaun hai? Comment karo! | Lucky kaun?
+A btn love/smile: Sahi. Isliye toh tumhe chuna.
+
+= world_game_night_theme | Theme party | casino_lounge | N1
+V hook h=mocktail m=sip: Abhishek, ye party theme tumne chuni? Sab kitne saje hain! | Theme party
+A proud/smile: Haan. Game night, filmi style. Velvet coat bhi.
+V teasing/laugh: Coat garmi mein? Pasine se bheeg rahe ho.
+A p shy/laugh m=wipe_sweat: Style ke liye kuch bhi.
+V p laugh/love: Style ka paani nikal raha hai.
+A s love/smile: Tum mere saath ho, ye sabse bada style hai.
+V cta: Theme party mein tum kya pehnoge? Comment karo! | Theme party look?
+V btn teasing/laugh: Coat utaaro. Mocktail piyo. Style baad mein.
+
+= world_game_night_dance | Jeet ka dance | casino_lounge | N1
+A hook: Vidhi, maine ek game jeeta! Jeet ka dance banta hai! | Jeet ka dance
+V surprised/laugh: Ek game? Pichhle das haare the.
+A p proud/laugh m=shoulder_shimmy: Das haar, ek jeet. Dance toh jeet pe hota hai.
+V p laugh/teasing: Tumhara hisaab kamaal ka hai.
+A love/smile: Aur tum mere saath dance karogi?
+V s love/shy m=shoulder_shimmy: Ek gaana. Sirf jeet ke liye.
+V cta: Chhoti jeet pe bhi dance karte ho? Comment karo! | Jeet ka dance?
+A btn proud/laugh: Ek gaana. Teen baar. Jeet badi thi.

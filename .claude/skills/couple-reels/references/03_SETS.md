@@ -75,6 +75,30 @@ Restaurant episodes that never mention the restaurant play here (`data/sets.json
 chai_cup, popcorn_tub, samosa_plate, bill_folder, mehendi_cone, jalebi_plate, gulab_jamun_bowl, shopping_bag,
 menu_card, mic, movie_tickets, book, ice_cream, puchka_plate - handed out by the prop director (`data/props.json` auto).
 
+## The wide world (casual sets, variant C) - `art/sets/world_out.py`, `art/sets/world_in.py`
+| set | time | what is in it | look |
+|---|---|---|---|
+| cricket_ground | day | club ground: pitch, stumps, sightscreen, scoreboard, small stands, boundary boards | S1 |
+| football_ground | day | striped turf, goalpost, corner flags, boards, small stands | S1 |
+| stadium_stands | night | the stands at a floodlit T20 / league match: railing, blue and orange seats, the bright field | S1 |
+| beach | day | sand, the sea, palms, an umbrella and deck chairs, a coconut shack | B1 |
+| cruise_deck | day | a ship's deck at sea: railing, a pool, deck chairs, lifebuoys, the funnel | B1 |
+| bus_stop | day | city street: bus shelter, a city bus, shop fronts | C1 / C2 |
+| road_trip | day | mountain highway: the car, a sports bike, milestone, dhaba board, pines | C1 / C2 |
+| mountain_trail | day | pine trail, snow peaks, prayer flags, rest rock, signpost | W1 |
+| glacier | day | a snowfield under ice peaks: a tent, ice blocks, a snowman | W1 |
+| kitchen | day | stove with a pressure cooker and kettle, sink, cabinets, fridge, spice rack, small dining table | C1 / C2 |
+| bedroom | early morning / evening | bed, bedside lamps, wardrobe, fairy lights, dark window (his room at the family home - a visit, never a shared night) | C1 / C2 |
+| prayer_room | day | the home mandir with Ganpati ji's murti, diyas, incense, marigold toran, rangoli | F1 / C2 |
+| office | day | desks with monitors, plants, a whiteboard, a coffee machine, a city window | O1 |
+| casino_lounge | night | game lounge on a cruise: card table, roulette table, light columns, neon (no brand, play chips only) | N1 |
+
+Hand props: cricket_bat, cricket_ball, football, foam_finger (held up), bike_helmet, car_keys, backpack, trek_pole,
+snowball, coconut, beach_ball, mocktail, chips_stack, playing_cards, camera, map, laptop, coffee_mug, office_file, ladle,
+food_thali, aarti_thali, modak_plate, pillow (hugged at the chest), alarm_clock. The bat, ladle and trek pole turn with
+the hand around the grip (`rotate` in `data/props.json`). The prop director knows the new words (bat, football, coffee,
+laptop, thali, aarti, modak, takiya...) and only where they belong. Captions get place tags (`content.PLACE_TAGS`).
+
 ## Festival sets (24 Dec - Apr; casual sets, variant F) - `art/sets/festive.py`
 | set | time | what is in it | look |
 |---|---|---|---|

@@ -1,0 +1,51 @@
+# The wide world - football at a local ground (sporty look S1). No real club, league or player names.
+
+= world_football_penalty | Penalty kick | football_ground | S1
+A hook h=football: Vidhi, penalty hai. Tum goalkeeper. | Penalty shootout
+V determined/teasing: Maar ke dikhao. Ek bhi goal nahi hoga.
+A p proud/laugh m=kick_ball: Ye gaya seedha kone mein!
+V p laugh/teasing m=fan_cheer: Ball toh goalpost ke upar se gayi.
+A shy/pout: Hawa tez thi.
+V s love/smile: Koi baat nahi. Ek aur mauka. Sirf tumhare liye.
+V cta: Football mein tum goal maarte ho ya bachate ho? Comment karo! | Goal ya save?
+A btn proud/laugh: Is baar goal. Bas goalkeeper ne aankhein band ki thi.
+
+= world_football_offside | Offside kya hai | football_ground | S1
+V hook: Abhishek, ye offside kya hota hai? Simple mein samjhao. | Offside samjhao
+A proud/smile: Simple hai. Jab tum mujhse pehle restaurant pahunch jaati ho.
+V surprised/teasing: Toh?
+A p proud/laugh: Toh tum offside. Kyunki order main karta hoon.
+V p laugh/shy m=facepalm: Ye football hai ya tumhari bhookh?
+A s love/smile: Dono. Football ke baad bhookh lagti hai.
+V cta: Offside rule tumhe kisne samjhaya tha? Comment karo! | Offside kisne samjhaya?
+V btn teasing/laugh: Samajh gayi. Aaj bill tum doge. Offside ki penalty.
+
+= world_football_fan_club | Fan number one | football_ground | S1
+V hook m=fan_cheer: Go Abhishek go! Goal maaro! | Fan number one
+A shy/surprised: Vidhi, itna zor se mat cheekho. Sab dekh rahe hain.
+V proud/laugh: Dekhne do. Main tumhare fan club ki president hoon.
+A p teasing/laugh: Fan club mein kitne log hain?
+V p proud/shy: Ek. Main. Aur wo bhi full time.
+A s love/smile m=kick_ball: Toh ye goal fan club ke naam!
+V cta: Tumhara sabse bada fan kaun hai? Comment karo! | Sabse bada fan?
+A btn laugh/love: Goal hua? Haan! Par apni hi team pe.
+
+= world_football_breath | Saans phool gayi | football_ground | S1
+A hook m=wipe_sweat: Vidhi, bas paanch minute aur. Phir main ruk jaunga. | Saans phool gayi
+V teasing/laugh: Abhi toh match ka teesra minute hai.
+A p shy/surprised: Teesra? Mujhe laga aakhri hai.
+V p laugh/teasing: Kal se subah daud. Mere saath.
+A pout/love: Subah? Saat baje?
+V s love/smile: Paanch baje. Aur baad mein chai main pilaungi.
+V cta: Tumhari jodi mein fitness ka boss kaun hai? Comment karo! | Fitness boss?
+A btn shy/laugh: Chai ke liye paanch baje bhi uth jaunga.
+
+= world_football_jersey | Number saat | football_ground | S1
+V hook: Abhishek, mera jersey number saat kyun hai, pata hai? | Lucky number
+A surprised/smile: Kyun? Lucky number?
+V love/shy: Humari pehli date saat tareekh ko thi.
+A p shy/surprised: Aur mera das kyun hai?
+V p teasing/laugh: Kyunki tum das minute late aaye the.
+A s love/laugh: Tab se ghadi das minute aage rakhta hoon. Tumhare liye.
+V cta: Tumhara lucky number kya hai aur kyun? Comment karo! | Lucky number?
+A btn proud/laugh m=check_watch: Dekho. Abhi bhi das minute aage hai.

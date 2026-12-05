@@ -1,0 +1,174 @@
+{
+ "name": "prayer_room",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#f3e6d3",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_mandir_back.png",
+   "p00": [
+    -6,
+    6,
+    4.2
+   ],
+   "p10": [
+    6,
+    6,
+    4.2
+   ],
+   "p01": [
+    -6,
+    6,
+    0
+   ],
+   "order": 6
+  },
+  {
+   "img": "assets/sets/tex/w_mandir_back_side_l.png",
+   "p00": [
+    -6,
+    -8,
+    4.2
+   ],
+   "p10": [
+    -6,
+    6,
+    4.2
+   ],
+   "p01": [
+    -6,
+    -8,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/w_mandir_back_side_r.png",
+   "p00": [
+    6,
+    6,
+    4.2
+   ],
+   "p10": [
+    6,
+    -8,
+    4.2
+   ],
+   "p01": [
+    6,
+    6,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/white_ceiling.png",
+   "p00": [
+    -6,
+    -8,
+    4.2
+   ],
+   "p10": [
+    6,
+    -8,
+    4.2
+   ],
+   "p01": [
+    -6,
+    6,
+    4.2
+   ],
+   "order": 0.4,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/w_rangoli_floor.png",
+   "p00": [
+    -6,
+    6,
+    0.0
+   ],
+   "p10": [
+    6,
+    6,
+    0.0
+   ],
+   "p01": [
+    -6,
+    -8,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_mandir.png",
+   "x": 0.0,
+   "y": 4.6,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_incense.png",
+   "x": -1.8,
+   "y": 3.8,
+   "h": 0.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/monstera.png",
+   "x": 4.8,
+   "y": 4.6,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom",
+   "flip": true
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    -0.65,
+    4.6,
+    1.7
+   ],
+   "r": 0.3,
+   "color": "#FFB238",
+   "k": 1.0,
+   "flicker": 0.5
+  },
+  {
+   "p": [
+    0.65,
+    4.6,
+    1.7
+   ],
+   "r": 0.3,
+   "color": "#FFB238",
+   "k": 1.0,
+   "flicker": 0.5
+  }
+ ],
+ "crowd_zones": [
+  {
+   "x": [
+    -5.5,
+    -4.6
+   ],
+   "y": [
+    4.5,
+    5.5
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

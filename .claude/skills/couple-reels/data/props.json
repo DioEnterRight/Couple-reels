@@ -691,6 +691,334 @@
         0.5,
         0.9
       ]
+    },
+    "cricket_bat": {
+      "img": "assets/sets/props/hand/cricket_bat.png",
+      "w_m": 0.14,
+      "h_m": 0.86,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.12
+      ],
+      "rotate": true
+    },
+    "cricket_ball": {
+      "img": "assets/sets/props/hand/cricket_ball.png",
+      "w_m": 0.09,
+      "h_m": 0.09,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.75
+      ]
+    },
+    "football": {
+      "img": "assets/sets/props/hand/football.png",
+      "w_m": 0.24,
+      "h_m": 0.24,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.8
+      ]
+    },
+    "foam_finger": {
+      "img": "assets/sets/props/hand/foam_finger.png",
+      "w_m": 0.2,
+      "h_m": 0.48,
+      "mode": "hand",
+      "motion": "hold_up",
+      "talk": "hold_up",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.93
+      ]
+    },
+    "bike_helmet": {
+      "img": "assets/sets/props/hand/bike_helmet.png",
+      "w_m": 0.32,
+      "h_m": 0.26,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "car_keys": {
+      "img": "assets/sets/props/hand/car_keys.png",
+      "w_m": 0.1,
+      "h_m": 0.14,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.12
+      ]
+    },
+    "backpack": {
+      "img": "assets/sets/props/hand/backpack.png",
+      "w_m": 0.4,
+      "h_m": 0.5,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.05
+      ]
+    },
+    "trek_pole": {
+      "img": "assets/sets/props/hand/trek_pole.png",
+      "w_m": 0.06,
+      "h_m": 1.0,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.07
+      ],
+      "rotate": true
+    },
+    "snowball": {
+      "img": "assets/sets/props/hand/snowball.png",
+      "w_m": 0.11,
+      "h_m": 0.11,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.82
+      ]
+    },
+    "coconut": {
+      "img": "assets/sets/props/hand/coconut.png",
+      "w_m": 0.16,
+      "h_m": 0.24,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "beach_ball": {
+      "img": "assets/sets/props/hand/beach_ball.png",
+      "w_m": 0.3,
+      "h_m": 0.3,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "mocktail": {
+      "img": "assets/sets/props/hand/mocktail.png",
+      "w_m": 0.12,
+      "h_m": 0.26,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "chips_stack": {
+      "img": "assets/sets/props/hand/chips_stack.png",
+      "w_m": 0.14,
+      "h_m": 0.16,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "playing_cards": {
+      "img": "assets/sets/props/hand/playing_cards.png",
+      "w_m": 0.18,
+      "h_m": 0.16,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "camera": {
+      "img": "assets/sets/props/hand/camera.png",
+      "w_m": 0.22,
+      "h_m": 0.16,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "map": {
+      "img": "assets/sets/props/hand/map.png",
+      "w_m": 0.26,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "laptop": {
+      "img": "assets/sets/props/hand/laptop.png",
+      "w_m": 0.42,
+      "h_m": 0.32,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.95
+      ]
+    },
+    "coffee_mug": {
+      "img": "assets/sets/props/hand/coffee_mug.png",
+      "w_m": 0.14,
+      "h_m": 0.16,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.4,
+        0.85
+      ]
+    },
+    "office_file": {
+      "img": "assets/sets/props/hand/office_file.png",
+      "w_m": 0.26,
+      "h_m": 0.3,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.88
+      ]
+    },
+    "ladle": {
+      "img": "assets/sets/props/hand/ladle.png",
+      "w_m": 0.1,
+      "h_m": 0.42,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.1
+      ],
+      "rotate": true
+    },
+    "food_thali": {
+      "img": "assets/sets/props/hand/food_thali.png",
+      "w_m": 0.38,
+      "h_m": 0.18,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "aarti_thali": {
+      "img": "assets/sets/props/hand/aarti_thali.png",
+      "w_m": 0.34,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "modak_plate": {
+      "img": "assets/sets/props/hand/modak_plate.png",
+      "w_m": 0.32,
+      "h_m": 0.18,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
+    },
+    "pillow": {
+      "img": "assets/sets/props/hand/pillow.png",
+      "w_m": 0.5,
+      "h_m": 0.34,
+      "mode": "chest",
+      "motion": "hug_prop",
+      "talk": "hug_prop",
+      "layer": "under_arms",
+      "grip": [
+        0.5,
+        0.3
+      ]
+    },
+    "alarm_clock": {
+      "img": "assets/sets/props/hand/alarm_clock.png",
+      "w_m": 0.18,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.85
+      ]
     }
   },
   "auto": {
@@ -721,7 +1049,35 @@
       "selfie": "phone",
       "gift": "gift_box",
       "chocolate": "choco_bar",
-      "teddy": "teddy"
+      "teddy": "teddy",
+      "bat": "cricket_bat",
+      "balla": "cricket_bat",
+      "ball": "cricket_ball",
+      "football": "football",
+      "helmet": "bike_helmet",
+      "chaabi": "car_keys",
+      "keys": "car_keys",
+      "bag": "backpack",
+      "snowball": "snowball",
+      "nariyal": "coconut",
+      "coconut": "coconut",
+      "mocktail": "mocktail",
+      "chips": "chips_stack",
+      "patte": "playing_cards",
+      "cards": "playing_cards",
+      "camera": "camera",
+      "map": "map",
+      "naksha": "map",
+      "laptop": "laptop",
+      "coffee": "coffee_mug",
+      "file": "office_file",
+      "report": "office_file",
+      "kadchi": "ladle",
+      "thali": "food_thali",
+      "aarti": "aarti_thali",
+      "modak": "modak_plate",
+      "takiya": "pillow",
+      "alarm": "alarm_clock"
     },
     "sets": {
       "chai_cup": [
@@ -736,10 +1092,15 @@
         "corridor",
         "palace_lawn",
         "palace_courtyard",
-        "palace_gate"
+        "palace_gate",
+        "kitchen",
+        "office",
+        "bus_stop",
+        "mountain_trail"
       ],
       "popcorn_tub": [
-        "cinema"
+        "cinema",
+        "stadium_stands"
       ],
       "samosa_plate": [
         "restaurant",
@@ -814,6 +1175,98 @@
         "gift_shop",
         "home",
         "park"
+      ],
+      "cricket_bat": [
+        "cricket_ground"
+      ],
+      "cricket_ball": [
+        "cricket_ground"
+      ],
+      "football": [
+        "football_ground",
+        "beach",
+        "park"
+      ],
+      "bike_helmet": [
+        "road_trip",
+        "bus_stop"
+      ],
+      "car_keys": [
+        "road_trip",
+        "bus_stop",
+        "office"
+      ],
+      "backpack": [
+        "mountain_trail",
+        "glacier",
+        "bus_stop"
+      ],
+      "snowball": [
+        "glacier"
+      ],
+      "coconut": [
+        "beach"
+      ],
+      "mocktail": [
+        "beach",
+        "cruise_deck",
+        "casino_lounge"
+      ],
+      "chips_stack": [
+        "casino_lounge"
+      ],
+      "playing_cards": [
+        "casino_lounge",
+        "home",
+        "bedroom"
+      ],
+      "camera": [
+        "beach",
+        "cruise_deck",
+        "mountain_trail",
+        "glacier",
+        "road_trip"
+      ],
+      "map": [
+        "mountain_trail",
+        "road_trip",
+        "cruise_deck"
+      ],
+      "laptop": [
+        "office",
+        "bedroom",
+        "home"
+      ],
+      "coffee_mug": [
+        "office",
+        "kitchen",
+        "bedroom",
+        "home"
+      ],
+      "office_file": [
+        "office"
+      ],
+      "ladle": [
+        "kitchen"
+      ],
+      "food_thali": [
+        "kitchen",
+        "home",
+        "restaurant"
+      ],
+      "aarti_thali": [
+        "prayer_room"
+      ],
+      "modak_plate": [
+        "prayer_room",
+        "kitchen",
+        "home"
+      ],
+      "pillow": [
+        "bedroom"
+      ],
+      "alarm_clock": [
+        "bedroom"
       ]
     }
   }

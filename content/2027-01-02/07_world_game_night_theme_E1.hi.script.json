@@ -1,0 +1,174 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_game_night_theme",
+  "post_date": "2027-01-02",
+  "video_id": "2027-01-02-world_game_night_theme-E1",
+  "title": "Theme party",
+  "beats": [
+    {
+      "line": "अभिषेक, ये पार्टी थीम तुमने चुनी? सब कितने सजे हैं!",
+      "caption": "Abhishek, ye party theme tumne chuni? Sab kitne saje hain!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "sip",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Theme party",
+      "set": "casino_lounge",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "mocktail"
+      }
+    },
+    {
+      "line": "हाँ। गेम नाइट, फ़िल्मी स्टाइल। वेलवेट कोट भी।",
+      "caption": "Haan. Game night, filmi style. Velvet coat bhi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "कोट गर्मी में? पसीने से भीग रहे हो।",
+      "caption": "Coat garmi mein? Pasine se bheeg rahe ho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "स्टाइल के लिए कुछ भी।",
+      "caption": "Style ke liye kuch bhi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "wipe_sweat",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "स्टाइल का पानी निकल रहा है।",
+      "caption": "Style ka paani nikal raha hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम मेरे साथ हो, ये सबसे बड़ा स्टाइल है।",
+      "caption": "Tum mere saath ho, ye sabse bada style hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "थीम पार्टी में तुम क्या पहनोगे? कमेंट करो!",
+      "caption": "Theme party mein tum kya pehnoge? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Theme party look?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "कोट उतारो। मॉकटेल पियो। स्टाइल बाद में।",
+      "caption": "Coat utaaro. Mocktail piyo. Style baad mein.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "N1"
+}

@@ -1,0 +1,174 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_cruise_mocktail",
+  "post_date": "2026-12-21",
+  "video_id": "2026-12-21-world_cruise_mocktail-E1",
+  "title": "Gulaabi mocktail",
+  "beats": [
+    {
+      "line": "विधि, ये मॉकटेल ट्राई करो। इसका रंग तुम्हारी आँखों जैसा है।",
+      "caption": "Vidhi, ye mocktail try karo. Iska rang tumhari aankhon jaisa hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.4,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "sip",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Mocktail wali line",
+      "set": "cruise_deck",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "mocktail"
+      }
+    },
+    {
+      "line": "मेरी आँखें भूरी हैं। ये गुलाबी है।",
+      "caption": "Meri aankhein bhoori hain. Ye gulaabi hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तो तुम्हारे गालों जैसा। शर्मा के।",
+      "caption": "Toh tumhare gaalon jaisa. Sharma ke.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "बच गए। अच्छा जोड़ लिया।",
+      "caption": "Bach gaye. Achha jod liya.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "मैं लाइंस का एक्सपर्ट हूँ।",
+      "caption": "Main lines ka expert hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "एक्सपर्ट जी, अब एक मेरे लिए भी लाओ।",
+      "caption": "Expert ji, ab ek mere liye bhi laao.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारा फ़ेवरेट मॉकटेल कौन-सा है? कमेंट करो!",
+      "caption": "Tumhara favourite mocktail kaunsa hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Favourite mocktail?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "लाया। पर रंग हरा है। अब कोई लाइन नहीं।",
+      "caption": "Laaya. Par rang hara hai. Ab koi line nahi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "B1"
+}

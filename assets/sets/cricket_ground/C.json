@@ -1,0 +1,154 @@
+{
+ "name": "cricket_ground",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_stands_day.png",
+   "p00": [
+    -30,
+    26,
+    12
+   ],
+   "p10": [
+    30,
+    26,
+    12
+   ],
+   "p01": [
+    -30,
+    26,
+    0
+   ],
+   "order": 26
+  },
+  {
+   "img": "assets/sets/tex/w_turf_cricket.png",
+   "p00": [
+    -20,
+    26,
+    0.0
+   ],
+   "p10": [
+    20,
+    26,
+    0.0
+   ],
+   "p01": [
+    -20,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/w_pitch.png",
+   "p00": [
+    -1.5,
+    18.0,
+    0.004
+   ],
+   "p10": [
+    1.5,
+    18.0,
+    0.004
+   ],
+   "p01": [
+    -1.5,
+    -2.0,
+    0.004
+   ],
+   "order": -1.5,
+   "strips": 1
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_stumps.png",
+   "x": 0.0,
+   "y": 1.4,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_stumps.png",
+   "x": 0.0,
+   "y": 16.0,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_sightscreen.png",
+   "x": 0.0,
+   "y": 22.0,
+   "h": 3.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_scoreboard.png",
+   "x": -8.5,
+   "y": 20.0,
+   "h": 3.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_boundary_boards.png",
+   "x": 7.5,
+   "y": 19.0,
+   "h": 0.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_boundary_boards_2.png",
+   "x": -7.0,
+   "y": 21.0,
+   "h": 0.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_small_stand.png",
+   "x": 11.0,
+   "y": 15.0,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -9,
+    -4
+   ],
+   "y": [
+    8,
+    18
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    4,
+    9
+   ],
+   "y": [
+    8,
+    18
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

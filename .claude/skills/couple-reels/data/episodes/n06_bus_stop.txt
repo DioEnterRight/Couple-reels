@@ -1,0 +1,51 @@
+# The wide world - waiting at a city bus stop (casual looks). No real bus company or city names.
+
+= world_bus_late | Bus kab aayegi | bus_stop | C2
+V hook m=check_watch: Abhishek, bees minute ho gaye. Bus kab aayegi? | Bus late
+A proud/smile: Bus aayegi. Bas thoda sharmaati hai.
+V teasing/laugh: Bus bhi sharmaati hai?
+A p teasing/laugh: Haan. Tumhe dekh ke ruk jaati hai.
+V p laugh/shy m=facepalm: Wo traffic mein ruki hai, Abhishek.
+A s love/smile: Achha hai. Itni der tumhare saath khada hoon.
+V cta: Bus stop pe sabse lamba intezaar kitna kiya? Comment karo! | Bus ka intezaar?
+V btn surprised/laugh m=point_far: Bus aayi! Aur seedha nikal gayi!
+
+= world_bus_window_seat | Window seat | bus_stop | C1
+A hook: Vidhi, bus mein window seat meri. Pehle se bata raha hoon. | Window seat kiski?
+V pout/teasing: Kyun? Har baar tum?
+A p proud/laugh: Kyunki main bahar dekhta hoon, aur tum mujhe.
+V p laugh/teasing: Main bahar dekhti hoon. Tum sote ho.
+A shy/surprised: Wo... aankhein aaram karti hain.
+V s love/smile: Theek hai. Window tumhari. Par sar mere kandhe pe.
+V cta: Window seat ke liye kisse ladte ho? Comment karo! | Window seat fight?
+A btn shy/laugh m=sleepy_nod: Deal. Main bas... aankh band kar raha hoon.
+
+= world_bus_or_auto | Bus ya auto | bus_stop | C2
+A hook: Vidhi, auto le lein? Bus ka koi pata nahi. | Bus ya auto?
+V determined/teasing: Auto mehenga hai. Bus mein das rupaye.
+A p teasing/laugh: Aur intezaar mein ek ghanta. Wo bhi mehenga hai.
+V p proud/laugh: Intezaar mein tum mere saath ho. Free.
+A love/shy: Ye logic galat hai, par pyaara hai.
+V s love/smile: Toh ruko. Bus aayegi. Hum bhi yahin hain.
+V cta: Tum bus wale ho ya auto wale? Comment karo! | Bus ya auto wale?
+A btn shy/laugh m=check_watch: Ek ghanta ho gaya. Par free tha. Haan?
+
+= world_bus_mummy_call | Mummy ka call | bus_stop | C1
+V hook h=phone m=phone_call: Haan mummy, bus stop pe hoon. Akeli. | Mummy ka call
+A surprised/pout: Akeli?
+V p teasing/laugh m=phone_call: Haan mummy, ek ladka bhi hai. Wo bhi bus dhoondh raha hai.
+A p shy/laugh: Main sirf ladka hoon?
+V laugh/shy: Mummy pooch rahi hain, ladka kaisa hai.
+A s love/proud m=namaste: Namaste aunty! Ladka achha hai. Bilkul shareef.
+V cta: Mummy ke call pe tum kya bahana banate ho? Comment karo! | Mummy ka call?
+V btn surprised/laugh: Mummy ne kaha, ladke ko ghar laao. Bus se.
+
+= world_bus_heavy_bag | Bhaari bag | bus_stop | C2
+A hook h=backpack: Vidhi, tumhara bag itna bhaari kyun hai? | Bhaari bag
+V proud/smile: Zaroori cheezein. Paani, snacks, charger, chhatri.
+A p teasing/laugh: Aur kya? Poori rasoi?
+V p pout/laugh: Aur tumhare liye dawai. Tum hamesha bhool jaate ho.
+A love/shy: Matlab aadha bag mere liye hai?
+V s love/smile: Poora bag tumhare liye hai. Main bas uthati hoon.
+V cta: Tumhare bag mein sabse ajeeb cheez kya hai? Comment karo! | Bag mein kya hai?
+A btn proud/laugh: Toh aaj se main uthaunga. Aadha. Thoda sa.

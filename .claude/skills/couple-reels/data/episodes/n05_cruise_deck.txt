@@ -1,0 +1,51 @@
+# The wide world - on a cruise ship deck at sea (beach look B1). No real cruise line or ship name.
+
+= world_cruise_pose | Wo wala pose | cruise_deck | B1
+A hook: Vidhi, ship ke aage chalo. Wo filmi pose karte hain! | Filmi ship pose
+V surprised/laugh: Wo pose? Haath khol ke?
+A p proud/teasing m=yawn_stretch: Haan. Main peeche, tum aage. Hawa mein baal.
+V p laugh/teasing: Hawa mein meri hat ud jaayegi.
+A shy/laugh: Hat main pakad lunga. Pose tum karo.
+V s love/smile m=yawn_stretch: Theek hai. Main ud rahi hoon!
+V cta: Ship pe kaunsa filmi pose karoge? Comment karo! | Filmi pose?
+A btn surprised/laugh: Hat ud gayi! Ab main samundar mein jaun? Nahi!
+
+= world_cruise_dizzy | Ship hil rahi hai | cruise_deck | B1
+V hook: Abhishek, tumhara chehra hara kyun ho gaya? | Ship pe chakkar
+A shy/surprised m=wipe_sweat: Ship hil rahi hai. Main bhi hil raha hoon.
+V teasing/laugh: Tum hi bole the, mujhe kuch nahi hota.
+A p pout/laugh: Mujhe kuch nahi hota. Bas duniya ghoom rahi hai.
+V p laugh/teasing: Duniya nahi, ship ghoom rahi hai. Neembu paani lo.
+A s love/smile: Tum saath ho toh sab theek hai.
+V cta: Ship ya boat pe kisko chakkar aate hain? Comment karo! | Chakkar kisko?
+A btn shy/laugh: Neembu paani pi liya. Ab ship bhi seedhi lag rahi hai.
+
+= world_cruise_mocktail | Gulaabi mocktail | cruise_deck | B1
+A hook h=mocktail m=sip: Vidhi, ye mocktail try karo. Iska rang tumhari aankhon jaisa hai. | Mocktail wali line
+V surprised/laugh: Meri aankhein bhoori hain. Ye gulaabi hai.
+A p shy/surprised: Toh tumhare gaalon jaisa. Sharma ke.
+V p teasing/laugh: Bach gaye. Achha jod liya.
+A proud/smile: Main lines ka expert hoon.
+V s love/shy: Expert ji, ab ek mere liye bhi laao.
+V cta: Tumhara favourite mocktail kaunsa hai? Comment karo! | Favourite mocktail?
+A btn laugh/love: Laaya. Par rang hara hai. Ab koi line nahi.
+
+= world_cruise_sea | Samundar ke beech | cruise_deck | B1
+V hook m=point_far: Abhishek, chaaron taraf sirf paani. Kitna sukoon hai. | Samundar ke beech
+A love/smile: Aur network bhi nahi. Sach mein sukoon.
+V teasing/laugh: Tumhare phone ko sukoon nahi hai. Dekho kaise dekh rahe ho.
+A p shy/laugh h=phone m=phone: Bas ek baar network dhoondh raha tha.
+V p laugh/teasing: Network nahi milega. Mujhse baat karo.
+A s love/shy h=-: Ye lo. Phone jeb mein. Ab sirf tum.
+V cta: Bina phone ke kitne ghante reh sakte ho? Comment karo! | Bina phone?
+V btn proud/laugh: Paanch minute. Record hai. Taali bajao.
+
+= world_cruise_camera | Photo session | cruise_deck | B1
+V hook: Abhishek, photo kheencho. Ship ke saath, samundar peeche. | Photo session
+A proud/smile h=camera: Taiyaar. Teen, do, ek!
+V pout/teasing: Kitni li?
+A p proud/laugh: Pachaas. Har angle se.
+V p surprised/laugh: Aur kisi mein meri aankhein khuli hain?
+A s love/shy: Ek mein. Wahi sabse sundar hai.
+V cta: Trip pe photo kaun kheenchta hai? Comment karo! | Photographer kaun?
+A btn laugh/shy: Usmein tum chheenk rahi ho. Par sundar.

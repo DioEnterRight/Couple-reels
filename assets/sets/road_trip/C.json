@@ -1,0 +1,114 @@
+{
+ "name": "road_trip",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_hills.png",
+   "p00": [
+    -45,
+    34,
+    16
+   ],
+   "p10": [
+    45,
+    34,
+    16
+   ],
+   "p01": [
+    -45,
+    34,
+    -8
+   ],
+   "order": 34
+  },
+  {
+   "img": "assets/sets/tex/w_road_highway.png",
+   "p00": [
+    -20,
+    34,
+    0.0
+   ],
+   "p10": [
+    20,
+    34,
+    0.0
+   ],
+   "p01": [
+    -20,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_car_red.png",
+   "x": 3.4,
+   "y": 3.4,
+   "h": 1.45,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_sports_bike.png",
+   "x": -2.8,
+   "y": 2.6,
+   "h": 1.25,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_milestone.png",
+   "x": -1.6,
+   "y": 1.6,
+   "h": 1.1,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_dhaba_board.png",
+   "x": -6.0,
+   "y": 6.0,
+   "h": 2.4,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_pine_road.png",
+   "x": -8.5,
+   "y": 9.0,
+   "h": 4.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_pine_road.png",
+   "x": 9.0,
+   "y": 10.0,
+   "h": 4.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -9,
+    -4.5
+   ],
+   "y": [
+    5,
+    9
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

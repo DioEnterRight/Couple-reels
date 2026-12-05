@@ -30,7 +30,11 @@ punchline, a sweet beat or a dance/reveal, a question for the comments, and the 
 Friday, Easter, Baisakhi... - `data/episodes/f01..f09`, dates and slots in `data/festivals.json`): 25 in
 `tools/content.py` + 500 in `.claude/skills/couple-reels/data/episodes/*.txt`, written in Roman Hinglish; the voice gets
 Devanagari from a checked lexicon (`data/hinglish.txt`, `tools/hinglish.py`). Every episode with its date:
-`content/LIBRARY.md`. The daily job makes a missing day's scripts by itself, so the posting never runs out (after the
+`content/LIBRARY.md`. Plus the **wide-world pack** (74 episodes, `data/episodes/n01..n15`, keys `world_*`, joining the
+order from 7 Dec 2026 - one after every two planned reels): gully cricket, football, the stands at a T20 / league match,
+the beach, a cruise deck, the bus stop, a road trip (car, sports bike, dhaba), trekking in the snow mountains, a glacier,
+the kitchen, his room, the home mandir with Ganpati ji, the office, a game-night lounge (play chips only) and the hall.
+The daily job makes a missing day's scripts by itself, so the posting never runs out (after the
 last episode the order starts again). The page and hashtags in `data/brand.json`.
 
 ## Daily, automatic
@@ -41,7 +45,7 @@ Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`
 `IG_AUTOPOST=off`. Run either workflow by hand for any date.
 
 **Never runs out of scripts:** every morning the daily job prints the runway (days of new episodes left; today the
-library lasts to 2 March 2027) and opens a GitHub issue when it drops under 30 days. Under 21 days it asks Gemini for
+library lasts to 14 March 2027) and opens a GitHub issue when it drops under 30 days. Under 21 days it asks Gemini for
 new episodes (`tools/writer.py`), checks each one like a hand-written one and commits the good ones to the end of the
 posting order. If nothing new comes in, the order starts again - remixed (other look, other place, new music) - so no
 day is ever missed. Top up by hand any time: **Actions -> write episodes**. **Actions -> reactions pack** makes the
@@ -56,7 +60,7 @@ python3 $T/reel.py content/2026-12-04/01_aunty_sawaal_E4      # one reel -> out/
 python3 $T/reel.py content/2026-12-04                         # that day's reels
 python3 $T/cover.py --auto out/work/2026-12-04/01_aunty_sawaal_E4/hi/plan.json cover.png   # 1080x1920 cover
 python3 $T/content.py calendar 2027-01-16 2027-02-15                # write more day folders (optional: CI makes them)
-python3 $T/episodes.py check                                      # all 500 library episodes valid, every word known
+python3 $T/episodes.py check                                      # every library episode valid, every word known
 python3 $T/writer.py runway                                       # days of new episodes left
 python3 $T/writer.py write --count 14                             # Gemini writes 14 more, checked (GEMINI_API_KEY)
 python3 $T/sfx.py demo out/sfx_demo/                              # every sound effect / reaction / room bed as WAVs

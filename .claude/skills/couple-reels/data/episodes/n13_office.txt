@@ -1,0 +1,51 @@
+# The wide world - the office: desks, laptops, coffee, deadlines (office look O1). No real company names.
+
+= world_office_meeting | Meeting mein nazar | office | O1
+V hook: Abhishek, meeting mein tum mujhe kyun dekh rahe the? | Meeting mein nazar
+A shy/surprised h=office_file: Main? Main toh presentation dekh raha tha.
+V teasing/laugh: Presentation deewar pe thi. Tum mujhe dekh rahe the.
+A p proud/laugh: Tumhari slides zyada achhi thi.
+V p laugh/teasing: Maine koi slide nahi banayi.
+A s love/smile: Tum khud slide ho. Sabse achhi.
+V cta: Office mein crush tha kabhi? Comment karo! | Office crush?
+V btn laugh/shy: Boss ne bhi dekha. Ab presentation tum doge. Kal.
+
+= world_office_coffee | Coffee break | office | O1
+A hook h=coffee_mug m=sip: Vidhi, coffee break? | Coffee break
+V teasing/laugh: Phir se? Tumhari toh aaj paanchvi hai.
+A p shy/laugh: Coffee nahi, ye tumse milne ka bahana hai.
+V p laugh/love: Toh seedha aa jao. Coffee ka kya kasoor?
+A love/smile: Seedha aaya toh boss dekh lega.
+V s love/smile m=check_watch: Toh paanch minute. Phir kaam.
+V cta: Office mein coffee break kitni baar lete ho? Comment karo! | Kitne coffee break?
+A btn proud/laugh: Paanch minute. Phir chhatha coffee break.
+
+= world_office_deadline | Deadline aaj | office | O1
+V hook h=laptop m=type_laptop: Abhishek, report aaj shaam tak deni hai! | Deadline aaj
+A surprised/pout: Aaj? Mujhe laga kal hai.
+V p teasing/laugh: Kal tumne kaha tha, kal kar lenge.
+A p determined/laugh h=office_file: Toh aaj karte hain. Do ghante, full focus.
+V laugh/love m=type_laptop: Aur chai?
+A s love/smile: Report hum dono. Chai main laaunga.
+V cta: Deadline se pehle kaam karte ho ya last minute? Comment karo! | Deadline ya last minute?
+V btn proud/laugh: Report bhej di! Ek minute pehle. Hamesha ki tarah.
+
+= world_office_lunch | Lunch exchange | office | O1
+A hook: Vidhi, tumhara lunch mujhe achha lagta hai. Exchange? | Lunch exchange
+V teasing/smile: Har din exchange. Tumhara dabba kabhi khula hi nahi.
+A p shy/laugh: Khula hai. Bas usmein kal ka khana hai.
+V p laugh/teasing: Kal ka? Ya parson ka?
+A shy/pout: Teen din pehle ka. Mummy chhutti pe hain.
+V s love/smile h=food_thali: Toh aaj aadha aadha. Kal se main do dabbe laungi.
+V cta: Office mein lunch share karte ho? Comment karo! | Lunch share?
+A btn love/laugh: Do dabbe! Ab main roz lunch ke liye office aaunga.
+
+= world_office_overtime | Overtime | office | O1
+V hook m=check_watch: Abhishek, saat baj gaye. Ghar chalo. | Overtime
+A neutral/shy h=laptop m=type_laptop: Bas ye email. Phir chalte hain.
+V p teasing/laugh: Tum email likh rahe ho ya novel?
+A p shy/laugh: Boss ke liye. Respect se likhna padta hai.
+V pout/love: Respect se likho, par jaldi. Mujhe bhookh lagi hai.
+A s love/smile h=-: Bhej diya. Chalo, aaj dinner meri taraf se.
+V cta: Office ke baad bhi kaam karte ho? Comment karo! | Overtime karte ho?
+V btn proud/laugh: Boss ka reply aaya. Kal subah meeting. Saat baje.

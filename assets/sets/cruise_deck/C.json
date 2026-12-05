@@ -1,0 +1,197 @@
+{
+ "name": "cruise_deck",
+ "variant": "C",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/w_sea_back_ship.png",
+   "p00": [
+    -45,
+    30,
+    16
+   ],
+   "p10": [
+    45,
+    30,
+    16
+   ],
+   "p01": [
+    -45,
+    30,
+    -8
+   ],
+   "order": 30
+  },
+  {
+   "img": "assets/sets/tex/w_railing_white.png",
+   "p00": [
+    -12,
+    7.0,
+    1.2
+   ],
+   "p10": [
+    12,
+    7.0,
+    1.2
+   ],
+   "p01": [
+    -12,
+    7.0,
+    0
+   ],
+   "order": 7.0
+  },
+  {
+   "img": "assets/sets/tex/w_railing_white_l.png",
+   "p00": [
+    -8,
+    -10,
+    1.2
+   ],
+   "p10": [
+    -8,
+    7.0,
+    1.2
+   ],
+   "p01": [
+    -8,
+    -10,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/w_railing_white_r.png",
+   "p00": [
+    8,
+    7.0,
+    1.2
+   ],
+   "p10": [
+    8,
+    -10,
+    1.2
+   ],
+   "p01": [
+    8,
+    7.0,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/w_deck_floor.png",
+   "p00": [
+    -12,
+    7.0,
+    0.0
+   ],
+   "p10": [
+    12,
+    7.0,
+    0.0
+   ],
+   "p01": [
+    -12,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  },
+  {
+   "img": "assets/sets/tex/w_pool.png",
+   "p00": [
+    2.0,
+    5.5,
+    0.004
+   ],
+   "p10": [
+    6.0,
+    5.5,
+    0.004
+   ],
+   "p01": [
+    2.0,
+    2.5,
+    0.004
+   ],
+   "order": -1.5,
+   "strips": 1
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/w_deck_chair.png",
+   "x": -3.4,
+   "y": 2.2,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_deck_chair_2.png",
+   "x": -2.2,
+   "y": 2.8,
+   "h": 0.9,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_lifebuoy.png",
+   "x": -6.0,
+   "y": 6.8,
+   "h": 0.9,
+   "z": 0.4,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_lifebuoy.png",
+   "x": 6.5,
+   "y": 6.8,
+   "h": 0.9,
+   "z": 0.4,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_funnel.png",
+   "x": -6.5,
+   "y": 12.0,
+   "h": 6.0,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -7.5,
+    -4.2
+   ],
+   "y": [
+    3,
+    6.5
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    6.4,
+    7.6
+   ],
+   "y": [
+    3,
+    6.5
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

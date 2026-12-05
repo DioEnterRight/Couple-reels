@@ -1,0 +1,51 @@
+# The wide world - a day at the beach (beach look B1). No real beach or town names.
+
+= world_beach_sunscreen | Sunscreen lagao | beach | B1
+V hook: Abhishek, sunscreen lagaya? Dhoop bahut tez hai. | Sunscreen kahan hai?
+A proud/smile: Main dhoop se nahi darta.
+V teasing/laugh: Pichhli baar tamatar ban gaye the.
+A p shy/surprised: Wo sharma raha tha. Tumhe dekh ke.
+V p laugh/shy m=facepalm: Do din tak?
+A s love/laugh m=shield_eyes: Tum itni sundar ho, do din bhi kam hai.
+V cta: Beach pe sunscreen kaun bhoolta hai? Comment karo! | Sunscreen bhoola?
+V btn teasing/laugh: Line achhi thi. Ab sunscreen bhi lagao.
+
+= world_beach_coconut | Nariyal paani | beach | B1
+A hook h=coconut: Vidhi, nariyal paani! Ek nariyal, ek straw, do log. | Ek nariyal, do log?
+V surprised/smile: Ek straw?
+A p proud/teasing: Romantic hai na. Filmon mein aise hi hota hai.
+V p laugh/teasing: Filmon mein straw do hote hain.
+A shy/laugh: Doosra straw ret mein gir gaya.
+V s love/smile: Koi baat nahi. Pehle main, phir tum.
+V cta: Beach pe tumhara favourite drink kya hai? Comment karo! | Beach drink?
+A btn pout/laugh: Pehle tum? Nariyal khaali. Bas malai bachi.
+
+= world_beach_sandcastle | Ret ka mahal | beach | B1
+V hook: Abhishek, dekho, humara ret ka mahal! | Ret ka mahal
+A proud/smile: Do kamre, ek balcony, aur ek kitchen.
+V teasing/laugh: Kitchen kyun?
+A p proud/laugh: Kyunki khana main banaunga. Ret ke laddoo.
+V p laugh/shy: Aur lehar aa gayi toh?
+A s love/smile: Toh naya banayenge. Ghar dil se banta hai, ret se nahi.
+V cta: Beach pe tumne kya banaya hai kabhi? Comment karo! | Ret ka mahal?
+V btn surprised/laugh m=point_far: Lehar aa gayi! Ghar shift karo!
+
+= world_beach_ball | Beach ball match | beach | B1
+A hook h=beach_ball: Vidhi, beach ball match? Haarne wala aaj dinner dega. | Beach ball match
+V determined/teasing: Deal. Main kabhi nahi haarti.
+A p proud/laugh: Main bhi nahi. Main sirf jeetne deta hoon.
+V p laugh/teasing: Matlab tum haarte ho.
+A shy/smile: Dekhte hain. Ball pakdo!
+V s love/laugh m=cheer_jump: Point mera! Dinner tumhara!
+V cta: Beach pe kaunsa game khelte ho? Comment karo! | Beach game?
+A btn shy/laugh: Main haara nahi. Maine dinner jeeta. Tumhare saath.
+
+= world_beach_sunset | Suraj doob raha hai | beach | B1
+V hook m=point_far: Abhishek, dekho! Suraj paani mein doob raha hai. | Beach sunset
+A love/smile: Haan. Aur tum us roshni mein aur sundar lag rahi ho.
+V shy/love: Phone rakho. Ye pal yaad rakhna hai.
+A p teasing/laugh h=phone m=selfie: Ek selfie. Yaad rakhne ka proof.
+V p laugh/teasing: Proof mein suraj nahi aaya. Sirf tumhari naak.
+A s love/shy: Naak bhi yaadgaar hai. Tumhare saath hai.
+V cta: Tumhara sabse pyaara sunset kab tha? Comment karo! | Sunset yaad?
+V btn laugh/love: Suraj doob gaya. Selfie ab bhi chal rahi hai.

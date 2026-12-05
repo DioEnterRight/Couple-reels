@@ -98,7 +98,11 @@
     "party_terrace",
     "holi_gali",
     "eid_lane",
-    "kite_terrace"
+    "kite_terrace",
+    "cricket_ground",
+    "football_ground",
+    "stadium_stands",
+    "casino_lounge"
   ],
   "ambience": {
     "restaurant": "cafe",
@@ -120,7 +124,21 @@
     "banquet_hall": "crowd",
     "corridor": "room",
     "chai_tapri": "street",
-    "park": "outdoor"
+    "park": "outdoor",
+    "cricket_ground": "stadium",
+    "football_ground": "stadium",
+    "stadium_stands": "stadium",
+    "beach": "waves",
+    "cruise_deck": "waves",
+    "bus_stop": "road",
+    "road_trip": "road",
+    "mountain_trail": "outdoor",
+    "glacier": "outdoor",
+    "kitchen": "kitchen",
+    "bedroom": "room",
+    "prayer_room": "temple",
+    "office": "office",
+    "casino_lounge": "cafe"
   },
   "voice_kinds": {
     "vidhi": [

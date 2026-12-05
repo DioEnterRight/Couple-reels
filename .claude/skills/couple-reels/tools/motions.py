@@ -189,8 +189,9 @@ def m_wave(t, bpm, seed):
 def m_namaste(t, bpm, seed):
     k = ease(min(1.0, t / 0.6))
     p = base(t, seed)
-    for s in "lr":
-        arm(p, s, -84 - 30 * k, -88 - 150 * k)
+    for s in "lr":                                    # palms meet at the heart (solved on the rigs, not crossed)
+        arm(p, s, -84 + 28 * k, -88 - 108 * k)
+        fore(p, s, 1.0 - 0.1 * k)
     p["head"] = -6 * k
     p["root_dz"] -= 0.01 * k
     return p
@@ -652,6 +653,364 @@ def m_eat_popcorn(t, bpm, seed):
     return p
 
 
+# ------------------------------------------------------------------ person moments (the wide world: sport, travel, home,
+# office, prayer). The prop hand is the LEFT (inner) arm, as in the holding moves; the plan mirrors the TOWARD ones for
+# Vidhi. A bat / ladle / trekking pole turns with the hand (props.json "rotate"). Cycles loop, so a long line keeps going.
+def _cyc(t, period, seed=0.0):
+    return ((t + 0.37 * seed) % period) / period
+
+
+def m_bat_swing(t, bpm, seed):
+    """cricket: guard, backlift, the drive and the follow-through - head down over the ball"""
+    ph = _cyc(t, 1.9)
+    lift = ease(min(1.0, ph / 0.35)) * (1 - ease(max(0.0, (ph - 0.42) / 0.1)))
+    drive = ease(max(0.0, min(1.0, (ph - 0.42) / 0.14))) * (1 - ease(max(0.0, (ph - 0.75) / 0.25)))
+    p = base(t, seed)
+    arm(p, "l", -86 + 50 * lift - 12 * drive, -100 + 188 * lift - 42 * drive)     # the drive ends low, bat in frame
+    arm(p, "r", -96 + 40 * lift - 10 * drive, -150 + 120 * lift - 30 * drive)
+    fore(p, "r", 0.78)
+    leg(p, "l", -84 - 3 * lift, -88)
+    leg(p, "r", -92 + 3 * lift, -91)
+    p["root_rot"] = -4 * lift + 5 * drive
+    p["torso"] = -3 * drive
+    p["head"] = -6 + 2 * lift
+    p["root_dz"] = -0.01
+    return p
+
+
+def m_bowl(t, bpm, seed):
+    """cricket: a little run-up hop, the bowling arm wheels up over the head and comes down across the front"""
+    ph = _cyc(t, 2.0)
+    w = ease(max(0.0, min(1.0, (ph - 0.3) / 0.35)))
+    hop = max(0.0, S(PI * min(1.0, ph / 0.3)))
+    p = base(t, seed)
+    a = -88 + 280 * w if ph >= 0.3 else -88
+    arm(p, "l", a, a + 4)
+    arm(p, "r", -84 + 40 * (1 - w), -88 + 50 * (1 - w))
+    p["root_dz"] = 0.05 * hop
+    p["torso"] = -5 * w
+    p["head"] = 4 * (1 - w) - 3 * w
+    return p
+
+
+def m_kick_ball(t, bpm, seed):
+    """football: arms out for balance, the inner leg swings back and kicks out"""
+    ph = _cyc(t, 1.6)
+    back = ease(min(1.0, ph / 0.3)) * (1 - ease(max(0.0, (ph - 0.3) / 0.12)))
+    kick = ease(max(0.0, min(1.0, (ph - 0.32) / 0.12))) * (1 - ease(max(0.0, (ph - 0.6) / 0.3)))
+    p = base(t, seed)
+    leg(p, "l", -87 - 10 * back + 42 * kick, -89 - 22 * back + 40 * kick)
+    leg(p, "r", -88, -90)
+    arm(p, "l", -84 + 34 * kick, -88 + 30 * kick)
+    arm(p, "r", -84 + 40 * (back + kick), -88 + 50 * (back + kick))
+    p["root_rot"] = 4 * kick
+    p["head"] = -6
+    return p
+
+
+def m_fan_cheer(t, bpm, seed):
+    """in the stands: the inner hand stays up (the foam finger), the outer fist pumps, little jumps on the beat"""
+    beat = 60.0 / bpm
+    ph = (t % beat) / beat
+    k = ease(min(1.0, t / 0.4))
+    h = max(0.0, S(PI * ph)) * k
+    p = base(t, seed)
+    arm(p, "l", -84 + 146 * k, -88 + 180 * k + 8 * S(t * 2 * PI / beat))
+    arm(p, "r", -84 + k * (80 + 30 * h), -88 + k * (128 + 30 * h))
+    p["root_dz"] = 0.06 * h
+    p["head"] = 6 * k
+    return p
+
+
+def m_type_laptop(t, bpm, seed):
+    """office: both hands forward at the waist, fingers tapping fast, head down at the screen"""
+    k = ease(min(1.0, t / 0.4))
+    p = base(t, seed)
+    for s_, o in (("l", 0.0), ("r", 1.9)):
+        tap = 4 * max(0.0, S(t * 2 * PI * 4.3 + o + seed))
+        arm(p, s_, -84 + 8 * k, -88 - k * (64 + tap))
+        fore(p, s_, 1.0 - 0.4 * k, 1.0 + 0.08 * k)
+        shape(p, s_, "relax")
+    p["head"] = -8 * k
+    return p
+
+
+def m_stir_cook(t, bpm, seed):
+    """kitchen: the ladle goes round the pot in front, the other hand on the counter edge"""
+    k = ease(min(1.0, t / 0.4))
+    a = t * 2 * PI / 1.3 + seed
+    p = base(t, seed)
+    arm(p, "l", -84 + k * (10 + 6 * C(a)), -88 - k * (54 + 14 * S(a)))
+    fore(p, "l", 1.0 - 0.32 * k)
+    arm(p, "r", -84 + 4 * k, -88 - 40 * k)
+    p["head"] = -7 * k + 1.5 * S(a)
+    return p
+
+
+def m_taste(t, bpm, seed):
+    """chakh ke dekho: the ladle stays in the pot (inner hand), the other hand brings a taste to the lips, a happy
+    little nod - mmm"""
+    k = ease(min(1.0, t / 0.6))
+    nod = S(max(0.0, t - 0.7) * 2 * PI / 0.6) if t > 0.7 else 0.0
+    p = base(t, seed)
+    arm(p, "l", -84 + 10 * k, -88 - 56 * k)
+    fore(p, "l", 1.0 - 0.3 * k)
+    arm(p, "r", -84 + 104 * k, -88 - 112 * k)                # chibi arms are short: the elbow lifts to reach the lips
+    p["head"] = -6 * k + 3 * nod
+    p["root_dz"] = 0.006 * k
+    return p
+
+
+def m_aarti(t, bpm, seed):
+    """prayer room: the aarti thali circles slowly, clockwise, in front of the murti; head gently bowed"""
+    k = ease(min(1.0, t / 0.8))
+    a = t * 2 * PI / 2.6 + seed
+    p = base(t, seed)
+    arm(p, "l", -84 + k * (18 + 10 * C(a)), -88 - k * (104 + 14 * S(a)))
+    fore(p, "l", 1.0 - 0.3 * k)
+    arm(p, "r", -84 + 2 * k, -88 - 112 * k)                  # the other hand rests at the heart
+    fore(p, "r", 1.0 - 0.3 * k)
+    p["head"] = -5 * k
+    p["torso"] = -1 * k
+    return p
+
+
+def m_pray(t, bpm, seed):
+    """hands folded at the heart, head bowed, very still - the eyes close (expression), no sway"""
+    k = ease(min(1.0, t / 0.8))
+    p = base(t, seed)
+    for s_ in "lr":
+        arm(p, s_, -84 + 28 * k, -88 - 108 * k)
+        fore(p, s_, 1.0 - 0.1 * k)
+    p["head"] = -9 * k
+    p["torso"] = -1.5 * k
+    p["root_dz"] = 0.0
+    return p
+
+
+def m_yawn_stretch(t, bpm, seed):
+    """bedroom / office: both arms up over the head in a long stretch, up on the toes, then back down"""
+    up = ease(min(1.0, t / 0.8)) * (1 - ease(max(0.0, (t - 2.2) / 0.7)))
+    p = base(t, seed)
+    for s_ in "lr":
+        arm(p, s_, -84 + 124 * up, -88 + 150 * up)
+    p["head"] = 7 * up
+    p["root_dz"] = 0.02 * up
+    return p
+
+
+def m_phone_call(t, bpm, seed):
+    """phone at the ear (inner hand), head tilted into it, the free hand talks a little"""
+    k = ease(min(1.0, t / 0.45))
+    p = base(t, seed)
+    arm(p, "l", -84 + 98 * k, -88 - 154 * k)
+    fore(p, "l", 1.0 - 0.15 * k)
+    p["abs"]["arm_r"] = [-84 + 6 * k, -88 - 28 * k + 6 * S(t * 3 + seed)]
+    p["head"] = -5 * k
+    return p
+
+
+def m_selfie(t, bpm, seed):
+    """phone held up and out at arm's length on the partner's side, chin up, a tilt - smile"""
+    k = ease(min(1.0, t / 0.5))
+    p = base(t, seed)
+    arm(p, "l", -84 + 120 * k, -88 + 140 * k + 3 * S(t * 2.2))
+    fore(p, "l", 1.0 - 0.2 * k)
+    arm(p, "r", -84 + 4 * k, -88 - 50 * k)
+    p["head"] = 6 * k
+    p["root_rot"] = -3 * k
+    return p
+
+
+def m_shiver(t, bpm, seed):
+    """cold (glacier, snow): arms wrapped round the body, a fast little shiver"""
+    k = ease(min(1.0, t / 0.4))
+    sh = S(t * 2 * PI * 9.0)
+    p = base(t, seed)
+    for s_ in "lr":
+        arm(p, s_, -84 - 12 * k, -88 - 82 * k + 3 * sh)
+        fore(p, s_, 1.0 - 0.15 * k)
+    p["root_dx"] = 0.004 * sh * k
+    p["head"] = -4 * k + 1.2 * sh
+    p["root_dz"] = -0.012 * k
+    return p
+
+
+def m_throw_snowball(t, bpm, seed):
+    """wind up over the shoulder, then the throw toward the partner"""
+    ph = _cyc(t, 1.8)
+    wind = ease(min(1.0, ph / 0.4)) * (1 - ease(max(0.0, (ph - 0.45) / 0.1)))
+    thr = ease(max(0.0, min(1.0, (ph - 0.45) / 0.12))) * (1 - ease(max(0.0, (ph - 0.75) / 0.25)))
+    p = base(t, seed)
+    arm(p, "l", -84 + 130 * wind + 84 * thr, -88 + 170 * wind + 98 * thr)
+    arm(p, "r", -84 + 20 * thr, -88 + 30 * thr)
+    p["root_rot"] = 4 * wind - 6 * thr
+    p["head"] = 3 * wind
+    return p
+
+
+def m_hike(t, bpm, seed):
+    """trekking: a strong step in place, leaning in, the pole planted with the step"""
+    ph = t / (60.0 / min(bpm, 100)) * PI
+    p = base(t, seed)
+    leg(p, "l", -87 + 6 * S(ph), -89 - 12 * max(0, S(ph)))
+    leg(p, "r", -87 - 6 * S(ph), -89 - 12 * max(0, -S(ph)))
+    arm(p, "l", -82 + 10 * S(ph), -100 + 6 * S(ph))
+    arm(p, "r", -84 - 8 * S(ph), -88 - 10 * S(ph))
+    p["torso"] = -4
+    p["head"] = -3 + 1.5 * S(2 * ph)
+    p["root_dz"] = -0.02 * abs(C(ph))
+    return p
+
+
+def m_steer(t, bpm, seed):
+    """driving: both hands on the wheel at the chest, turning it a little side to side"""
+    k = ease(min(1.0, t / 0.4))
+    w = S(t * 2 * PI / 2.4 + seed)
+    p = base(t, seed)
+    arm(p, "l", -84 + k * (14 + 8 * w), -88 - k * (70 - 10 * w))
+    arm(p, "r", -84 + k * (14 - 8 * w), -88 - k * (70 + 10 * w))
+    for s_ in "lr":
+        fore(p, s_, 1.0 - 0.45 * k)
+    p["root_rot"] = 2 * w * k
+    p["head"] = 1.5 * w
+    return p
+
+
+def m_ride_bike(t, bpm, seed):
+    """on the bike: hands wide on the handlebar, a lean, small bumps of the road"""
+    k = ease(min(1.0, t / 0.4))
+    bump = 0.5 + 0.5 * S(t * 2 * PI * 2.1)
+    p = base(t, seed)
+    for s_ in "lr":
+        arm(p, s_, -84 + 34 * k, -88 - 2 * k)
+        fore(p, s_, 1.0 - 0.45 * k)
+    p["torso"] = -4 * k
+    p["root_rot"] = 2 * S(t * 2 * PI / 3.0) * k
+    p["root_dz"] = -0.03 * k + 0.008 * bump * k
+    p["head"] = 2 * k
+    return p
+
+
+def m_shuffle_cards(t, bpm, seed):
+    """both hands close at the waist, the cards riffling - quick little bounces of the inner hand"""
+    k = ease(min(1.0, t / 0.35))
+    r_ = max(0.0, S(t * 2 * PI * 3.2))
+    p = base(t, seed)
+    arm(p, "l", -84 + 6 * k, -88 - k * (60 + 12 * r_))
+    arm(p, "r", -84 + 6 * k, -88 - k * (52 - 6 * r_))
+    for s_ in "lr":
+        fore(p, s_, 1.0 - 0.35 * k)
+    p["head"] = -6 * k
+    return p
+
+
+def m_check_watch(t, bpm, seed):
+    """lifts the wrist, a glance at the watch - 'late again?'"""
+    k = ease(min(1.0, t / 0.4)) * (1 - ease(max(0.0, (t - 1.6) / 0.4)))
+    p = base(t, seed)
+    arm(p, "r", -84 - 2 * k, -88 - 124 * k)
+    fore(p, "r", 1.0 - 0.35 * k)
+    p["head"] = -9 * k
+    return p
+
+
+def m_wipe_sweat(t, bpm, seed):
+    """phew: the back of the hand across the forehead, a puff"""
+    k = ease(min(1.0, t / 0.45))
+    sweep = ease(max(0.0, min(1.0, (t - 0.45) / 0.5)))
+    p = base(t, seed)
+    arm(p, "r", -84 + 142 * k - 20 * sweep, -88 - k * (140 + 24 * sweep))
+    p["head"] = -6 * k + 4 * sweep
+    p["root_dz"] = -0.008 * sweep
+    return p
+
+
+def m_point_far(t, bpm, seed):
+    """'woh dekho!' - the outer arm points far into the distance (the sea, the snow peaks), chin up"""
+    k = ease(min(1.0, t / 0.4))
+    p = base(t, seed)
+    arm(p, "r", -84 + 112 * k, -88 + 120 * k)
+    shape(p, "r", "point" if k > 0.4 else "relax")
+    p["head"] = 7 * k
+    p["root_rot"] = 3 * k
+    return p
+
+
+def m_shield_eyes(t, bpm, seed):
+    """sun in the eyes: a flat hand over the brow, looking far"""
+    k = ease(min(1.0, t / 0.45))
+    p = base(t, seed)
+    arm(p, "r", -84 + 142 * k, -88 - 140 * k)
+    p["head"] = 4 * k + 2 * S(t * 0.9)
+    return p
+
+
+def m_rub_hands(t, bpm, seed):
+    """cold: both hands together in front of the mouth, rubbing and blowing warm air"""
+    k = ease(min(1.0, t / 0.4))
+    r_ = S(t * 2 * PI * 3.5)
+    p = base(t, seed)
+    arm(p, "l", -84 - 2 * k, -88 - k * (152 + 6 * r_))
+    arm(p, "r", -84 - 4 * k, -88 - k * (148 - 6 * r_))
+    p["head"] = -3 * k
+    p["root_dz"] = -0.01 * k
+    return p
+
+
+def m_sip(t, bpm, seed):
+    """a sip from the cup (chai, coffee, the mocktail), then back down - every ~2.6 s"""
+    ph = _cyc(t, 2.6, seed)
+    k = ease(min(1.0, ph / 0.25)) - ease(max(0.0, (ph - 0.55) / 0.25))
+    p = base(t, seed)
+    arm(p, "l", -82 + 32 * k, -114 - 102 * k)
+    fore(p, "l", 1.0 - 0.12 * (1 - k))
+    p["head"] = 4 * k
+    return p
+
+
+def m_eat_bite(t, bpm, seed):
+    """the plate held in the inner hand, the other hand takes a bite to the mouth and back"""
+    ph = _cyc(t, 1.8, seed)
+    k = ease(min(1.0, ph / 0.3)) - ease(max(0.0, (ph - 0.55) / 0.3))
+    p = base(t, seed)
+    arm(p, "l", -84 + 4, -88 - 30)
+    fore(p, "l", 0.86, 1.0)
+    arm(p, "r", -82 + 102 * k, -150 - 50 * k)
+    p["head"] = -4 - 3 * k
+    return p
+
+
+def m_sleepy_nod(t, bpm, seed):
+    """dozing off: the head drops slowly, jerks up, drops again"""
+    ph = _cyc(t, 2.4)
+    d = ease(min(1.0, ph / 0.8)) if ph < 0.85 else 1 - ease((ph - 0.85) / 0.15)
+    p = base(t, seed)
+    p["head"] = -14 * d
+    p["torso"] = -2 * d
+    p["root_dz"] = -0.006 * d
+    return p
+
+
+def m_pillow_fight(t, bpm, seed):
+    """bedroom: the pillow swung over the head and down - playful"""
+    ph = _cyc(t, 1.4)
+    up = ease(min(1.0, ph / 0.45)) * (1 - ease(max(0.0, (ph - 0.5) / 0.2)))
+    p = base(t, seed)
+    arm(p, "l", -60 + 60 * up, -40 + 80 * up)
+    arm(p, "r", -100 + 20 * up, -176 + 40 * up)
+    fore(p, "r", 0.85)
+    p["root_rot"] = -3 + 6 * up
+    p["root_dz"] = 0.01 * up
+    p["head"] = 3 * up
+    return p
+
+
+def m_cheer_jump(t, bpm, seed):
+    """a goal / a six: both fists up, a big jump"""
+    return m_victory_jump(t, bpm, seed)
+
+
 PROCEDURAL = {name[2:]: fn for name, fn in globals().items() if name.startswith("m_") and callable(fn)}
 BEAT_MOTIONS = ("talk", "hold_talk")                 # take the line's word onsets as gesture beats
 VARIED = ("idle", "talk", "hold_talk", "hold", "look_at_partner")      # a fresh seed per segment
@@ -730,7 +1089,16 @@ SHAPE_OF = {"wave": {"r": "open"}, "clap": {"l": "open", "r": "open"}, "namaste"
             "couple_sway": {"l": "open"}, "thumka": {"l": "open", "r": "open"}, "twirl": {"l": "open", "r": "open"},
             "slow_twirl": {"l": "open", "r": "open"}, "bhangra_shoulders": {"l": "open", "r": "open"},
             "retro_twist": {"l": "fist", "r": "fist"}, "shoulder_shimmy": {"l": "open", "r": "open"},
-            "baraat_dance": {"l": "open", "r": "open"}}
+            "baraat_dance": {"l": "open", "r": "open"},
+            "bat_swing": {"l": "fist", "r": "fist"}, "bowl": {"l": "fist", "r": "open"}, "kick_ball": {"l": "open", "r": "open"},
+            "fan_cheer": {"l": "fist", "r": "fist"}, "type_laptop": {"l": "relax", "r": "relax"}, "stir_cook": {"l": "fist"},
+            "taste": {"l": "fist", "r": "fist"}, "aarti": {"l": "fist", "r": "open"}, "pray": {"l": "open", "r": "open"},
+            "yawn_stretch": {"l": "open", "r": "open"}, "phone_call": {"l": "fist"}, "selfie": {"l": "fist"},
+            "shiver": {"l": "fist", "r": "fist"}, "throw_snowball": {"l": "fist"}, "hike": {"l": "fist"},
+            "steer": {"l": "fist", "r": "fist"}, "ride_bike": {"l": "fist", "r": "fist"}, "shuffle_cards": {"l": "fist", "r": "palm"},
+            "check_watch": {"r": "fist"}, "wipe_sweat": {"r": "open"}, "point_far": {"r": "point"}, "shield_eyes": {"r": "open"},
+            "rub_hands": {"l": "open", "r": "open"}, "sip": {"l": "fist"}, "eat_bite": {"l": "fist", "r": "fist"},
+            "pillow_fight": {"l": "fist", "r": "fist"}, "cheer_jump": {"l": "fist", "r": "fist"}, "sleepy_nod": {}}
 
 
 def motion_pose(name, t, bpm=110, seed=0.0):

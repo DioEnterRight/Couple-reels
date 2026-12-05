@@ -1,0 +1,51 @@
+# The wide world - a glacier in the high snow mountains: ice, snow, a snowman (mountain look W1). No real place names.
+
+= world_glacier_cold | Glacier ki thand | glacier | W1
+V hook m=shiver: Abhishek, itni thand! Mere daant baj rahe hain. | Glacier ki thand
+A proud/smile: Mujhe toh thand nahi lagti.
+V teasing/laugh: Tumhari naak laal hai.
+A p shy/surprised m=rub_hands: Wo style hai. Pahaadi style.
+V p laugh/teasing: Aur haath kyun ragad rahe ho?
+A s love/smile: Ye garam haath tumhare liye hain. Lao, pakdo.
+V cta: Sabse zyada thand kab lagi thi? Comment karo! | Sabse zyada thand?
+V btn love/laugh: Haath bhi thande hain. Par dil garam.
+
+= world_glacier_snowball | Barf ki ladai | glacier | W1
+A hook h=snowball m=throw_snowball: Vidhi, bacho! Barf ka gola aa raha hai! | Snowball fight
+V surprised/laugh: Abhishek! Meri topi mein barf chali gayi!
+A p proud/laugh: Ek zero. Main aage.
+V p determined/teasing h=snowball m=throw_snowball: Abhi dekho. Do ek!
+A shy/surprised: Seedha chashme pe! Kuch nahi dikh raha.
+V s love/laugh: Ruko, main saaf karti hoon. Ab barabar.
+V cta: Barf mein kabhi snowball fight ki hai? Comment karo! | Snowball fight?
+A btn teasing/laugh m=throw_snowball: Barabar? Teen do!
+
+= world_glacier_snowman | Snowman jaisa kaun | glacier | W1
+V hook: Abhishek, dekho humara snowman! Tumhare jaisa dikh raha hai. | Snowman jaisa kaun?
+A surprised/pout: Mere jaisa? Kaise?
+V p teasing/laugh: Gol gol, aur muskurata hua.
+A p shy/laugh: Gol? Ye compliment hai na?
+V laugh/love: Haan. Pyaara gol.
+A s love/smile: Toh isko mera muffler de do. Thand lag rahi hogi.
+V cta: Barf mein sabse pehle kya banate ho? Comment karo! | Barf mein kya banaya?
+V btn teasing/laugh: Snowman ab tumse zyada stylish lag raha hai.
+
+= world_glacier_chai | Barf mein chai | glacier | W1
+A hook h=chai_cup m=sip: Vidhi, barf ke beech garam chai. Isse achha kuch nahi. | Barf mein chai
+V excited/smile: Ek mere liye bhi?
+A p proud/laugh: Ek hi bachi thi. Aadhi tumhari.
+V p teasing/laugh: Aadhi? Tumne teen ghoont mein khatam kar di!
+A shy/love: Thandi ho rahi thi. Bachani thi.
+V s love/smile: Kal se thermos main laungi. Do log, do cup.
+V cta: Thand mein chai ya coffee? Comment karo! | Chai ya coffee?
+A btn shy/laugh: Teen cup. Ek extra mere liye.
+
+= world_glacier_slip | Barf pe phisalna | glacier | W1
+V hook: Abhishek, sambhal ke! Barf pe phisalan hai! | Barf pe phisalna
+A proud/smile: Main pro hoon. Dekho, aise chalte hain.
+V p surprised/laugh: Abhishek! Gire!
+A p shy/laugh: Gira nahi. Baith ke barf check kar raha tha.
+V laugh/love: Haan, bahut garam hai na barf?
+A s love/smile: Haath do. Pro ko bhi madad chahiye.
+V cta: Barf pe kabhi phisle ho? Comment karo! | Barf pe phisle?
+V btn teasing/laugh: Main bhi baith jaati hoon. Barf check karte hain.
