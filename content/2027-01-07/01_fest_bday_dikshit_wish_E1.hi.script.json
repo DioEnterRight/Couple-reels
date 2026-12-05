@@ -47,11 +47,11 @@
       "move": "push_in"
     },
     {
-      "line": "आज दीक्षित जैन का बर्थडे है!",
-      "caption": "Aaj Dikshit Jain ka birthday hai!",
+      "line": "आज दीक्षित का बर्थडे है!",
+      "caption": "Aaj Dikshit ka birthday hai!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 3.1,
+      "seconds": 2.8,
       "expr": {
         "vidhi": "pout",
         "abhishek": "laugh"
@@ -188,7 +188,7 @@
       },
       "duet": "heart",
       "card": "cta",
-      "card_text": "Happy Birthday Dikshit Jain",
+      "card_text": "Happy Birthday Dikshit",
       "move": "pull_out",
       "fx": [
         "confetti"

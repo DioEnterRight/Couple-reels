@@ -1,18 +1,18 @@
-# Festivals - BIRTHDAYS the page owner asked for: Dikshit Jain (@dikshit_bagrecha, 7 Jan 2027) and the creator
+# Festivals - BIRTHDAYS the page owner asked for: Dikshit (@dikshit_bagrecha, 7 Jan 2027) and the creator
 # Jinesh (@outrichguy, 21 Jan 2027). The @handles go in the caption (data/festivals.json "mention").
 # Real people by the owner's request only: say their name and wish them - never invent facts about them.
 
 = fest_bday_dikshit_wish | Happy Birthday Dikshit! | home | C1
 V hook: Abhishek, aaj ek bahut khaas din hai. Yaad hai? | Aaj kiska birthday?
 A surprised/shy: Hamari anniversary? Nahi. Tumhara birthday? Nahi.
-V p pout/laugh: Aaj Dikshit Jain ka birthday hai!
+V p pout/laugh: Aaj Dikshit ka birthday hai!
 A p shocked/laugh m=facepalm: Arre haan! Dikshit ka birthday!
 V teasing/smile: Wish kaise karein? Ek gaana?
 A p proud/laugh: Mera gaana sun ke woh birthday hi cancel kar dega.
 V s love/smile: Toh dil se bolte hain.
 A s happy/love d=cheer fx=confetti lo=3.0: Happy birthday, Dikshit! Khush raho, hanste raho.
 V s happy/love fx=sparkle_burst: Aur saal bhar party karte raho.
-V cta: Dikshit ko birthday wish karo. Comment karo! | Happy Birthday Dikshit Jain
+V cta: Dikshit ko birthday wish karo. Comment karo! | Happy Birthday Dikshit
 A btn: Aur cake ka ek piece humein bhi bhejna.
 
 = fest_bday_dikshit_party | Dikshit ke liye cake | party_terrace | N1
@@ -23,7 +23,7 @@ V teasing/smile: Aur kitni baar chakha?
 A p shy/laugh: Do baar. Quality check.
 V p laugh/teasing ins=cake: Isiliye ek kona gayab hai.
 A s love/shy: Ab sab milke wish karte hain.
-V s happy/love d=cheer fx=confetti lo=3.0: Happy birthday, Dikshit Jain! Ye saal sabse achha ho.
+V s happy/love d=cheer fx=confetti lo=3.0: Happy birthday, Dikshit! Ye saal sabse achha ho.
 A cta: Dikshit ko ek wish bhejo. Comment karo! | Happy Birthday Dikshit
 V btn: Waise candles bujhane ka kaam bhi Abhishek ne kar diya.
 

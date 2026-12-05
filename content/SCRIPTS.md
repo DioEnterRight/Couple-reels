@@ -2552,14 +2552,14 @@
 ## 2027-01-07 01_fest_bday_dikshit_wish_E1 - Happy Birthday Dikshit!
 - **Vidhi:** Abhishek, aaj ek bahut khaas din hai. Yaad hai? _[hook: Aaj kiska birthday?]_
 - **Abhishek:** Hamari anniversary? Nahi. Tumhara birthday? Nahi.
-- **Vidhi:** Aaj Dikshit Jain ka birthday hai!
+- **Vidhi:** Aaj Dikshit ka birthday hai!
 - **Abhishek:** Arre haan! Dikshit ka birthday!
 - **Vidhi:** Wish kaise karein? Ek gaana?
 - **Abhishek:** Mera gaana sun ke woh birthday hi cancel kar dega.
 - **Vidhi:** Toh dil se bolte hain.
 - **Abhishek:** Happy birthday, Dikshit! Khush raho, hanste raho.
 - **Vidhi:** Aur saal bhar party karte raho.
-- **Vidhi:** Dikshit ko birthday wish karo. Comment karo! _[cta: Happy Birthday Dikshit Jain]_
+- **Vidhi:** Dikshit ko birthday wish karo. Comment karo! _[cta: Happy Birthday Dikshit]_
 - **Abhishek:** Aur cake ka ek piece humein bhi bhejna.
 
 ## 2027-01-07 02_din_kids_asleep_E4 - Kursi pe neend
@@ -2616,7 +2616,7 @@
 - **Abhishek:** Do baar. Quality check.
 - **Vidhi:** Isiliye ek kona gayab hai.
 - **Abhishek:** Ab sab milke wish karte hain.
-- **Vidhi:** Happy birthday, Dikshit Jain! Ye saal sabse achha ho.
+- **Vidhi:** Happy birthday, Dikshit! Ye saal sabse achha ho.
 - **Abhishek:** Dikshit ko ek wish bhejo. Comment karo! _[cta: Happy Birthday Dikshit]_
 - **Vidhi:** Waise candles bujhane ka kaam bhi Abhishek ne kar diya.
 

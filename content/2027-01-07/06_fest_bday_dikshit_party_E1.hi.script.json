@@ -141,11 +141,11 @@
       "min_s": 2.6
     },
     {
-      "line": "हैप्पी बर्थडे, दीक्षित जैन! ये साल सबसे अच्छा हो।",
-      "caption": "Happy birthday, Dikshit Jain! Ye saal sabse achha ho.",
+      "line": "हैप्पी बर्थडे, दीक्षित! ये साल सबसे अच्छा हो।",
+      "caption": "Happy birthday, Dikshit! Ye saal sabse achha ho.",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.9,
+      "seconds": 4.6,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
