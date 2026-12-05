@@ -23,3 +23,8 @@ Rules
   palace sets always show the outfit's own clothes.
 
 Schema: schemas/script.schema.json. Examples: examples/shaadi.hi.script.json, examples/bfgf.hi.script.json.
+
+New episodes go in data/episodes/<file>.txt (format in tools/episodes.py): Roman Hinglish only, 9-12 lines, hook or q on
+line 1, a cta line, then a btn gag. Numbers as words. Then: python3 tools/episodes.py check (add unknown words to
+data/hinglish.txt with the right Devanagari - retroflex ट/ड and nasal ं matter for the voice).
+

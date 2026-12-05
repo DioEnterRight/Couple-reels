@@ -1,0 +1,222 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:rest_kuch_bhi",
+  "post_date": "2026-12-16",
+  "video_id": "2026-12-16-rest_kuch_bhi-E1",
+  "title": "Kuch bhi order karo",
+  "beats": [
+    {
+      "line": "विधि, क्या ऑर्डर करें?",
+      "caption": "Vidhi, kya order karein?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Kuch bhi = sab kuch nahi",
+      "set": "restaurant",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "कुछ भी।",
+      "caption": "Kuch bhi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "पनीर टिक्का?",
+      "caption": "Paneer tikka?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "नहीं, वो हैवी है।",
+      "caption": "Nahi, wo heavy hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "पास्ता?",
+      "caption": "Pasta?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "पिछली बार खाया था।",
+      "caption": "Pichhli baar khaya tha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तो कुछ भी का मतलब क्या है?",
+      "caption": "Toh kuch bhi ka matlab kya hai?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "जो मैं तुम्हारी प्लेट से खाऊँगी।",
+      "caption": "Jo main tumhari plate se khaungi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो दो प्लेट ले लेता हूँ। दोनों तुम्हारी।",
+      "caption": "Toh do plate le leta hoon. Dono tumhari.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारा पार्टनर भी कुछ भी बोलता है? कमेंट करो!",
+      "caption": "Tumhara partner bhi kuch bhi bolta hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Kuch bhi wala partner?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वेटर भी समझ गया। दो प्लेट लाया।",
+      "caption": "Waiter bhi samajh gaya. Do plate laaya.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C1"
+}

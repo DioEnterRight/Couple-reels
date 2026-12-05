@@ -8,7 +8,9 @@ API; if you want a trending Instagram sound instead, set `data/music.json` `"ena
 
 You need two GitHub secrets: **`IG_ACCESS_TOKEN`** and **`IG_USER_ID`**
 (repo → Settings → Secrets and variables → Actions → New repository secret).
-Plus **`GEMINI_API_KEY`** for the voices (aistudio.google.com → Get API key).
+Plus **`GEMINI_API_KEY`** for the voices (aistudio.google.com → Get API key). Each reel is ONE Gemini request (the
+whole scene as a two-voice dialogue), so the free tier (about 10 requests a day) covers the 2 daily reels; if a cut does
+not check out, the reel falls back to the free edge-tts voices.
 
 ## Way A — recommended (works with a PRIVATE repo, token never expires)
 Uses Facebook Login: the MP4 is uploaded straight from GitHub to Meta.

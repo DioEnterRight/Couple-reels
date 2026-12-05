@@ -1,0 +1,264 @@
+# Date life - cinema, part two (casual look, seated). Format: tools/episodes.py
+
+= cin2_ads | Ads khatam nahi ho rahe | cinema | E1
+A hook: Vidhi, movie kab shuru hogi? Bees minute se ads chal rahe hain. | Ads ka safar
+V: Ye wala ad pehle bhi aaya tha.
+A: Haan. Teesri baar.
+V teasing/surprised: Tumhe ad ka gaana bhi yaad ho gaya.
+A p proud/laugh: Movie se pehle ad ka gaana hit.
+V p laugh/teasing: Ab movie mein neend aayegi.
+A s love/shy: Neend aayi toh tumhara kandha hai na.
+V cta: Cinema mein ads dekhte ho ya late jaate ho? Comment karo! | Ads ya late?
+V btn wink/laugh: Kandha band hai. Ads dekho.
+
+= cin2_rating_fight | Movie achhi thi? | cinema | E1
+V hook: Abhishek, movie achhi thi na? | Movie debate
+A: Bakwaas thi.
+V surprised/pout: Bakwaas? Itni sundar story.
+A: Hero ne gaana gaaya, barish mein, teen baar.
+V p teasing/laugh: Yahi toh romance hai.
+A p shy/laugh m=shrug: Mere liye teesri baar mein bhi barish thi.
+V s love/smile: Toh agli baar tum chuno. Main bhi so jaungi.
+V cta: Couple mein movie taste ek jaisa hai ya alag? Comment karo! | Same taste?
+A btn: Theek hai. Agli action. Tumhare liye barish wala gaana bhi.
+
+= cin2_popcorn_flavour | Caramel ya salted? | cinema | E1
+A hook: Vidhi, popcorn caramel ya salted? | Popcorn ka sawaal
+V: Caramel.
+A: Main salted.
+V teasing/surprised: Toh do le lo.
+A p proud/laugh: Ya ek mix. Aadha aadha.
+V p wink/laugh: Phir main caramel waale chun ke khaungi.
+A s shy/love m=eat_popcorn: Aur main tumhe chunte hue dekhunga.
+V cta: Popcorn caramel ya salted? Comment karo! | Caramel ya salted?
+A btn: Ab salted bache hain. Mera hissa.
+
+= cin2_sad_ending | Ending sad thi | cinema | E1
+V hook: Abhishek, ending itni sad kyun thi? | Sad ending trauma
+A: Hero chala gaya.
+V emotional/pout: Kyun gaya?
+A p shy/laugh: Shayad usko bhi bill dena tha.
+V p laugh/teasing: Tum har cheez mein bill le aate ho.
+A s love/shy: Main kahin nahi jaunga. Chahe bill kitna bhi ho.
+V shy/love m=shy_smile: Ye ending pasand aayi.
+V cta: Kis movie ki ending pe tum roye the? Comment karo! | Sad ending?
+A btn: Sequel mein hero wapas aayega. Main promise karta hoon.
+
+= cin2_loud_eater | Chips ki awaaz | cinema | E1
+A hook: Vidhi, bagal wale bhaiya ki chips itni awaaz kyun kar rahi hain? | Chips ki awaaz
+V: Unki chips ka packet dekho. Bada hai.
+A: Romantic scene mein kurkur.
+V p teasing/laugh: Tum bhi toh popcorn chaba rahe the.
+A p proud/laugh: Popcorn ki awaaz soft hoti hai. Classy.
+V s love/smile: Tumhari har awaaz classy hai mere liye.
+V cta: Cinema mein kaun sabse zyada shor karta hai? Comment karo! | Shor kaun karta?
+A btn: Bhaiya ne mujhe bhi chips de di. Ab hum dost hain.
+
+= cin2_recliner | Recliner seat | cinema | E1
+V hook: Abhishek, recliner seat book ki? | Recliner luxury
+A proud/smile: Haan. Aaj luxury date.
+V: Seat peeche kaise jaati hai?
+A: Ye button dabao.
+V p surprised/laugh: Ab main let gayi hoon!
+A p shy/laugh m=facepalm: Movie upar nahi hai, Vidhi.
+V s laugh/love: Mujhe toh chhat bhi sundar lag rahi hai.
+V cta: Recliner seat pe kaun so jaata hai? Comment karo! | Recliner neend?
+A btn: Ab main bhi let gaya. Chhat sach mein sundar hai.
+
+= cin2_after_movie | Movie ke baad | cinema | E1
+A hook: Vidhi, movie ke baad tum hero jaise kyun chal rahi ho? | Movie hangover
+V proud/smile: Main ab action heroine hoon.
+A teasing/surprised: Kab se?
+V: Do ghante se.
+A p proud/laugh: Toh parking tak dauda ke le chalo.
+V p laugh/teasing: Action heroine daudti nahi. Slow motion mein chalti hai.
+A s love/shy: Slow motion mein tum aur sundar lagti ho.
+V cta: Movie ke baad tum kis character jaisa feel karte ho? Comment karo! | Movie hangover?
+V btn wink/proud: Parking tak slow motion. Peeche gaana bajao.
+
+= cin2_crowd_kids | Bacche aage | cinema | E1
+V hook: Abhishek, aage wale bacche screen ke saamne khade ho gaye. | Bacche ka shadow
+A: Unki parchhai dikh rahi hai.
+V: Movie mein ab teen naye characters hain.
+A p proud/laugh: Shadow show. Free mein.
+V p laugh/teasing: Unki mummy bula rahi hain.
+A shy/laugh m=shrug: Mujhe toh unka show zyada pasand aa raha tha.
+V s love/smile: Tumhare andar ka baccha phir se jaag gaya.
+V cta: Cinema mein bacchon ne kya kiya hai? Comment karo! | Bacchon ka kissa?
+A btn: Bacche baith gaye. Movie boring ho gayi.
+
+= cin2_first_movie | Pehli movie saath | cinema | E1
+A hook: Vidhi, humari pehli movie yaad hai? | Pehli movie date
+V: Haan. Tum poori movie mein mere popcorn se khelte rahe.
+A shy/surprised: Main nervous tha.
+V teasing/surprised: Aur haath pakadne ki koshish ki thi.
+A p shy/laugh: Haan. Par tumne popcorn pakda tha.
+V p laugh/teasing: Toh tumne popcorn ka dabba pakad liya.
+A s love/shy: Aaj bhi wahi popcorn. Wahi haath. Ab himmat hai.
+V cta: Pehli movie date pe kya hua tha? Comment karo! | Pehli movie date?
+V btn love/shy: Popcorn neeche. Haath yahan.
+
+= cin2_bathroom_break | Beech mein bathroom | cinema | E1
+V hook: Abhishek, mujhe bathroom jaana hai. Movie pause karo. | Pause nahi hota
+A: Ye ghar ka TV nahi hai.
+V pout/surprised: Toh main kya miss karungi?
+A p proud/laugh: Main tumhe live update dunga. Message pe.
+V p surprised/laugh: Andhere mein phone? Log gussa karenge.
+A s love/shy: Accha. Jab tum aaogi, main poori kahani sunaunga. Acting ke saath.
+V cta: Movie mein beech mein bathroom kaun jaata hai? Comment karo! | Bathroom break?
+A btn: Tum aayi. Hero ki entry se pehle. Lucky.
+
+= cin2_dubbed | Dubbed movie | cinema | E1
+A hook: Vidhi, ye movie Hindi mein dubbed hai. | Dubbed movie
+V: Toh?
+A: Hero ke honth kuch aur bol rahe hain, awaaz kuch aur.
+V p teasing/laugh: Tum bhi toh aise hi ho. Bolte kuch ho, karte kuch ho.
+A pout/surprised: Kab?
+V p wink/laugh: Bole the diet. Kha rahe ho nachos.
+A s shy/love m=shrug: Meri awaaz aur dil alag alag hain. Dubbing hai.
+V cta: Dubbed movie pasand hai ya original? Comment karo! | Dubbed ya original?
+V btn laugh/proud: Nachos mujhe bhi dubbing mein do.
+
+= cin2_wrong_hall | Galat hall | cinema | E1
+V hook: Abhishek, ye toh horror movie hai! Humari toh comedy thi. | Galat hall!
+A surprised/shy: Hall number teen?
+V: Ye hall number aath hai.
+A p shy/laugh m=facepalm: Teen ko aath padh liya.
+V p laugh/pout: Ab bahar kaise jaayein? Sab dar rahe hain.
+A s love/shy: Ruk jaate hain. Aaj horror. Tum mera haath pakdo.
+V cta: Kabhi galat movie mein baith gaye ho? Comment karo! | Galat hall?
+V btn laugh/proud: Ab main nahi, tum dar rahe ho.
+
+= cin2_actor_fan | Fan wala pagalpan | cinema | E1
+A hook: Vidhi, tum hero ki entry pe itna kyun chillayi? | Fan girl moment
+V excited/shy: Wo mera favourite hai!
+A pout/teasing: Main bhi entry karta hoon roz. Ghar mein.
+V p laugh/teasing: Tumhari entry pe mummy chillati hain. Joote utaaro bolke.
+A p shy/laugh: Wo bhi fan girl hain. Strict wali.
+V s love/smile: Accha. Agli baar tumhari entry pe main chillaungi.
+V cta: Tum kis actor ki entry pe chillate ho? Comment karo! | Kiske fan?
+A btn: Ghar mein entry. Vidhi chillayi. Mummy bhi.
+
+= cin2_ticket_price | Ticket ka daam | cinema | E1
+V hook: Abhishek, do ticket aur popcorn ka bill kitna aaya? | Movie ka bill
+A: Mat poocho.
+V: Batao.
+A p shy/laugh: Itne mein ek mahine ka internet aa jaata.
+V p laugh/teasing: Phir hum ghar pe movie dekh lete.
+A s love/shy: Ghar pe tum mere kandhe pe nahi soti. Yahan soti ho. Paisa vasool.
+V cta: Ghar pe movie ya cinema? Comment karo! | Ghar ya cinema?
+V btn wink/laugh: Toh agli baar mera kandha bhi book karo.
+
+= cin2_screen_couple | Screen pe humara trailer | cinema | E1
+A hook: Vidhi, screen dekho. Ye toh humari kahani jaisi hai. | Ye toh hum hain
+V surprised/smile set=cinema_screen: Ladki ko chai pasand hai, ladke ko paneer.
+A: Aur dono bill pe ladte hain.
+V p laugh/teasing set=cinema: Kisne likhi ye movie?
+A p proud/laugh: Shayad kisi ne humari date dekhi.
+V s love/shy: Toh ending bhi humari jaisi hogi. Happy.
+V cta: Kaunsi movie tumhari love story jaisi hai? Comment karo! | Tumhari jaisi movie?
+A btn: Ending mein bill ladki ne diya. Sach mein humari.
+
+= cin2_sneak_kiss | Haath pe | cinema | E1
+V hook: Abhishek, tum andhere mein kya dhoondh rahe ho? | Andhere mein kya?
+A shy/surprised: Tumhara haath.
+V: Wo popcorn mein hai.
+A p shy/laugh: Mujhe pata hai. Popcorn ke andar dhoondh raha hoon.
+V p laugh/teasing: Popcorn ka dabba bhi khatam.
+A s love/shy: Ab sirf haath bacha hai. Mil gaya.
+V shy/love m=shy_smile: Ab movie dekho.
+V cta: Cinema mein popcorn ya haath? Comment karo! | Popcorn ya haath?
+A btn: Movie? Kaunsi movie?
+
+= cin2_intermission_selfie | Interval selfie | cinema | E1
+A hook: Vidhi, interval mein selfie lete hain. | Interval selfie
+V: Light kam hai.
+A proud/smile: Flash on.
+V p surprised/laugh: Poore hall ne humein dekha!
+A p shy/laugh m=wave: Hello sab ko!
+V s love/smile: Ab sab humein jaante hain. Couple of the hall.
+V cta: Cinema mein selfie lete ho? Comment karo! | Cinema selfie?
+A btn: Peeche wale uncle bhi photo mein aa gaye. Smile ke saath.
+
+= cin2_crying_together | Dono ro rahe hain | cinema | E1
+V hook: Abhishek, tum ro rahe ho? | Abhishek ro raha hai?
+A shy/surprised: Nahi. Tum ro rahi ho.
+V: Hum dono ro rahe hain.
+A p shy/laugh: Haan. Ye movie bahut emotional thi.
+V p laugh/love: Teen rumaal ho gaye.
+A s love/shy: Achha hai. Ek saath rona bhi pyaar hai.
+V cta: Tumhari jodi mein kaun zyada emotional hai? Comment karo! | Emotional kaun?
+V btn laugh/teasing: Bahar aake bolna, tum nahi roye the.
+
+= cin2_quote | Dialogue maarna | cinema | E1
+A hook: Vidhi, movie ke baad maine ek dialogue yaad kar liya. | Dialogue Abhishek
+V: Sunao.
+A determined/proud: Tum mere ho, aur main tumhara. Baaki sab bakwaas.
+V p laugh/teasing: Ye movie mein tha?
+A p shy/laugh m=shrug: Nahi. Maine apna banaya.
+V s love/shy: Ye movie wale se achha hai.
+V cta: Tumhara favourite movie dialogue kaunsa hai? Comment karo! | Favourite dialogue?
+A btn: Sequel mein ye bhi daalunga.
+
+= cin2_popcorn_spill | Popcorn gir gaya | cinema | E1
+V hook: Abhishek, tumne popcorn gira diya! | Popcorn baarish
+A shy/surprised: Hero ki entry pe uchhal gaya.
+V: Poore row pe popcorn.
+A p proud/laugh: Sab ko free popcorn.
+V p laugh/pout m=facepalm: Aur humare liye?
+A s love/shy: Interval mein naya. Bada wala. Tumhare liye.
+V cta: Cinema mein tumne kya gira diya? Comment karo! | Kya gira?
+V btn laugh/proud: Ab bagal wale uncle humein popcorn de rahe hain.
+
+= cin2_three_hour | Teen ghante ki movie | cinema | E1
+A hook: Vidhi, movie teen ghante ki hai. | Teen ghante ki movie
+V: Toh?
+A: Mujhe paani, popcorn, nachos, aur ek takiya chahiye.
+V p teasing/laugh: Takiya?
+A p shy/laugh m=shrug: Doosre ghante mein so jaata hoon.
+V s love/smile: Takiya nahi. Mera kandha hai. Bas khurrate mat lena.
+V cta: Lambi movie mein tum jaagte ho? Comment karo! | Lambi movie?
+A btn: Khurrate nahi liye. Bas thoda sa gaaya.
+
+= cin2_seat_numbers | Seat number | cinema | E1
+V hook: Abhishek, humari seat F nau aur das hai. | Seat ki talaash
+A: Ye F hai.
+V: Ye nau hai?
+A p proud/laugh: Haan. Main baith gaya.
+V p laugh/teasing: Aur aunty tumhe kyun dekh rahi hain?
+A shy/laugh m=facepalm: Shayad ye unki seat hai.
+V s love/smile: Ye E hai. Uthiye, Abhishek ji.
+V cta: Cinema mein galat seat pe kabhi baithe ho? Comment karo! | Galat seat?
+A btn: Aunty ne bola, beta, F peeche hai. Bilkul peeche.
+
+= cin2_late_night_show | Raat wala show | cinema | E1
+A hook: Vidhi, raat ka show. Bas hum dono aur chaar log. | Khaali hall
+V excited/smile: Poora hall humara!
+A: Hum zor se has sakte hain.
+V p wink/laugh: Aur main gaane ke saath ga sakti hoon.
+A p shy/laugh: Woh mat karna. Chaar log bhaag jayenge.
+V s love/pout: Phir toh hall pura humara hoga.
+V cta: Khaali hall mein movie dekhi hai? Comment karo! | Khaali hall?
+A btn: Chaar log bhaag gaye. Tum gaane lagi thi.
+
+= cin2_review_reel | Review reel | cinema | E1
+V hook: Abhishek, movie ka review reel banate hain. | Movie review reel
+A: Ek line mein?
+V: Haan. Tum shuru karo.
+A determined/smile m=point_cam: Movie achhi thi, popcorn mehnga.
+V p laugh/teasing: Ye review hai ya complaint?
+A p proud/laugh: Dono. Honest review.
+V s love/smile: Meri line: Movie achhi thi, saath aur bhi achha.
+V cta: Pichhli movie ka ek line review do! Comment karo! | Ek line review?
+A btn: Hamara review viral. Popcorn wali line.
+
+= cin2_rain_exit | Bahar barish | cinema | E1
+A hook: Vidhi, movie khatam aur bahar barish! | Barish aur cinema
+V: Chhata nahi hai.
+A: Toh ek aur movie?
+V surprised/teasing: Ek aur? Teen ghante?
+A p proud/laugh: Barish ruk jayegi, popcorn ka offer bhi hai.
+V p laugh/teasing: Tum popcorn ke liye movie dekhte ho.
+A s love/shy: Nahi. Tumhare saath baithne ke liye. Popcorn bahana hai.
+V cta: Barish mein kya karte ho? Ek aur movie ya bheegna? Comment karo! | Barish plan?
+V btn wink/proud: Ek aur movie. Popcorn caramel.

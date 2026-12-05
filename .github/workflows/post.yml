@@ -47,6 +47,7 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           DAY=${{ steps.pick.outputs.day }}; SLOT=${{ steps.pick.outputs.slot }}
+          [ -d content/$DAY ] || python3 $T/content.py calendar $DAY $DAY --no-docs    # captions for a day made on the fly
           mkdir -p reel
           gh release download "reels-$DAY" --pattern "${SLOT}_*.mp4" -D reel || { echo "::error::reel $SLOT of $DAY is not rendered yet (daily reels job)"; exit 1; }
           F=$(ls reel/*.mp4 | head -1); NAME=$(basename "$F" .mp4)

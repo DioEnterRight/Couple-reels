@@ -27,6 +27,7 @@ jobs:
       - id: d
         run: |
           DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
+          [ -d content/$DAY ] || python3 $T/content.py calendar $DAY $DAY --no-docs     # the library never runs out
           echo "day=$DAY" >> "$GITHUB_OUTPUT"
           echo "matrix=$(python3 -c "import glob,json,os;print(json.dumps({'reel':sorted({os.path.basename(f)[:-15] for f in glob.glob('content/$DAY/*.hi.script.json')})}))")" >> "$GITHUB_OUTPUT"
           echo "count=$(ls content/$DAY/*.hi.script.json 2>/dev/null | wc -l)" >> "$GITHUB_OUTPUT"
@@ -56,6 +57,7 @@ jobs:
       - name: Render ${{ matrix.reel }}
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}     # Gemini Flash TTS voices; without it: edge-tts / Kokoro
         run: |
+          D=${{ needs.list.outputs.day }}; [ -d content/$D ] || python3 $T/content.py calendar $D $D --no-docs
           python3 $T/reel.py content/${{ needs.list.outputs.day }}/${{ matrix.reel }} --out out/reels --jobs 4
           python3 $T/cover.py --auto out/work/${{ needs.list.outputs.day }}/${{ matrix.reel }}/hi/plan.json out/reels/${{ needs.list.outputs.day }}/${{ matrix.reel }}_cover.png || true
       - uses: actions/upload-artifact@v4

@@ -24,8 +24,11 @@ Every day two reels: one **shaadi gossip** episode (the aunty's question, "khana
 emergency, the uncle's one dance step, the late dulha, the photographer...) and one **bf/gf** episode (first message,
 late replies, "ek bite doge?", who says sorry, rapid fire, pahaad ya beach...). Every reel: a hook card in 2 s, a
 punchline, a sweet beat or a dance/reveal, a question for the comments, and the end card
-"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". Episodes live in `tools/content.py`
-(`python3 $T/content.py list`); the page and hashtags in `data/brand.json`.
+"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". **525 episodes** (about 8 months at 2 a day): 25 in
+`tools/content.py` + 500 in `.claude/skills/couple-reels/data/episodes/*.txt`, written in Roman Hinglish; the voice gets
+Devanagari from a checked lexicon (`data/hinglish.txt`, `tools/hinglish.py`). Every episode with its date:
+`content/LIBRARY.md`. The daily job makes a missing day's scripts by itself, so the posting never runs out (after the
+last episode the order starts again). The page and hashtags in `data/brand.json`.
 
 ## Daily, automatic
 **Actions -> daily reels** renders the day's reels + covers at 6:01 AM India time (Releases -> reels-<date>) and
@@ -41,7 +44,8 @@ export GEMINI_API_KEY=...                             # optional: Gemini voices 
 python3 $T/reel.py content/2026-12-04/01_aunty_sawaal_E4      # one reel -> out/reels/2026-12-04/01_aunty_sawaal_E4.mp4
 python3 $T/reel.py content/2026-12-04                         # that day's reels
 python3 $T/cover.py --auto out/work/2026-12-04/01_aunty_sawaal_E4/hi/plan.json cover.png   # 1080x1920 cover
-python3 $T/content.py calendar 2026-12-16 2026-12-31 --per-day 2   # plan more days (episodes repeat in ORDER)
+python3 $T/content.py calendar 2027-01-16 2027-02-15                # write more day folders (optional: CI makes them)
+python3 $T/episodes.py check                                      # all 500 library episodes valid, every word known
 python3 art/chibi/build_all.py && python3 art/sets/build_sets.py  # redraw people and sets (needs cairosvg)
 python3 .claude/skills/couple-reels/tests/test_skill.py
 ```

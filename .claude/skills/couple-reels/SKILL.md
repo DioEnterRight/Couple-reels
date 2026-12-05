@@ -49,6 +49,10 @@ sweet beat, pull-out CTA). Two kinds alternate daily: **shaadi** (guests at a we
 khulega, same lehenga, the uncle's step, late dulha, gossip, photographer, sangeet step) and **bfgf** (first message,
 late reply, contact name, ek bite, photo, sorry, movie night, trip, rapid fire, aux war, ziddi...), plus **dream**
 (their own imagined wedding, E5). Add an episode = one function + one EPISODES row + its place in ORDER.
+The episode library (500 more) is `data/episodes/*.txt`, one small Roman-Hinglish scene per header - format and tags in
+`tools/episodes.py`; the Devanagari voice line comes from `data/hinglish.txt` (`tools/hinglish.py`; an unknown word
+fails `episodes.py check` with a first guess to fix). Posting order: the 25 first, then date life / wedding gossip in
+turn, files round-robin (`content._library`).
 
 ## Where things are
 | need | read / use |

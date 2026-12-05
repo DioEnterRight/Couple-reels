@@ -10,9 +10,12 @@
 - ✅ Guests per look (`assets/crowd/`), no animals anywhere
 
 ## Content
-- ✅ 25 Hinglish episodes (10 shaadi gossip / dream, 15 bf-gf) in `tools/content.py`; calendar 4-15 Dec, 2 a day,
+- ✅ 525 Hinglish episodes (25 in `tools/content.py` + 500 in `data/episodes/`): 250 wedding gossip / dream, 275 date
+  life; posting order to Aug 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 2 a day,
   all validated; dialogue book `content/SCRIPTS.md`; captions + hashtags `content/<date>/captions.json`
-- ⏳ Read `content/SCRIPTS.md` and say which jokes to change; ask for more episodes before 15 Dec
+- ⏳ Skim `content/LIBRARY.md` and say which jokes to change (edit `data/episodes/*.txt`, run `episodes.py check`)
+- ✅ Gemini voice = ONE request per reel (the whole scene as a two-voice dialogue, cut back into lines and pitch-checked),
+  so the free tier's ~10 requests a day covers both reels
 
 ## Voice + text
 - 🟡 Gemini Flash TTS (`voice_gemini.py`, Vidhi = Leda, Abhishek = Puck), acted per line from the face in the

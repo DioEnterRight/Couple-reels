@@ -1,0 +1,267 @@
+# Date life - mixed dates: cinema, boutique, restaurant (casual look). Format: tools/episodes.py
+
+= mixb_valentine_plan | Valentine ka plan | restaurant | E1
+V hook: Abhishek, Valentine pe kya plan hai? | Valentine plan
+A: Wahi. Dinner.
+V pout/surprised: Har saal dinner?
+A p proud/laugh: Is saal alag. Dinner ke baad dessert.
+V p laugh/teasing: Ye alag hai?
+A s love/shy: Aur dessert main khud banaunga. Gulab jamun.
+V surprised/love: Tum? Khud?
+V cta: Valentine pe tumhara best plan kya tha? Comment karo! | Valentine plan?
+A btn: Gulab jamun ban gaye. Thode kaale. Pyaar ki aanch se.
+
+= mixb_horror_scream | Cheekh kisne maari | cinema | E1
+A hook: Vidhi, abhi poore hall mein sabse zor se cheekh kisne maari? | Sabse zor ki cheekh
+V teasing/surprised: Tumne.
+A pout/shy: Nahi. Tumne.
+V p proud/laugh: Video hai. Tumhari cheekh pe sab hans rahe the.
+A p shy/laugh m=facepalm: Wo cheekh nahi, gaana tha.
+V s laugh/love: Horror movie mein gaana?
+A love/shy: Darr bhagane wala gaana.
+V cta: Horror movie mein sabse zor se kaun cheekhta hai? Comment karo! | Kaun cheekha?
+V btn wink/proud: Gaana viral. Hall mein sab yaad karenge.
+
+= mixb_gift_wrap_shop | Gift wrap | boutique | E1
+V hook: Abhishek, gift wrap ke liye kaunsa kaagaz? | Gift wrap
+A: Dil wala.
+V: Ye mummy ke liye hai.
+A shy/surprised: Toh phool wala.
+V p teasing/laugh: Phool wala sab lete hain.
+A p proud/laugh: Toh akhbaar. Unique.
+V s laugh/love m=facepalm: Tumhare liye akhbaar, mummy ke liye phool.
+V cta: Gift wrap mein tumhara style kya hai? Comment karo! | Gift wrap style?
+A btn: Mujhe akhbaar mein gift milega? Aaj ka?
+
+= mixb_ice_cream_date | Ice cream date | restaurant | E1
+A hook: Vidhi, sardi mein ice cream? | Sardi aur ice cream
+V excited/smile: Haan! Sardi mein hi maza hai.
+A: Mere daant baj rahe hain.
+V p teasing/laugh: Toh tum garam chai lo.
+A p proud/laugh: Nahi. Main bhi ice cream lunga. Tumhare saath.
+V s love/smile: Ab dono ke daant bajenge. Saath mein.
+V cta: Sardi mein ice cream kaun khaata hai? Comment karo! | Sardi ice cream?
+A btn: Daant ki band baj gayi. Sur mein.
+
+= mixb_popcorn_bucket | Bada bucket | cinema | E1
+V hook: Abhishek, ye popcorn ka bucket hai ya balti? | Popcorn balti
+A proud/smile: Jumbo. Paanch sau ka.
+V: Hum do log hain.
+A p proud/laugh: Haan. Ek tum, ek main, aur teen popcorn ke liye.
+V p laugh/teasing: Teen kaun?
+A shy/laugh m=eat_popcorn: Interval, climax, aur ending.
+V s love/smile: Tum popcorn ke saath bhi planning karte ho.
+V cta: Cinema mein popcorn ka size kya lete ho? Comment karo! | Popcorn size?
+A btn: Interval tak khatam. Planning fail.
+
+= mixb_new_year | Naye saal ka vaada | restaurant | E1
+A hook: Vidhi, naye saal ka resolution kya hai? | New year resolution
+V: Tumhe gym bhejna.
+A surprised/pout: Ye tumhara resolution hai ya mera?
+V p wink/laugh: Dono ka. Main motivate karungi.
+A p proud/laugh: Mera resolution: tumhe roz hasana.
+V s love/shy: Ye wala aasan hai. Tum toh waise hi funny ho.
+A shy/love: Toh gym cancel?
+V cta: Is saal ka tumhara resolution kya hai? Comment karo! | Resolution?
+V btn laugh/proud: Nahi. Gym bhi. Hasa bhi dena wahan.
+
+= mixb_try_bangles | Choodiyan pehnao | boutique | E1
+V hook: Abhishek, ye choodiyan pehnao mujhe. | Choodi pehnao
+A shy/surprised: Main? Kaise?
+V: Dheere se. Haath daba ke.
+A determined/smile: Aise?
+V p surprised/laugh: Toot gayi!
+A p shy/laugh m=facepalm: Sorry, sorry.
+V s love/smile: Koi baat nahi. Choodi tootna shubh hota hai. Shayad.
+V cta: Kisi ne tumhe choodi pehnayi hai? Comment karo! | Choodi pehnayi?
+A btn: Ab bhaiya pehnayenge. Main dekhunga. Seekhunga.
+
+= mixb_sequel_debate | Part two achha tha? | cinema | E1
+A hook: Vidhi, part two pehle se achha tha? | Sequel debate
+V: Nahi. Part one best tha.
+A: Part two mein zyada action tha.
+V teasing/surprised: Aur kahani?
+A p shy/laugh m=shrug: Kahani kaun dekhta hai action mein?
+V p laugh/teasing: Main dekhti hoon.
+A s love/shy: Humari kahani ka part two kab aayega?
+V shy/love m=shy_smile: Shaadi ke baad.
+V cta: Kaunsa sequel original se achha tha? Comment karo! | Sequel achha tha?
+A btn: Part two ki ticket abhi se book.
+
+= mixb_food_delivery | Ghar pe date | restaurant | E1
+V hook: Abhishek, aaj restaurant nahi, ghar pe order karte hain. | Ghar pe date
+A: Kya mangayein?
+V: Jo tum chahe.
+A p proud/laugh: Paneer tikka, paneer butter masala, aur paneer paratha.
+V p laugh/pout m=facepalm: Ye paneer festival hai?
+A s love/shy: Aur tumhare liye ek paneer free.
+V cta: Ghar pe date mein kya order karte ho? Comment karo! | Ghar date order?
+V btn laugh/proud: Order aaya. Paneer khatam. Free wala bhi.
+
+= mixb_boutique_ghost | Trial room ki awaaz | boutique | E1
+A hook: Vidhi, trial room se ajeeb awaaz aa rahi hai. | Trial room ka raaz
+V: Wo main hoon. Zip phas gayi.
+A: Main bulaun kisi ko?
+V p shy/laugh: Nahi! Tum hi kuch karo.
+A determined/surprised: Main andar nahi aa sakta.
+V p laugh/teasing: Toh parde ke neeche se haath do.
+A s shy/love m=shrug: Ye sabse ajeeb rescue mission hai.
+V cta: Trial room mein kabhi phas gaye ho? Comment karo! | Trial room trouble?
+V btn laugh/proud: Zip khul gayi. Hero mil gaya.
+
+= mixb_date_outfit_same | Same rang | restaurant | E1
+A hook: Vidhi, aaj hum dono ne neela pehna hai. Bina bole. | Bina bole match
+V surprised/smile: Haan! Kaise?
+A: Telepathy.
+V p teasing/laugh: Ya tumne meri story dekhi thi?
+A p shy/laugh m=facepalm: Shayad... thodi si.
+V s love/smile: Phir bhi cute hai.
+V cta: Kabhi bina plan kiye partner se match hua? Comment karo! | Bina plan match?
+A btn: Kal ka rang? Story dekh ke bata dunga.
+
+= mixb_cinema_snore | Hall mein khurrate | cinema | E1
+V hook: Abhishek, bagal wale uncle khurrate le rahe hain. | Hall mein khurrate
+A: Movie ki music se zyada awaaz hai.
+V: Unhe uthaun?
+A p proud/laugh: Nahi. Ye unka review hai.
+V p laugh/teasing: Matlab movie boring hai?
+A s love/shy: Mere liye nahi. Tum bagal mein ho.
+V cta: Cinema mein khurrate kisne liye? Comment karo! | Cinema khurrate?
+V btn laugh/proud: Ab tum bhi le rahe ho. Duet.
+
+= mixb_shoe_bite | Naye joote | boutique | E1
+A hook: Vidhi, naye joote kaat rahe hain. | Joote kaat rahe hain
+V: Pehle din aisa hota hai.
+A: Mujhe bandage chahiye.
+V p proud/laugh: Mere bag mein hai.
+A p surprised/smile: Tumhare bag mein sab hota hai?
+V s love/smile: Haan. Tumhare liye. Tum hamesha kuch na kuch todte ho.
+A love/shy: Tum mera first aid ho.
+V cta: Tumhare partner ke bag mein emergency kit hai? Comment karo! | Emergency kit?
+V btn laugh/proud: First aid ki fees: ek chai.
+
+= mixb_reservation | Table booked nahi | restaurant | E1
+V hook: Abhishek, table booked hai na? | Booking kahan hai?
+A: Haan. Maine call kiya tha.
+V: Wo bol rahe hain, koi booking nahi.
+A p shy/surprised: Shayad maine kal ki date pe kiya.
+V p laugh/pout m=facepalm: Kal?
+A s love/smile: Toh kal bhi aayenge. Do date. Bonus.
+V cta: Kabhi booking mein galti hui? Comment karo! | Booking galti?
+V btn wink/proud: Theek hai. Aaj ka bill tumhara. Kal ka bhi.
+
+= mixb_anime_debate | Cartoon vs drama | cinema | E1
+A hook: Vidhi, ek baar cartoon movie dekh lo. Bahut achhi hai. | Cartoon ya drama?
+V: Cartoon bacchon ke liye hai.
+A: Isme emotion hai. Kahani hai.
+V teasing/surprised: Tum ro ke aaye the na pichhli baar?
+A p shy/laugh m=shrug: Thoda sa.
+V p laugh/teasing: Cartoon pe?
+A s love/shy: Wo dost wala scene tha. Mujhe tum yaad aayi.
+V cta: Kabhi cartoon movie pe roye ho? Comment karo! | Cartoon pe aansu?
+V btn love/laugh: Theek hai. Chalo. Rumaal leke.
+
+= mixb_mall_escalator | Escalator | boutique | E1
+V hook: Abhishek, escalator pe main seedhe khadi rehti hoon. | Escalator style
+A: Main chadh ke jaata hoon.
+V: Kyun?
+A p proud/laugh: Jaldi pahuchne ke liye.
+V p teasing/laugh: Aur upar jaake?
+A shy/laugh m=facepalm: Tumhara intezaar karta hoon.
+V s love/smile: Toh saath khade raho. Jaldi kya hai?
+V cta: Escalator pe tum chadhte ho ya khade rehte ho? Comment karo! | Escalator pe?
+A btn: Saath khade. Neeche wapas chale gaye. Galat side.
+
+= mixb_tip_jar | Gaane wala restaurant | restaurant | E1
+A hook: Vidhi, singer bhaiya hamari table pe aa gaye. | Live singer
+V shy/surprised: Mujhe gaane ko bol rahe hain!
+A excited/smile: Gao!
+V p shy/laugh: Mujhe sirf ek gaana aata hai. Wo bhi aadha.
+A p proud/laugh: Aadha tum, aadha main.
+V s love/smile: Aur baaki bhaiya.
+V cta: Restaurant mein live singer ke saath gaaya hai? Comment karo! | Live singer?
+A btn: Bhaiya ne humein tip di. Ulta.
+
+= mixb_birthday_cinema | Birthday screening | cinema | E1
+V hook: Abhishek, screen pe mera naam? | Screen pe naam
+A wink/smile: Happy birthday, Vidhi.
+V excited/surprised: Ye tumne kiya?
+A p proud/laugh: Haan. Interval mein. Do minute ke liye.
+V p love/laugh: Poora hall gaa raha hai!
+A s shy/love: Unko maine popcorn ka lalach diya.
+V cta: Sabse filmy birthday surprise kya mila? Comment karo! | Filmy surprise?
+V btn love/shy: Ab har birthday cinema mein.
+
+= mixb_split_dessert | Ek spoon | restaurant | E1
+A hook: Vidhi, dessert ek aur spoon do? | Ek dessert, ek spoon
+V shy/smile: Ek hi spoon.
+A: Phir?
+V p wink/laugh: Main khilati hoon. Tum dekhte raho.
+A p shy/laugh m=shrug: Main sirf dekhta rahunga?
+V s love/smile: Ek bite tumhara. Ek mera. Teen mera.
+A laugh/love: Ye hisaab kaisa hai?
+V cta: Dessert share karte ho ya alag lete ho? Comment karo! | Share ya alag?
+V btn proud/laugh: Pyaar ka hisaab. Calculator nahi chalega.
+
+= mixb_rain_cinema_exit | Bheege bheege | cinema | E1
+V hook: Abhishek, movie ke baad barish mein bheegte hain? | Barish mein chalein?
+A: Mera phone geela ho jayega.
+V pout/teasing: Phone ko bag mein rakh do.
+A p shy/laugh: Mera hair gel kharab ho jayega.
+V p laugh/teasing: Tum hair gel lagate ho?
+A s love/shy: Tumhare liye. Ab barish ke liye bhi.
+V cta: Barish mein bheegna pasand hai? Comment karo! | Barish lover?
+A btn: Bheeg gaye. Gel bhi beh gaya. Khush hoon.
+
+= mixb_window_dress | Shop window | boutique | E1
+A hook: Vidhi, tum har dukaan ki window pe kyun ruk jaati ho? | Window pe stop
+V: Dekhne mein paise nahi lagte.
+A: Par tum andar bhi chali jaati ho.
+V p wink/laugh: Andar jaane mein bhi paise nahi lagte.
+A p teasing/surprised: Aur bahar aane mein?
+V shy/laugh m=facepalm: Wahi toh. Bahar aane mein lagte hain.
+A s love/smile: Chalo. Aaj ek dukaan meri pasand ki. Chai ki dukaan.
+V cta: Window shopping mein kitni dukaan rukte ho? Comment karo! | Window stops?
+V btn laugh/proud: Chai ki dukaan ki window bhi achhi hai.
+
+= mixb_restaurant_review | Review likhna | restaurant | E1
+V hook: Abhishek, restaurant ka review likhte hain. | Hamara review
+A: Paanch star.
+V: Kyun?
+A p proud/laugh: Khana achha, waiter achha, aur tum saath.
+V p teasing/laugh: Main restaurant ka hissa hoon?
+A s love/shy: Har jagah ka sabse achha hissa ho.
+V cta: Restaurant ka review likhte ho? Comment karo! | Review likhte ho?
+A btn: Review mein likha: ladki ke saath aao. Paanch star.
+
+= mixb_ticket_queue | Ticket line | cinema | E1
+A hook: Vidhi, ticket ki line kitni lambi hai! | Lambi line
+V: Online book kyun nahi kiya?
+A: Line mein khade hone ka maza hai.
+V teasing/surprised: Kya maza?
+A p proud/laugh: Tumse baatein karne ka bahana.
+V p shy/laugh: Ye romantic bahana hai.
+A s love/shy: Har line mein tumhare saath. Life ki bhi.
+V cta: Ticket online lete ho ya line mein? Comment karo! | Online ya line?
+V btn laugh/proud: Housefull. Ab baatein yahin karenge.
+
+= mixb_try_specs | Chashma try | boutique | E1
+V hook: Abhishek, naya chashma lo. Ye bahut purana hai. | Naya chashma
+A: Ye mera lucky chashma hai.
+V: Lucky kaise?
+A p proud/laugh: Isi chashme mein tum mili thi.
+V p shy/love: Aww.
+A s teasing/laugh: Aur isi mein tumhe pehli baar gira diya tha.
+V laugh/pout m=facepalm: Wo yaad mat dilao.
+V cta: Tumhari koi lucky cheez hai? Comment karo! | Lucky cheez?
+V btn love/shy: Theek hai. Lucky chashma rakho. Naya backup.
+
+= mixb_dinner_goodbye | Ghar chhodna | restaurant | E1
+A hook: Vidhi, ghar chhod deta hoon. | Ghar tak
+V: Dhai minute ka raasta hai.
+A: Toh dhai minute aur saath.
+V p teasing/laugh: Tum dhai minute bhi gin rahe ho?
+A p shy/love m=shrug: Har minute ginta hoon. Tumhare saath wala.
+V s love/shy: Toh dheere chalte hain. Paanch minute.
+V cta: Date ke baad ghar chhodne kaun jaata hai? Comment karo! | Ghar kaun chhodta?
+A btn: Paanch minute. Gate pe aur das.

@@ -1,0 +1,264 @@
+# Date life - Game day at the wedding palace, part two (E1). Format: tools/episodes.py
+
+= game2_team_names | Team ka naam | palace_lawn | E1
+A hook: Vidhi, humari team ka naam kya rakhein? | Team ka naam
+V: Shaadi Warriors.
+A: Achha hai. Ya Paneer Power.
+V p laugh/teasing: Paneer Power? Kaun darrega?
+A p proud/laugh: Jo bhookha hoga, wo darrega.
+V s love/smile: Theek hai. Paneer Warriors. Dono khush.
+V cta: Tumhari team ka naam kya hoga? Comment karo! | Team ka naam?
+A btn proud/laugh m=fist_pump: Paneer Warriors! Zindabad!
+
+= game2_umpire | Umpire Vidhi | palace_lawn | E1
+V hook: Abhishek, aaj main umpire hoon. Mera faisla final. | Umpire Vidhi
+A teasing/surprised: Tum toh meri team ki taraf ho.
+V proud/smile: Umpire kisi ki taraf nahi hoti.
+A: Accha? Toh mera out kaise?
+V p wink/laugh: Kyunki tumne mujhe ice cream nahi khilayi.
+A p shy/laugh m=facepalm: Ye rule kahan likha hai?
+V s love/smile: Umpire ke dil mein.
+V cta: Game mein kabhi umpire se ladai hui? Comment karo! | Umpire se ladai?
+A btn: Ice cream le aaya. Ab main not out.
+
+= game2_sixer | Chhakka | palace_lawn | E1
+A hook: Vidhi, dekho, chhakka! | Abhishek ka chhakka
+V excited/surprised: Ball kahan gayi?
+A: Upar. Bahut upar.
+V p surprised/laugh: Wo dulhe ke chachaji ki plate mein giri!
+A p shy/laugh m=facepalm: Chachaji ab gussa hain.
+V s teasing/smile: Chhakka bhi, chachaji bhi. Do run.
+V cta: Kabhi game mein kisi ka kuch toda hai? Comment karo! | Game mein nuksaan?
+A btn: Chachaji ne ball wapas nahi di. Game khatam.
+
+= game2_relay | Relay race | palace_courtyard | E1
+V hook: Abhishek, relay mein baton mujhe dena. Girana mat. | Relay race
+A determined/smile: Main expert hoon.
+V: Jaldi!
+A p shy/laugh: Baton gir gaya.
+V p pout/laugh m=facepalm: Expert?
+A s love/smile: Expert hoon. Girane mein. Uthaane mein bhi.
+V cta: Relay mein kisne baton giraya? Comment karo! | Baton kisne giraya?
+V btn proud/laugh: Maine daud ke jeet liya. Tumhara baton bhi.
+
+= game2_dance_statue | Statue | palace | E1
+A hook: Vidhi, statue! Hilna mat! | Statue game
+V determined/smile: Main patthar hoon.
+A: Tum hans rahi ho.
+V p shy/laugh: Tumhara chehra dekh ke hasi aa gayi.
+A p proud/laugh: Out! Main jeet gaya.
+V s pout/love: Tumne funny chehra jaanbujh ke banaya.
+A wink/laugh: Ye bhi strategy hai.
+V cta: Statue game mein tumhe kaun hansata hai? Comment karo! | Statue champion?
+A btn: Ab main statue hoon. Tum kuch bhi karo.
+
+= game2_mehendi_game | Haath mein kya hai? | palace | E1
+V hook: Abhishek, aankh band karo. Haath mein kya hai, batao. | Guess karo
+A: Gol hai. Meetha hai.
+V: Aur?
+A p proud/laugh: Laddoo.
+V p laugh/teasing: Nahi. Gulab jamun.
+A shy/laugh m=shrug: Dono gol aur meethe hain.
+V s love/smile: Isliye inaam bhi do. Ek tumhara, ek mera.
+V cta: Andhe guess wala game kabhi khela hai? Comment karo! | Guess game?
+A btn: Teesra guess. Kaju katli. Chakor hai.
+
+= game2_ludo_rematch | Ludo rematch | palace_courtyard | E1
+A hook: Vidhi, ludo ka rematch! Aaj main jeetunga. | Rematch
+V teasing/surprised: Pichhli baar bhi yahi bola tha.
+A determined/smile: Is baar strategy hai.
+V: Kaunsi?
+A p proud/laugh: Tumhari goti ke peeche peeche chalunga.
+V p laugh/teasing: Ye strategy hai ya pyaar?
+A s shy/love: Dono. Pyaar mein bhi main tumhare peeche.
+V cta: Ludo mein tum kis strategy se khelte ho? Comment karo! | Ludo strategy?
+V btn proud/laugh: Main phir jeet gayi. Pyaar mein bhi.
+
+= game2_cricket_commentary | Commentary | palace_lawn | E1
+V hook: Abhishek, aaj tum commentary karoge? | Commentator Abhishek
+A proud/smile m=point_cam: Aur ye raha ball, aur ye gaya!
+V: Kahan gaya?
+A p shy/laugh: Pata nahi. Main tumhe dekh raha tha.
+V p laugh/teasing: Commentary mein mujhe dekhoge?
+A s love/shy: Haan. Sabse achha player toh tum ho. Cheer leader.
+V cta: Game mein tum player ho ya commentator? Comment karo! | Player ya commentator?
+A btn proud/laugh m=point_cam: Aur Vidhi ne smile maari. Chhakka!
+
+= game2_cards | Taash | palace_courtyard | E1
+A hook: Vidhi, taash mein tumhare paas sab ikke kaise aate hain? | Taash ki jadugarni
+V wink/smile: Kismat.
+A: Teen baar?
+V p proud/laugh: Badi kismat.
+A p teasing/surprised: Tumhari aasteen mein kya hai?
+V p shy/laugh m=shrug: Sirf haath. Dekho.
+A s love/smile: Accha. Main haar maanta hoon. Par dil mat jeetna, wo pehle se tumhara hai.
+V cta: Taash mein kaun cheating karta hai? Comment karo! | Taash ka chor?
+V btn laugh/proud: Ek ikka aur. Kismat se.
+
+= game2_tug_of_war2 | Rassa kashi round two | palace_lawn | E1
+V hook: Abhishek, rassa kashi round two. Is baar hum ek team mein. | Round two
+A excited/smile: Ab koi nahi hara sakta.
+V: Pakka?
+A p proud/laugh: Haan. Tum aage, main peeche. Pura zor.
+V p surprised/laugh: Sab gir gaye!
+A s shy/love: Hum jeet gaye. Aur gire bhi saath.
+V cta: Rassa kashi mein tum aage rehte ho ya peeche? Comment karo! | Aage ya peeche?
+A btn: Rassi ab bhi mere haath mein. Choda hi nahi.
+
+= game2_water_balloon | Paani ke gubbare | palace_lawn | E1
+A hook: Vidhi, paani ke gubbare ka khel. Pakad lena. | Gubbara catch
+V determined/smile: Main ready hoon.
+A: Ek. Do. Teen.
+V p surprised/laugh: Phat gaya! Main geeli ho gayi!
+A p shy/laugh m=facepalm: Mujhe laga tum pakad logi.
+V p wink/laugh: Ab tumhari baari.
+A s love/smile: Theek hai. Main bhi geela. Barabar.
+V cta: Paani ke gubbare ka khel khela hai? Comment karo! | Gubbara game?
+V btn proud/laugh: Barabar? Do aur gubbare mere paas hain.
+
+= game2_quiz_bollywood | Film quiz | palace | E1
+V hook: Abhishek, film quiz. Hero ka naam bolo. | Film quiz
+A: Kaunsi film?
+V: Jo hum ne pehli date pe dekhi.
+A p shy/laugh m=think: Wo... jismein barish thi?
+V p teasing/laugh: Har film mein barish hoti hai.
+A s love/shy: Mujhe film yaad nahi. Tumhari muskaan yaad hai.
+V shy/laugh: Ye quiz ka jawab nahi hai. Par point de deti hoon.
+V cta: Pehli date wali film ka naam yaad hai? Comment karo! | Pehli film?
+A btn: Ek point. Tumhari muskaan ka.
+
+= game2_hide_seek | Chhupan chhupai | palace_courtyard | E1
+A hook: Vidhi, chhupan chhupai! Main dhoondhunga. | Chhupan chhupai
+V wink/smile: Das tak gino.
+A: Ek, do... das. Aa raha hoon!
+V p laugh/teasing: Main yahan hoon. Tum peeche dekh hi nahi rahe.
+A p shy/laugh m=shrug: Mujhe laga tum gol gappe ke counter pe hogi.
+V s love/smile: Tum mujhe khane mein dhoondhte ho?
+A love/shy: Har achhi cheez mein.
+V cta: Chhupan chhupai mein tum kahan chhupte ho? Comment karo! | Chhupne ki jagah?
+V btn laugh/proud: Agli baar sach mein gol gappe pe.
+
+= game2_mimic | Nakal karo | palace | E1
+V hook: Abhishek, kisi ki nakal karo. Hum guess karenge. | Nakal game
+A proud/smile m=talk: Beta, khana khaya? Aur shaadi kab?
+V p laugh/teasing: Ye toh har aunty hai!
+A p proud/laugh: Specific aunty. Neele chashme wali.
+V surprised/laugh: Wo peeche khadi hain!
+A s shy/laugh m=facepalm: Aunty, namaste. Aap bahut sundar hain.
+V cta: Tum family mein kiski nakal karte ho? Comment karo! | Kiski nakal?
+V btn laugh/proud: Aunty ne bola, beta, shaadi kab?
+
+= game2_balance_book | Sar pe kitaab | palace | E1
+A hook: Vidhi, sar pe kitaab rakh ke chalna hai. | Balance game
+V determined/smile: Main model jaisi chalungi.
+A: Ruko. Main pehle.
+V p laugh/teasing: Ek kadam mein gir gayi.
+A p shy/laugh m=shrug: Kitaab bhaari thi.
+V s proud/smile: Dekho. Paanch kadam. Model.
+A love/smile: Tumhari chaal se toh kitaab bhi khush hai.
+V cta: Balance game mein kaun jeetega? Comment karo! | Balance champion?
+A btn: Ab main patli kitaab se try karta hoon.
+
+= game2_shayari_contest | Shayari contest | palace_courtyard | E1
+V hook: Abhishek, shayari contest! Tumhari baari. | Shayari contest
+A determined/smile: Teri meri yaari, jaise chai aur paratha.
+V p laugh/teasing: Shayari mein paratha?
+A p proud/laugh: Haan. Desi shayari.
+V: Doosri line?
+A s love/shy: Tu na ho toh, sab kuch lagta khaali sa.
+V shy/love m=shy_smile: Rhyme nahi hua. Par dil chhu gaya.
+V cta: Tumhari sabse funny shayari kya hai? Comment karo! | Funny shayari?
+A btn: Judge ne pura point diya. Paratha ke liye.
+
+= game2_selfie_contest | Selfie contest | palace_lawn | E1
+A hook: Vidhi, best couple selfie contest! | Selfie contest
+V excited/smile: Mera pose ready.
+A: Main kya karun?
+V p teasing/laugh: Tum bas mujhe dekho. Pyaar se.
+A p proud/laugh m=hand_heart: Aise?
+V s love/shy: Haan. Ab perfect.
+V cta: Couple selfie mein tumhara signature pose kya hai? Comment karo! | Signature pose?
+A btn: Hum jeet gaye. Prize: ek aur selfie.
+
+= game2_carrom_rules | Carrom ke rules | palace_courtyard | E1
+V hook: Abhishek, tumne striker se goti dhakel di. Ye foul hai! | Carrom foul
+A shy/teasing: Ye mera style hai.
+V: Rules mein style nahi hota.
+A p proud/laugh: Mere rules mein hota hai.
+V p teasing/surprised: Tumhare rules kahan likhe hain?
+A s love/smile: Tumhare saath khelne ki rule book mein. Page ek, haar maan lo.
+V cta: Carrom ke rules kaun todta hai? Comment karo! | Rules kaun todta?
+V btn laugh/proud: Page do: Vidhi hamesha jeetti hai.
+
+= game2_musical_chair2 | Phir se kursi | palace_courtyard | E1
+A hook: Vidhi, is baar musical chairs mein main nahi haarunga. | Revenge round
+V teasing/smile: Pichhli baar jaanbujh ke haare the?
+A determined/surprised: Is baar dil se khelunga.
+V p excited/laugh: Gaana ruka!
+A p surprised/laugh: Mujhse pehle chachaji baith gaye!
+V s laugh/love: Dil se khele, par chachaji dimaag se.
+V cta: Musical chairs mein sabse tez kaun hai? Comment karo! | Sabse tez?
+A btn: Chachaji ki kursi ke liye bhi gaana rukna chahiye.
+
+= game2_prize_distribution | Inaam vitaran | palace_lawn | E1
+V hook: Abhishek, inaam mein humein ek pressure cooker mila! | Pressure cooker inaam
+A surprised/laugh: Game day mein cooker?
+V: Haan. Sabko kitchen ka saman mila.
+A p proud/laugh: Ab humare paas mixer aur cooker dono hain.
+V p shy/laugh: Shaadi ka saman pehle se aa raha hai.
+A s love/shy: Universe bhi bol raha hai. Jaldi karo.
+V cta: Kisi game mein tumne ajeeb inaam jeeta? Comment karo! | Ajeeb inaam?
+V btn laugh/proud: Pehli seeti tumhari chai ke liye.
+
+= game2_fake_injury | Jhoothi chot | palace_lawn | E1
+A hook: Vidhi, mera pair mud gaya. Main nahi khel sakta. | Chot lagi?
+V teasing/surprised: Abhi toh daud rahe the.
+A: Wo pehle tha.
+V p teasing/laugh: Team haar rahi hai, isiliye?
+A p shy/laugh m=shrug: Shayad.
+V s love/smile: Chalo, main tumhara pair theek karti hoon. Massage.
+A love/shy: Ab main bilkul theek hoon. Khelne chalta hoon.
+V cta: Game se bachne ke liye tumne kya bahana banaya? Comment karo! | Bahana kya tha?
+V btn laugh/proud: Massage ka asar. Jadoo.
+
+= game2_score_cheat | Score badla | palace_lawn | E1
+V hook: Abhishek, scoreboard pe humari team ke das points kaise badh gaye? | Score ka jaadu
+A shy/surprised: Pata nahi.
+V: Tumhare haath mein chalk kyun hai?
+A p shy/laugh m=facepalm: Main bas likha hua theek kar raha tha.
+V p laugh/teasing: Das points ko theek?
+A s proud/laugh: Haan. Ek zero kam tha.
+V cta: Game mein score badalna cheating hai ya strategy? Comment karo! | Cheating ya strategy?
+V btn wink/proud: Theek hai. Main chup. Par aadhe points mere.
+
+= game2_jalebi_race | Jalebi race | palace_lawn | E1
+A hook: Vidhi, jalebi race! Haath peeche, sirf muh se. | Jalebi race
+V excited/smile: Main ready hoon.
+A determined/surprised: Ek. Do. Teen.
+V p laugh/teasing: Tumhari jalebi tumhare naak pe hai.
+A p shy/laugh: Mera muh dhoondh nahi pa rahi.
+V s love/smile: Ruko. Main madad karti hoon.
+A love/shy: Ye cheating hai. Par meethi cheating.
+V cta: Jalebi race kabhi kheli hai? Comment karo! | Jalebi race?
+V btn proud/laugh: Main jeet gayi. Tumhari jalebi bhi kha li.
+
+= game2_charades_dance | Dance charades | palace | E1
+V hook: Abhishek, ye dance step kis gaane ka hai? | Step pehchano
+A: Phir se dikhao.
+V determined/smile m=thumka: Ye dekho.
+A p think/surprised: Shaadi wala gaana?
+V p teasing/laugh: Sab shaadi wale gaane hain.
+A s proud/laugh: Toh mera jawab sahi hai.
+V cta: Dance step dekh ke gaana pehchaan sakte ho? Comment karo! | Gaana pehchano
+A btn proud/laugh m=thumka: Ab meri baari. Ye step pehchano.
+
+= game2_final_hug | Game khatam | palace_lawn | E1
+A hook: Vidhi, game day khatam. Kaun jeeta? | Final score
+V: Points mein main.
+A: Aur mehnat mein main.
+V p teasing/laugh: Aur girne mein bhi tum.
+A p proud/laugh: Girne ka bhi inaam hona chahiye.
+V s love/smile: Hai na. Ye lo. Ek hug.
+A shy/love: Aaj ka sabse achha inaam.
+V cta: Game day pe tumhari jodi mein kaun jeeta? Comment karo! | Kaun jeeta?
+V btn laugh/proud: Kal phir game day. Rematch.

@@ -382,6 +382,91 @@ def music_original_per_reel_and_timed():
         assert np.isfinite(y).all() and rms(y) > 0.05, m
 
 
+def _fake_dialogue(beats, sr=24000, seed=3):
+    """a stand-in for Gemini's two-voice take: buzzy 'syllables' at Vidhi's / Abhishek's pitch, pauses between turns"""
+    import numpy as np
+    rnd = np.random.default_rng(seed)
+    out, ends, t = [np.zeros(int(0.3 * sr))], [], 0.3
+    for b in beats:
+        f0 = 235.0 if b["speaker"] == "vidhi" else 125.0
+        syl = max(2, sum(1 for c in b["line"] if "\u0915" <= c <= "\u0939"))
+        for k in range(syl):
+            n = int(rnd.uniform(0.12, 0.2) * sr)
+            tt = np.arange(n) / sr
+            f = f0 * (1 + 0.06 * np.sin(2 * np.pi * 3 * tt + k))
+            ph = 2 * np.pi * np.cumsum(f) / sr
+            s = sum(np.sin(h * ph) / h for h in range(1, 8)) * np.hanning(n) * 0.3
+            out.append(s)
+            t += n / sr
+            if "," in b["line"] and k == syl // 2:          # a comma: a pause inside the line
+                out.append(np.zeros(int(0.3 * sr)))
+                t += 0.3
+        ends.append(t)
+        gap = rnd.uniform(0.25, 0.55)
+        out.append(np.zeros(int(gap * sr)))
+        t += gap
+    return np.concatenate(out).astype(np.float32), ends
+
+
+@test
+def gemini_one_request_per_reel():
+    """conversation mode: ONE request for the whole scene, cut back into lines at the right pauses (pitch-checked)"""
+    import base64 as b64
+    import io
+    import wave
+    import numpy as np
+    import content
+    import voice_gemini as vg
+    s = content.build("sorry", datetime.date(2026, 12, 10), 2)
+    audio, ends = _fake_dialogue(s["beats"])
+    bo = []
+    segs = vg.split_turns(audio, 24000, s["beats"], bo)
+    assert len(segs) == len(s["beats"])
+    for i in range(len(ends) - 1):
+        assert ends[i] - 0.05 <= bo[i + 1] <= ends[i] + 0.6, (i, ends[i], bo[i + 1])
+    calls = []
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(24000)
+        w.writeframes((audio * 32767).astype("<i2").tobytes())
+    ans = {"steps": [{"type": "model_output", "content": [{"type": "audio", "data": b64.b64encode(buf.getvalue()).decode()}]}]}
+    real_post, real_key = vg.post, os.environ.get("GEMINI_API_KEY")
+    vg.post = lambda url, body, tries=5: (calls.append((url, body)), ans)[1]
+    os.environ["GEMINI_API_KEY"] = "test"
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            sp = os.path.join(d, "s.json")
+            json.dump(s, open(sp, "w", encoding="utf-8"), ensure_ascii=False)
+            cfg_cache = os.path.join(d, "cache")
+            orig = vg.REPO
+            vg.REPO = d                                       # cache in the temp dir, not out/cache
+            try:
+                rc = vg.main([sp, d])
+            finally:
+                vg.REPO = orig
+            assert rc == 0 and len(calls) == 1, (rc, len(calls))
+            body = calls[0][1]
+            assert "Vidhi:" in body["input"] and "Abhishek:" in body["input"]
+            words = json.load(open(os.path.join(d, "words.json"), encoding="utf-8"))
+            assert {w["beat"] for w in words} == set(range(len(s["beats"])))
+    finally:
+        vg.post = real_post
+        if real_key is None:
+            os.environ.pop("GEMINI_API_KEY", None)
+        else:
+            os.environ["GEMINI_API_KEY"] = real_key
+
+
+@test
+def episode_library_all_valid():
+    """500 written episodes: parse, every word in the Hinglish lexicon, every scene passes validate.py"""
+    import episodes
+    eps, probs = episodes.check()
+    assert len(eps) >= 500 and not probs, probs[:5]
+
+
 if __name__ == "__main__":
     print("%d failed" % len(FAILS) if FAILS else "all passed")
     sys.exit(1 if FAILS else 0)

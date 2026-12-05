@@ -453,11 +453,19 @@ def _library():
     for ep in eps:
         reg[ep["key"]] = ((lambda e, seated, _ep=ep: episodes.build_raw(_ep, seated)), ep["title"], episodes.kind_of(ep),
                           ep["where"], ep["outfit"])
-    shaadi = [e["key"] for e in eps if episodes.kind_of(e) != "bfgf"]
-    bfgf = [e["key"] for e in eps if episodes.kind_of(e) == "bfgf"]
+    def rotate(group):                       # round-robin over the files: mehendi, sangeet, day wedding, dream... in turn
+        by_file = {}
+        for e in group:
+            by_file.setdefault(e["src"].split(":")[0], []).append(e["key"])
+        lists, out = list(by_file.values()), []
+        for i in range(max(len(x) for x in lists) if lists else 0):
+            out += [x[i] for x in lists if i < len(x)]
+        return out
+    shaadi = rotate([e for e in eps if episodes.kind_of(e) != "bfgf"])
+    bfgf = rotate([e for e in eps if episodes.kind_of(e) == "bfgf"])
     order = []
-    for k in range(max(len(shaadi), len(bfgf))):
-        order += shaadi[k:k + 1] + bfgf[k:k + 1]
+    for k in range(max(len(shaadi), len(bfgf))):       # after the 25 hand-made ones (odd count): date life first, so
+        order += bfgf[k:k + 1] + shaadi[k:k + 1]       # wedding gossip lands in slot 01 (13:01), date life in 02 (20:01)
     return reg, order
 
 
@@ -627,6 +635,32 @@ def write_script_book(root):
                 f.write("- **%s:** %s%s\n" % (who.get(b.get("speaker"), "VO"), b.get("caption", ""), card))
 
 
+def write_library_book(root):
+    """content/LIBRARY.md: all episodes in posting order (Roman Hinglish), with the date each one goes out"""
+    who = {"V": "Vidhi", "A": "Abhishek"}
+    import episodes
+    by_key = {e["key"]: e for e in episodes.load_all()}
+    per = 2
+    with open(os.path.join(root, "LIBRARY.md"), "w", encoding="utf-8") as f:
+        f.write("# Episode library - %d episodes, posting order (2 a day from %s)\n\n" % (len(ORDER), START.isoformat()))
+        f.write("Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hinglish; the voice gets Devanagari "
+                "from data/hinglish.txt). The first 25 are in tools/content.py.\n")
+        for i, key in enumerate(ORDER):
+            day = START + dt.timedelta(days=i // per)
+            fn, title, kind, where, outfit = EPISODES[key]
+            f.write("\n## %d. %s - %s (%s, %s %s)\n" % (i + 1, day.isoformat(), title, kind, where, outfit))
+            ep = by_key.get(key)
+            if ep:
+                for L in ep["lines"]:
+                    tg = L["tags"]
+                    mark = " _[%s]_" % L["card"] if L["card"] else ""
+                    f.write("- **%s:** %s%s\n" % (who.get(tg[0], tg[0]), L["text"], mark))
+            else:                                       # the 25 hand-made ones
+                for b in fn(outfit, False):
+                    mark = " _[%s]_" % b["card_text"] if b.get("card_text") else ""
+                    f.write("- **%s:** %s%s\n" % (b["speaker"].title(), b["rom"], mark))
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd")
@@ -635,6 +669,8 @@ def main(argv):
     c.add_argument("end")
     c.add_argument("--per-day", type=int, default=2)
     c.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "content"))
+    c.add_argument("--no-docs", action="store_true", help="only the day folders (GitHub Actions makes a missing day on the fly)")
+    c.add_argument("--docs-days", type=int, default=0, help="CALENDAR.md / SCRIPTS.md cover this many days from start (default: the range)")
     o = sub.add_parser("one")
     o.add_argument("episode")
     o.add_argument("date")
@@ -660,6 +696,16 @@ def main(argv):
             rows.append((d.isoformat(), k, s["series"], s["title"], s["beats"][0].get("card_text", "")))
         write_json(os.path.join(out, d.isoformat(), "captions.json"), caps)
         d += dt.timedelta(days=1)
+    if a.no_docs:
+        print("calendar: %d reels -> %s" % (len(rows), out))
+        return 0
+    if a.docs_days:                                   # the docs look further ahead than the folders
+        rows, d = [], dt.date.fromisoformat(a.start)
+        for _ in range(a.docs_days):
+            for k, key in enumerate(plan_day(d, a.per_day), 1):
+                s = build(key, d, k)
+                rows.append((d.isoformat(), k, s["series"], s["title"], s["beats"][0].get("card_text", "")))
+            d += dt.timedelta(days=1)
     with open(os.path.join(out, "CALENDAR.md"), "w", encoding="utf-8") as f:
         f.write("# Posting calendar - %d reels for %s (Hinglish)\n\n" % (len(rows), load("brand")["page"]))
         f.write("Rendered by .github/workflows/daily.yml, posted by post.yml (13:01 and 20:01 India time). Captions to paste: "
@@ -668,6 +714,7 @@ def main(argv):
         for r in rows:
             f.write("| %s | %d | %s | %s | %s |\n" % r)
     write_script_book(out)
+    write_library_book(out)
     print("calendar: %d reels -> %s" % (len(rows), out))
     return 0
 

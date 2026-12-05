@@ -58,3 +58,10 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
 - M28 Voice-only reels felt empty → original music per reel (`tools/music.py`, made in code, no samples or stock
   tracks), mood per look, ~15 dB under the voice while someone talks, ~7 dB in pauses; drops out on reaction shots;
   tonic hit on the end card. Never use film songs or downloaded tracks (copyright claims, muted reels).
+- M29 Gemini free tier is ~10 requests a day and a reel had ~12 lines (one request each) → one request per reel: the
+  whole scene as a two-speaker dialogue, cut at the pauses (dynamic programming on expected line lengths + whole-line
+  pitch: Vidhi above Abhishek), refused and handed to edge-tts when a cut does not check out.
+- M30 Stories ran out after 25 → 500-episode library (data/episodes, Roman Hinglish + checked Devanagari lexicon); the
+  daily job makes a missing day itself. Watch for: animal words (pet = stomach still trips the check), clothes that are
+  not the look's (saree in E1/E4, sneakers in E3), brands, real places, a duet in a seated set.
+
