@@ -736,6 +736,13 @@ def beach(variant="C", tod="day"):
     S.write()
 
 
+def beach_sunset(variant="C", tod="sunset"):
+    """the same beach at golden hour: the sun low over the sea, a gold path on the water"""
+    S = Set("beach_sunset", variant, tod, kind="casual", clear="#F2786A")
+    WO.beach(S, tex, prop, VA, PR, tod=tod)
+    S.write()
+
+
 def cruise_deck(variant="C", tod="day"):
     """a cruise ship deck (day): railing, pool, deck chairs, lifebuoys, the funnel"""
     S = Set("cruise_deck", variant, tod, kind="casual", clear="#7EC3F0")
@@ -838,7 +845,7 @@ def main(args):
             ("festival home", home), ("festival christmas", christmas_home), ("festival kite", kite_terrace),
             ("festival holi", holi_gali), ("festival party", party_terrace), ("festival eid", eid_lane),
             ("everyday chai_tapri", chai_tapri), ("everyday park", park),
-            ("world cricket_ground", cricket_ground), ("world football_ground", football_ground), ("world stadium_stands", stadium_stands), ("world beach", beach), ("world cruise_deck", cruise_deck), ("world bus_stop", bus_stop), ("world road_trip", road_trip), ("world mountain_trail", mountain_trail), ("world glacier", glacier), ("world kitchen", kitchen), ("world bedroom", bedroom), ("world prayer_room", prayer_room), ("world office", office), ("world casino_lounge", casino_lounge)]
+            ("world cricket_ground", cricket_ground), ("world football_ground", football_ground), ("world stadium_stands", stadium_stands), ("world beach", beach), ("world beach_sunset", beach_sunset), ("world cruise_deck", cruise_deck), ("world bus_stop", bus_stop), ("world road_trip", road_trip), ("world mountain_trail", mountain_trail), ("world glacier", glacier), ("world kitchen", kitchen), ("world bedroom", bedroom), ("world prayer_room", prayer_room), ("world office", office), ("world casino_lounge", casino_lounge)]
     for key, fn in jobs:
         if not only or any(o in key for o in only):
             fn()

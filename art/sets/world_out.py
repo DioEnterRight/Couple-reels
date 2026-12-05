@@ -331,7 +331,16 @@ def sea_back(w=80.0, h=16.0, tod="day", ship=False):
     cv = Canvas(w, h, 24, lwk=1.4)
     strip_sky(cv, tod, seed=31)
     hz = h * 0.62
-    cv.add(R(0, hz, w, h - hz, cv.lin([(0, "#2E8FC7", 1), (1, "#5BC0EB", 1)]), 0))
+    if tod == "sunset":                                  # warm water and the sun's golden path on it
+        cv.add(R(0, hz, w, h - hz, cv.lin([(0, "#6B4A86", 1), (0.4, "#C8687A", 1), (1, "#F2A06A", 1)]), 0))
+        rs = random.Random(35)
+        for i in range(70):
+            y = rs.uniform(hz + 0.1, h - 0.1)
+            half = 0.6 + (y - hz) * 0.55
+            x = w * 0.5 + rs.uniform(-half, half)
+            cv.add(L(x, y, x + rs.uniform(0.4, 1.4), y, "#FFE3A1", 0.07, extra='opacity="0.85"'))
+    else:
+        cv.add(R(0, hz, w, h - hz, cv.lin([(0, "#2E8FC7", 1), (1, "#5BC0EB", 1)]), 0))
     rnd = random.Random(33)
     for i in range(160):
         x, y = rnd.uniform(0, w), rnd.uniform(hz + 0.2, h - 0.1)
@@ -517,11 +526,13 @@ def sports_bike(h=1.25):
     return sp
 
 
-def hills_back(w=80.0, h=16.0, snow=True, seed=51):
+def hills_back(w=80.0, h=16.0, snow=True, seed=51, ground="#5F8E5A", caps=1.0):
+    """far ranges with snow caps (caps > 1: big snowy peaks - barf wale pahaad), a near band in `ground` (green hills,
+    or snow for the glacier)"""
     cv = Canvas(w, h, 24, lwk=1.4)
     strip_sky(cv, "day", seed=seed)
     rnd = random.Random(seed)
-    for layer, (col, top, snow_k) in enumerate((("#9FB4D6", 0.25, 1.0), ("#7C9AC4", 0.4, 0.7), ("#5F8E5A", 0.62, 0.0))):
+    for layer, (col, top, snow_k) in enumerate((("#9FB4D6", 0.25, 1.0 * caps), ("#7C9AC4", 0.4, 0.7 * caps), (ground, 0.62, 0.0))):
         x, pts = -2.0, []
         while x < w + 4:
             pts.append((x, h * top + rnd.uniform(-1.5, 1.5) if layer < 2 else h * top + rnd.uniform(-0.6, 0.6)))
@@ -532,7 +543,7 @@ def hills_back(w=80.0, h=16.0, snow=True, seed=51):
             for i in range(1, len(pts) - 1):
                 (x0, y0), (x1, y1), (x2, y2) = pts[i - 1], pts[i], pts[i + 1]
                 if y1 < y0 and y1 < y2:
-                    s = 0.35 * snow_k
+                    s = min(0.75, 0.35 * snow_k)
                     cv.add(P("M %.2f %.2f L %.2f %.2f L %.2f %.2f L %.2f %.2f L %.2f %.2f Z" % (
                         x1 + (x0 - x1) * s, y1 + (y0 - y1) * s, x1, y1, x1 + (x2 - x1) * s, y1 + (y2 - y1) * s,
                         x1 + (x2 - x1) * s * 0.4, y1 + (y2 - y1) * s * 0.8, x1 + (x0 - x1) * s * 0.4, y1 + (y0 - y1) * s * 0.7), "#FFFFFF", 0.03))
@@ -681,8 +692,8 @@ def stadium_stands(S, tex, prop, VA, PR):
     S.zone(2.0, 8, -3.5, 1.2)
 
 
-def beach(S, tex, prop, VA, PR):
-    S.back(tex(sea_back, "w_sea_back"), -45, 45, 30, -6, 16)
+def beach(S, tex, prop, VA, PR, tod="day"):
+    S.back(tex(sea_back, "w_sea_back" + ("" if tod == "day" else "_" + tod), tod=tod), -45, 45, 30, -6, 16)
     S.floor(tex(sand_floor, "w_sand"), -20, 20, -10, 30)
     S.sp(prop(palm_tree, "w_palm_a"), -5.5, 5.0)
     S.sp(prop(palm_tree, "w_palm_b", lean=-1, seed=3), 6.0, 6.5)
@@ -725,9 +736,9 @@ def bus_stop(S, tex, prop, VA, PR):
 def road_trip(S, tex, prop, VA, PR):
     S.back(tex(hills_back, "w_hills"), -45, 45, 34, -8, 16)
     S.floor(tex(road_floor, "w_road_highway", kerb=7.0), -20, 20, -10, 34)
-    S.sp(prop(car, "w_car_red"), 3.4, 3.4)
-    S.sp(prop(sports_bike, "w_sports_bike"), -2.8, 2.6)
-    S.sp(prop(milestone, "w_milestone"), -1.6, 1.6)
+    S.sp(prop(car, "w_car_red"), 2.3, 3.8)
+    S.sp(prop(sports_bike, "w_sports_bike"), -1.45, 2.3)
+    S.sp(prop(milestone, "w_milestone"), -2.6, 1.4)
     S.sp(prop(dhaba_board, "w_dhaba_board"), -6.0, 6.0)
     S.sp(prop(pine, "w_pine_road", seed=2), -8.5, 9.0)
     S.sp(prop(pine, "w_pine_road", seed=2), 9.0, 10.0)
@@ -735,21 +746,22 @@ def road_trip(S, tex, prop, VA, PR):
 
 
 def mountain_trail(S, tex, prop, VA, PR):
-    S.back(tex(hills_back, "w_himalaya", 80.0, 18.0, True, 57), -45, 45, 36, -6, 18)
+    S.back(tex(hills_back, "w_himalaya", 80.0, 18.0, True, 57, caps=1.7), -45, 45, 36, -6, 18)
     S.floor(tex(trail_floor, "w_trail"), -20, 20, -10, 36)
     for i, (x, y) in enumerate(((-4.5, 3.0), (5.0, 4.0), (-7.0, 8.0), (7.5, 10.0), (-10, 14), (10, 16))):
         S.sp(prop(pine, "w_pine_%d" % (i % 2), seed=i % 2, h=(4.0, 4.8)[i % 2]), x, y)
     S.sp(prop(prayer_flags, "w_prayer_flags"), 0.0, 6.0, z=1.6, shadow=False)
     S.sp(prop(signpost, "w_signpost"), 2.4, 1.8)
     S.sp(prop(rest_rock, "w_rest_rock"), -2.6, 1.6)
+    S.sp(prop(tent, "w_tent_blue", col="#2B9EB3"), 1.9, 4.6)
     S.zone(-9, -5, 8, 16)
 
 
 def glacier(S, tex, prop, VA, PR):
-    S.back(tex(hills_back, "w_glacier_peaks", 80.0, 18.0, True, 63), -45, 45, 34, -2, 18)
+    S.back(tex(hills_back, "w_glacier_peaks", 80.0, 18.0, True, 63, ground="#DCE9F5", caps=2.0), -45, 45, 34, -2, 18)
     S.floor(tex(trail_floor, "w_snowfield", snow=True), -20, 20, -10, 34)
-    S.sp(prop(tent, "w_tent"), 3.6, 3.6)
-    S.sp(prop(snowman, "w_snowman"), -2.6, 2.0)
+    S.sp(prop(tent, "w_tent"), -2.0, 4.4)
+    S.sp(prop(snowman, "w_snowman"), 1.45, 2.4)
     S.sp(prop(ice_blocks, "w_ice_blocks"), -5.0, 5.5)
     for i, (x, y) in enumerate(((-7.0, 9.0), (7.5, 11.0))):
         S.sp(prop(pine, "w_pine_snow", seed=4, snow=True), x, y)

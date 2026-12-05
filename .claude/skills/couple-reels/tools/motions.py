@@ -172,8 +172,9 @@ def m_couple_sway(t, bpm, seed):
 def m_clap(t, bpm, seed):
     k = 0.5 + 0.5 * C(t / (60.0 / bpm) * 2 * PI)          # 1 = hands together on the beat
     p = base(t, seed)
-    for s in "lr":
-        arm(p, s, -112 + 6 * k, -138 - 22 * k)
+    for s in "lr":                                    # palms meet at the chest on the beat (angles solved on the rigs)
+        arm(p, s, -40 - 22 * k, -200 + 2 * k)
+        fore(p, s, 0.9)
     p["root_dz"] -= 0.012 * k
     p["head"] += 2 * k
     return p
@@ -287,8 +288,9 @@ def m_challenge_point(t, bpm, seed):
 def m_hand_heart(t, bpm, seed):
     k = ease(min(1.0, t / 0.5))
     p = base(t, seed)
-    for s in "lr":
-        arm(p, s, -84 - 26 * k, -88 - 120 * k)
+    for s in "lr":                                    # fingers meet in a heart at the upper chest, never crossed
+        arm(p, s, -84 + 26 * k, -88 - 118 * k)
+        fore(p, s, 1.0 - 0.1 * k)
     p["head"] = 6 * S(t * 2.4)
     return p
 
@@ -343,8 +345,9 @@ def m_varmala_raise(t, bpm, seed):
     """hold the garland at the chest, then lift it up and over"""
     k = ease(min(1.0, t / 1.2))
     p = base(t, seed)
-    for s in "lr":
-        arm(p, s, -112 - 140 * k, -170 - 95 * k)     # lifts in front of the body, never flaps out sideways
+    for s in "lr":                                    # garland ends held up beside the shoulders, elbows down - the
+        arm(p, s, -84 - 20 * k + 42 * k * k, -88 + 148 * k + 36 * k * k)   # face stays free (chibi arms are short)
+        fore(p, s, 0.92)
     p["head"] = 4 * k
     return p
 
@@ -470,8 +473,9 @@ def m_cheeks(t, bpm, seed):
     """both hands on the heart: 'aww' / 'oh my god'"""
     k = ease(min(1.0, t / 0.35))
     p = base(t, seed)
-    for s_ in "lr":
-        arm(p, s_, -84 - 26 * k, -88 - 142 * k)
+    for s_ in "lr":                                   # both palms on the heart, at the chest centre - not an X
+        arm(p, s_, -84 + 26 * k, -88 - 110 * k)
+        fore(p, s_, 1.0 - 0.05 * k)
     p["head"] = 4 * S(t * 3) * k
     p["root_dz"] = 0.01 * k
     return p
@@ -514,8 +518,8 @@ def m_drum(t, bpm, seed):
     ph = t / (60.0 / bpm) * 2 * PI
     k = ease(min(1.0, t / 0.35))
     p = base(t, seed)
-    arm(p, "l", -84 + 6 * k, -88 - k * (72 + 14 * S(ph)))
-    arm(p, "r", -84 + 6 * k, -88 - k * (72 + 14 * S(ph + PI)))
+    arm(p, "l", -84 + k * (68 + 4 * S(ph)), -88 - k * (24 + 16 * S(ph)))        # elbows out, a hand on each end
+    arm(p, "r", -84 + k * (68 + 4 * S(ph + PI)), -88 - k * (24 + 16 * S(ph + PI)))
     p["head"] = 4 * S(ph) * k
     p["root_dz"] = -0.01 * abs(S(ph)) * k
     return p
@@ -605,8 +609,9 @@ def m_shrug(t, bpm, seed):
     """'who, me?' - both forearms out, palms up, shoulders and head tilt"""
     k = ease(min(1.0, t / 0.35))
     p = base(t, seed)
-    for s in "lr":
-        arm(p, s, -84 + 14 * k, -88 + 70 * k + 4 * S(t * 3))
+    for s in "lr":                                    # elbows by the waist, forearms out and FORWARD, palms up - the
+        arm(p, s, -84 + 6 * k, -88 + 50 * k + 4 * S(t * 3))   # hands stay near the body (and in a close-up's frame)
+        fore(p, s, 1.0 - 0.38 * k)
     p["head"] = 8 * k * S(t * 1.5 + 0.8)
     p["root_dz"] = 0.01 * k
     return p
@@ -643,13 +648,15 @@ def m_whisper(t, bpm, seed):
 
 
 def m_eat_popcorn(t, bpm, seed):
-    """hand from the lap to the mouth and back, every ~1.4 s"""
+    """the tub in the inner hand at the waist, the other hand tub -> lips and back, every ~1.4 s (the plan mirrors it for
+    Vidhi, so the tub is always in the prop hand)"""
     ph = (t % 1.4) / 1.4
     k = ease(min(1.0, ph / 0.35)) - ease(max(0.0, (ph - 0.55) / 0.35))
     p = base(t, seed)
-    arm(p, "r", -84 - 20 * (1 - k) + 25 * k, -160 - 80 * k)       # lap -> mouth, in front of the body
-    arm(p, "l", -84 - 25, -88 - 80)
-    p["head"] = 2 * k
+    arm(p, "l", -84 + 30, -88 - 72)                                    # the tub, held low in front
+    fore(p, "l", 0.85)
+    arm(p, "r", -84 + 30 + 86 * k, -150 - 30 * k)                      # tub -> lips (elbow up: short chibi arms)
+    p["head"] = -3 + 2 * k
     return p
 
 

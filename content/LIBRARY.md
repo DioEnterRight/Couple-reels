@@ -3556,7 +3556,7 @@ Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hingli
 - **Vidhi:** Shaadi mein sabse zyada kharcha kis pe hona chahiye? Comment karo! _[Kharcha kahan?]_
 - **Abhishek:** Bachpan wala gullak tod raha hoon.
 
-## 203. 2027-01-05 - Suraj doob raha hai (bfgf, beach B1)
+## 203. 2027-01-05 - Suraj doob raha hai (bfgf, beach_sunset B1)
 - **Vidhi:** Abhishek, dekho! Suraj paani mein doob raha hai. _[Beach sunset]_
 - **Abhishek:** Haan. Aur tum us roshni mein aur sundar lag rahi ho.
 - **Vidhi:** Phone rakho. Ye pal yaad rakhna hai.

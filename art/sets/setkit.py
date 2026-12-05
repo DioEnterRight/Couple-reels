@@ -340,7 +340,17 @@ def sky(cv, tod, horizon=1.0, seed=3, clouds=True, moon=True):
     """fills the whole canvas; horizon = fraction of height where the sky meets the ground (y down)"""
     w, h = cv.w, cv.h
     rnd = random.Random(seed)
-    if tod == "day":
+    if tod == "sunset":                                  # golden hour: warm bands, a big low sun, pink clouds
+        cv.add(R(0, 0, w, h, cv.lin([(0, "#3B2E6E", 1), (0.35, "#8E4D8C", 1), (0.62, "#F2786A", 1), (0.85, "#FFB45E", 1),
+                                     (1, "#FFE0A3", 1)]), 0))
+        sx, sy, sr = w * 0.5, h * horizon * 0.6, h * 0.085        # half set into the sea line (sea_back: 0.62 h)
+        cv.add(C(sx, sy, sr * 3.2, cv.rad([(0, "#FFE7A8", 0.75), (0.45, "#FFB45E", 0.35), (1, "#FF9A5E", 0)]), 0))
+        cv.add(C(sx, sy, sr, "#FFE9A6", 0) + C(sx, sy, sr * 0.82, "#FFF4CF", 0))
+        if clouds:
+            for i in range(7):
+                cx, cy, s = rnd.uniform(0, w), rnd.uniform(h * 0.12, h * 0.5), rnd.uniform(h * 0.04, h * 0.07)
+                cv.add(cloud(cx, cy, s, col="#F7B6C2"))
+    elif tod == "day":
         cv.add(R(0, 0, w, h, cv.lin([(0, "#7EC3F0", 1), (0.65, "#BFE4F7", 1), (1, "#FCEBD2", 1)]), 0))
         cv.add(C(w * 0.78, h * 0.18, h * 0.06, cv.rad([(0, "#FFF6D6", 1), (0.5, "#FFF0B8", 0.9), (1, "#FFF0B8", 0)]), 0))
         if clouds:

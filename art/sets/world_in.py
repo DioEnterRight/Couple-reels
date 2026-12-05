@@ -526,8 +526,8 @@ def office(S, tex, prop, CA):
 
 def casino_lounge(S, tex, prop, CA):
     room(S, tex, lounge_back, "w_lounge_back", "#5A1420", tex(carpet, "w_lounge_carpet", 12.0, 14.0, "#7A1E2E", "#6A1826"), tex(CA.wood_ceiling, "wood_ceiling"))
-    S.sp(prop(card_table, "w_card_table"), -2.6, 2.6)
-    S.sp(prop(roulette_table, "w_roulette_table"), 2.8, 3.4)
+    S.sp(prop(card_table, "w_card_table"), -1.55, 2.7)          # both tables where the two-shot sees them
+    S.sp(prop(roulette_table, "w_roulette_table"), 1.65, 3.3)
     for x in (-5.0, -4.0, 4.2, 5.2):
         S.sp(prop(light_column, "w_light_column"), x, 5.3)
         S.glow(x, 5.3, 1.2, 0.5, "#FF5FA2", 0.5, 0.4)

@@ -138,7 +138,8 @@
     "bedroom": "room",
     "prayer_room": "temple",
     "office": "office",
-    "casino_lounge": "cafe"
+    "casino_lounge": "cafe",
+    "beach_sunset": "waves"
   },
   "voice_kinds": {
     "vidhi": [

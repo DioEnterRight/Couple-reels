@@ -82,6 +82,7 @@ menu_card, mic, movie_tickets, book, ice_cream, puchka_plate - handed out by the
 | football_ground | day | striped turf, goalpost, corner flags, boards, small stands | S1 |
 | stadium_stands | night | the stands at a floodlit T20 / league match: railing, blue and orange seats, the bright field | S1 |
 | beach | day | sand, the sea, palms, an umbrella and deck chairs, a coconut shack | B1 |
+| beach_sunset | sunset | the same beach at golden hour: the sun half in the sea, a gold path on the water, pink clouds | B1 |
 | cruise_deck | day | a ship's deck at sea: railing, a pool, deck chairs, lifebuoys, the funnel | B1 |
 | bus_stop | day | city street: bus shelter, a city bus, shop fronts | C1 / C2 |
 | road_trip | day | mountain highway: the car, a sports bike, milestone, dhaba board, pines | C1 / C2 |

@@ -575,8 +575,8 @@ def direct(raw, first_set):
             b.setdefault("crowd_focus", "soft")
             b.setdefault("fx", ["hearts"])
             lo = max(lo, 2.6)
-        elif tag == "pitch":
-            b.setdefault("shot", "two_shot")
+        elif tag == "pitch":                          # straight to the viewer: the speaker's close-up, the card below
+            b.setdefault("shot", "close_%s" % who)
             b.setdefault("move", "slow_push")
         elif tag == "button":
             b.setdefault("shot", "two_shot")

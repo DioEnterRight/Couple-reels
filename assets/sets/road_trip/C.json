@@ -48,24 +48,24 @@
  "sprites": [
   {
    "img": "assets/sets/props/w_car_red.png",
-   "x": 3.4,
-   "y": 3.4,
+   "x": 2.3,
+   "y": 3.8,
    "h": 1.45,
    "z": 0.0,
    "anchor": "bottom"
   },
   {
    "img": "assets/sets/props/w_sports_bike.png",
-   "x": -2.8,
-   "y": 2.6,
+   "x": -1.45,
+   "y": 2.3,
    "h": 1.25,
    "z": 0.0,
    "anchor": "bottom"
   },
   {
    "img": "assets/sets/props/w_milestone.png",
-   "x": -1.6,
-   "y": 1.6,
+   "x": -2.6,
+   "y": 1.4,
    "h": 1.1,
    "z": 0.0,
    "anchor": "bottom"

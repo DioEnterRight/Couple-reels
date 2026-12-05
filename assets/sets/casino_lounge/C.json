@@ -108,16 +108,16 @@
  "sprites": [
   {
    "img": "assets/sets/props/w_card_table.png",
-   "x": -2.6,
-   "y": 2.6,
+   "x": -1.55,
+   "y": 2.7,
    "h": 0.95,
    "z": 0.0,
    "anchor": "bottom"
   },
   {
    "img": "assets/sets/props/w_roulette_table.png",
-   "x": 2.8,
-   "y": 3.4,
+   "x": 1.65,
+   "y": 3.3,
    "h": 1.0,
    "z": 0.0,
    "anchor": "bottom"

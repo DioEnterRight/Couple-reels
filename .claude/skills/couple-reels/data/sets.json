@@ -172,6 +172,10 @@
     "casino_lounge": {
       "variant": "C",
       "use": "a game lounge on a cruise (night, no brand, play chips only): a card table, a roulette table, light columns, neon - 'beginner's luck', never real betting"
+    },
+    "beach_sunset": {
+      "variant": "C",
+      "use": "the beach at golden hour (sunset): the sun low over the sea, a gold path on the water, palms, umbrella, deck chairs, the coconut shack - sunsets, romantic walks, 'suraj doob raha hai'"
     }
   },
   "inserts": {
@@ -1131,6 +1135,35 @@
           3.2
         ],
         "dist": 4.5,
+        "lens": 30
+      }
+    },
+    "beach_sunset/C": {
+      "sea": {
+        "look": [
+          0.0,
+          30.0,
+          1.5
+        ],
+        "dist": 12.0,
+        "lens": 26
+      },
+      "umbrella": {
+        "look": [
+          3.2,
+          2.4,
+          1.0
+        ],
+        "dist": 3.0,
+        "lens": 32
+      },
+      "shack": {
+        "look": [
+          -4.0,
+          9.0,
+          1.6
+        ],
+        "dist": 5.0,
         "lens": 30
       }
     }

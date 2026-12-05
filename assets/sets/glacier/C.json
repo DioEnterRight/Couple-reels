@@ -48,16 +48,16 @@
  "sprites": [
   {
    "img": "assets/sets/props/w_tent.png",
-   "x": 3.6,
-   "y": 3.6,
+   "x": -2.0,
+   "y": 4.4,
    "h": 1.8,
    "z": 0.0,
    "anchor": "bottom"
   },
   {
    "img": "assets/sets/props/w_snowman.png",
-   "x": -2.6,
-   "y": 2.0,
+   "x": 1.45,
+   "y": 2.4,
    "h": 1.6,
    "z": 0.0,
    "anchor": "bottom"

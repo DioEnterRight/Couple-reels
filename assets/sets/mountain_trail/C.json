@@ -118,6 +118,14 @@
    "h": 0.7,
    "z": 0.0,
    "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/w_tent_blue.png",
+   "x": 1.9,
+   "y": 4.6,
+   "h": 1.8,
+   "z": 0.0,
+   "anchor": "bottom"
   }
  ],
  "glows": [],

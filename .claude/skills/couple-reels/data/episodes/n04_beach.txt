@@ -40,7 +40,7 @@ V s love/laugh m=cheer_jump: Point mera! Dinner tumhara!
 V cta: Beach pe kaunsa game khelte ho? Comment karo! | Beach game?
 A btn shy/laugh: Main haara nahi. Maine dinner jeeta. Tumhare saath.
 
-= world_beach_sunset | Suraj doob raha hai | beach | B1
+= world_beach_sunset | Suraj doob raha hai | beach_sunset | B1
 V hook m=point_far: Abhishek, dekho! Suraj paani mein doob raha hai. | Beach sunset
 A love/smile: Haan. Aur tum us roshni mein aur sundar lag rahi ho.
 V shy/love: Phone rakho. Ye pal yaad rakhna hai.

@@ -95,5 +95,11 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
   CTA had the hug duet + floating hearts in front of the murti and a bouncing laugh on "Ganpati Bappa Morya" →
   `content.devotional()`: folded hands, sparkles, no whip / speed lines, devotional music, no comic stings; the
   victory jump and fist pump covered the face (chibi arms end at the eyes) → a V beside the head.
+- M38 25-reel review loop (storyboards of every shot): clap, hand heart, hands-on-heart crossed the forearms in an X;
+  the varmala hold covered the face; the dhol was hit in the middle with crossed hands; popcorn was swapped out for a
+  plain hold; a shrug flung the hands out of a close-up → poses solved on the rigs (palms meet / beside the shoulders /
+  a hand on each drum end / elbows by the waist). Backgrounds: the "sunset" episode played at noon → beach_sunset;
+  the bike, car, tent, snowman and game tables sat outside the two-shot → moved in; the glacier had a green band →
+  snow, bigger snow caps on the far peaks.
 - M36 "What if the scripts run out?" → runway count + alert, a checked Gemini writer that appends to the END of the
   order (no planned day moves), remixed reruns as the last resort. Never a missed day.

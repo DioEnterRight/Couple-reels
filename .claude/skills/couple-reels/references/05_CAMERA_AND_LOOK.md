@@ -39,7 +39,7 @@ Transitions: cut, whip, flash, zoom, **spin** (the outfit-transition cut from a 
 3. **Turn**: spin transition into the palace set, arc_reveal (often slow-motion twirl) + sparkle_burst.
 4. **Info**: two_shot drift with the date / dress-code card (cards sit in the upper third, faces stay clear).
 5. **CTA**: medium pull_out + a finale effect. Then the **button** (one-line gag, two-shot), then the **order pitch**
-   (two-shot, one of them points at the lens and says it; the order card sits low on screen); 1.2 s wide pull-out after.
+   (the speaker's close-up - straight to the viewer, pointing at the lens; the order card sits low on screen); 1.2 s wide pull-out after.
 6. **Reaction cuts**: a `react` punchline cuts to the listener's close-up ~0.15 s before the last word ends; the listener holds ~1 s.
 Never three wides in a row; alternate sides; at least one close-up per story reel.
 

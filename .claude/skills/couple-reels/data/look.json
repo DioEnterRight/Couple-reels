@@ -877,6 +877,34 @@
         "#FF5FA2",
         "#1E6B46"
       ]
+    },
+    "beach_sunset": {
+      "grade": {
+        "contrast": 1.04,
+        "saturation": 1.18,
+        "warmth": 0.16,
+        "shadow_tint": [
+          14,
+          4,
+          10
+        ],
+        "lift": 8
+      },
+      "glow": 0.35,
+      "vignette": 0.1,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          4
+        ]
+      ],
+      "palette": [
+        "#F2786A",
+        "#FFB45E",
+        "#8E4D8C",
+        "#F2DDB0"
+      ]
     }
   },
   "outfits": {
