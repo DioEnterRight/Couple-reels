@@ -1,5 +1,5 @@
 {
-  "_doc": "Original background music, made in code by tools/music.py (no samples, no stock tracks: nothing to license, no copyright claims). One mood per look (looks.json music_mood) or casual set. Drum rows: 16 steps per bar, '.' rest, 'o' soft, 'x' normal, 'X' accent. bass: [step, semitones above the chord root, length in steps]. Degrees = chords per bar as scale degrees (0 = I). Gains in dB inside the music; finish.py ducks the whole track under the voice. Balance (measured): music ~15 dB under the voice while someone talks, ~7 dB under in the pauses.",
+  "_doc": "Original background music, made in code by tools/music.py (no samples, no stock tracks: nothing to license, no copyright claims). One mood per look (looks.json music_mood) or casual set. Drum rows: 16 steps per bar, '.' rest, 'o' soft, 'x' normal, 'X' accent. bass: [step, semitones above the chord root, length in steps]. Degrees = chords per bar as scale degrees (0 = I). Gains in dB inside the music; finish.py ducks the whole track under the voice. Balance (measured): music ~15 dB under the voice while someone talks, ~7 dB under in the pauses. A festival day may set its own mood (data/festivals.json music, e.g. patriotic for Republic Day, reflective for Good Friday).",
   "enabled": true,
   "level_db": -5,
   "duck": {
@@ -16,7 +16,13 @@
     "rose_garden": "valentine_pop",
     "gift_shop": "valentine_pop",
     "rooftop": "valentine_romantic",
-    "valentine_cafe": "valentine_romantic"
+    "valentine_cafe": "valentine_romantic",
+    "home": "lofi_cute",
+    "christmas_home": "xmas_bells",
+    "kite_terrace": "festive_dhol",
+    "holi_gali": "holi_masti",
+    "party_terrace": "party_night",
+    "eid_lane": "eid_soft"
   },
   "moods": {
     "upbeat_sport": {
@@ -628,6 +634,455 @@
         "drone": -18
       },
       "reverb": 0.26
+    },
+    "xmas_bells": {
+      "bpm": 112,
+      "scale": "major",
+      "degrees": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "keys": [
+        62,
+        64,
+        65
+      ],
+      "drums": {
+        "kick": "X.......X.......",
+        "clap": "....x.......x...",
+        "shaker": "xoxoxoxoxoxoxoxo"
+      },
+      "bass": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          4,
+          7,
+          4
+        ],
+        [
+          8,
+          0,
+          4
+        ],
+        [
+          12,
+          7,
+          4
+        ]
+      ],
+      "comp": {
+        "inst": "pizz",
+        "steps": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "len": 1
+      },
+      "pad": "strings",
+      "arp": null,
+      "lead": "bell",
+      "lead_mid": 79,
+      "drone": false,
+      "swing": 0.12,
+      "mix": {
+        "drums": -3,
+        "bass": -5,
+        "comp": -7,
+        "pad": -15,
+        "arp": -12,
+        "lead": -10,
+        "drone": -18
+      },
+      "reverb": 0.22
+    },
+    "party_night": {
+      "bpm": 122,
+      "scale": "minor",
+      "degrees": [
+        0,
+        5,
+        2,
+        6
+      ],
+      "keys": [
+        57,
+        59,
+        60
+      ],
+      "drums": {
+        "kick": "X...X...X...X...",
+        "clap": "....X.......X...",
+        "hat": "..x...x...x...x."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          6,
+          0,
+          2
+        ],
+        [
+          10,
+          0,
+          2
+        ],
+        [
+          14,
+          12,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "pluck",
+        "steps": [
+          2,
+          5,
+          10,
+          13
+        ],
+        "len": 2
+      },
+      "pad": "pad",
+      "arp": null,
+      "lead": "pluck_lead",
+      "lead_mid": 72,
+      "drone": false,
+      "swing": 0.0,
+      "mix": {
+        "drums": 0,
+        "bass": -3,
+        "comp": -9,
+        "pad": -15,
+        "arp": -12,
+        "lead": -10,
+        "drone": -18
+      },
+      "reverb": 0.16
+    },
+    "festive_dhol": {
+      "bpm": 104,
+      "scale": "major",
+      "degrees": [
+        0,
+        4,
+        3,
+        4
+      ],
+      "keys": [
+        60,
+        62,
+        64
+      ],
+      "drums": {
+        "dha": "X..x..X.X..x..x.",
+        "na": "..x...x...x...x.",
+        "shaker": "o.o.o.o.o.o.o.o."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          6,
+          7,
+          2
+        ],
+        [
+          8,
+          0,
+          3
+        ],
+        [
+          14,
+          7,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "pluck",
+        "steps": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "len": 1
+      },
+      "pad": null,
+      "arp": "santoor",
+      "lead": "flute",
+      "lead_mid": 76,
+      "drone": false,
+      "swing": 0.06,
+      "mix": {
+        "drums": -1,
+        "bass": -5,
+        "comp": -9,
+        "pad": -16,
+        "arp": -11,
+        "lead": -10,
+        "drone": -18
+      },
+      "reverb": 0.15
+    },
+    "holi_masti": {
+      "bpm": 116,
+      "scale": "major",
+      "degrees": [
+        0,
+        4,
+        5,
+        3
+      ],
+      "keys": [
+        62,
+        64,
+        65
+      ],
+      "drums": {
+        "dha": "X..x..x.X..x..x.",
+        "na": "..x...x...x...x.",
+        "clap": "....x.......x..."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          4,
+          7,
+          2
+        ],
+        [
+          8,
+          0,
+          2
+        ],
+        [
+          12,
+          7,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "pizz",
+        "steps": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "len": 1
+      },
+      "pad": null,
+      "arp": "santoor",
+      "lead": "shehnai",
+      "lead_mid": 74,
+      "drone": false,
+      "swing": 0.08,
+      "mix": {
+        "drums": -1,
+        "bass": -5,
+        "comp": -8,
+        "pad": -16,
+        "arp": -11,
+        "lead": -12,
+        "drone": -18
+      },
+      "reverb": 0.16
+    },
+    "eid_soft": {
+      "bpm": 86,
+      "scale": "minor",
+      "degrees": [
+        0,
+        5,
+        6,
+        4
+      ],
+      "keys": [
+        57,
+        59,
+        60
+      ],
+      "drums": {
+        "dha": "X.......x.......",
+        "na": "....x.....x.x...",
+        "shaker": "..o...o...o...o."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          8,
+          0,
+          6
+        ]
+      ],
+      "comp": {
+        "inst": null,
+        "steps": [],
+        "len": 0
+      },
+      "pad": "strings",
+      "arp": "santoor",
+      "lead": "flute",
+      "lead_mid": 74,
+      "drone": true,
+      "swing": 0.05,
+      "mix": {
+        "drums": -4,
+        "bass": -6,
+        "comp": -12,
+        "pad": -11,
+        "arp": -10,
+        "lead": -10,
+        "drone": -18
+      },
+      "reverb": 0.26
+    },
+    "patriotic": {
+      "bpm": 108,
+      "scale": "major",
+      "degrees": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "keys": [
+        60,
+        62,
+        64
+      ],
+      "drums": {
+        "kick": "X.......X.......",
+        "rim": "....x..x....x.xx",
+        "clap": "....X.......X...",
+        "hat": "x.x.x.x.x.x.x.x."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          4,
+          7,
+          4
+        ],
+        [
+          8,
+          0,
+          4
+        ],
+        [
+          12,
+          7,
+          4
+        ]
+      ],
+      "comp": {
+        "inst": "brass",
+        "steps": [
+          0,
+          8
+        ],
+        "len": 6
+      },
+      "pad": "strings",
+      "arp": null,
+      "lead": "brass",
+      "lead_mid": 72,
+      "drone": false,
+      "swing": 0.0,
+      "mix": {
+        "drums": -2,
+        "bass": -5,
+        "comp": -10,
+        "pad": -13,
+        "arp": -12,
+        "lead": -11,
+        "drone": -18
+      },
+      "reverb": 0.2
+    },
+    "reflective": {
+      "bpm": 70,
+      "scale": "major",
+      "degrees": [
+        0,
+        5,
+        3,
+        4
+      ],
+      "keys": [
+        57,
+        59,
+        60
+      ],
+      "drums": {
+        "kick": "X...............",
+        "rim": "",
+        "shaker": "........o......."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          14
+        ]
+      ],
+      "comp": {
+        "inst": "ep",
+        "steps": [
+          0,
+          8
+        ],
+        "len": 7
+      },
+      "pad": "strings",
+      "arp": null,
+      "lead": "bell",
+      "lead_mid": 76,
+      "drone": false,
+      "swing": 0.0,
+      "mix": {
+        "drums": -10,
+        "bass": -8,
+        "comp": -8,
+        "pad": -11,
+        "arp": -14,
+        "lead": -16,
+        "drone": -18
+      },
+      "reverb": 0.3,
+      "master_lp": 6000
     }
   }
 }

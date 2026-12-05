@@ -72,3 +72,10 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
   close-up (and poked at the partner in two-shots). Facepalm / think / whisper / popcorn flicked the hand out on the way
   up. → conversation moves keep the hands IN FRONT of the body; a rising forearm travels inward (via -180), never out
   through 0. Test `hands_stay_in_front_of_the_body` checks every conversation move, both characters, every 0.1 s.
+- M33 Festival pack review (storyboards): a held kite sat over Abhishek's face as soon as his arm left `hold_up`, and a
+  facepalm with a prop in that hand would sweep it over the face → while a prop is held, face gestures with the prop
+  hand and every non-raised move of a raised prop become the prop's hold. Holi gulal clouds covered the faces → the
+  puffs burst from the edges and the bottom, lighter, gone in 2.2 s. Vidhi's C2 top was pale peach #F7B99A on skin
+  #EDBD9C - on a phone it read as no top at all → coral #EE8466 (a clothing colour must never sit near a skin tone).
+  The old 2-a-day folders for 1-15 Jan were still in git (daily.yml renders a folder that exists) → every content day
+  folder is regenerated with the calendar, and test `content_folders_match_the_calendar` fails on a stale one.

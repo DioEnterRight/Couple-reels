@@ -1,0 +1,190 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:cin2_first_movie",
+  "post_date": "2027-01-04",
+  "video_id": "2027-01-04-cin2_first_movie-E1",
+  "title": "Pehli movie saath",
+  "beats": [
+    {
+      "line": "विधि, हमारी पहली मूवी याद है?",
+      "caption": "Vidhi, humari pehli movie yaad hai?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Pehli movie date",
+      "set": "cinema",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "हाँ। तुम पूरी मूवी में मेरे पॉपकॉर्न से खेलते रहे।",
+      "caption": "Haan. Tum poori movie mein mere popcorn se khelte rahe.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैं नर्वस था।",
+      "caption": "Main nervous tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "और हाथ पकड़ने की कोशिश की थी।",
+      "caption": "Aur haath pakadne ki koshish ki thi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "हाँ। पर तुमने पॉपकॉर्न पकड़ा था।",
+      "caption": "Haan. Par tumne popcorn pakda tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो तुमने पॉपकॉर्न का डब्बा पकड़ लिया।",
+      "caption": "Toh tumne popcorn ka dabba pakad liya.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "आज भी वही पॉपकॉर्न। वही हाथ। अब हिम्मत है।",
+      "caption": "Aaj bhi wahi popcorn. Wahi haath. Ab himmat hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "पहली मूवी डेट पे क्या हुआ था? कमेंट करो!",
+      "caption": "Pehli movie date pe kya hua tha? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Pehli movie date?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पॉपकॉर्न नीचे। हाथ यहाँ।",
+      "caption": "Popcorn neeche. Haath yahan.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C1"
+}

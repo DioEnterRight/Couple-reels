@@ -1,0 +1,190 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:talk_jealous_ex_mention",
+  "post_date": "2027-01-14",
+  "video_id": "2027-01-14-talk_jealous_ex_mention-E1",
+  "title": "Ex ka naam",
+  "beats": [
+    {
+      "line": "विधि, तुमने अभी मेरे एक्स का नाम क्यों लिया?",
+      "caption": "Vidhi, tumne abhi mere ex ka naam kyun liya?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ex ka naam",
+      "set": "restaurant",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "गलती से।",
+      "caption": "Galti se.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "गलती से?",
+      "caption": "Galti se?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "हाँ। वो भी पनीर पसंद करता था।",
+      "caption": "Haan. Wo bhi paneer pasand karta tha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "वो लड़की थी!",
+      "caption": "Wo ladki thi!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हाँ। वही तो। उससे भी पनीर पसंद था।",
+      "caption": "Haan. Wahi toh. Usse bhi paneer pasand tha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "facepalm",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "मैं पनीर के साथ तुम्हें भी पसंद करता हूँ। ये फ़र्क़ है।",
+      "caption": "Main paneer ke saath tumhe bhi pasand karta hoon. Ye farak hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "गलती से एक्स का नाम लिया है कभी? कमेंट करो!",
+      "caption": "Galti se ex ka naam liya hai kabhi? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Ex ka naam?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पनीर को भी फ़र्क़ पता है।",
+      "caption": "Paneer ko bhi farak pata hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C1"
+}

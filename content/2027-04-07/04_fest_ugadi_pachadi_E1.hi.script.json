@@ -1,0 +1,213 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_ugadi_pachadi",
+  "post_date": "2027-04-07",
+  "video_id": "2027-04-07-fest_ugadi_pachadi-E1",
+  "title": "Chhe swaad, ek zindagi",
+  "beats": [
+    {
+      "line": "विधि, ये उगादी पचड़ी इतनी अजीब क्यों है? मीठा भी, कड़वा भी।",
+      "caption": "Vidhi, ye Ugadi pachadi itni ajeeb kyun hai? Meetha bhi, kadwa bhi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ugadi Pachadi",
+      "set": "home",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "क्योंकि इसमें छह स्वाद हैं। ज़िंदगी की तरह।",
+      "caption": "Kyunki isme chhe swaad hain. Zindagi ki tarah.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "छह?",
+      "caption": "Chhe?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मीठा ख़ुशी का, कड़वा दुख का, खट्टा हैरानी का।",
+      "caption": "Meetha khushi ka, kadwa dukh ka, khatta hairani ka.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "और तीखा? तुम्हारा गुस्सा?",
+      "caption": "Aur teekha? Tumhara gussa?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तीखा गुस्सा का। पर सबका, सिर्फ़ मेरा नहीं।",
+      "caption": "Teekha gussa ka. Par sabka, sirf mera nahi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो हमारी ज़िंदगी में सब छह स्वाद हैं।",
+      "caption": "Toh hamari zindagi mein sab chhe swaad hain.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "और सब साथ में खाते हैं। यही पचड़ी है।",
+      "caption": "Aur sab saath mein khaate hain. Yahi pachadi hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारी ज़िंदगी का फ़ेवरेट स्वाद कौन-सा है? कमेंट करो!",
+      "caption": "Tumhari zindagi ka favourite swaad kaunsa hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Favourite swaad?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "मेरा फ़ेवरेट मीठा। इसलिए दो चम्मच शक्कर और।",
+      "caption": "Mera favourite meetha. Isliye do chammach shakkar aur.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "F1"
+}

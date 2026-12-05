@@ -1,5 +1,5 @@
 {
-  "_doc": "Per-event / per-set visual kit applied by tools/fx.py after rendering: colour grade, glow, vignette, light decor that floats in front of the 3D set (beams, bokeh), ambient particles. The sets themselves carry the props (garlands, bunting, lights). Casual sets use the 'sets' looks. Scripts add one-off cues per beat with \"fx\": [confetti | fireworks | petal_shower | sparkle_burst | light_sweep | hearts | heart_burst | rose_rain | kiss_pop | love_frame]. No animals anywhere (no butterflies, birds, feathers).",
+  "_doc": "Per-event / per-set visual kit applied by tools/fx.py after rendering: colour grade, glow, vignette, light decor that floats in front of the 3D set (beams, bokeh), ambient particles. The sets themselves carry the props (garlands, bunting, lights). Casual sets use the 'sets' looks. Scripts add one-off cues per beat with \"fx\": [confetti | fireworks | petal_shower | sparkle_burst | light_sweep | hearts | heart_burst | rose_rain | kiss_pop | love_frame | gulal | tiranga | snow_burst]. No animals anywhere (no butterflies, birds, feathers).",
   "sets": {
     "restaurant": {
       "grade": {
@@ -240,6 +240,193 @@
         "#C8102E",
         "#FF8FC4",
         "#FFB238",
+        "#FFFFFF"
+      ]
+    },
+    "home": {
+      "grade": {
+        "contrast": 1.03,
+        "saturation": 1.06,
+        "warmth": 0.05,
+        "shadow_tint": [
+          10,
+          4,
+          0
+        ],
+        "lift": 10
+      },
+      "glow": 0.25,
+      "vignette": 0.18,
+      "decor": [],
+      "particles": [
+        [
+          "sparkles",
+          6
+        ]
+      ],
+      "palette": [
+        "#FFC93C",
+        "#F28DB2",
+        "#7FA7C9",
+        "#FFFFFF"
+      ]
+    },
+    "christmas_home": {
+      "grade": {
+        "contrast": 1.08,
+        "saturation": 1.1,
+        "warmth": 0.08,
+        "shadow_tint": [
+          14,
+          4,
+          0
+        ],
+        "lift": 2
+      },
+      "glow": 0.55,
+      "vignette": 0.4,
+      "decor": [
+        "fairy_lights"
+      ],
+      "particles": [
+        [
+          "snow",
+          30
+        ],
+        [
+          "bokeh_gold",
+          10
+        ]
+      ],
+      "palette": [
+        "#C8102E",
+        "#1E7A46",
+        "#FFD23F",
+        "#FFFFFF"
+      ]
+    },
+    "kite_terrace": {
+      "grade": {
+        "contrast": 1.06,
+        "saturation": 1.14,
+        "warmth": 0.04,
+        "shadow_tint": [
+          0,
+          6,
+          12
+        ],
+        "lift": 8
+      },
+      "glow": 0.25,
+      "vignette": 0.14,
+      "decor": [],
+      "particles": [
+        [
+          "kites",
+          9
+        ]
+      ],
+      "palette": [
+        "#FF3E8A",
+        "#FFD23F",
+        "#2EC4B6",
+        "#FF9933",
+        "#138808"
+      ]
+    },
+    "holi_gali": {
+      "grade": {
+        "contrast": 1.05,
+        "saturation": 1.2,
+        "warmth": 0.03,
+        "shadow_tint": [
+          8,
+          0,
+          10
+        ],
+        "lift": 8
+      },
+      "glow": 0.25,
+      "vignette": 0.14,
+      "decor": [],
+      "particles": [
+        [
+          "petals_color",
+          16
+        ]
+      ],
+      "palette": [
+        "#FF3E8A",
+        "#FFD23F",
+        "#2EC4B6",
+        "#3A86FF",
+        "#8338EC",
+        "#FB5607"
+      ]
+    },
+    "party_terrace": {
+      "grade": {
+        "contrast": 1.1,
+        "saturation": 1.1,
+        "warmth": 0.05,
+        "shadow_tint": [
+          10,
+          0,
+          14
+        ],
+        "lift": 2
+      },
+      "glow": 0.6,
+      "vignette": 0.42,
+      "decor": [
+        "fairy_lights"
+      ],
+      "particles": [
+        [
+          "bokeh_gold",
+          14
+        ],
+        [
+          "sparkles_gold",
+          18
+        ]
+      ],
+      "palette": [
+        "#E3B94F",
+        "#FFFFFF",
+        "#C9CED8",
+        "#FF5FA2"
+      ]
+    },
+    "eid_lane": {
+      "grade": {
+        "contrast": 1.08,
+        "saturation": 1.08,
+        "warmth": 0.07,
+        "shadow_tint": [
+          8,
+          0,
+          14
+        ],
+        "lift": 4
+      },
+      "glow": 0.55,
+      "vignette": 0.36,
+      "decor": [],
+      "particles": [
+        [
+          "bokeh_gold",
+          14
+        ],
+        [
+          "sparkles_gold",
+          10
+        ]
+      ],
+      "palette": [
+        "#FFD27A",
+        "#7FC3AA",
+        "#E3B94F",
         "#FFFFFF"
       ]
     }

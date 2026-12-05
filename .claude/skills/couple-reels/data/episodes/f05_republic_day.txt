@@ -1,0 +1,37 @@
+# Festivals - REPUBLIC DAY (26 Jan 2027). Look R1 (white with saffron and green), music patriotic. Warm and proud,
+# never political: the flag, the constitution, rights and duties, kites in three colours.
+
+= fest_republic_morning | Jai Hind! | kite_terrace | R1
+A hook h=tiranga fx=tiranga: Happy Republic Day, Vidhi! | Happy Republic Day!
+V happy/smile: Happy Republic Day! Parade dekhi subah?
+A proud/smile: Haan. Har saal dekh ke rongte khade ho jaate hain.
+V s love/smile m=salute fx=sparkle_burst: Toh aaj ek salute, sabke liye jo desh ke liye khade hain.
+A s proud/love m=salute fx=sparkle_burst: Jai Hind.
+V s proud/love fx=tiranga: Jai Hind.
+A s love/smile fx=sparkle_burst: Aur hamara tiranga, hamesha upar.
+V cta: Republic Day pe tumhari favourite yaad kya hai? Comment karo! | Republic Day ki yaad?
+A btn: Waise school mein parade mein main sabse aage tha. Sabse chhota tha isliye.
+
+= fest_republic_rights | Adhikar aur kartavya | kite_terrace | R1
+V hook: Abhishek, aaj samvidhan ka din hai. Mere adhikar pata hain? | Adhikar aur kartavya
+A teasing/smile: Bolo.
+V p proud/laugh: Mera adhikar. Aakhri samosa.
+A p laugh/surprised: Ye samvidhan mein likha hai?
+V p teasing/laugh: Hamare ghar ke samvidhan mein.
+A teasing/smile: Toh mera kartavya?
+V s love/smile: Woh samosa mujhe dena.
+A s love/shy: Kartavya poora hoga. Aur adhikar bhi tumhara.
+V s proud/love fx=tiranga: Samvidhan ka asli matlab, sabke adhikar, sabke kartavya.
+A cta: Tumhare ghar ka sabse bada adhikar kya hai? Comment karo! | Ghar ka adhikar?
+V btn: Agle saal samosa do lena. Amendment.
+
+= fest_republic_kites | Teen rang ki patang | kite_terrace | R1
+V hook h=kite_green: Abhishek, dekho, teen rang ki patang! | Tiranga patang
+A excited/happy h=tiranga: Kesariya, safed aur hara. Wah!
+V s proud/smile m=fly_kite: Aaj ye sabse upar udegi.
+A s proud/love: Jaise hamara desh.
+V teasing/smile: Aur koi isse kaatne nahi dega.
+A p proud/laugh: Aaj kisi ki himmat nahi. Republic Day hai.
+V s love/smile fx=tiranga: Aasmaan mein tiranga, dil mein Hindustan.
+A cta: Apne desh ke liye ek line likho. Comment karo! | Desh ke liye ek line
+V btn: Patang upar hai. Firki phir se tumhare haath mein.

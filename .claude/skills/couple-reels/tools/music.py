@@ -496,6 +496,8 @@ def compose(mood_name, seconds, seed, react=(), end_card=None):
 
 def mood_for(script):
     cfg = load("music")
+    if script.get("music_mood") in cfg["moods"]:               # a festival day's own mood (data/festivals.json)
+        return script["music_mood"]
     first_set = next((b.get("set") for b in script["beats"] if b.get("set")), None)
     if script.get("look") or first_set in cfg["casual"]:
         return cfg["casual"].get(first_set, "lofi_cute")

@@ -1,0 +1,231 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_sankranti_tilgul",
+  "post_date": "2027-01-15",
+  "video_id": "2027-01-15-fest_sankranti_tilgul-E1",
+  "title": "Til gud khao, meetha bolo",
+  "beats": [
+    {
+      "line": "हैप्पी मकर संक्रांति, अभिषेक! तिल गुड़ खाओ, मीठा मीठा बोलो।",
+      "caption": "Happy Makar Sankranti, Abhishek! Til gud khao, meetha meetha bolo.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.6,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Happy Makar Sankranti!",
+      "set": "kite_terrace",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "laddoo_plate"
+      }
+    },
+    {
+      "line": "मीठा मीठा? मैं तो हमेशा मीठा बोलता हूँ।",
+      "caption": "Meetha meetha? Main toh hamesha meetha bolta hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "कल पतंग कटने पे क्या बोला था?",
+      "caption": "Kal patang katne pe kya bola tha?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "वो गुस्सा नहीं था। वो स्पोर्ट्स स्पिरिट था।",
+      "caption": "Woh gussa nahi tha. Woh sports spirit tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो आज सिर्फ़ मीठा।",
+      "caption": "Toh aaj sirf meetha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तुम सबसे प्यारी हो। तुम्हारी चाय भी अच्छी है।",
+      "caption": "Tum sabse pyaari ho. Tumhari chai bhi achhi hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "ये कुछ ज़्यादा ही मीठा है।",
+      "caption": "Ye kuch zyada hi meetha hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तिल गुड़ का असर है।",
+      "caption": "Til gud ka asar hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "आज से सूरज भी नए रास्ते पे, हम भी।",
+      "caption": "Aaj se suraj bhi naye raste pe, hum bhi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम आज किससे मीठा बोलोगे? कमेंट करो!",
+      "caption": "Tum aaj kisse meetha bologe? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kisse meetha bologe?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "चाय वाली बात पे एक लड्डू और।",
+      "caption": "Chai wali baat pe ek laddoo aur.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "F1"
+}

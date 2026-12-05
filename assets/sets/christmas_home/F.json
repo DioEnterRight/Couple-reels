@@ -1,0 +1,264 @@
+{
+ "name": "christmas_home",
+ "variant": "F",
+ "time_of_day": "night",
+ "kind": "casual",
+ "clear": "#1a0f0c",
+ "planes": [
+  {
+   "img": "assets/sets/tex/fest_living_back_night_xmas.png",
+   "p00": [
+    -6,
+    6,
+    4.2
+   ],
+   "p10": [
+    6,
+    6,
+    4.2
+   ],
+   "p01": [
+    -6,
+    6,
+    0
+   ],
+   "order": 6
+  },
+  {
+   "img": "assets/sets/tex/fest_living_side_night.png",
+   "p00": [
+    -6,
+    -8,
+    4.2
+   ],
+   "p10": [
+    -6,
+    6,
+    4.2
+   ],
+   "p01": [
+    -6,
+    -8,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_living_side_night.png",
+   "p00": [
+    6,
+    6,
+    4.2
+   ],
+   "p10": [
+    6,
+    -8,
+    4.2
+   ],
+   "p01": [
+    6,
+    6,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/white_ceiling.png",
+   "p00": [
+    -6,
+    -8,
+    4.2
+   ],
+   "p10": [
+    6,
+    -8,
+    4.2
+   ],
+   "p01": [
+    -6,
+    6,
+    4.2
+   ],
+   "order": 0.4,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_tile_floor.png",
+   "p00": [
+    -6,
+    6,
+    0.0
+   ],
+   "p10": [
+    6,
+    6,
+    0.0
+   ],
+   "p01": [
+    -6,
+    -8,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/fest_sofa.png",
+   "x": 0,
+   "y": 1.7,
+   "h": 1.1,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_side_table.png",
+   "x": -2.1,
+   "y": 1.0,
+   "h": 1.05,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/monstera.png",
+   "x": 3.6,
+   "y": 3.8,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom",
+   "flip": true
+  },
+  {
+   "img": "assets/sets/props/fest_xmas_tree.png",
+   "x": 2.4,
+   "y": 1.9,
+   "h": 2.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_presents.png",
+   "x": 2.2,
+   "y": 1.2,
+   "h": 0.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_floor_lamp.png",
+   "x": -3.6,
+   "y": 2.6,
+   "h": 1.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [
+  {
+   "p": [
+    1.9,
+    1.9,
+    0.8
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    2.15,
+    1.9,
+    1.15
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    2.4,
+    1.9,
+    1.5
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    2.65,
+    1.9,
+    1.8499999999999999
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    2.9,
+    1.9,
+    2.2
+   ],
+   "r": 0.12,
+   "color": "#FFE29A",
+   "k": 0.8,
+   "flicker": 0.3
+  },
+  {
+   "p": [
+    2.4,
+    1.9,
+    2.55
+   ],
+   "r": 0.2,
+   "color": "#FFD23F",
+   "k": 1.0,
+   "flicker": 0.2
+  },
+  {
+   "p": [
+    -3.6,
+    2.6,
+    1.6
+   ],
+   "r": 0.3,
+   "color": "#FFD27A",
+   "k": 0.8,
+   "flicker": 0.0
+  },
+  {
+   "p": [
+    -3.6,
+    6.0,
+    0.6
+   ],
+   "r": 0.6,
+   "color": "#FF9A3A",
+   "k": 0.7,
+   "flicker": 0.4
+  }
+ ],
+ "crowd_zones": [
+  {
+   "x": [
+    -5,
+    -3.2
+   ],
+   "y": [
+    3.0,
+    5
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

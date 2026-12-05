@@ -1,0 +1,232 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_holi_gujiya",
+  "post_date": "2027-03-22",
+  "video_id": "2027-03-22-fest_holi_gujiya-E1",
+  "title": "Gujiya aur thandai",
+  "beats": [
+    {
+      "line": "विधि, मम्मी की गुजिया आ गई!",
+      "caption": "Vidhi, mummy ki gujiya aa gayi!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Gujiya time!",
+      "set": "holi_gali",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "gujiya_plate"
+      }
+    },
+    {
+      "line": "गुजिया! और ठंडाई भी?",
+      "caption": "Gujiya! Aur thandai bhi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "happy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाँ। सिर्फ़ ठंडाई। और कुछ नहीं।",
+      "caption": "Haan. Sirf thandai. Aur kuch nahi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "अच्छा है। पिछली बार तुम गुजिया में सबसे ज़्यादा नाचे थे।",
+      "caption": "Achha hai. Pichhli baar tum gujiya mein sabse zyada naache the.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "वो शुगर था। सिर्फ़ शुगर।",
+      "caption": "Woh sugar tha. Sirf sugar.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "कितनी गुजिया खाई?",
+      "caption": "Kitni gujiya khayi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "गिन नहीं सकता। रंग लगे हाथ से।",
+      "caption": "Gin nahi sakta. Rang lage haath se.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "होली की सबसे मीठी चीज़, मम्मी की गुजिया।",
+      "caption": "Holi ki sabse meethi cheez, mummy ki gujiya.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "और तुम। लो, आख़िरी गुजिया तुम्हारी।",
+      "caption": "Aur tum. Lo, aakhri gujiya tumhari.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "give": "abhishek"
+    },
+    {
+      "line": "होली पे तुम्हारी फ़ेवरेट मिठाई कौन-सी है? कमेंट करो!",
+      "caption": "Holi pe tumhari favourite mithai kaunsi hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Favourite Holi mithai?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "आख़िरी नहीं थी। एक जेब में भी है।",
+      "caption": "Aakhri nahi thi. Ek jeb mein bhi hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "H1"
+}

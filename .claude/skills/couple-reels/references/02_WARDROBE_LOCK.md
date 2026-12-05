@@ -32,7 +32,7 @@ safas (E4), black-tie grandeur (E5). Casual guests in the date sets: `assets/cro
 | look | Vidhi | Abhishek |
 |---|---|---|
 | C1 | white crop top, high-waist blue jeans, white canvas sneakers, bob with a pink clip, gold hoops | sky-blue oxford shirt (sleeves to the elbow), beige chinos, white canvas sneakers |
-| C2 | peach sweetheart-neck top, white wide-leg trousers, nude vegan flats, sleek bob | rust-maroon half-sleeve casual shirt (untucked), dark denim, tan vegan-suede loafers |
+| C2 | coral sweetheart-neck top, white wide-leg trousers, nude vegan flats, sleek bob | rust-maroon half-sleeve casual shirt (untucked), dark denim, tan vegan-suede loafers |
 A script sets `"look": "C1"` or `"C2"` at the top level; the look is worn ONLY in the casual sets (restaurant,
 cinema, cinema_screen, boutique). The moment a beat moves to a palace set, the script's `outfit` comes back
 (the outfit follows the set; make_plan.py + validate.py check every shot). Drawn by `art/chibi/vidhi.py C1 C2` and

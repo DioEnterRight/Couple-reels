@@ -1411,6 +1411,82 @@ def kurta_hem(b, fill, length=780, flowers=None, border=None, seed=1):
     return "".join(out), "".join(defs)
 
 
+def santa_hat(b, lean=1):
+    """a red Santa hat with a white fur band and a pompom, the tip flopping to one side (festive looks only)"""
+    T, R = b.T, b.R
+    sx = lean
+    cone = ("M %d %d C %d %d %d %d %d %d C %d %d %d %d %d %d L %d %d Z"
+            % (CX - R * 0.92, T + 150, CX - R * 0.6, T - 300, CX + sx * R * 0.2, T - 360, CX + sx * R * 0.9, T - 190,
+               CX + sx * R * 1.15, T - 90, CX + sx * R * 1.12, T + 40, CX + sx * R * 1.05, T + 70, CX + R * 0.92, T + 150))
+    out = ['<path d="%s" fill="#D7263D" stroke="%s" stroke-width="%d" stroke-linejoin="round"/>' % (cone, INK, LW),
+           '<path d="M %d %d C %d %d %d %d %d %d" stroke="#A81B2E" stroke-width="22" fill="none" opacity="0.6"/>'
+           % (CX - R * 0.3, T + 60, CX - R * 0.1, T - 200, CX + sx * R * 0.4, T - 260, CX + sx * R * 0.85, T - 160)]
+    bumps = "".join('<circle cx="%.1f" cy="%.1f" r="%d" fill="#FFFFFF" stroke="%s" stroke-width="5"/>'
+                    % (CX + (i - 7) * R * 0.135, T + 150 + 14 * math.sin(i * 1.9), 66 if i % 2 else 60, INK) for i in range(15))
+    out.append(bumps)
+    out.append('<path d="M %d %d C %d %d %d %d %d %d" stroke="#FFFFFF" stroke-width="110" fill="none" stroke-linecap="round"/>'
+               % (CX - R * 0.9, T + 150, CX - R * 0.3, T + 120, CX + R * 0.3, T + 120, CX + R * 0.9, T + 150))
+    px, py = CX + sx * R * 1.08, T + 70
+    out.append('<circle cx="%d" cy="%d" r="72" fill="#FFFFFF" stroke="%s" stroke-width="6"/>' % (px, py, INK))
+    out.append('<circle cx="%d" cy="%d" r="22" fill="#EEF2F7"/>' % (px - 20, py - 18))
+    return "".join(out)
+
+
+def santa_hat_mirrored(b):
+    """the same hat with the tip flopping to the other side (the art is mirrored, the face is not touched)"""
+    return '<g transform="translate(%d 0) scale(-1 1)">%s</g>' % (2 * CX, santa_hat(b, lean=1))
+
+
+def splats(box, n, seed, cols=("#FF3E8A", "#FFD23F", "#2EC4B6", "#3A86FF", "#8338EC", "#FB5607"), rmin=20, rmax=70, op=0.85):
+    """Holi colour: soft powder splats (a blob + droplets) scattered in a box"""
+    import random as _r
+    rnd = _r.Random(seed)
+    x0, y0, x1, y1 = box
+    out = []
+    for i in range(n):
+        x, y, r = rnd.uniform(x0, x1), rnd.uniform(y0, y1), rnd.uniform(rmin, rmax)
+        c = rnd.choice(cols)
+        out.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" opacity="%.2f"/>' % (x, y, r, c, op))
+        for k in range(4):
+            a = rnd.uniform(0, 6.28)
+            d = r * rnd.uniform(1.1, 1.8)
+            out.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" opacity="%.2f"/>' % (x + math.cos(a) * d, y + math.sin(a) * d, r * rnd.uniform(0.15, 0.35), c, op))
+    return "".join(out)
+
+
+def kurta_piece(b, fill, length=760, pattern="", border=None, slit=True):
+    """the kurta below the waist (skirt slot), with an optional clipped pattern (splats, butis) and a hem border"""
+    defs = []
+    wy = b.waist_y - 40
+    th = b.waist_x + 26
+    d = "M %d %d C %d %d %d %d %d %d Q %d %d %d %d C %d %d %d %d %d %d Z" % (
+        CX - th, wy, CX - th - 30, wy + 200, CX - th - 110, wy + length - 200, CX - th - 140, wy + length,
+        CX, wy + length + 40, CX + th + 140, wy + length, CX + th + 110, wy + length - 200, CX + th + 30, wy + 200, CX + th, wy)
+    out = [outlined([path(d)], fill)]
+    if pattern:
+        out.append(clip([path(d)], pattern, defs))
+    if border:
+        out.append(clip([path(d)], '<rect x="%d" y="%d" width="%d" height="110" fill="%s" stroke="%s" stroke-width="5"/>'
+                        % (CX - th - 200, wy + length - 60, 2 * th + 400, border, INK), defs))
+    if slit:
+        for sx in (-1, 1):
+            out.append('<path d="M %d %d L %d %d" stroke="%s" stroke-width="5" opacity="0.6"/>' % (CX + sx * (th + 120), wy + length - 260, CX + sx * (th + 138), wy + length - 10, INK))
+    out.append('<path d="M %d %d L %d %d" stroke="%s" stroke-width="4" opacity="0.3"/>' % (CX, wy + 300, CX, wy + length + 30, INK))
+    return "".join(out), "".join(defs)
+
+
+def face_colour(b, seed=3):
+    """gulal smudges on the cheeks and forehead (Holi look; drawn in the jewellery_head slot, the face itself is untouched)"""
+    import random as _r
+    rnd = _r.Random(seed)
+    out = []
+    for (x, y, c) in ((CX - 220, b.mouth_y - 90, "#FF3E8A"), (CX + 230, b.mouth_y - 80, "#2EC4B6"), (CX - 90, b.T + 230, "#FFD23F")):
+        for k in range(5):
+            out.append('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" opacity="0.55"/>'
+                       % (x + rnd.uniform(-30, 30), y + rnd.uniform(-20, 20), rnd.uniform(26, 50), rnd.uniform(14, 26), c))
+    return "".join(out)
+
+
 # ================================================================== compose (crowd / previews)
 Z = ["hair_back", "thigh_r", "shin_r", "foot_r", "thigh_l", "shin_l", "foot_l", "pelvis", "skirt", "torso", "jewellery_neck",
      "dupatta", "head", "eyes", "brows", "mouth", "blush", "hair_front", "jewellery_head", "upper_arm_r", "forearm_r", "hand_r",

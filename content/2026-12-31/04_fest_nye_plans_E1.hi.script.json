@@ -1,0 +1,226 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_nye_plans",
+  "post_date": "2026-12-31",
+  "video_id": "2026-12-31-fest_nye_plans-E1",
+  "title": "Party ya kambal?",
+  "beats": [
+    {
+      "line": "विधि, आज रात पार्टी चलें?",
+      "caption": "Vidhi, aaj raat party chalein?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Party ya kambal?",
+      "set": "home",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "बाहर इतनी सर्दी है। कंबल, मूवी, मैगी?",
+      "caption": "Bahar itni sardi hai. Kambal, movie, maggi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "नए साल में कंबल में?",
+      "caption": "Naye saal mein kambal mein?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "कंबल भी नया है।",
+      "caption": "Kambal bhi naya hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "पर बारह बजे काउंटडाउन?",
+      "caption": "Par barah baje countdown?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "घर पे भी कर सकते हैं। दस, नौ, आठ…",
+      "caption": "Ghar pe bhi kar sakte hain. Das, nau, aath...",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "हाँ, और दो बजे सो जाएँगे।",
+      "caption": "Haan, aur do baje so jaayenge.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "पार्टी वहाँ, जहाँ तुम हो।",
+      "caption": "Party wahan, jahan tum ho.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "ठीक है। पार्टी भी, और वापस आके कंबल भी।",
+      "caption": "Theek hai. Party bhi, aur wapas aake kambal bhi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम पार्टी वाले हो या कंबल वाले? कमेंट करो!",
+      "caption": "Tum party wale ho ya kambal wale? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Party ya kambal?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "मैगी मेरी तरफ़ से। दो पैकेट।",
+      "caption": "Maggi meri taraf se. Do packet.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

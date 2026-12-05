@@ -1,0 +1,205 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_lohri_bhangra",
+  "post_date": "2027-01-13",
+  "video_id": "2027-01-13-fest_lohri_bhangra-E1",
+  "title": "Lohri pe bhangra",
+  "beats": [
+    {
+      "line": "विधि, लोहड़ी है और भांगड़ा नहीं? ऐसा हो सकता है?",
+      "caption": "Vidhi, Lohri hai aur bhangra nahi? Aisa ho sakta hai?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Lohri ka bhangra!",
+      "set": "party_terrace",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "मुझे भांगड़ा नहीं आता।",
+      "caption": "Mujhe bhangra nahi aata.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "बस कंधे ऊपर नीचे। और ज़ोर से बल्ले बल्ले।",
+      "caption": "Bas kandhe upar neeche. Aur zor se balle balle.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "इतना ही?",
+      "caption": "Itna hi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हाँ। बाक़ी दिल से।",
+      "caption": "Haan. Baaki dil se.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.9,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "बल्ले बल्ले!",
+      "caption": "Balle balle!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "bhangra",
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.4
+    },
+    {
+      "line": "शावा शावा!",
+      "caption": "Shava shava!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "bhangra",
+      "move": "slow_push",
+      "fx": [
+        "confetti"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.4
+    },
+    {
+      "line": "ये तो आसान था!",
+      "caption": "Ye toh aasaan tha!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "लोहड़ी पे कौन सबसे ज़्यादा नाचता है? कमेंट करो!",
+      "caption": "Lohri pe kaun sabse zyada naachta hai? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Sabse zyada kaun naachta?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "कल कंधे दर्द करेंगे। लोहड़ी का प्रसाद।",
+      "caption": "Kal kandhe dard karenge. Lohri ka prasaad.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "F1",
+  "music_mood": "festive_dhol"
+}

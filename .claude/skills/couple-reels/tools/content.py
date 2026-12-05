@@ -26,7 +26,6 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load, write_json  # noqa: E402
 
 START = dt.date(2026, 12, 4)
-VALENTINE_EVE = dt.date(2027, 2, 6)        # data/episodes/v01_*.txt posts on 7 Feb (Rose Day) ... v08 on 14 Feb
 # reels a day, from a date on. A change never skips or repeats an episode: the posting order runs on from where the
 # day before stopped. Post times (India): .github/workflows/post.yml.
 PER_DAY = [(START, 2), (dt.date(2026, 12, 6), 7)]
@@ -466,36 +465,47 @@ def _library():
         for i in range(max(len(x) for x in lists) if lists else 0):
             out += [x[i] for x in lists if i < len(x)]
         return out
-    special = {}                             # Valentine's Week: data/episodes/vNN_*.txt -> 6 Feb + NN, 7 a day, in file order
-    for e in eps:
-        if episodes.kind_of(e) == "valentine":
-            n = int(e["src"].split(":")[0][1:3])
-            special.setdefault(VALENTINE_EVE + dt.timedelta(days=n), []).append(e["key"])
-    eps = [e for e in eps if episodes.kind_of(e) != "valentine"]
+    eps = [e for e in eps if episodes.kind_of(e) not in ("valentine", "festival")]   # those post on their own day
     shaadi = rotate([e for e in eps if episodes.kind_of(e) != "bfgf"])
     bfgf = rotate([e for e in eps if episodes.kind_of(e) == "bfgf"])
     order = []
     for k in range(max(len(shaadi), len(bfgf))):       # after the 25 hand-made ones (odd count): date life first,
         order += bfgf[k:k + 1] + shaadi[k:k + 1]       # so the two kinds keep taking turns
-    return reg, order, special
+    return reg, order
 
 
 EPISODES = dict(HAND_EPISODES)
 ORDER = list(HAND_ORDER)
-_reg, _ord, SPECIAL = _library()
+_reg, _ord = _library()
 EPISODES.update(_reg)
 ORDER += _ord
 EXTRA_TAGS = {"shaadi": ["#ShaadiGossip", "#IndianWedding", "#WeddingSeason"], "bfgf": ["#BfGfGoals", "#DateNight"],
-              "dream": ["#DreamWedding", "#FutureGoals"], "valentine": ["#ValentinesWeek", "#ValentinesDay", "#CoupleGoals"]}
-# Valentine's Week (the days India celebrates): name, emoji, hashtags - the caption opens with "Happy <name>!"
-VALENTINE_DAYS = {dt.date(2027, 2, 7): ("Rose Day", "🌹", ["#RoseDay", "#HappyRoseDay"]),
-                  dt.date(2027, 2, 8): ("Propose Day", "💍", ["#ProposeDay", "#HappyProposeDay"]),
-                  dt.date(2027, 2, 9): ("Chocolate Day", "🍫", ["#ChocolateDay", "#HappyChocolateDay"]),
-                  dt.date(2027, 2, 10): ("Teddy Day", "🧸", ["#TeddyDay", "#HappyTeddyDay"]),
-                  dt.date(2027, 2, 11): ("Promise Day", "🤞", ["#PromiseDay", "#HappyPromiseDay"]),
-                  dt.date(2027, 2, 12): ("Hug Day", "🤗", ["#HugDay", "#HappyHugDay"]),
-                  dt.date(2027, 2, 13): ("Kiss Day", "😘", ["#KissDay", "#HappyKissDay"]),
-                  dt.date(2027, 2, 14): ("Valentine's Day", "❤️", ["#HappyValentinesDay", "#Valentines2027"])}
+              "dream": ["#DreamWedding", "#FutureGoals"], "valentine": ["#ValentinesWeek", "#ValentinesDay", "#CoupleGoals"],
+              "festival": ["#FestiveSeason", "#IndianFestivals"]}
+
+
+def _festivals():
+    """data/festivals.json -> {date: [(slot, key, occasion)...]} and {key: occasion}. Each occasion's episodes take its
+    slots (default: the first ones); the regular order fills the rest of that day."""
+    occ = load("festivals")["occasions"]
+    days, of_key = {}, {}
+    for o in occ:
+        d = dt.date.fromisoformat(o["date"])
+        slots = o.get("slots") or list(range(1, len(o["episodes"]) + 1))
+        if len(slots) != len(o["episodes"]):
+            raise ValueError("festival %s: %d episodes, %d slots" % (o["id"], len(o["episodes"]), len(slots)))
+        for slot, key in zip(slots, o["episodes"]):
+            days.setdefault(d, []).append((slot, key, o))
+            of_key[key] = o
+    for d, lst in days.items():
+        used = [x[0] for x in lst]
+        if len(set(used)) != len(used):
+            raise ValueError("festivals: two episodes in one slot on %s: %s" % (d, sorted(used)))
+        lst.sort(key=lambda x: x[0])
+    return days, of_key
+
+
+SPECIAL, OCCASION = _festivals()
 
 
 def seated_set(name):
@@ -621,6 +631,9 @@ def build(key, day, k=1):
     expr_fill(beats, random.Random("ep-%s-%s" % (key, day)))
     s = script(key, outfit, day, k, title, beats, look=look, end_fx=next((r.get("fx") for r in raw if r.get("card") == "cta"), raw[-1].get("fx")), seated_end=seated_set(last))
     s["series"] = "%s:%s" % (kind, key)
+    occ = OCCASION.get(key)
+    if occ and occ.get("music"):                       # a festival day's own music mood (patriotic, reflective...)
+        s["music_mood"] = occ["music"]
     return s
 
 
@@ -634,29 +647,43 @@ def regular_on(day):
 
 
 def reels_on(day):
-    """how many reels go out that day: a special day's own list (Valentine's Week), else the regular rate"""
-    return len(SPECIAL[day]) if day in SPECIAL else regular_on(day)
+    """how many reels go out that day: the regular rate, or more if a festival day lists more episodes"""
+    return max(regular_on(day), max((x[0] for x in SPECIAL.get(day, [])), default=0))
+
+
+def regular_used(day):
+    """how many reels of the regular order that day takes (the festival episodes take the other slots)"""
+    return max(0, reels_on(day) - len(SPECIAL.get(day, [])))
 
 
 def day_start(day):
-    """index in ORDER of the day's first regular reel: every regular reel of the days before. Special days (Valentine's
-    Week) pause the order - it carries on afterwards exactly where it stopped, nothing skipped or repeated"""
+    """index in ORDER of the day's first regular reel: every regular reel of the days before. Festival days (Valentine's
+    Week, Christmas, Holi...) take some slots - the order carries on after them, nothing skipped or repeated"""
     if day < START:
         return (day - START).days * PER_DAY[0][1]
     i = 0
     for j, (d0, k) in enumerate(PER_DAY):
         d1 = min(PER_DAY[j + 1][0] if j + 1 < len(PER_DAY) else day, day)
         if d1 > d0:
-            i += (d1 - d0).days * k - k * sum(1 for d in SPECIAL if d0 <= d < d1)
+            i += (d1 - d0).days * k - sum(k - regular_used(d) for d in SPECIAL if d0 <= d < d1)
     return i
 
 
 def plan_day(day, per_day=None):
-    """the day's reels: a special day's own episodes, else reels_on(day) from the posting order (or per_day of them)"""
-    if day in SPECIAL and not per_day:
-        return list(SPECIAL[day])
+    """the day's reels in posting order: festival episodes in their slots, the regular order in the rest
+    (per_day: that many from the regular order only - tests / by hand)"""
     i = day_start(day)
-    return [ORDER[(i + n) % len(ORDER)] for n in range(per_day or regular_on(day))]
+    if per_day:
+        return [ORDER[(i + n) % len(ORDER)] for n in range(per_day)]
+    fest = {slot: key for slot, key, _ in SPECIAL.get(day, [])}
+    out, r = [], 0
+    for slot in range(1, reels_on(day) + 1):
+        if slot in fest:
+            out.append(fest[slot])
+        else:
+            out.append(ORDER[(i + r) % len(ORDER)])
+            r += 1
+    return out
 
 
 def post_caption(s):
@@ -667,13 +694,18 @@ def post_caption(s):
     last = next((b.get("caption", "") for b in s["beats"] if b.get("card") == "cta"), s["beats"][-1].get("caption", ""))
     hook = b0.get("card_text") or s["title"]
     tags = list(dict.fromkeys(brand["hashtags"][:9] + EXTRA_TAGS.get(kind, [])))
-    emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍", "valentine": "❤️😂"}.get(kind, "😂")
-    day = VALENTINE_DAYS.get(dt.date.fromisoformat(s["post_date"])) if kind == "valentine" else None
-    if day:
-        name, icon, extra = day
-        tags = list(dict.fromkeys(extra + [t for t in tags if t not in ("#ShaadiSeason",)]))
-        return "Happy %s! %s\n\n%s %s\n\n%s 👇\n\nAbhishek & Vidhi - Valentine's Week, roz ek nayi kahani. Follow %s 🎬\n\n%s" % (
-            name, icon, hook, emo, last, brand["page"], " ".join(tags))
+    emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍", "valentine": "❤️😂", "festival": "✨"}.get(kind, "😂")
+    occ = OCCASION.get(s["series"].split(":", 1)[1]) if ":" in s["series"] else None
+    if occ:
+        tags = list(dict.fromkeys(occ["tags"] + [t for t in tags if t not in ("#ShaadiSeason",)]))
+        line = "Valentine's Week, roz ek nayi kahani" if kind == "valentine" else "roz ek nayi kahani"
+        if occ["id"] == "good_friday":                                  # a quiet day: no laugh emoji
+            emo = "🙏"
+        norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
+        if norm(hook) in norm(occ["greeting"]):                         # hook card = the greeting: say the title instead
+            hook = s["title"] if norm(s["title"]) not in norm(occ["greeting"]) else ""
+        head = "%s %s\n\n" % (occ["greeting"], occ["icon"]) + ("%s %s\n\n" % (hook, emo) if hook else "")
+        return "%s%s 👇\n\nAbhishek & Vidhi - %s. Follow %s 🎬\n\n%s" % (head, last, line, brand["page"], " ".join(tags))
     return "%s %s\n\n%s 👇\n\nAbhishek & Vidhi - roz ek nayi kahani. Follow %s for more 🎬\n\n%s" % (
         hook, emo, last, brand["page"], " ".join(tags))
 
@@ -699,8 +731,7 @@ def write_library_book(root):
     by_key = {e["key"]: e for e in episodes.load_all()}
     days, d = [], START                              # the posting day of each regular episode
     while len(days) < len(ORDER):
-        if d not in SPECIAL:
-            days += [d] * regular_on(d)
+        days += [d] * regular_used(d)
         d += dt.timedelta(days=1)
     d0, n = PER_DAY[-1]
     with open(os.path.join(root, "LIBRARY.md"), "w", encoding="utf-8") as f:
@@ -709,13 +740,14 @@ def write_library_book(root):
         f.write("Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hinglish; the voice gets Devanagari "
                 "from data/hinglish.txt). The first 25 are in tools/content.py.\n")
         if SPECIAL:
-            f.write("\n# Valentine's Week (%s - %s, %d a day; the regular order pauses and goes on after)\n"
-                    % (min(SPECIAL).isoformat(), max(SPECIAL).isoformat(), max(len(v) for v in SPECIAL.values())))
+            f.write("\n# Festivals and special days (%s - %s; data/festivals.json - the regular order fills the other "
+                    "slots and goes on after)\n" % (min(SPECIAL).isoformat(), max(SPECIAL).isoformat()))
             for d in sorted(SPECIAL):
-                f.write("\n### %s - %s %s\n" % (d.isoformat(), *VALENTINE_DAYS.get(d, ("", ""))[:2]))
-                for n, key in enumerate(SPECIAL[d], 1):
+                names = list(dict.fromkeys("%s %s" % (o["name"], o["icon"]) for _, _, o in SPECIAL[d]))
+                f.write("\n### %s - %s\n" % (d.isoformat(), " + ".join(names)))
+                for slot, key, o in SPECIAL[d]:
                     fn, title, kind, where, outfit = EPISODES[key]
-                    f.write("\n#### %d. %s (%s, %s)\n" % (n, title, where, outfit))
+                    f.write("\n#### slot %d. %s (%s, %s)\n" % (slot, title, where, outfit))
                     for L in by_key[key]["lines"]:
                         tg = L["tags"]
                         mark = " _[%s]_" % L["card"] if L["card"] else ""

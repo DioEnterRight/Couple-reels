@@ -1,0 +1,186 @@
+{
+  "outfit": "E4",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:mix_photographer_crush",
+  "post_date": "2027-01-04",
+  "video_id": "2027-01-04-mix_photographer_crush-E4",
+  "title": "Photographer ki pasand",
+  "beats": [
+    {
+      "line": "अभिषेक, फ़ोटोग्राफ़र मुझे ही बार बार क्यों शूट कर रहा है?",
+      "caption": "Abhishek, photographer mujhe hi baar baar kyun shoot kar raha hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Photographer ka focus",
+      "set": "palace_lawn",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "शायद तुम सुंदर हो।",
+      "caption": "Shayad tum sundar ho.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "शायद?",
+      "caption": "Shayad?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "पक्का। पर मुझे पसंद नहीं आ रहा।",
+      "caption": "Pakka. Par mujhe pasand nahi aa raha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "जेलस?",
+      "caption": "Jealous?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "नहीं। बस मैं भी फ़्रेम में आना चाहता हूँ।",
+      "caption": "Nahi. Bas main bhi frame mein aana chahta hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "आओ। हर फ़ोटो में तुम भी।",
+      "caption": "Aao. Har photo mein tum bhi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी के फ़ोटोग्राफ़र का फ़ेवरेट कौन बन जाता है? कमेंट करो!",
+      "caption": "Shaadi ke photographer ka favourite kaun ban jaata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Photographer favourite?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अब फ़ोटोग्राफ़र बोल रहा है, अंकल साइड हो जाओ।",
+      "caption": "Ab photographer bol raha hai, uncle side ho jao.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

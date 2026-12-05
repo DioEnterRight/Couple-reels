@@ -1,0 +1,233 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_eid_eidi",
+  "post_date": "2027-03-10",
+  "video_id": "2027-03-10-fest_eid_eidi-E1",
+  "title": "Meri eidi kahan hai?",
+  "beats": [
+    {
+      "line": "अभिषेक, ईद मुबारक! अब मेरी ईदी दो।",
+      "caption": "Abhishek, Eid Mubarak! Ab meri eidi do.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Meri eidi?",
+      "set": "eid_lane",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "ईदी तो बच्चों को मिलती है।",
+      "caption": "Eidi toh bachchon ko milti hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैं दिल से बच्ची हूँ।",
+      "caption": "Main dil se bachchi hoon.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "दिल से बच्ची, शॉपिंग में बड़ी।",
+      "caption": "Dil se bachchi, shopping mein badi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ईदी दो, वरना शीर ख़ुरमा नहीं मिलेगा।",
+      "caption": "Eidi do, warna sheer khurma nahi milega.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ये लो। एक सौ एक रुपये। शगुन के साथ।",
+      "caption": "Ye lo. Ek sau ek rupaye. Shagun ke saath.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true,
+      "hold": {
+        "abhishek": "eidi"
+      },
+      "give": "abhishek"
+    },
+    {
+      "line": "एक सौ एक! इतने सारे!",
+      "caption": "Ek sau ek! Itne saare!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "और एक दुआ भी। तुम हमेशा ऐसे ही मुस्कुराती रहो।",
+      "caption": "Aur ek dua bhi. Tum hamesha aise hi muskurati raho.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "ये ईदी सबसे क़ीमती है।",
+      "caption": "Ye eidi sabse keemti hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हें इस ईद पे कितनी ईदी मिली? कमेंट करो!",
+      "caption": "Tumhe is Eid pe kitni eidi mili? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kitni eidi mili?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अब समीर से भी लूँगी। वहाँ भी बच्ची हूँ।",
+      "caption": "Ab Sameer se bhi lungi. Wahan bhi bachchi hoon.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "D1",
+  "music_mood": "eid_soft"
+}

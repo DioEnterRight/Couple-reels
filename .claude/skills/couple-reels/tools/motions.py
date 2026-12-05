@@ -443,6 +443,49 @@ def m_phone(t, bpm, seed):
     return p
 
 
+def m_hold_up(t, bpm, seed):
+    """holds it up high on the inner side (a sparkler, the 2027 balloons, a kite on its string), a little wave"""
+    k = ease(min(1.0, t / 0.5))
+    p = base(t, seed)
+    arm(p, "l", -84 + 120 * k, -88 + 165 * k + 6 * S(t * 3.2 + seed))
+    p["head"] = 3 * k
+    return p
+
+
+def m_drum(t, bpm, seed):
+    """plays the dhol hung at the chest: both hands beat it, the head bobs on the beat"""
+    ph = t / (60.0 / bpm) * 2 * PI
+    k = ease(min(1.0, t / 0.35))
+    p = base(t, seed)
+    arm(p, "l", -84 + 6 * k, -88 - k * (72 + 14 * S(ph)))
+    arm(p, "r", -84 + 6 * k, -88 - k * (72 + 14 * S(ph + PI)))
+    p["head"] = 4 * S(ph) * k
+    p["root_dz"] = -0.01 * abs(S(ph)) * k
+    return p
+
+
+def m_salute(t, bpm, seed):
+    """Republic Day salute: the right hand rises IN FRONT of the body to the brow, chin up"""
+    k = ease(min(1.0, t / 0.5))
+    p = base(t, seed)
+    arm(p, "r", -84 + 38 * k, -88 - 148 * k)
+    p["head"] = 3 * k
+    p["torso"] = 1.5 * k
+    return p
+
+
+def m_fly_kite(t, bpm, seed):
+    """flies a kite: the inner hand up holding the string, the outer hand tugging the manja in short pulls"""
+    k = ease(min(1.0, t / 0.5))
+    tug = max(0.0, S(t * 2 * PI / 0.8 + seed)) ** 2
+    p = base(t, seed)
+    arm(p, "l", -84 + 112 * k, -88 + 160 * k)
+    arm(p, "r", -84 + 10 * k, -88 - k * (70 + 30 * tug))
+    p["head"] = 8 * k
+    p["root_rot"] = -2 * tug * k
+    return p
+
+
 def m_talk(t, bpm, seed):
     """talking with the hands: the elbow stays by the side and the forearm comes up IN FRONT of the body (inward,
     towards the body's middle - never straight out sideways), gesturing in small beats; head nods along.

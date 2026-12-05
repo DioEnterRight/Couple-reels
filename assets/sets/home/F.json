@@ -1,0 +1,167 @@
+{
+ "name": "home",
+ "variant": "F",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#f3e6d3",
+ "planes": [
+  {
+   "img": "assets/sets/tex/fest_living_back_day.png",
+   "p00": [
+    -6,
+    6,
+    4.2
+   ],
+   "p10": [
+    6,
+    6,
+    4.2
+   ],
+   "p01": [
+    -6,
+    6,
+    0
+   ],
+   "order": 6
+  },
+  {
+   "img": "assets/sets/tex/fest_living_side_day.png",
+   "p00": [
+    -6,
+    -8,
+    4.2
+   ],
+   "p10": [
+    -6,
+    6,
+    4.2
+   ],
+   "p01": [
+    -6,
+    -8,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_living_side_day.png",
+   "p00": [
+    6,
+    6,
+    4.2
+   ],
+   "p10": [
+    6,
+    -8,
+    4.2
+   ],
+   "p01": [
+    6,
+    6,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/white_ceiling.png",
+   "p00": [
+    -6,
+    -8,
+    4.2
+   ],
+   "p10": [
+    6,
+    -8,
+    4.2
+   ],
+   "p01": [
+    -6,
+    6,
+    4.2
+   ],
+   "order": 0.4,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_tile_floor.png",
+   "p00": [
+    -6,
+    6,
+    0.0
+   ],
+   "p10": [
+    6,
+    6,
+    0.0
+   ],
+   "p01": [
+    -6,
+    -8,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/fest_sofa.png",
+   "x": 0,
+   "y": 1.7,
+   "h": 1.1,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_side_table.png",
+   "x": -2.1,
+   "y": 1.0,
+   "h": 1.05,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/monstera.png",
+   "x": 3.6,
+   "y": 3.8,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom",
+   "flip": true
+  },
+  {
+   "img": "assets/sets/props/fest_floor_lamp.png",
+   "x": 2.5,
+   "y": 1.6,
+   "h": 1.8,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/monstera.png",
+   "x": -4.6,
+   "y": 3.0,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -5,
+    -3
+   ],
+   "y": [
+    2.5,
+    5
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

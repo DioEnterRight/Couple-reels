@@ -1,0 +1,198 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_baisakhi_dhol",
+  "post_date": "2027-04-14",
+  "video_id": "2027-04-14-fest_baisakhi_dhol-E1",
+  "title": "Baisakhi da dhol",
+  "beats": [
+    {
+      "line": "बैसाखी दियाँ लख लख वधाइयाँ, विधि!",
+      "caption": "Baisakhi diyan lakh lakh vadhaiyan, Vidhi!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Happy Baisakhi!",
+      "set": "kite_terrace",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "dhol"
+      }
+    },
+    {
+      "line": "ढोल! तुम बजाओगे?",
+      "caption": "Dhol! Tum bajaoge?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "happy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "ढोल बजेगा, पूरा मोहल्ला नाचेगा।",
+      "caption": "Dhol bajega, poora mohalla naachega.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "पिछली बार सारे पड़ोसी भागे थे।",
+      "caption": "Pichhli baar saare padosi bhaage the.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "वो मेरे सुर से नहीं, ढोल की आवाज़ से।",
+      "caption": "Woh mere sur se nahi, dhol ki aawaz se.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "बैसाखी का मतलब है, नई फ़सल, नया जोश।",
+      "caption": "Baisakhi ka matlab hai, nayi fasal, naya josh.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तो जोश शुरू! बल्ले बल्ले!",
+      "caption": "Toh josh shuru! Balle balle!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "confetti"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "बैसाखी पे ढोल पे कौन नाचता है? कमेंट करो!",
+      "caption": "Baisakhi pe dhol pe kaun naachta hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Dhol pe kaun naachta?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पड़ोसी फिर से भाग गए। ढोल की गलती।",
+      "caption": "Padosi phir se bhaag gaye. Dhol ki galti.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "F1",
+  "music_mood": "festive_dhol"
+}

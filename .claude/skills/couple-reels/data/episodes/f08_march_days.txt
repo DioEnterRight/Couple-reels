@@ -1,0 +1,65 @@
+# Festivals - MAHA SHIVRATRI (6 Mar), WOMEN'S DAY (8 Mar), GOOD FRIDAY (26 Mar), EASTER (28 Mar 2027).
+# Shivratri and Good Friday are quiet, respectful days: no punchline jokes, calm music (data/festivals.json).
+
+= fest_shivratri | Pehla vrat | home | F1
+V hook: Har Har Mahadev, Abhishek! Happy Maha Shivratri. | Har Har Mahadev
+A happy/smile: Har Har Mahadev. Aaj maine bhi vrat rakha hai.
+V surprised/smile: Tumne? Pehli baar?
+A proud/smile: Haan. Mummy ke saath. Shaam tak.
+V s love/smile: Bahut achha. Shaam ko sabudana khichdi main banaungi.
+A s love/shy h=thandai: Aur thandai bhi. Sirf thandai.
+V s love/smile m=cheeks: Vrat ka matlab hai sabr aur shraddha.
+A s love/shy: Aur aaj raat jaagran bhi. Mandir mein.
+V cta: Tumne Shivratri pe vrat rakha? Comment karo! | Shivratri ka vrat?
+A btn fx=light_sweep: Om Namah Shivaya. Sabko Shivratri ki shubhkamnayein.
+
+= fest_womens_day | Sirf aaj nahi | home | C1
+A hook h=bouquet: Happy Women's Day, Vidhi! | Happy Women's Day!
+V surprised/happy: Phool? Mere liye?
+A s love/shy give: Tumhare liye. Aur mummy ke liye alag.
+V s love/smile: Aaj kya special hai?
+A proud/smile: Aaj ka poora din tumhara. Tum jo bolo.
+V p teasing/laugh: Sirf aaj?
+A p shy/laugh m=facepalm: Ye trap tha.
+V s love/smile: Women's Day ek din nahi, roz hota hai.
+A s love/shy: Sach. Tum, mummy, behen. Tum sab ki wajah se ghar ghar hai.
+V cta: Apne ghar ki khaas aurat ko tag karo. Comment karo! | Unhe tag karo
+A btn: Aaj ka khana main banaunga. Kal ka bhi. Pakka.
+
+= fest_womens_day_kitchen | Aaj khana main banaunga | home | C2
+A hook: Vidhi, Women's Day pe aaj khana main banaunga! | Abhishek ki kitchen
+V surprised/teasing: Tum? Kya banaoge?
+A proud/smile: Daal, chawal, sabzi. Poora khana.
+V p teasing/laugh: Daal mein kitna paani?
+A p shy/laugh: Itna ki daal tair sake.
+V p laugh/pout: Chawal?
+A p proud/laugh: Chawal ka video dekh raha hoon. Aadha dekha hai.
+V s love/smile: Chalo, saath banate hain. Main sikhaati hoon.
+A s love/shy: Aaj tum teacher, main student.
+V cta: Tumhare ghar kaun best khana banata hai? Comment karo! | Best cook kaun?
+A btn: Daal tair rahi hai. Chawal so gaye.
+
+= fest_good_friday | Maafi ka din | home | C2
+V q h=candle move=slow_push fx=light_sweep: Abhishek, aaj Good Friday hai. Chup chaap sochne ka din. | Good Friday
+A love/smile: Haan. Pyaar, qurbani aur maafi ka din.
+V love/smile move=slow_push fx=light_sweep: Maafi. Kitna mushkil hota hai na, maaf karna.
+A emotional/love move=slow_push fx=light_sweep: Aur maafi maangna bhi.
+V s love/shy fx=light_sweep: Toh aaj dono karte hain. Main pehle. Kal tum par chillai thi. Sorry.
+A s love/shy fx=light_sweep: Maaf kiya. Aur mujhe bhi maaf karna. Tumhara phone nahi uthaya tha.
+V love/smile move=slow_push fx=light_sweep: Maaf kiya. Halka lag raha hai na?
+A love/smile move=slow_push fx=light_sweep: Bahut. Jaise dil se bojh utar gaya.
+V cta fx=light_sweep: Aaj kisi ko maaf karke dekho. Comment karo! | Aaj kisi ko maaf karo
+A btn love/smile: Sabko shanti mile. Aaj aur hamesha.
+
+= fest_easter | Anda dhoondho! | home | C1
+V hook h=easter_eggs: Happy Easter, Abhishek! Ghar mein rang wale ande chhupaye hain. | Happy Easter!
+A excited/surprised: Easter egg hunt! Kitne hain?
+V teasing/smile: Das. Dhoondho.
+A p proud/laugh: Ek mila! Sofa ke peeche!
+V p teasing/laugh: Ye toh chocolate wala hai. Aadha kaha hua.
+A p shy/laugh m=facepalm: Woh... dhoondhte hue bhook lag gayi.
+V p laugh/pout: Baaki nau mein se kitne bache hain?
+A s love/shy: Shayad saat. Shayad chhe.
+V s love/smile: Easter ka matlab hai nayi shuruaat. Nayi umeed.
+V cta: Kabhi Easter egg hunt kiya hai? Comment karo! | Easter egg hunt?
+A btn: Ab paanch. Bhook phir lag gayi.

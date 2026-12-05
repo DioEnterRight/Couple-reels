@@ -1,0 +1,75 @@
+# Festivals - RAMZAN begins (9 Feb), an IFTAR (5 Mar), CHAND RAAT (9 Mar) and EID UL-FITR (10 Mar 2027).
+# Warm and respectful: they share the month with their friend Sameer (fictional) - no jokes about faith or fasting.
+# Moon-sighting dates: move them in data/festivals.json if the announcement differs.
+
+= fest_ramzan_mubarak | Ramzan Mubarak | eid_lane | C2
+V hook: Abhishek, aaj se Ramzan shuru. Ramzan Mubarak! | Ramzan Mubarak
+A happy/smile: Ramzan Mubarak! Sameer ka aaj pehla roza hai.
+V s love/smile: Toh aaj office mein uske saamne lunch mat karna.
+A proud/smile: Pakka. Shaam ko iftar ke liye khajoor aur samose le jaunga.
+V p teasing/laugh: Samose Sameer ke liye ya tumhare liye?
+A s love/shy: Sabke liye. Iftar mein sab saath baithte hain. Wahi toh khoobsurti hai.
+V s love/smile: Sach. Ek mahina sabr, ibadat aur pyaar ka.
+V cta: Apne dost ko Ramzan Mubarak bolo. Comment karo! | Ramzan Mubarak
+A btn h=khajoor: Khajoor le liye. Samose bhi. Sab pack.
+
+= fest_ramzan_iftar | Iftar ka intezaar | eid_lane | D1
+A hook: Vidhi, iftar mein bas paanch minute bache hain. | Iftar ka intezaar
+V s love/smile ins=iftar: Dekho, kitni pyaari table sajayi hai.
+A p shy/laugh: Mujhe toh bhook lag rahi hai. Aur roza Sameer ka hai.
+V p teasing/laugh: Sabr karo. Roza rakhne walon se seekho.
+A s love/shy: Sach mein. Poora din, bina paani ke. Bahut himmat chahiye.
+V s love/smile h=khajoor: Isiliye pehla khajoor unka. Hum baad mein.
+A happy/smile: Azaan ho gayi. Iftar ka time.
+V s happy/love fx=sparkle_burst: Iftar Mubarak, sabko.
+A cta: Tumhari favourite iftar dish kaunsi hai? Comment karo! | Favourite iftar dish?
+V btn: Waise Sameer ne kaha, samose tumhare liye alag rakhe hain.
+
+= fest_chand_raat | Chand dikh gaya! | eid_lane | D1
+V hook ins=moon: Abhishek, dekho! Chand dikh gaya! | Chand Raat Mubarak
+A excited/surprised: Kahan? Mujhe toh sirf lanterns dikh rahe hain.
+V p teasing/laugh: Upar dekho. Lanterns neeche hain.
+A p shy/laugh m=facepalm: Haan! Chand! Kal Eid hai!
+V excited/happy: Aaj raat mehendi lagwaungi, chudiyan lungi.
+A p proud/laugh: Aur main sheer khurma ka wait karunga.
+V s love/smile: Chand Raat ka matlab hai, kal ki khushi aaj se shuru.
+A s love/shy fx=sparkle_burst: Toh chudiyan meri taraf se.
+V cta: Chand Raat pe tum kya karte ho? Comment karo! | Chand Raat plans?
+A btn: Kal Sameer ke ghar sabse pehle main pahunchunga.
+
+= fest_eid_mubarak | Eid Mubarak! | eid_lane | D1
+A hook fx=sparkle_burst: Eid Mubarak, Vidhi! | Eid Mubarak!
+V happy/love: Eid Mubarak! Kitni pyaari subah hai.
+A proud/smile: Pata hai, Eid pe teen baar gale milte hain.
+V teasing/smile: Teen baar? Toh shuru karo.
+A s love/shy d=side_hug lo=3.0: Ek. Do. Teen.
+V s love/smile: Eid ka matlab hai, sabko gale lagana. Purani baatein bhool ke.
+A s love/shy: Toh pichhle hafte ki ladai bhi bhool gaye?
+V p laugh/teasing: Aaj Eid hai. Haan, bhool gaye.
+V cta: Sabko Eid Mubarak bolo. Comment karo! | Eid Mubarak
+A btn: Teen baar kam hain. Chauthi baar ke liye agli Eid ka wait.
+
+= fest_eid_eidi | Meri eidi kahan hai? | eid_lane | D1
+V hook: Abhishek, Eid Mubarak! Ab meri eidi do. | Meri eidi?
+A surprised/shy: Eidi toh bachchon ko milti hai.
+V p proud/laugh: Main dil se bachchi hoon.
+A p laugh/teasing: Dil se bachchi, shopping mein badi.
+V p pout/laugh: Eidi do, warna sheer khurma nahi milega.
+A p shy/laugh give=eidi: Ye lo. Ek sau ek rupaye. Shagun ke saath.
+V excited/surprised: Ek sau ek! Itne saare!
+A s love/shy: Aur ek dua bhi. Tum hamesha aise hi muskurati raho.
+V s love/smile: Ye eidi sabse keemti hai.
+A cta: Tumhe is Eid pe kitni eidi mili? Comment karo! | Kitni eidi mili?
+V btn: Ab Sameer se bhi lungi. Wahan bhi bachchi hoon.
+
+= fest_eid_sheer_khurma | Teesri katori | eid_lane | D1
+V hook: Abhishek, ye sheer khurma ki teesri katori hai. | Teesri katori!
+A shy/surprised h=sheer_khurma: Aunty ne pyaar se di. Mana kaise karoon?
+V p teasing/laugh: Pehli bhi pyaar se thi. Doosri bhi.
+A p proud/laugh: Aur teesri? Respect ke liye.
+V teasing/smile: Aunty ki recipe kya hai?
+A s love/shy: Doodh, sevai, khajoor. Aur bahut saara pyaar.
+V s love/smile: Isiliye itna meetha hai.
+A s love/shy fx=sparkle_burst: Eid ki sabse meethi cheez, sab saath.
+V cta: Sheer khurma ki kitni katori khaate ho? Comment karo! | Kitni katori?
+A btn: Chauthi katori aa rahi hai. Respect ke liye.

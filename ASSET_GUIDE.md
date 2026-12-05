@@ -129,6 +129,11 @@ Valentine's Week (`art/sets/valentine.py`): sets rose_garden, rooftop, gift_shop
 hold in their hands (`assets/sets/props/hand/`, sizes and grip points in `data/props.json`); looks V1 / V2 are in
 `vidhi.py` / `abhishek.py`. Rebuild: `python3 art/sets/build_sets.py valentine` and `python3 art/chibi/vidhi.py V1 V2`.
 
+Festivals (`art/sets/festive.py`): sets home, christmas_home, kite_terrace, holi_gali, party_terrace, eid_lane and the
+festive hand props; looks X1 N1 F1 R1 H1 D1 in `vidhi.py` / `abhishek.py`. Rebuild: `python3 art/sets/build_sets.py
+home christmas kite holi party eid` and `python3 art/chibi/vidhi.py X1 N1 F1 R1 H1 D1` (same for abhishek.py), then
+`python3 .claude/skills/couple-reels/tools/prep_assets.py`.
+
 ---
 
 ## Part E — Music and voice

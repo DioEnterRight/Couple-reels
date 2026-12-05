@@ -1,0 +1,229 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_bday_dikshit_wish",
+  "post_date": "2027-01-07",
+  "video_id": "2027-01-07-fest_bday_dikshit_wish-E1",
+  "title": "Happy Birthday Dikshit!",
+  "beats": [
+    {
+      "line": "अभिषेक, आज एक बहुत ख़ास दिन है। याद है?",
+      "caption": "Abhishek, aaj ek bahut khaas din hai. Yaad hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Aaj kiska birthday?",
+      "set": "home",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "हमारी एनिवर्सरी? नहीं। तुम्हारा बर्थडे? नहीं।",
+      "caption": "Hamari anniversary? Nahi. Tumhara birthday? Nahi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "आज दीक्षित जैन का बर्थडे है!",
+      "caption": "Aaj Dikshit Jain ka birthday hai!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अरे हाँ! दीक्षित का बर्थडे!",
+      "caption": "Arre haan! Dikshit ka birthday!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "विश कैसे करें? एक गाना?",
+      "caption": "Wish kaise karein? Ek gaana?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मेरा गाना सुन के वो बर्थडे ही कैंसल कर देगा।",
+      "caption": "Mera gaana sun ke woh birthday hi cancel kar dega.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो दिल से बोलते हैं।",
+      "caption": "Toh dil se bolte hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "हैप्पी बर्थडे, दीक्षित! ख़ुश रहो, हँसते रहो।",
+      "caption": "Happy birthday, Dikshit! Khush raho, hanste raho.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "cheer",
+      "move": "slow_push",
+      "fx": [
+        "confetti"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.0
+    },
+    {
+      "line": "और साल भर पार्टी करते रहो।",
+      "caption": "Aur saal bhar party karte raho.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "दीक्षित को बर्थडे विश करो। कमेंट करो!",
+      "caption": "Dikshit ko birthday wish karo. Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Happy Birthday Dikshit Jain",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "और केक का एक पीस हमें भी भेजना।",
+      "caption": "Aur cake ka ek piece humein bhi bhejna.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1",
+  "music_mood": "party_night"
+}

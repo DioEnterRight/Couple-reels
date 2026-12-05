@@ -11,12 +11,22 @@
 
 ## Content
 - ✅ 525 Hinglish episodes (25 in `tools/content.py` + 500 in `data/episodes/`): 250 wedding gossip / dream, 275 date
-  life; posting order to 26 Feb 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 7 a day,
+  life; posting order to 19 Apr 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 7 a day,
   all validated; dialogue book `content/SCRIPTS.md`; captions + hashtags `content/<date>/captions.json`
-- ✅ Valentine's Week 7-14 Feb 2027: 56 episodes (7 a day, one story, each night teases tomorrow), 4 new sets
+- ✅ Valentine's Week 7-14 Feb 2027: 56 episodes (55 posted - 9 Feb opens with Ramzan Mubarak - 1 spare; one story, each night teases tomorrow), 4 new sets
   (rose garden, rooftop, gift shop, Valentine cafe), looks V1 red + V2 matching pink, 14 props held in hand (rose, bouquet,
   ring box, chocolates, teddy, giant teddy, balloon, letters...), side hug / cheek kiss / pinky promise / propose duets,
   heart burst / rose rain / kiss pop / love frame effects, two Valentine music moods, "Happy Rose Day!" captions
+- ✅ Festival pack 24 Dec 2026 - 19 Apr 2027: 51 episodes (`data/episodes/f01..f09`, keys `fest_*`) on 24 days -
+  Christmas Eve + Christmas, New Year's Eve + New Year, birthdays (Dikshit Jain 7 Jan, creator @outrichguy 21 Jan),
+  Lohri, Uttarayan, Makar Sankranti + Pongal, Republic Day, Ramzan, an iftar, Maha Shivratri, Women's Day, Chand Raat,
+  Eid, Holika Dahan, Holi, Good Friday, Easter, Gudi Padwa + Ugadi, Baisakhi, Ram Navami, Mahavir Jayanti. Dates and
+  posting slots in `data/festivals.json` (the regular order fills the other slots, 7 a day always); 6 sets (home,
+  christmas_home, kite_terrace, holi_gali, party_terrace, eid_lane), 6 looks (X1 Christmas, N1 party, F1 marigold
+  festive, R1 tiranga white, H1 Holi colours, D1 Eid mint), 25 festive props, salute / kite / drum moves, snow / kites
+  / gulal / tiranga effects, 6 festival music moods; captions open with the day's greeting
+- ⏳ Moon-sighting days (Ramzan 9 Feb, Chand Raat 9 Mar, Eid 10 Mar 2027): move them in `data/festivals.json` if the
+  announcement differs, then `tools/content.py calendar <date> <date> --no-docs` for the days touched
 - ⏳ Skim `content/LIBRARY.md` and say which jokes to change (edit `data/episodes/*.txt`, run `episodes.py check`)
 - ✅ Gemini voice = ONE request per reel (the whole scene as a two-voice dialogue, cut back into lines and pitch-checked),
   so the free tier's ~10 requests a day covers the 7 reels (a same-day re-run can go over:

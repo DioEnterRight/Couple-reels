@@ -1,0 +1,206 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_xmas_eve_tree",
+  "post_date": "2026-12-24",
+  "video_id": "2026-12-24-fest_xmas_eve_tree-E1",
+  "title": "Star kaun lagayega?",
+  "beats": [
+    {
+      "line": "अभिषेक, ट्री रेडी है। बस ऊपर स्टार लगाना है।",
+      "caption": "Abhishek, tree ready hai. Bas upar star lagana hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Star kaun lagayega?",
+      "set": "christmas_home",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "मैं लगाऊँगा। मैं लंबा हूँ।",
+      "caption": "Main lagaunga. Main lamba hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तुम? पिछली बार स्टूल से गिरे थे।",
+      "caption": "Tum? Pichhli baar stool se gire the.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "वो स्टूल की गलती थी।",
+      "caption": "Woh stool ki galti thi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो इस बार मैं लगाऊँगी। तुम स्टूल पकड़ो।",
+      "caption": "Toh is baar main lagaungi. Tum stool pakdo.",
+      "speaker": "vidhi",
+      "shot": "insert",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "insert": "tree",
+      "move": "slow_push"
+    },
+    {
+      "line": "मैं सिर्फ़ स्टूल पकड़ूँगा?",
+      "caption": "Main sirf stool pakdunga?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "और मुझे भी। गिरने नहीं दोगे ना?",
+      "caption": "Aur mujhe bhi. Girne nahi doge na?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "कभी नहीं। स्टार भी, तुम भी, दोनों सेफ़।",
+      "caption": "Kabhi nahi. Star bhi, tum bhi, dono safe.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "duet": "heart",
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारे घर स्टार कौन लगाता है? कमेंट करो!",
+      "caption": "Tumhare ghar star kaun lagata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Star kaun lagata hai?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वैसे स्टूल अभी भी टूटा हुआ है।",
+      "caption": "Waise stool abhi bhi toota hua hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "X1"
+}

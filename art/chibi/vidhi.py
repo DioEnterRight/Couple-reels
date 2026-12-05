@@ -1,7 +1,7 @@
 """Vidhi in the chibi doll style (kit.py) - a fictional character: 160 cm, fair-warm skin, round face, big light-brown
 eyes, a glossy chin-length BOB with bangs, small hoops. Hair styling changes per outfit preset; face and body never do.
 
-  python3 art/chibi/vidhi.py      # -> assets/characters/vidhi/{joints.json, base/, outfits/E1..E5, C1, C2, V1, V2/}
+  python3 art/chibi/vidhi.py      # -> assets/characters/vidhi/{joints.json, base/, outfits/E1..E5, C1, C2, V1, V2, X1, N1, F1, R1, H1, D1/}
 """
 import json
 import math
@@ -248,12 +248,13 @@ def C1():
 
 
 def C2():
-    """casual 2: peach sweetheart-neck top, white wide-leg trousers, nude vegan flats, sleek bob"""
-    peach, wht = "#F7B99A", "#FBF7F0"
+    """casual 2: coral sweetheart-neck top, white wide-leg trousers, nude vegan flats, sleek bob.
+    Coral, not pale peach: a top the colour of her skin (#EDBD9C) reads as no top at all on a phone screen"""
+    peach, wht = "#EE8466", "#FBF7F0"
     L = {"torso": K.top_layer(B, peach, hem=B.waist_y - 40, neck="sweetheart",
                               over='<path d="M %d %d C %d %d %d %d %d %d" stroke="%s" stroke-width="8" fill="none" opacity="0.6"/>' % (
                                   CX - 260, B.nb + 60, CX - 100, B.nb + 130, CX + 100, B.nb + 130, CX + 260, B.nb + 60, K.darker(peach, 0.2)))}
-    L.update(K.arm_layers(B, peach, None, sleeve_to=0.48, cuff="#FBE3D6"))
+    L.update(K.arm_layers(B, peach, None, sleeve_to=0.48, cuff="#FBD5C8"))
     L["pelvis"] = K.pelvis_layer(B, wht, '<rect x="%d" y="%d" width="%d" height="54" fill="%s" stroke="%s" stroke-width="5"/>' % (
         CX - B.waist_x - 6, B.waist_y - 60, 2 * B.waist_x + 12, "#EFE6D8", INK))
     L.update(K.leg_layers(B, wht, r_th=(160, 150), r_sh=(150, 168), crease=True))
@@ -300,7 +301,7 @@ def heart_studs(col):
     return "".join(out)
 
 
-def midi_skirt(fill, hem_y, hem_half, kalis=10, pleats=False, extra="", belt=None):
+def midi_skirt(fill, hem_y, hem_half, kalis=10, pleats=False, extra="", belt=None, pattern=""):
     """A-line midi skirt from the waist to below the knee (shins show under it)"""
     defs = []
     wy = B.waist_y - 40
@@ -316,6 +317,8 @@ def midi_skirt(fill, hem_y, hem_half, kalis=10, pleats=False, extra="", belt=Non
         w, op = (10, 0.55) if pleats else ((16, 0.45) if k % 2 else (7, 0.3))
         folds.append('<path d="M %.1f %d L %.1f %d" stroke="%s" stroke-width="%d" fill="none" opacity="%.2f"/>' % (xt, wy + 40, xb, hem_y + 60, dark, w, op))
     out.append(K.clip(sk, "".join(folds), defs))
+    if pattern:
+        out.append(K.clip(sk, pattern, defs))
     out.append(K.clip(sk, '<path d="M %d %d C %d %d %d %d %d %d L %d %d L %d %d Z" fill="#000" opacity="0.07"/>'
                       % (CX - hem_half, hem_y - 200, CX - 200, hem_y - 140, CX + 200, hem_y - 140, CX + hem_half, hem_y - 200,
                          CX + hem_half + 100, hem_y + 100, CX - hem_half - 100, hem_y + 100), defs))
@@ -373,7 +376,141 @@ def V2():
     return L, ["thigh_l", "thigh_r"]
 
 
-EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2), ("V1", V1), ("V2", V2))
+# ============================================================ festival looks (Dec 2026 - Apr 2027)
+def snowflakes(box, n, seed, col="#FFFFFF"):
+    return scatter(box, n, lambda x, y, r: "".join('<path d="M %.1f %.1f L %.1f %.1f" stroke="%s" stroke-width="7" stroke-linecap="round"/>'
+                                                   % (x - 22 * math.cos(a), y - 22 * math.sin(a), x + 22 * math.cos(a), y + 22 * math.sin(a), col)
+                                                   for a in (0, math.pi / 3, 2 * math.pi / 3)), seed)
+
+
+def bow_hair(col):
+    return bow_clip(col)
+
+
+def X1():
+    """Christmas: red knit sweater with white snowflakes and a green band, green pleated midi skirt, white sneakers,
+    a Santa hat over the bob"""
+    red, green, wht = "#C8102E", "#1E7A46", "#FFFFFF"
+    band = '<rect x="%d" y="%d" width="%d" height="70" fill="%s"/>' % (CX - 500, B.nb + 380, 1000, green)
+    band += "".join('<path d="M %d %d l 22 -30 l 22 30 Z" fill="%s"/>' % (x, B.nb + 432, wht) for x in range(CX - 480, CX + 500, 60))
+    L = {"torso": K.top_layer(B, red, neck="round", neck_trim=green, skin_to=SKIN_TO,
+                              pattern=snowflakes(B.torso_box, 22, 61) + band)}
+    L.update(K.arm_layers(B, red, red, sleeve_to=1.0, fore_to=0.94, fore_cuff=green,
+                          pattern_fn=lambda a, b, s: snowflakes(limb_box(a, b), 5, 62 if s == "l" else 63)))
+    L["pelvis"] = K.pelvis_layer(B, green, fly=False)
+    L["skirt"] = midi_skirt(green, B.J["knee_l"][1] + 210, 450, kalis=14, pleats=True,
+                            extra='<rect x="%d" y="%d" width="%d" height="44" fill="%s" stroke="%s" stroke-width="5"/>' % (
+                                CX - B.waist_x - 76, B.waist_y - 44, 2 * B.waist_x + 152, red, INK))
+    L.update(K.leg_layers(B, None))
+    L.update(K.shoe_layers(B, "sneaker", wht, red))
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[("#E8B64C", 50, 8)])
+    L["jewellery_head"] = (K.earrings(B, "stud", "#E8B64C"), "")
+    L.update(bob(K.santa_hat(B, lean=1)))
+    return L, ["thigh_l", "thigh_r"]
+
+
+def N1():
+    """New Year party: gold sequinned midi dress (sweetheart, cap sleeves), black block heels, sparkly hair clip"""
+    gold, gold_dk, blk = "#E3B94F", "#B98C2B", "#1E1B1E"
+    spark = ["#FFF1B8", "#FFFFFF", "#F6D77A"]
+    L = {"torso": K.top_layer(B, gold, neck="sweetheart", skin_to=SKIN_TO, pattern=sequins(B.torso_box, 380, spark, 81, 3, 6))}
+    L.update(K.arm_layers(B, gold, None, sleeve_to=0.36, cuff=gold_dk,
+                          pattern_fn=lambda a, b, s: sequins(limb_box(a, b), 60, spark, 82 if s == "l" else 83, 3, 6)))
+    L["pelvis"] = K.pelvis_layer(B, gold, fly=False)
+    hem = B.J["knee_l"][1] + 170
+    L["skirt"] = midi_skirt(gold, hem, 430, kalis=10, pattern=sequins((CX - 470, B.waist_y - 20, CX + 470, hem + 60), 300, spark, 84, 3, 6))
+    L.update(K.leg_layers(B, None))
+    L.update(K.shoe_layers(B, (blk, "#3a3540")))
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[(gold, 50, 8), ("#FFFFFF", 50, 6)])
+    L["jewellery_head"] = (K.earrings(B, "stud", "#FFF1B8"), "")
+    L["jewellery_neck"] = K.necklace(B, "chain")
+    L.update(bob(side_clip("#FFF1B8")))
+    return L, ["thigh_l", "thigh_r"]
+
+
+def F1():
+    """festive kurta (Lohri, Uttarayan, Sankranti, Baisakhi, Gudi Padwa...): marigold-yellow bandhani kurti, white
+    palazzo, a pink-and-orange dupatta, gold jhumkas, a flower in the bob"""
+    yel, pink, orange, wht = "#FFC93C", "#E8467C", "#FF7A3D", "#FBF7F0"
+    dots = scatter(B.torso_box, 140, lambda x, y, r: '<circle cx="%.1f" cy="%.1f" r="7" fill="#FFFFFF" stroke="%s" stroke-width="2"/>' % (x, y, orange), 71)
+    L = {"torso": K.top_layer(B, yel, neck="v", neck_trim=pink, pattern=dots, skin_to=SKIN_TO)}
+    L.update(K.arm_layers(B, yel, yel, sleeve_to=1.0, fore_to=0.6, fore_cuff=pink,
+                          pattern_fn=lambda a, b, s: scatter(limb_box(a, b), 20, lambda x, y, r: '<circle cx="%.1f" cy="%.1f" r="6" fill="#FFFFFF"/>' % (x, y), 72 if s == "l" else 73)))
+    L["skirt"] = K.kurta_piece(B, yel, 620, scatter((CX - 600, B.waist_y - 40, CX + 600, B.waist_y + 700), 90,
+                                                   lambda x, y, r: '<circle cx="%.1f" cy="%.1f" r="7" fill="#FFFFFF" stroke="%s" stroke-width="2"/>' % (x, y, orange), 74), border=pink)
+    L["pelvis"] = K.pelvis_layer(B, wht, fly=False)
+    L.update(K.leg_layers(B, wht, flare=1.2, r_th=(150, 150), r_sh=(140, 150)))
+    L.update(K.shoe_layers(B, ("#E8B64C", pink)))
+    L["dupatta"] = K.dupatta_layer(B, pink, orange, op=0.85, tassels=[orange, yel, pink])
+    bang = [(pink, 54, 10), ("#E8B64C", 54, 10), (orange, 54, 10)]
+    L["hand_l"] = K.hand_layer(B, "l", bangles=bang)
+    L["hand_r"] = K.hand_layer(B, "r", bangles=bang)
+    L["jewellery_head"] = (K.earrings(B, "jhumka"), "")
+    L.update(bob(flower(CX + 250, B.T + 200, 54, orange, "#FFC93C", 5, 0.3)))
+    return L, ["thigh_l", "thigh_r"]
+
+
+def R1():
+    """Republic Day: white chikan kurti and palazzo, a dupatta in saffron, white and green, a small white flower"""
+    wht, saffron, green, navy = "#FBFAF6", "#FF9933", "#138808", "#1F3A93"
+    chikan = scatter(B.torso_box, 60, lambda x, y, r: flower(x, y, 20, "#F1EEE6", "#E4DED0", 5, r.uniform(0, 6)), 91)
+    L = {"torso": K.top_layer(B, wht, neck="round", neck_trim="#E4DED0", pattern=chikan, skin_to=SKIN_TO)}
+    L.update(K.arm_layers(B, wht, wht, sleeve_to=1.0, fore_to=0.6, fore_cuff="#E4DED0"))
+    L["skirt"] = K.kurta_piece(B, wht, 640, scatter((CX - 600, B.waist_y - 40, CX + 600, B.waist_y + 700), 40,
+                                                   lambda x, y, r: flower(x, y, 20, "#F1EEE6", "#E4DED0", 5, r.uniform(0, 6)), 92))
+    L["pelvis"] = K.pelvis_layer(B, wht, fly=False)
+    L.update(K.leg_layers(B, wht, flare=1.2, r_th=(150, 150), r_sh=(140, 150)))
+    L.update(K.shoe_layers(B, ("#E9C9A8", "#D8B45A")))
+    dup, dd = K.dupatta_layer(B, wht, green, op=0.95)
+    L["dupatta"] = (dup + '<path d="M %d %d L %d %d" stroke="%s" stroke-width="40" opacity="0.95"/>' % (
+        B.J["shoulder_l"][0] + 40, B.J["shoulder_l"][1] - 60, B.J["shoulder_l"][0] + 120, B.sole_y - 720, saffron), dd)
+    L["hand_r"] = K.hand_layer(B, "r", bangles=[(saffron, 50, 8), ("#FFFFFF", 50, 8), (green, 50, 8)])
+    L["jewellery_head"] = (K.earrings(B, "stud", "#F6F1E7"), "")
+    L.update(bob(flower(CX + 250, B.T + 200, 46, "#FFFFFF", navy, 6, 0.3)))
+    return L, ["thigh_l", "thigh_r"]
+
+
+def H1():
+    """Holi: white kurti and white churidar covered in gulal splats, gulal smudges on her cheeks"""
+    wht = "#FBFAF6"
+    L = {"torso": K.top_layer(B, wht, neck="round", pattern=K.splats(B.torso_box, 26, 101), skin_to=SKIN_TO)}
+    L.update(K.arm_layers(B, wht, wht, sleeve_to=1.0, fore_to=0.55, fore_cuff="#EDE8DD",
+                          pattern_fn=lambda a, b, s: K.splats(limb_box(a, b), 7, 102 if s == "l" else 103, rmin=16, rmax=40)))
+    L["skirt"] = K.kurta_piece(B, wht, 640, K.splats((CX - 600, B.waist_y - 40, CX + 600, B.waist_y + 700), 30, 104))
+    L["pelvis"] = K.pelvis_layer(B, wht, fly=False)
+    L.update(K.leg_layers(B, wht, pattern_fn=lambda a, b, s: K.splats(limb_box(a, b), 6, 105 if s == "l" else 106, rmin=16, rmax=36)))
+    L.update(K.shoe_layers(B, ("#F4E7D3", "#FF3E8A")))
+    L["jewellery_head"] = (K.earrings(B, "stud", "#FFD23F") + K.face_colour(B, 7), "")
+    L.update(bob(K.splats((CX - 300, B.T - 20, CX + 300, B.T + 260), 6, 107, rmin=18, rmax=34, op=0.7)))
+    return L, ["thigh_l", "thigh_r"]
+
+
+def D1():
+    """Eid: mint anarkali with gold embroidery, a sheer gold-edged dupatta, gold jhumkas and bangles"""
+    mint, mint_dk, gold, ivory = "#A8DCC8", "#7FC3AA", "#D8B45A", "#F6F1E7"
+    emb = lambda box, n, seed: scatter(box, n, lambda x, y, r: '<path d="M %.1f %.1f l 12 -24 l 12 24 l -12 24 Z" fill="%s" stroke="%s" stroke-width="2"/>' % (x, y, gold, "#A8873A"), seed)
+    neck = '<path d="M %d %d C %d %d %d %d %d %d" stroke="%s" stroke-width="22" fill="none"/>' % (
+        CX - 120, B.nb - 10, CX - 100, B.nb + 190, CX + 100, B.nb + 190, CX + 120, B.nb - 10, gold)
+    L = {"torso": K.top_layer(B, mint, neck="round", pattern=emb(B.torso_box, 50, 121) + neck, skin_to=SKIN_TO)}
+    L.update(K.arm_layers(B, mint, mint, sleeve_to=1.0, fore_to=0.9, fore_cuff=gold,
+                          pattern_fn=lambda a, b, s: emb(limb_box(a, b), 8, 122 if s == "l" else 123)))
+
+    def border(hy):
+        return K.hem_band(hy, 170, gold) + K.hem_line(hy, 120, ivory, 10, "18 12") + K.hem_line(hy, 200, mint_dk, 14)
+    L["skirt"] = K.skirt_layer(B, mint, border, lambda box: emb(box, 70, 124), kalis=16, hem_half=600, waistband=gold)
+    L["pelvis"] = K.pelvis_layer(B, mint, fly=False)
+    L["dupatta"] = K.dupatta_layer(B, "#E9F6F0", gold, op=0.6, sparkle=["#FFF1B8", "#FFFFFF"])
+    L.update(K.shoe_layers(B, (gold, ivory)))
+    bang = [(gold, 54, 12), (mint_dk, 54, 10), (gold, 54, 12)]
+    L["hand_l"] = K.hand_layer(B, "l", bangles=bang, ring=True)
+    L["hand_r"] = K.hand_layer(B, "r", bangles=bang)
+    L["jewellery_head"] = (K.earrings(B, "jhumka", gold), "")
+    L.update(bob(side_clip(gold)))
+    return L, ["thigh_l", "thigh_r", "shin_l", "shin_r"]
+
+
+EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2), ("V1", V1), ("V2", V2),
+          ("X1", X1), ("N1", N1), ("F1", F1), ("R1", R1), ("H1", H1), ("D1", D1))
 
 
 def main(only=None):

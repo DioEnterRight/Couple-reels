@@ -1,0 +1,199 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_ramzan_mubarak",
+  "post_date": "2027-02-09",
+  "video_id": "2027-02-09-fest_ramzan_mubarak-E1",
+  "title": "Ramzan Mubarak",
+  "beats": [
+    {
+      "line": "अभिषेक, आज से रमज़ान शुरू। रमज़ान मुबारक!",
+      "caption": "Abhishek, aaj se Ramzan shuru. Ramzan Mubarak!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ramzan Mubarak",
+      "set": "eid_lane",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "रमज़ान मुबारक! समीर का आज पहला रोज़ा है।",
+      "caption": "Ramzan Mubarak! Sameer ka aaj pehla roza hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तो आज ऑफ़िस में उसके सामने लंच मत करना।",
+      "caption": "Toh aaj office mein uske saamne lunch mat karna.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "पक्का। शाम को इफ़्तार के लिए खजूर और समोसे ले जाऊँगा।",
+      "caption": "Pakka. Shaam ko iftar ke liye khajoor aur samose le jaunga.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "समोसे समीर के लिए या तुम्हारे लिए?",
+      "caption": "Samose Sameer ke liye ya tumhare liye?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "सबके लिए। इफ़्तार में सब साथ बैठते हैं। वही तो ख़ूबसूरती है।",
+      "caption": "Sabke liye. Iftar mein sab saath baithte hain. Wahi toh khoobsurti hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "सच। एक महीना सब्र, इबादत और प्यार का।",
+      "caption": "Sach. Ek mahina sabr, ibadat aur pyaar ka.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "अपने दोस्त को रमज़ान मुबारक बोलो। कमेंट करो!",
+      "caption": "Apne dost ko Ramzan Mubarak bolo. Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Ramzan Mubarak",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "खजूर ले लिए। समोसे भी। सब पैक।",
+      "caption": "Khajoor le liye. Samose bhi. Sab pack.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true,
+      "hold": {
+        "abhishek": "khajoor"
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C2",
+  "music_mood": "eid_soft"
+}

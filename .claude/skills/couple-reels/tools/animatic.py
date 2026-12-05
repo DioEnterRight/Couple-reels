@@ -91,6 +91,9 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
         X = fx + hold_xy[0] * ppm * flip
         Y = fy - hold_xy[1] * ppm
         gx, gy = meta.get("grip", (0.5, 0.8))
+        if meta.get("points") and held[1] == "r":      # drawn pointing at the partner on the right: she points it left
+            im = im.transpose(Image.FLIP_LEFT_RIGHT)
+            gx = 1.0 - gx
         layer.alpha_composite(im, (int(round(X - gx * im.width)), int(round(Y - gy * im.height))))
 
     for p in rig["parts"]:

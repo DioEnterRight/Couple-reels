@@ -1,0 +1,74 @@
+# Festivals - GUDI PADWA / UGADI / CHETI CHAND (7 Apr), BAISAKHI (14 Apr), RAM NAVAMI (15 Apr), MAHAVIR JAYANTI
+# (19 Apr 2027). Look F1. Ram Navami and Mahavir Jayanti are calm and respectful.
+
+= fest_gudi_padwa | Doosra naya saal! | home | F1
+V hook h=mithai_box: Abhishek, Happy Gudi Padwa! Happy Ugadi! Naya saal Mubarak! | Phir se naya saal!
+A surprised/laugh: Phir se naya saal? January mein toh hua tha!
+V p proud/laugh: Ye hamara naya saal hai. Navvarsh.
+A p shy/laugh: Matlab resolutions dobara?
+V p teasing/laugh: Haan. Gym wala bhi.
+A p shocked/laugh m=facepalm: Gym ko bhi naya saal chahiye.
+V s love/smile: Aaj shrikhand puri bani hai. Aur gudi lagayi hai.
+A s love/shy: Toh naya saal, naya shrikhand, purana gym.
+V cta: Tumhare ghar aaj kaun sa naya saal hai? Comment karo! | Kaun sa naya saal?
+A btn: Ek resolution pakka. Shrikhand roz.
+
+= fest_ugadi_pachadi | Chhe swaad, ek zindagi | home | F1
+A hook: Vidhi, ye Ugadi pachadi itni ajeeb kyun hai? Meetha bhi, kadwa bhi. | Ugadi Pachadi
+V s love/smile: Kyunki isme chhe swaad hain. Zindagi ki tarah.
+A surprised/smile: Chhe?
+V proud/smile: Meetha khushi ka, kadwa dukh ka, khatta hairani ka.
+A p shy/laugh: Aur teekha? Tumhara gussa?
+V p laugh/pout: Teekha gussa ka. Par sabka, sirf mera nahi.
+A s love/shy: Toh hamari zindagi mein sab chhe swaad hain.
+V s love/smile: Aur sab saath mein khaate hain. Yahi pachadi hai.
+V cta: Tumhari zindagi ka favourite swaad kaunsa hai? Comment karo! | Favourite swaad?
+A btn: Mera favourite meetha. Isliye do chammach shakkar aur.
+
+= fest_baisakhi_dhol | Baisakhi da dhol | kite_terrace | F1
+A hook h=dhol: Baisakhi diyan lakh lakh vadhaiyan, Vidhi! | Happy Baisakhi!
+V excited/happy: Dhol! Tum bajaoge?
+A p proud/laugh: Dhol bajega, poora mohalla naachega.
+V p teasing/laugh: Pichhli baar saare padosi bhaage the.
+A p shy/laugh: Woh mere sur se nahi, dhol ki aawaz se.
+V s love/smile: Baisakhi ka matlab hai, nayi fasal, naya josh.
+A s happy/love fx=confetti: Toh josh shuru! Balle balle!
+V cta: Baisakhi pe dhol pe kaun naachta hai? Comment karo! | Dhol pe kaun naachta?
+A btn: Padosi phir se bhaag gaye. Dhol ki galti.
+
+= fest_baisakhi_bhangra | Baisakhi bhangra | kite_terrace | F1
+V hook: Abhishek, Baisakhi hai! Aaj bhangra hoga! | Baisakhi bhangra!
+A excited/happy: Taiyaar! Kandhe garam kar liye.
+V teasing/smile: Pichhli baar Lohri pe kandhe dard kar rahe the.
+A p proud/laugh: Is baar practice ki hai. Teen din.
+V p laugh/teasing: Teen din? Kahan?
+A p shy/laugh: Shower mein.
+V s happy/love d=bhangra lo=3.4: Balle balle!
+A s happy/love d=bhangra fx=confetti lo=3.4: Shava shava!
+V cta: Bhangra mein tum kitne number doge humein? Comment karo! | Kitne number?
+A btn: Kandhe phir dard. Shower wali practice kaam nahi aayi.
+
+= fest_ram_navami | Vachan nibhana | home | F1
+V hook move=slow_push: Abhishek, Ram Navami ki shubhkamnayein. | Ram Navami
+A love/smile: Aapko bhi. Aaj mandir chalenge?
+V s love/smile: Haan. Mummy ke saath.
+A proud/smile: Pata hai, Ram ji se sabse badi seekh kya hai?
+V teasing/smile: Kya?
+A s love/shy: Vachan nibhana. Jo bola, woh karna.
+V s love/smile: Toh tumhara ek vachan yaad dilaun?
+A p shy/laugh: Kaunsa?
+V p teasing/laugh: Sunday ko meri mummy se milne chalna.
+A s love/shy: Vachan hai. Pakka chalunga.
+V cta: Tumhara sabse bada vachan kya hai? Comment karo! | Sabse bada vachan?
+A btn fx=light_sweep: Jai Siya Ram. Sabko shubhkamnayein.
+
+= fest_mahavir_jayanti | Jiyo aur jeene do | home | F1
+A hook move=slow_push: Vidhi, Mahavir Jayanti ki shubhkamnayein. | Mahavir Jayanti
+V love/smile: Aapko bhi. Aaj ka sabse pyaara sandesh pata hai?
+A proud/smile: Jiyo aur jeene do.
+V s love/smile: Haan. Kisi ko dukh na dena. Na baaton se, na kaam se.
+A s love/shy: Aur sach bolna. Saadgi se rehna.
+V s love/smile: Aaj ghar mein saada khana bana hai. Pyaar se.
+A s love/shy: Saada khana, saada dil.
+V cta: Aaj kisi ke liye ek achha kaam karo. Comment karo! | Aaj ek achha kaam
+A btn fx=light_sweep: Jiyo aur jeene do. Sabko shubhkamnayein.

@@ -1,0 +1,79 @@
+# Festivals - HOLIKA DAHAN (21 Mar, the bonfire night) and HOLI (22 Mar 2027). Look F1 at the bonfire, H1 (whites
+# covered in colour) in the holi_gali lane. Thandai is just thandai.
+
+= fest_holika_dahan | Buri aadat jalao | party_terrace | F1
+V hook: Abhishek, aaj Holika Dahan hai. Ek buri aadat aag mein daalo. | Holika Dahan
+A shy/surprised ins=bonfire: Ek hi? Meri toh list hai.
+V p teasing/laugh: Sabse badi wali.
+A p shy/laugh: Late reply. Aaj se band.
+V p proud/laugh: Pakka?
+A teasing/smile: Aur tumhari?
+V p shy/laugh m=facepalm: Raat ko do baje tak shopping. Aaj se band.
+A p laugh/teasing: Ye toh kal hi wapas aayegi.
+V s love/smile: Burai jale, achhai jeete. Bas yahi.
+A s love/shy fx=sparkle_burst: Aur kal rang hi rang.
+V cta: Tum kaunsi buri aadat jalaoge? Comment karo! | Kaunsi aadat jalaoge?
+A btn: Late reply wali aadat. Ye message bhi kal padhunga.
+
+= fest_holi_morning | Bura na mano, Holi hai! | holi_gali | H1
+A hook fx=gulal: Happy Holi, Vidhi! | Happy Holi!
+V shocked/laugh: Abhishek! Subah subah gulal?
+A p proud/laugh h=gulal_plate: Bura na mano, Holi hai!
+V p pout/laugh: Ruko! Mera badla!
+A surprised/shy: Main peeche, tum aage. Aaram se!
+V p wink/laugh fx=gulal: Bura na mano, Holi hai!
+A p laugh/love: Ab hum dono ek jaise.
+V s love/smile: Rang mein sab ek jaise lagte hain. Yahi toh Holi hai.
+A s love/shy d=bhangra fx=gulal lo=3.0: Holi hai!
+V cta: Is Holi tumhe sabse pehle kisne rang lagaya? Comment karo! | Pehla rang kisne lagaya?
+A btn: Ye rang teen din nahi jayega. Office mein bhi Holi.
+
+= fest_holi_pichkari | Pichkari ki ladai | holi_gali | H1
+V hook h=pichkari: Abhishek, haath upar! Pichkari bhari hui hai! | Pichkari ki ladai
+A shocked/surprised: Ruko! Sabse pehle shanti ki baat karte hain.
+V p teasing/laugh: Holi mein shanti nahi hoti.
+A p proud/laugh ins=drum: Mere paas pura drum hai.
+V p shocked/laugh: Drum? Ye dhokha hai!
+A p wink/laugh: Holi mein dhokha nahi, strategy hoti hai.
+V p laugh/pout fx=gulal: Strategy pe pichkari!
+A s love/shy: Theek hai, haar gaya. Ab dono bhige hain.
+V cta: Tum pichkari wale ho ya gulal wale? Comment karo! | Pichkari ya gulal?
+A btn: Drum mein ab sirf rang bacha hai. Aur main.
+
+= fest_holi_white | Safed kapde kyun? | holi_gali | H1
+V hook: Abhishek, tumne Holi pe safed kurta kyun pehna? | Safed kurta kyun?
+A proud/smile: Taaki saare rang dikhein.
+V p teasing/laugh: Ab ye safed nahi, rainbow hai.
+A p proud/laugh: Isiliye toh. Ye mera Holi ka canvas hai.
+V teasing/smile: Aur ye hara rang kisne lagaya?
+A p shy/laugh: Tumne. Pehle hi minute mein.
+V p wink/laugh: Aur ye gulabi?
+A s love/shy: Ye bhi tumne. Sabse pyaara wala.
+V s love/smile: Agli Holi bhi safed pehenna.
+V cta: Holi pe tum kaunse kapde pehente ho? Comment karo! | Holi ke kapde?
+A btn: Mummy ne kurta dekh ke kaha, ab ye Holi ka hi kurta hai.
+
+= fest_holi_gujiya | Gujiya aur thandai | holi_gali | H1
+A hook h=gujiya_plate: Vidhi, mummy ki gujiya aa gayi! | Gujiya time!
+V excited/happy: Gujiya! Aur thandai bhi?
+A proud/smile: Haan. Sirf thandai. Aur kuch nahi.
+V p teasing/laugh: Achha hai. Pichhli baar tum gujiya mein sabse zyada naache the.
+A p shy/laugh m=facepalm: Woh sugar tha. Sirf sugar.
+V p laugh/teasing: Kitni gujiya khayi?
+A p proud/laugh: Gin nahi sakta. Rang lage haath se.
+V s love/smile: Holi ki sabse meethi cheez, mummy ki gujiya.
+A s love/shy give: Aur tum. Lo, aakhri gujiya tumhari.
+V cta: Holi pe tumhari favourite mithai kaunsi hai? Comment karo! | Favourite Holi mithai?
+A btn: Aakhri nahi thi. Ek jeb mein bhi hai.
+
+= fest_holi_evening | Ye rang nahi utrega | holi_gali | H1
+V hook: Abhishek, teen baar nahayi. Rang abhi bhi hai. | Rang nahi utra!
+A p proud/laugh: Mera bhi. Main ab gulabi Abhishek hoon.
+V p laugh/pout: Kal office kaise jaaungi?
+A teasing/smile: Bolna, Holi ka certificate hai.
+V p teasing/laugh: Tum hamesha aise bahane bana lete ho.
+A s love/shy: Ye rang dheere dheere utar jayega.
+V s love/smile: Aur jo rang dil pe laga hai?
+A s love/shy d=heart fx=gulal lo=3.0: Woh kabhi nahi utrega.
+V cta: Tumhara Holi ka rang kitne din raha? Comment karo! | Kitne din raha rang?
+A btn: Sabun khatam. Rang wahin ka wahin.

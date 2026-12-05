@@ -1,0 +1,216 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_xmas_cocoa",
+  "post_date": "2026-12-25",
+  "video_id": "2026-12-25-fest_xmas_cocoa-E1",
+  "title": "Hot chocolate wali sardi",
+  "beats": [
+    {
+      "line": "अभिषेक, सर्दी, क्रिसमस और हॉट चॉकलेट। परफेक्ट।",
+      "caption": "Abhishek, sardi, Christmas aur hot chocolate. Perfect.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Perfect Christmas",
+      "set": "christmas_home",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "hot_choco"
+      }
+    },
+    {
+      "line": "और कैंडी केन भी। मैं लाया।",
+      "caption": "Aur candy cane bhi. Main laaya.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in",
+      "hold": {
+        "abhishek": "candy_cane"
+      }
+    },
+    {
+      "line": "कैंडी केन खाते हो या सजाते हो?",
+      "caption": "Candy cane khaate ho ya sajate ho?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "पहले सजाता हूँ। फिर खाता हूँ।",
+      "caption": "Pehle sajata hoon. Phir khaata hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ट्री पे एक भी नहीं बचा।",
+      "caption": "Tree pe ek bhi nahi bacha.",
+      "speaker": "vidhi",
+      "shot": "insert",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "insert": "tree",
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "ट्री भी डाइट पे है।",
+      "caption": "Tree bhi diet pe hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "आओ, फ़ायरप्लेस के पास बैठो। गर्मी है।",
+      "caption": "Aao, fireplace ke paas baitho. Garmi hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारे पास ज़्यादा गर्मी है।",
+      "caption": "Tumhare paas zyada garmi hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "क्रिसमस की सर्दी में तुम क्या पीते हो? कमेंट करो!",
+      "caption": "Christmas ki sardi mein tum kya peete ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Sardi ka drink?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "कैंडी केन ख़त्म। कल फिर सजाऊँगा।",
+      "caption": "Candy cane khatam. Kal phir sajaunga.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "X1"
+}

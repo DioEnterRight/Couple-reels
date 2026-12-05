@@ -1,0 +1,212 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_holi_evening",
+  "post_date": "2027-03-22",
+  "video_id": "2027-03-22-fest_holi_evening-E1",
+  "title": "Ye rang nahi utrega",
+  "beats": [
+    {
+      "line": "अभिषेक, तीन बार नहाई। रंग अभी भी है।",
+      "caption": "Abhishek, teen baar nahayi. Rang abhi bhi hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Rang nahi utra!",
+      "set": "holi_gali",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "मेरा भी। मैं अब गुलाबी अभिषेक हूँ।",
+      "caption": "Mera bhi. Main ab gulabi Abhishek hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "कल ऑफ़िस कैसे जाऊँगी?",
+      "caption": "Kal office kaise jaaungi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "बोलना, होली का सर्टिफ़िकेट है।",
+      "caption": "Bolna, Holi ka certificate hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तुम हमेशा ऐसे बहाने बना लेते हो।",
+      "caption": "Tum hamesha aise bahane bana lete ho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ये रंग धीरे धीरे उतर जाएगा।",
+      "caption": "Ye rang dheere dheere utar jayega.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "और जो रंग दिल पे लगा है?",
+      "caption": "Aur jo rang dil pe laga hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "वो कभी नहीं उतरेगा।",
+      "caption": "Woh kabhi nahi utrega.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.0,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "duet": "heart",
+      "move": "slow_push",
+      "fx": [
+        "gulal"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.0
+    },
+    {
+      "line": "तुम्हारा होली का रंग कितने दिन रहा? कमेंट करो!",
+      "caption": "Tumhara Holi ka rang kitne din raha? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kitne din raha rang?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "साबुन ख़त्म। रंग वहीं का वहीं।",
+      "caption": "Sabun khatam. Rang wahin ka wahin.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "H1"
+}

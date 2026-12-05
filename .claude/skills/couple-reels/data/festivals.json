@@ -1,0 +1,685 @@
+{
+  "_doc": "Festivals and special days (data/episodes/f*.txt fest_* keys, v*.txt val_* keys). Each occasion: date, the caption's opening greeting + icon + hashtags, its episodes in posting order and the slot (1-7 = 09:01 ... 19:31) each takes; the regular order fills the other slots and simply carries on the next day (nothing skipped). music = that day's mood (data/music.json). Moon-sighting festivals (Ramzan, Chand Raat, Eid) and panchang dates can shift by a day: change the date here and the day folders follow (GitHub makes a missing day itself). spare = written but not scheduled.",
+  "spare": [
+    "val_choco_diet"
+  ],
+  "occasions": [
+    {
+      "id": "christmas_eve",
+      "date": "2026-12-24",
+      "name": "Christmas Eve",
+      "greeting": "Merry Christmas Eve!",
+      "icon": "🎄",
+      "tags": [
+        "#ChristmasEve",
+        "#MerryChristmas",
+        "#Christmas2026"
+      ],
+      "episodes": [
+        "fest_xmas_eve_tree",
+        "fest_xmas_eve_santa"
+      ],
+      "slots": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "christmas",
+      "date": "2026-12-25",
+      "name": "Christmas",
+      "greeting": "Merry Christmas!",
+      "icon": "🎄🎁",
+      "tags": [
+        "#MerryChristmas",
+        "#Christmas2026",
+        "#ChristmasVibes"
+      ],
+      "episodes": [
+        "fest_xmas_morning",
+        "fest_xmas_wishlist",
+        "fest_xmas_cocoa",
+        "fest_xmas_kindness"
+      ],
+      "slots": [
+        1,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "new_years_eve",
+      "date": "2026-12-31",
+      "name": "New Year's Eve",
+      "greeting": "Happy New Year's Eve!",
+      "icon": "🎉",
+      "tags": [
+        "#NewYearsEve",
+        "#HappyNewYear",
+        "#NewYear2027"
+      ],
+      "episodes": [
+        "fest_nye_resolutions",
+        "fest_nye_plans",
+        "fest_nye_countdown"
+      ],
+      "slots": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "new_year",
+      "date": "2027-01-01",
+      "name": "New Year",
+      "greeting": "Happy New Year!",
+      "icon": "🎆",
+      "tags": [
+        "#HappyNewYear",
+        "#NewYear2027",
+        "#Welcome2027"
+      ],
+      "episodes": [
+        "fest_ny_selfie",
+        "fest_ny_gym",
+        "fest_ny_promise"
+      ],
+      "slots": [
+        1,
+        3,
+        6
+      ],
+      "music": "party_night"
+    },
+    {
+      "id": "bday_dikshit",
+      "date": "2027-01-07",
+      "name": "Dikshit Jain's Birthday",
+      "greeting": "Happy Birthday Dikshit Jain!",
+      "icon": "🎂",
+      "tags": [
+        "#HappyBirthday",
+        "#BirthdayWishes"
+      ],
+      "episodes": [
+        "fest_bday_dikshit_wish",
+        "fest_bday_dikshit_party"
+      ],
+      "slots": [
+        1,
+        6
+      ],
+      "music": "party_night",
+      "note": "owner-requested birthday wish (a real person, by name, on the owner's request)"
+    },
+    {
+      "id": "lohri",
+      "date": "2027-01-13",
+      "name": "Lohri",
+      "greeting": "Happy Lohri!",
+      "icon": "🔥",
+      "tags": [
+        "#HappyLohri",
+        "#Lohri2027",
+        "#Lohri"
+      ],
+      "episodes": [
+        "fest_lohri_bonfire",
+        "fest_lohri_bhangra"
+      ],
+      "slots": [
+        6,
+        7
+      ],
+      "music": "festive_dhol"
+    },
+    {
+      "id": "uttarayan",
+      "date": "2027-01-14",
+      "name": "Uttarayan / Makar Sankranti",
+      "greeting": "Happy Uttarayan!",
+      "icon": "🪁",
+      "tags": [
+        "#HappyUttarayan",
+        "#Uttarayan2027",
+        "#MakarSankranti",
+        "#KaiPoChe",
+        "#KiteFestival"
+      ],
+      "episodes": [
+        "fest_uttarayan_morning",
+        "fest_uttarayan_firki",
+        "fest_uttarayan_kaipoche",
+        "fest_uttarayan_food",
+        "fest_uttarayan_tease"
+      ],
+      "slots": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "sankranti",
+      "date": "2027-01-15",
+      "name": "Makar Sankranti / Pongal",
+      "greeting": "Happy Makar Sankranti!",
+      "icon": "🪁☀️",
+      "tags": [
+        "#MakarSankranti",
+        "#HappyPongal",
+        "#TilGul",
+        "#Sankranti2027"
+      ],
+      "episodes": [
+        "fest_sankranti_tilgul",
+        "fest_sankranti_pongal"
+      ],
+      "slots": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "bday_creator",
+      "date": "2027-01-21",
+      "name": "@outrichguy's Birthday",
+      "greeting": "Happy Birthday @outrichguy!",
+      "icon": "🎂",
+      "tags": [
+        "#HappyBirthday",
+        "#CreatorBirthday"
+      ],
+      "episodes": [
+        "fest_bday_creator_wish",
+        "fest_bday_creator_party"
+      ],
+      "slots": [
+        1,
+        6
+      ],
+      "music": "party_night",
+      "note": "the page owner's birthday (owner-requested)"
+    },
+    {
+      "id": "republic_day",
+      "date": "2027-01-26",
+      "name": "Republic Day",
+      "greeting": "Happy Republic Day!",
+      "icon": "🇮🇳",
+      "tags": [
+        "#RepublicDay",
+        "#HappyRepublicDay",
+        "#JaiHind",
+        "#RepublicDay2027"
+      ],
+      "episodes": [
+        "fest_republic_morning",
+        "fest_republic_rights",
+        "fest_republic_kites"
+      ],
+      "slots": [
+        1,
+        3,
+        5
+      ],
+      "music": "patriotic"
+    },
+    {
+      "id": "rose_day",
+      "date": "2027-02-07",
+      "name": "Rose Day",
+      "greeting": "Happy Rose Day!",
+      "icon": "🌹",
+      "tags": [
+        "#RoseDay",
+        "#HappyRoseDay"
+      ],
+      "episodes": [
+        "val_rose_kickoff",
+        "val_rose_colours",
+        "val_rose_uncle",
+        "val_rose_types",
+        "val_rose_mummy",
+        "val_rose_boys",
+        "val_rose_tease"
+      ]
+    },
+    {
+      "id": "propose_day",
+      "date": "2027-02-08",
+      "name": "Propose Day",
+      "greeting": "Happy Propose Day!",
+      "icon": "💍",
+      "tags": [
+        "#ProposeDay",
+        "#HappyProposeDay"
+      ],
+      "episodes": [
+        "val_propose_morning",
+        "val_propose_practice",
+        "val_propose_reality",
+        "val_propose_voicenote",
+        "val_propose_ring_size",
+        "val_propose_rooftop",
+        "val_propose_tease"
+      ]
+    },
+    {
+      "id": "ramzan",
+      "date": "2027-02-09",
+      "name": "Ramzan",
+      "greeting": "Ramzan Mubarak!",
+      "icon": "🌙",
+      "tags": [
+        "#RamzanMubarak",
+        "#RamadanMubarak",
+        "#Ramzan2027"
+      ],
+      "episodes": [
+        "fest_ramzan_mubarak"
+      ],
+      "slots": [
+        1
+      ],
+      "music": "eid_soft",
+      "note": "moon sighting: India expects the first roza on 9 Feb (8 Feb in some places) - move the date here if it is announced differently"
+    },
+    {
+      "id": "chocolate_day",
+      "date": "2027-02-09",
+      "name": "Chocolate Day",
+      "greeting": "Happy Chocolate Day!",
+      "icon": "🍫",
+      "tags": [
+        "#ChocolateDay",
+        "#HappyChocolateDay"
+      ],
+      "episodes": [
+        "val_choco_morning",
+        "val_choco_choosing",
+        "val_choco_melted",
+        "val_choco_lastpiece",
+        "val_choco_homemade",
+        "val_choco_tease"
+      ],
+      "slots": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "teddy_day",
+      "date": "2027-02-10",
+      "name": "Teddy Day",
+      "greeting": "Happy Teddy Day!",
+      "icon": "🧸",
+      "tags": [
+        "#TeddyDay",
+        "#HappyTeddyDay"
+      ],
+      "episodes": [
+        "val_teddy_morning",
+        "val_teddy_name",
+        "val_teddy_jealous",
+        "val_teddy_vs_bf",
+        "val_teddy_for_him",
+        "val_teddy_riya",
+        "val_teddy_tease"
+      ]
+    },
+    {
+      "id": "promise_day",
+      "date": "2027-02-11",
+      "name": "Promise Day",
+      "greeting": "Happy Promise Day!",
+      "icon": "🤞",
+      "tags": [
+        "#PromiseDay",
+        "#HappyPromiseDay"
+      ],
+      "episodes": [
+        "val_promise_jar",
+        "val_promise_pinky",
+        "val_promise_real",
+        "val_promise_phone",
+        "val_promise_future",
+        "val_promise_papa",
+        "val_promise_tease"
+      ]
+    },
+    {
+      "id": "hug_day",
+      "date": "2027-02-12",
+      "name": "Hug Day",
+      "greeting": "Happy Hug Day!",
+      "icon": "🤗",
+      "tags": [
+        "#HugDay",
+        "#HappyHugDay"
+      ],
+      "episodes": [
+        "val_hug_morning",
+        "val_hug_kinds",
+        "val_hug_coupon",
+        "val_hug_emoji",
+        "val_hug_teddy_middle",
+        "val_hug_badday",
+        "val_hug_tease"
+      ]
+    },
+    {
+      "id": "kiss_day",
+      "date": "2027-02-13",
+      "name": "Kiss Day",
+      "greeting": "Happy Kiss Day!",
+      "icon": "😘",
+      "tags": [
+        "#KissDay",
+        "#HappyKissDay"
+      ],
+      "episodes": [
+        "val_kiss_morning",
+        "val_kiss_mummy_call",
+        "val_kiss_forehead",
+        "val_kiss_mark",
+        "val_kiss_count",
+        "val_kiss_movie",
+        "val_kiss_tease"
+      ]
+    },
+    {
+      "id": "valentines_day",
+      "date": "2027-02-14",
+      "name": "Valentine's Day",
+      "greeting": "Happy Valentine's Day!",
+      "icon": "❤️",
+      "tags": [
+        "#HappyValentinesDay",
+        "#Valentines2027"
+      ],
+      "episodes": [
+        "val_vday_morning",
+        "val_vday_same_gift",
+        "val_vday_bill",
+        "val_vday_singles",
+        "val_vday_letters",
+        "val_vday_dance",
+        "val_vday_score"
+      ]
+    },
+    {
+      "id": "ramzan_iftar",
+      "date": "2027-03-05",
+      "name": "Ramzan (iftar)",
+      "greeting": "Ramzan Mubarak!",
+      "icon": "🌙",
+      "tags": [
+        "#RamzanMubarak",
+        "#Iftar",
+        "#Ramzan2027"
+      ],
+      "episodes": [
+        "fest_ramzan_iftar"
+      ],
+      "slots": [
+        6
+      ],
+      "music": "eid_soft"
+    },
+    {
+      "id": "shivratri",
+      "date": "2027-03-06",
+      "name": "Maha Shivratri",
+      "greeting": "Happy Maha Shivratri!",
+      "icon": "🔱",
+      "tags": [
+        "#MahaShivratri",
+        "#HarHarMahadev",
+        "#Shivratri2027"
+      ],
+      "episodes": [
+        "fest_shivratri"
+      ],
+      "slots": [
+        1
+      ],
+      "music": "reflective"
+    },
+    {
+      "id": "womens_day",
+      "date": "2027-03-08",
+      "name": "Women's Day",
+      "greeting": "Happy Women's Day!",
+      "icon": "💐",
+      "tags": [
+        "#WomensDay",
+        "#InternationalWomensDay",
+        "#HappyWomensDay"
+      ],
+      "episodes": [
+        "fest_womens_day",
+        "fest_womens_day_kitchen"
+      ],
+      "slots": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "chand_raat",
+      "date": "2027-03-09",
+      "name": "Chand Raat",
+      "greeting": "Chand Raat Mubarak!",
+      "icon": "🌙",
+      "tags": [
+        "#ChandRaat",
+        "#ChandRaatMubarak",
+        "#EidMubarak"
+      ],
+      "episodes": [
+        "fest_chand_raat"
+      ],
+      "slots": [
+        7
+      ],
+      "music": "eid_soft",
+      "note": "the night before Eid - moves with the Eid date"
+    },
+    {
+      "id": "eid",
+      "date": "2027-03-10",
+      "name": "Eid ul-Fitr",
+      "greeting": "Eid Mubarak!",
+      "icon": "🌙✨",
+      "tags": [
+        "#EidMubarak",
+        "#EidUlFitr",
+        "#Eid2027",
+        "#MeethiEid"
+      ],
+      "episodes": [
+        "fest_eid_mubarak",
+        "fest_eid_eidi",
+        "fest_eid_sheer_khurma"
+      ],
+      "slots": [
+        1,
+        3,
+        6
+      ],
+      "music": "eid_soft",
+      "note": "India expects 10 Mar 2027 (moon sighting; 9 Mar in some states) - move the date here if it is announced differently"
+    },
+    {
+      "id": "holika_dahan",
+      "date": "2027-03-21",
+      "name": "Holika Dahan",
+      "greeting": "Happy Holika Dahan!",
+      "icon": "🔥",
+      "tags": [
+        "#HolikaDahan",
+        "#Holi2027"
+      ],
+      "episodes": [
+        "fest_holika_dahan"
+      ],
+      "slots": [
+        7
+      ],
+      "music": "holi_masti"
+    },
+    {
+      "id": "holi",
+      "date": "2027-03-22",
+      "name": "Holi",
+      "greeting": "Happy Holi!",
+      "icon": "🌈",
+      "tags": [
+        "#HappyHoli",
+        "#Holi2027",
+        "#BuraNaManoHoliHai",
+        "#FestivalOfColours"
+      ],
+      "episodes": [
+        "fest_holi_morning",
+        "fest_holi_pichkari",
+        "fest_holi_white",
+        "fest_holi_gujiya",
+        "fest_holi_evening"
+      ],
+      "slots": [
+        1,
+        2,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "good_friday",
+      "date": "2027-03-26",
+      "name": "Good Friday",
+      "greeting": "Good Friday",
+      "icon": "🙏",
+      "tags": [
+        "#GoodFriday",
+        "#Peace",
+        "#Kindness"
+      ],
+      "episodes": [
+        "fest_good_friday"
+      ],
+      "slots": [
+        1
+      ],
+      "music": "reflective",
+      "note": "a quiet, respectful day: no 'Happy', no punchline jokes"
+    },
+    {
+      "id": "easter",
+      "date": "2027-03-28",
+      "name": "Easter",
+      "greeting": "Happy Easter!",
+      "icon": "🥚🌷",
+      "tags": [
+        "#HappyEaster",
+        "#Easter2027"
+      ],
+      "episodes": [
+        "fest_easter"
+      ],
+      "slots": [
+        1
+      ]
+    },
+    {
+      "id": "gudi_padwa",
+      "date": "2027-04-07",
+      "name": "Gudi Padwa / Ugadi / Cheti Chand",
+      "greeting": "Happy Gudi Padwa & Ugadi!",
+      "icon": "🌸",
+      "tags": [
+        "#GudiPadwa",
+        "#Ugadi",
+        "#ChetiChand",
+        "#HinduNewYear"
+      ],
+      "episodes": [
+        "fest_gudi_padwa",
+        "fest_ugadi_pachadi"
+      ],
+      "slots": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "baisakhi",
+      "date": "2027-04-14",
+      "name": "Baisakhi",
+      "greeting": "Happy Baisakhi!",
+      "icon": "🌾",
+      "tags": [
+        "#HappyBaisakhi",
+        "#Vaisakhi",
+        "#Baisakhi2027"
+      ],
+      "episodes": [
+        "fest_baisakhi_dhol",
+        "fest_baisakhi_bhangra"
+      ],
+      "slots": [
+        1,
+        5
+      ],
+      "music": "festive_dhol"
+    },
+    {
+      "id": "ram_navami",
+      "date": "2027-04-15",
+      "name": "Ram Navami",
+      "greeting": "Ram Navami ki shubhkamnayein!",
+      "icon": "🙏",
+      "tags": [
+        "#RamNavami",
+        "#RamNavami2027"
+      ],
+      "episodes": [
+        "fest_ram_navami"
+      ],
+      "slots": [
+        1
+      ],
+      "music": "reflective"
+    },
+    {
+      "id": "mahavir_jayanti",
+      "date": "2027-04-19",
+      "name": "Mahavir Jayanti",
+      "greeting": "Mahavir Jayanti ki shubhkamnayein!",
+      "icon": "🙏",
+      "tags": [
+        "#MahavirJayanti",
+        "#Ahimsa",
+        "#JainFestival"
+      ],
+      "episodes": [
+        "fest_mahavir_jayanti"
+      ],
+      "slots": [
+        1
+      ],
+      "music": "reflective",
+      "note": "panchang date 19 Apr (some state lists say 18 Apr)"
+    }
+  ]
+}

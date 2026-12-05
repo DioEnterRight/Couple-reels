@@ -1,0 +1,223 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_ramzan_iftar",
+  "post_date": "2027-03-05",
+  "video_id": "2027-03-05-fest_ramzan_iftar-E1",
+  "title": "Iftar ka intezaar",
+  "beats": [
+    {
+      "line": "विधि, इफ़्तार में बस पाँच मिनट बचे हैं।",
+      "caption": "Vidhi, iftar mein bas paanch minute bache hain.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Iftar ka intezaar",
+      "set": "eid_lane",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "देखो, कितनी प्यारी टेबल सजाई है।",
+      "caption": "Dekho, kitni pyaari table sajayi hai.",
+      "speaker": "vidhi",
+      "shot": "insert",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "insert": "iftar",
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "मुझे तो भूख लग रही है। और रोज़ा समीर का है।",
+      "caption": "Mujhe toh bhook lag rahi hai. Aur roza Sameer ka hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "सब्र करो। रोज़ा रखने वालों से सीखो।",
+      "caption": "Sabr karo. Roza rakhne walon se seekho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "सच में। पूरा दिन, बिना पानी के। बहुत हिम्मत चाहिए।",
+      "caption": "Sach mein. Poora din, bina paani ke. Bahut himmat chahiye.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "इसीलिए पहला खजूर उनका। हम बाद में।",
+      "caption": "Isiliye pehla khajoor unka. Hum baad mein.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "khajoor"
+      }
+    },
+    {
+      "line": "अज़ान हो गई। इफ़्तार का टाइम।",
+      "caption": "Azaan ho gayi. Iftar ka time.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "इफ़्तार मुबारक, सबको।",
+      "caption": "Iftar Mubarak, sabko.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारी फ़ेवरेट इफ़्तार डिश कौन-सी है? कमेंट करो!",
+      "caption": "Tumhari favourite iftar dish kaunsi hai? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Favourite iftar dish?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वैसे समीर ने कहा, समोसे तुम्हारे लिए अलग रखे हैं।",
+      "caption": "Waise Sameer ne kaha, samose tumhare liye alag rakhe hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "D1",
+  "music_mood": "eid_soft"
+}

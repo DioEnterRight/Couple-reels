@@ -215,8 +215,7 @@ def seven_a_day_without_gaps_or_repeats():
     assert content.plan_day(D(2026, 12, 6)) == O[4:11] and content.plan_day(D(2026, 12, 7)) == O[11:18]
     seen, d = [], D(2026, 12, 4)
     while len(seen) < len(O):
-        if d not in content.SPECIAL:                # Valentine's Week has its own episodes
-            seen += content.plan_day(d)
+        seen += [k for k in content.plan_day(d) if k not in content.OCCASION]   # festival episodes take their slots
         d += datetime.timedelta(days=1)
     assert seen[:len(O)] == O                      # every episode once, in order, before any repeat
 
@@ -502,19 +501,78 @@ def episode_library_all_valid():
 
 
 @test
-def valentine_week_seven_a_day_and_order_resumes():
+def festivals_seven_a_day_and_order_resumes():
+    """Valentine's Week and the festival days keep 7 a day: their episodes in their slots, the order in the rest"""
     import content
     D = datetime.date
-    days = sorted(content.SPECIAL)
-    assert days == [D(2027, 2, 7) + datetime.timedelta(days=k) for k in range(8)], days
-    assert all(len(content.SPECIAL[d]) == 7 and all(k.startswith("val_") for k in content.SPECIAL[d]) for d in days)
-    assert content.plan_day(D(2027, 2, 7)) == content.SPECIAL[D(2027, 2, 7)]
-    assert content.day_start(D(2027, 2, 15)) - content.day_start(D(2027, 2, 6)) == 7     # paused, not skipped
-    assert not any(k.startswith("val_") for k in content.ORDER)
-    s = content.build(content.SPECIAL[D(2027, 2, 7)][0], D(2027, 2, 7), 1)
+    val = [D(2027, 2, 7) + datetime.timedelta(days=k) for k in range(8)]
+    assert set(val) <= set(content.SPECIAL)
+    for d in val:
+        assert len(content.SPECIAL[d]) == 7 and all(k.startswith(("val_", "fest_")) for _, k, _ in content.SPECIAL[d])
+    assert content.plan_day(D(2027, 2, 7)) == [k for _, k, _ in content.SPECIAL[D(2027, 2, 7)]]
+    assert content.day_start(D(2027, 2, 15)) - content.day_start(D(2027, 2, 6)) == 7     # Feb 7-14 take no regular reel
+    for d in sorted(content.SPECIAL):
+        p = content.plan_day(d)
+        assert len(p) == 7 and len(set(p)) == 7, (d, p)
+        n = len(content.SPECIAL[d])
+        assert content.day_start(d + datetime.timedelta(days=1)) - content.day_start(d) == 7 - n, d   # paused, not skipped
+    keys = [k for o in content.load("festivals")["occasions"] for k in o["episodes"]]
+    assert len(keys) == len(set(keys)) and all(k in content.EPISODES for k in keys)
+    assert not any(k.startswith(("val_", "fest_")) for k in content.ORDER)
+    want = {D(2026, 12, 25): "fest_xmas_morning", D(2027, 1, 1): "fest_ny_selfie", D(2027, 1, 7): "fest_bday_dikshit_wish",
+            D(2027, 1, 14): "fest_uttarayan_morning", D(2027, 1, 21): "fest_bday_creator_wish",
+            D(2027, 1, 26): "fest_republic_morning", D(2027, 3, 10): "fest_eid_mubarak", D(2027, 3, 22): "fest_holi_morning",
+            D(2027, 3, 26): "fest_good_friday"}
+    for d, k in want.items():
+        assert content.plan_day(d)[0] == k, (d, content.plan_day(d))       # the day opens with the greeting at 09:01
+    s = content.build("val_rose_kickoff", D(2027, 2, 7), 1)
     cap = content.post_caption(s)
     assert cap.startswith("Happy Rose Day!") and "#RoseDay" in cap and cap.count("#CoupleGoals") == 1
     assert s["look"] in ("V1", "V2") and s["outfit"] == "E1"
+    s = content.build("fest_republic_morning", D(2027, 1, 26), 1)
+    assert s["look"] == "R1" and s.get("music_mood") == "patriotic" and script_rc(s)[0] == 0
+    cap = content.post_caption(s)
+    assert "Republic Day" in cap.splitlines()[0] and cap.count("#") <= 30
+    assert "@outrichguy" in content.post_caption(content.build("fest_bday_creator_wish", D(2027, 1, 21), 1))
+    g = content.build("fest_good_friday", D(2027, 3, 26), 1)
+    assert g.get("music_mood") == "reflective" and not any(b.get("react") for b in g["beats"])   # quiet day: no punchlines
+
+
+@test
+def content_folders_match_the_calendar():
+    """a committed day folder is what daily.yml renders: it must hold exactly that day's plan (no stale 2-a-day folder)"""
+    import content
+    root = os.path.join(REPO, "content")
+    for d in sorted(x for x in os.listdir(root) if x[:2] == "20"):
+        day = datetime.date.fromisoformat(d)
+        want = {"%02d_%s_%s" % (k, key, content.build(key, day, k)["outfit"]) for k, key in enumerate(content.plan_day(day), 1)}
+        have = {f[:-15] for f in os.listdir(os.path.join(root, d)) if f.endswith(".hi.script.json")}
+        caps = set(json.load(open(os.path.join(root, d, "captions.json"), encoding="utf-8")))
+        assert have == want == caps, (d, sorted(have ^ want), "run: tools/content.py calendar %s %s --no-docs" % (d, d))
+
+
+@test
+def festival_looks_sets_and_props():
+    """every festival look, set and prop exists, and every festival episode builds and validates on its own date"""
+    import content
+    sets, props = load("sets"), load("props")["props"]
+    for lk in ("X1", "N1", "F1", "R1", "H1", "D1"):
+        assert lk in sets["looks"], lk
+        for who in ("vidhi", "abhishek"):
+            assert os.path.exists(os.path.join(REPO, "assets", "characters", who, "outfits", lk, "torso.png")), (who, lk)
+    for name in ("christmas_home", "kite_terrace", "holi_gali", "party_terrace", "eid_lane", "home"):
+        assert os.path.exists(os.path.join(REPO, "assets", "sets", name, "F.json")), name
+        assert name in sets["casual_sets"] and name in load("music")["casual"] and name in load("look")["sets"]
+    for name in ("kite", "pichkari", "tiranga", "bday_cake", "eidi", "dhol", "gulal_plate", "candle"):
+        assert name in props, name
+    p = make_plan.build(content.build("fest_uttarayan_kaipoche", datetime.date(2027, 1, 14), 4), fixed=True)
+    for c in p["characters"]:                     # a held kite stays up (lower, it sits over the face), facepalm too
+        assert all(t["motion"] in ("idle", "hold_up", "fly_kite") or t["motion"].startswith("duet_") for t in c["track"]), c["track"]
+    for o in content.load("festivals")["occasions"]:
+        d = datetime.date.fromisoformat(o["date"])
+        for k in o["episodes"]:
+            rc, out = script_rc(content.build(k, d, 1))
+            assert rc == 0, (k, out)
 
 
 @test
@@ -544,7 +602,7 @@ def props_hold_give_and_valentine_sets():
 # every move used while people TALK or LISTEN: the hands must stay in front of the body, every frame
 CONVERSATION_MOVES = ("idle", "talk", "hold", "hold_talk", "think", "whisper", "facepalm", "shy_smile", "laugh_bounce",
                       "look_at_partner", "eat_popcorn", "phone", "smell", "cheeks", "hug_prop", "namaste", "bow",
-                      "hand_heart", "sway")
+                      "hand_heart", "sway", "salute", "drum")
 
 
 @test

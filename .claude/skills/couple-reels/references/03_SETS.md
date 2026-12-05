@@ -34,7 +34,7 @@ Code: `art/sets/setkit.py` (style kit, metres), `palace.py` (palace surfaces), `
 | boutique | blush walls, gold arches, mannequins in lehengas, racks, mirror, pouf, shopping bags | standing |
 
 Casual looks (`looks`): C1 = Vidhi white crop top + high-waist jeans + sneakers, open hair with clip / Abhishek sky-blue
-oxford shirt + beige chinos + sneakers. C2 = Vidhi peach sweetheart-neck top + white wide-leg trousers + flats, soft
+oxford shirt + beige chinos + sneakers. C2 = Vidhi coral sweetheart-neck top + white wide-leg trousers + flats, soft
 bun / Abhishek rust-maroon half-sleeve shirt + dark denim + vegan-suede loafers. Casual guests: `assets/crowd/C/`.
 **The outfit always follows the set**: casual set → casual look, palace set → the script's `outfit`. A dream episode
 may cut from a date set into the mandap (E5 dream look, trans `spin`).
@@ -62,3 +62,19 @@ Venue facts (public): see `data/sets.json` → `venue_facts`.
 Hand props (`data/props.json`, `assets/sets/props/hand/`): rose, rose_yellow, bouquet, ring_box, choco_box, choco_bar,
 teddy, teddy_big (hugged at the chest), heart_balloon, gift_box, letter, hug_card, phone, promise_jar. They sit in the
 inner hand (his left, her right); idle / talk become hold / hold_talk while the hands are full, `give` becomes offer.
+A face gesture with the prop hand (facepalm / whisper with her right hand, think, popcorn, blow kiss, phone) becomes
+the hold too, and a raised prop (kite: `hold_up`) keeps the arm up - a prop never sweeps over a face.
+
+## Festival sets (24 Dec - Apr; casual sets, variant F) - `art/sets/festive.py`
+| set | time | what is in it | look |
+|---|---|---|---|
+| home | day | living room: sofa, window, plants, photo frames, side table with flowers | C1 / C2, F1 (Pongal, Gudi Padwa, Ram Navami...) |
+| christmas_home | night | the same room for Christmas: lit tree with a star, presents, fireplace with stockings, snow at the window, light garlands | X1 |
+| kite_terrace | day | Indian rooftop: kites all over the sky, water tanks, terraces around, snacks table, kite stack | F1, R1 |
+| holi_gali | day | a lane of old houses splashed with colour, gulal plates, a water drum with pichkaris | H1 |
+| party_terrace | night | winter party rooftop: balloons, string lights, "let's celebrate" sign, DJ table, bonfire brazier, cake table | N1, F1 |
+| eid_lane | dusk | lanterns across an old lane, arches and domes, a crescent moon, sweets stall, iftar table | D1, C2 |
+
+Festive hand props: candy_cane, hot_choco, party_popper, sparkler, balloons_2027, kite, kite_green, firki,
+laddoo_plate, tiranga, pichkari, gulal_plate, gujiya_plate, thandai, sheer_khurma, eidi, khajoor, fanoos, bday_cake,
+diya, candle, easter_eggs, rewari, dhol (across the chest, `drum` move), mithai_box. No reindeer, no bunnies, no birds.

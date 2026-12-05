@@ -62,6 +62,17 @@ night's last reel teases tomorrow. Sets `rose_garden` `gift_shop` (day, look V2 
 episode tags `h=rose` (speaker holds it), `oh=teddy` (listener), `give` / `give=bouquet` (hands it over) -
 `data/props.json`, drawn in `art/sets/valentine.py`. A teddy is a stitched plush toy (no animals).
 
+**Festivals (24 Dec 2026 - 19 Apr 2027):** `data/episodes/f01_christmas.txt` ... `f09_april.txt` (keys `fest_*`, 51).
+`data/festivals.json` is the one place for every special day (Valentine's Week too): date, the episodes, their posting
+slots (1 = 09:01 ... 7 = 19:31; the regular order fills the other slots, so a day always posts 7 and nothing is
+skipped), greeting + icon for the caption's first line, hashtags, music mood. Sets (variant F): `home`,
+`christmas_home`, `kite_terrace`, `holi_gali`, `party_terrace`, `eid_lane` (`art/sets/festive.py`); looks X1
+Christmas, N1 party, F1 marigold festive, R1 Republic Day white, H1 Holi colours, D1 Eid mint. Two real names are on
+the owner's request only: Dikshit Jain (7 Jan) and the creator @outrichguy (21 Jan) - a birthday wish by name, never
+invented facts about them; no other real person. Faith days (Ramzan, Eid, Shivratri, Good Friday, Ram Navami,
+Mahavir Jayanti) are warm and respectful: no jokes about the faith or the fast, Good Friday has no punchline and calm
+music; no religious figures drawn, no slogans. Moon-sighting dates (Ramzan, Eid) move in `festivals.json`.
+
 ## Where things are
 | need | read / use |
 |---|---|

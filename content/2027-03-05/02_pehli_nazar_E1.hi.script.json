@@ -1,0 +1,137 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:pehli_nazar",
+  "post_date": "2027-03-05",
+  "video_id": "2027-03-05-pehli_nazar-E1",
+  "title": "Pehli nazar mein…",
+  "beats": [
+    {
+      "line": "पहली बार मुझे देखा, तो क्या सोचा था?",
+      "caption": "Pehli baar mujhe dekha, toh kya socha tha?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.5,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Pehli nazar mein…",
+      "set": "restaurant",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "सोचा… ये बहुत सीरियस लगती है।",
+      "caption": "Socha… ye bahut serious lagti hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "और अब?",
+      "caption": "Aur ab?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.6,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "अब पता है। सीरियस है… पर मेरी है।",
+      "caption": "Ab pata hai. Serious hai… par meri hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 6.0,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "बस बस। कैमरा चल रहा है।",
+      "caption": "Bas bas. Camera chal raha hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "shy_smile",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "जोड़ी गोल्स? सेव करो!",
+      "caption": "Jodi goals? Save karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "sway"
+      },
+      "card": "cta",
+      "card_text": "Save karo",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C2"
+}

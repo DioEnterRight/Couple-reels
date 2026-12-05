@@ -1,5 +1,5 @@
 {
-  "_doc": "Things Abhishek and Vidhi hold (Valentine's Week; art/sets/valentine.py -> assets/sets/props/hand/). A script beat sets \"hold\": {\"vidhi\": \"rose\"} (kept on the next beats until changed; null = empty hands) and \"give\": \"abhishek\" (he holds his prop out - motion offer - and it is hers from 70 % of that beat). img/w_m/h_m = the drawing and its size in metres; grip = where the hand holds it (fraction of width, height from the top-left); mode hand = the inner hand (his left, her right), chest = hugged with both arms; motion = what idle becomes while holding it, talk = what talk becomes; layer under_hand = the fingers close over it, under_arms = both arms wrap over it. h_m may be smaller than the drawing (it is drawn at h_m).",
+  "_doc": "Things Abhishek and Vidhi hold (Valentine's Week; art/sets/valentine.py -> assets/sets/props/hand/). A script beat sets \"hold\": {\"vidhi\": \"rose\"} (kept on the next beats until changed; null = empty hands) and \"give\": \"abhishek\" (he holds his prop out - motion offer - and it is hers from 70 % of that beat). img/w_m/h_m = the drawing and its size in metres; grip = where the hand holds it (fraction of width, height from the top-left); mode hand = the inner hand (his left, her right), chest = hugged with both arms; motion = what idle becomes while holding it, talk = what talk becomes; layer under_hand = the fingers close over it, under_arms = both arms wrap over it. h_m may be smaller than the drawing (it is drawn at h_m). points = drawn pointing right (at the partner when he holds it): flipped when she holds it.",
   "props": {
     "rose": {
       "img": "assets/sets/props/hand/rose.png",
@@ -181,6 +181,333 @@
       "grip": [
         0.5,
         0.86
+      ]
+    },
+    "candy_cane": {
+      "img": "assets/sets/props/hand/candy_cane.png",
+      "w_m": 0.2,
+      "h_m": 0.42,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.7,
+        0.85
+      ]
+    },
+    "hot_choco": {
+      "img": "assets/sets/props/hand/hot_choco.png",
+      "w_m": 0.22,
+      "h_m": 0.26,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.92
+      ]
+    },
+    "party_popper": {
+      "img": "assets/sets/props/hand/party_popper.png",
+      "w_m": 0.4,
+      "h_m": 0.46,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "sparkler": {
+      "img": "assets/sets/props/hand/sparkler.png",
+      "w_m": 0.3,
+      "h_m": 0.62,
+      "mode": "hand",
+      "motion": "hold_up",
+      "talk": "hold_up",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.88
+      ]
+    },
+    "balloons_2027": {
+      "img": "assets/sets/props/hand/balloons_2027.png",
+      "w_m": 0.9,
+      "h_m": 1.55,
+      "mode": "hand",
+      "motion": "hold_up",
+      "talk": "hold_up",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.99
+      ]
+    },
+    "kite": {
+      "img": "assets/sets/props/hand/kite.png",
+      "w_m": 0.6,
+      "h_m": 1.1,
+      "mode": "hand",
+      "motion": "hold_up",
+      "talk": "hold_up",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.97
+      ]
+    },
+    "kite_green": {
+      "img": "assets/sets/props/hand/kite_green.png",
+      "w_m": 0.6,
+      "h_m": 1.1,
+      "mode": "hand",
+      "motion": "hold_up",
+      "talk": "hold_up",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.97
+      ]
+    },
+    "firki": {
+      "img": "assets/sets/props/hand/firki.png",
+      "w_m": 0.26,
+      "h_m": 0.4,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.6
+      ]
+    },
+    "laddoo_plate": {
+      "img": "assets/sets/props/hand/laddoo_plate.png",
+      "w_m": 0.34,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "tiranga": {
+      "img": "assets/sets/props/hand/tiranga.png",
+      "w_m": 0.36,
+      "h_m": 0.5,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.12,
+        0.85
+      ],
+      "points": true
+    },
+    "pichkari": {
+      "img": "assets/sets/props/hand/pichkari.png",
+      "w_m": 0.5,
+      "h_m": 0.22,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.2,
+        0.75
+      ],
+      "points": true
+    },
+    "gulal_plate": {
+      "img": "assets/sets/props/hand/gulal_plate.png",
+      "w_m": 0.38,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "gujiya_plate": {
+      "img": "assets/sets/props/hand/gujiya_plate.png",
+      "w_m": 0.34,
+      "h_m": 0.18,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "thandai": {
+      "img": "assets/sets/props/hand/thandai.png",
+      "w_m": 0.14,
+      "h_m": 0.24,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.75
+      ]
+    },
+    "sheer_khurma": {
+      "img": "assets/sets/props/hand/sheer_khurma.png",
+      "w_m": 0.26,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "eidi": {
+      "img": "assets/sets/props/hand/eidi.png",
+      "w_m": 0.24,
+      "h_m": 0.16,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.3,
+        0.75
+      ]
+    },
+    "khajoor": {
+      "img": "assets/sets/props/hand/khajoor.png",
+      "w_m": 0.3,
+      "h_m": 0.16,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "fanoos": {
+      "img": "assets/sets/props/hand/fanoos.png",
+      "w_m": 0.26,
+      "h_m": 0.5,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.02
+      ]
+    },
+    "bday_cake": {
+      "img": "assets/sets/props/hand/bday_cake.png",
+      "w_m": 0.42,
+      "h_m": 0.42,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.95
+      ]
+    },
+    "diya": {
+      "img": "assets/sets/props/hand/diya.png",
+      "w_m": 0.2,
+      "h_m": 0.16,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.95
+      ]
+    },
+    "candle": {
+      "img": "assets/sets/props/hand/candle.png",
+      "w_m": 0.12,
+      "h_m": 0.32,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.75
+      ]
+    },
+    "easter_eggs": {
+      "img": "assets/sets/props/hand/easter_eggs.png",
+      "w_m": 0.36,
+      "h_m": 0.3,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.05
+      ]
+    },
+    "rewari": {
+      "img": "assets/sets/props/hand/rewari.png",
+      "w_m": 0.3,
+      "h_m": 0.2,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.9
+      ]
+    },
+    "dhol": {
+      "img": "assets/sets/props/hand/dhol.png",
+      "w_m": 0.62,
+      "h_m": 0.42,
+      "mode": "chest",
+      "motion": "drum",
+      "talk": "drum",
+      "layer": "under_arms",
+      "grip": [
+        0.5,
+        0.45
+      ]
+    },
+    "mithai_box": {
+      "img": "assets/sets/props/hand/mithai_box.png",
+      "w_m": 0.36,
+      "h_m": 0.22,
+      "mode": "hand",
+      "motion": "hold",
+      "talk": "hold_talk",
+      "layer": "under_hand",
+      "grip": [
+        0.5,
+        0.92
       ]
     }
   }

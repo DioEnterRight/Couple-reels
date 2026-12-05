@@ -203,6 +203,20 @@ def particles(layer, kind, n, t, palette):
             a = int(110 + 70 * math.sin(t * 1.7 * sp + ph))
             r = 9 + 8 * sz
             heart_shape(d, x, y, r, [(255, 92, 140), (255, 170, 196), (255, 255, 255)][i % 3] + (max(0, a),))
+        elif kind == "snow":                                    # soft snowflakes falling (Christmas)
+            y = (y0 + t * 70 * sp) % (H + 40) - 20
+            x = x0 + 30 * math.sin(t * 0.9 * sp + ph)
+            r = 3 + 4 * sz
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, 200))
+        elif kind == "kites":                                   # little kites drifting across the top of the sky
+            x = (x0 + t * 22 * sp) % (W + 120) - 60
+            y = y0 * 0.3 + 14 * math.sin(t * 1.3 * sp + ph)
+            s_ = 16 + 10 * sz
+            col = [(255, 62, 138), (255, 210, 63), (46, 196, 182), (58, 134, 255), (255, 153, 51), (19, 136, 8)][i % 6]
+            a_ = math.radians(10 * math.sin(t * 1.7 * sp + ph))
+            pts = [(0, -s_), (s_ * 0.8, 0), (0, s_), (-s_ * 0.8, 0)]
+            d.polygon([(x + px * math.cos(a_) - py * math.sin(a_), y + px * math.sin(a_) + py * math.cos(a_)) for px, py in pts], fill=col + (220,))
+            d.line([(x, y + s_), (x + 30 * math.sin(ph), y + s_ + 140)], fill=(240, 180, 200, 120), width=2)
         elif kind == "confetti_drift":
             cols = [hexrgb(c) for c in palette]
             y = (y0 + t * 90 * sp) % (H + 40) - 20
@@ -323,6 +337,44 @@ def cue_layer(layer, kind, dt, palette, seed):
             else:
                 x, y = 40, H * (1 - (u - 0.75) * 4)
             heart_shape(d, x, y, 20 + 6 * math.sin(dt * 5 + i), (255, 80, 140, int(230 * a)) if i % 2 else (255, 255, 255, int(220 * a)))
+    elif kind == "gulal" and dt < 2.2:                          # Holi: clouds of colour powder burst from the edges
+        fade = max(0.0, min(1.0, (2.2 - dt) / 1.0))                # and the bottom - never over the faces (they talk)
+        cl = Image.new("RGBA", (W // 6, H // 6), (0, 0, 0, 0))
+        cd = ImageDraw.Draw(cl)
+        cols = [(255, 62, 138), (255, 210, 63), (46, 196, 182), (58, 134, 255), (131, 56, 236), (251, 86, 7)]
+        e = 1 - (1 - min(1.0, dt / 0.7)) ** 2
+        for i in range(14):
+            side = -1 if i % 2 else 1
+            ox = W * (0.5 + side * rnd.uniform(0.32, 0.55))         # left / right edge
+            oy = H * rnd.uniform(0.62, 1.0) if i % 3 else H * rnd.uniform(0.15, 0.6)
+            if i % 3 == 0:
+                ox = W * (0.5 + side * rnd.uniform(0.42, 0.58))     # the high puffs stay at the very edge
+            x, y = ox + side * 120 * e, oy - 70 * dt
+            r = (70 + 110 * e) * rnd.uniform(0.7, 1.15)
+            cd.ellipse([(x - r) / 6, (y - r) / 6, (x + r) / 6, (y + r) / 6], fill=cols[i % 6] + (int(120 * fade),))
+        layer.alpha_composite(cl.filter(ImageFilter.GaussianBlur(5)).resize((W, H), Image.BILINEAR))
+    elif kind == "tiranga" and dt < 3.2:                        # Republic Day: saffron, white and green confetti
+        cols = [(255, 153, 51), (255, 255, 255), (19, 136, 8)]
+        for i in range(150):
+            ang, v = rnd.uniform(-2.6, -0.5), rnd.uniform(900, 1700)
+            ox = W * (0.25 if i % 2 else 0.75)
+            x = ox + math.cos(ang) * v * dt * (1 if i % 2 else -1) * 0.6
+            y = H * 0.95 + math.sin(ang) * v * dt + 900 * dt * dt
+            if y > H + 40:
+                continue
+            a = dt * 9 + i
+            c, s_ = math.cos(a), math.sin(a)
+            d.polygon([(x + px * c - py * s_, y + px * s_ + py * c) for px, py in ((-11, -6), (11, -6), (11, 6), (-11, 6))], fill=cols[i % 3] + (255,))
+    elif kind == "snow_burst" and dt < 3.0:                     # a flurry of snowflakes (Christmas morning)
+        fade = max(0.0, min(1.0, (3.0 - dt) / 0.8))
+        for i in range(120):
+            x0, sp_, off = rnd.uniform(0, W), rnd.uniform(0.7, 1.4), rnd.uniform(-400, 0)
+            y = -40 + dt * 380 * sp_ + off
+            if y < -20 or y > H:
+                continue
+            x = x0 + 40 * math.sin(dt * 2 + i)
+            r = 4 + 6 * ((i * 37) % 10) / 10
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, int(230 * fade)))
     elif kind == "speed_lines" and dt < 0.7:
         fade = 1 - dt / 0.7
         cx, cy = W / 2, H * 0.42

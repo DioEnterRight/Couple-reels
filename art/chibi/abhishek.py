@@ -2,7 +2,7 @@
 short textured quiff (black), rounded rectangular glasses, a fabric-strap watch on his left wrist, easy closed smile.
 Hair styling per outfit preset (no safa: they are guests); face and body never change.
 
-  python3 art/chibi/abhishek.py      # -> assets/characters/abhishek/{joints.json, base/, outfits/E1..E5, C1, C2, V1, V2/}
+  python3 art/chibi/abhishek.py      # -> assets/characters/abhishek/{joints.json, base/, outfits/E1..E5, C1, C2, V1, V2, X1, N1, F1, R1, H1, D1/}
 """
 import json
 import os
@@ -247,7 +247,125 @@ def V2():
     return L, []
 
 
-EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2), ("V1", V1), ("V2", V2))
+# ============================================================ festival looks (Dec 2026 - Apr 2027)
+def with_hat(lay):
+    hf, d = lay["hair_front"]
+    lay["hair_front"] = (hf + K.santa_hat_mirrored(B), d)
+    return lay
+
+
+def kurta_top(fill, trim=None, pattern="", placket=True):
+    """kurta from the neck to the waist (the kurta_piece below the waist sits in the skirt slot)"""
+    nb = B.nb
+    over = ""
+    if placket:
+        over += '<path d="M %d %d L %d %d L %d %d" fill="none" stroke="%s" stroke-width="7"/>' % (CX - 14, nb + 20, CX - 14, nb + 330, CX + 14, nb + 330, trim or INK)
+        over += "".join('<circle cx="%d" cy="%d" r="11" fill="%s" stroke="%s" stroke-width="3"/>' % (CX, nb + 90 + i * 80, trim or "#E8B64C", INK) for i in range(3))
+    over += '<path d="M %d %d C %d %d %d %d %d %d" stroke="%s" stroke-width="12" fill="none"/>' % (
+        CX - 86, nb - 20, CX - 60, nb + 40, CX + 60, nb + 40, CX + 86, nb - 20, trim or K.darker(fill, 0.2))
+    return K.top_layer(B, fill, neck="none", pattern=pattern, over=over)
+
+
+def X1():
+    """Christmas: green knit sweater with red and white zigzags and a tree, dark jeans, red sneakers, a Santa hat"""
+    green, red, wht, denim = "#1E7A46", "#C8102E", "#FFFFFF", "#2F4A7A"
+    zig = "".join('<path d="M %d %d l 30 -36 l 30 36" stroke="%s" stroke-width="16" fill="none"/>' % (x, y, c)
+                  for y, c in ((B.nb + 120, red), (B.nb + 520, wht)) for x in range(CX - 500, CX + 500, 60))
+    tree = ('<path d="M %d %d l 90 150 l -50 0 l 70 120 l -220 0 l 70 -120 l -50 0 Z" fill="%s" stroke="%s" stroke-width="6"/>'
+            % (CX, B.nb + 200, red, INK)) + '<circle cx="%d" cy="%d" r="16" fill="#FFC93C" stroke="%s" stroke-width="4"/>' % (CX, B.nb + 196, INK)
+    L = {"torso": K.top_layer(B, green, hem=B.waist_y + 110, neck="round", neck_trim=red, pattern=zig, over=tree)}
+    L.update(K.arm_layers(B, green, green, sleeve_to=1.0, fore_to=0.92, fore_cuff=red))
+    L["pelvis"] = K.pelvis_layer(B, denim)
+    L.update(K.leg_layers(B, denim))
+    L.update(K.shoe_layers(B, "sneaker", red, wht))
+    L.update(with_hat(K.hair_short_m(B, "short")))
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+def N1():
+    """New Year party: black velvet blazer with satin lapels, white shirt, black bow tie, black trousers, oxfords"""
+    blk, satin = "#1A1A22", "#3A3A48"
+    L = {"torso": K.jacket_layer(B, blk, lapel=satin, lapel_kind="peak", neckwear="bow", pocket_sq="#E3B94F", buttons=1, button_col="#E3B94F",
+                                 pattern=sequins((CX - 420, B.nb - 60, CX + 420, B.waist_y + 300), 60, ["#4A4A5A", "#2C2C38"], 141, 3, 5, 0.6))}
+    L.update(suit_arms(blk))
+    L["pelvis"] = K.pelvis_layer(B, blk)
+    L.update(K.leg_layers(B, blk, crease=True))
+    L.update(K.shoe_layers(B, "oxford", "#0E0D0F"))
+    L.update(with_moustache(K.hair_short_m(B, "neat")))
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+def F1():
+    """festive kurta (matching her yellow): marigold kurta with an orange placket and hem, white churidar, tan juttis"""
+    yel, orange, wht = "#FFC93C", "#FF7A3D", "#FBF7F0"
+    L = {"torso": kurta_top(yel, orange)}
+    L.update(K.arm_layers(B, yel, yel, sleeve_to=1.0, fore_to=0.96, fore_cuff=orange))
+    L["skirt"] = K.kurta_piece(B, yel, 760, border=orange)
+    L["pelvis"] = K.pelvis_layer(B, wht, fly=False)
+    L.update(K.leg_layers(B, wht, r_th=(170, 130), r_sh=(110, 86)))
+    L.update(K.shoe_layers(B, ("#C98B5A", "#E8B64C")))
+    L.update(with_moustache(K.hair_short_m(B, "short")))
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+def R1():
+    """Republic Day: white kurta pyjama, a stole in saffron, white and green over his shoulder"""
+    wht, saffron, green = "#FBFAF6", "#FF9933", "#138808"
+    L = {"torso": kurta_top(wht, "#C9C2B2")}
+    L.update(K.arm_layers(B, wht, wht, sleeve_to=1.0, fore_to=0.96, fore_cuff="#E9E3D6"))
+    L["skirt"] = K.kurta_piece(B, wht, 760)
+    L["pelvis"] = K.pelvis_layer(B, wht, fly=False)
+    L.update(K.leg_layers(B, wht, r_th=(170, 130), r_sh=(110, 86)))
+    L.update(K.shoe_layers(B, ("#C98B5A", "#E8B64C")))
+    dup, dd = K.dupatta_layer(B, wht, green, op=0.97, length=B.waist_y + 520)
+    L["dupatta"] = (dup + '<path d="M %d %d L %d %d" stroke="%s" stroke-width="44"/>' % (
+        B.J["shoulder_l"][0] + 40, B.J["shoulder_l"][1] - 60, B.J["shoulder_l"][0] + 110, B.waist_y + 480, saffron), dd)
+    L.update(with_moustache(K.hair_short_m(B, "neat")))
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+def H1():
+    """Holi: white kurta pyjama covered in gulal splats, gulal on his cheeks"""
+    wht = "#FBFAF6"
+    L = {"torso": kurta_top(wht, "#D9D2C2", pattern=K.splats((CX - 520, B.nb - 80, CX + 520, B.waist_y + 60), 26, 111))}
+    L.update(K.arm_layers(B, wht, wht, sleeve_to=1.0, fore_to=0.9, fore_cuff="#EDE8DD",
+                          pattern_fn=lambda a, b, s: K.splats(limb_box(a, b), 7, 112 if s == "l" else 113, rmin=16, rmax=40)))
+    L["skirt"] = K.kurta_piece(B, wht, 760, K.splats((CX - 600, B.waist_y - 40, CX + 600, B.waist_y + 820), 34, 114))
+    L["pelvis"] = K.pelvis_layer(B, wht, fly=False)
+    L.update(K.leg_layers(B, wht, r_th=(170, 130), r_sh=(110, 86),
+                          pattern_fn=lambda a, b, s: K.splats(limb_box(a, b), 6, 115 if s == "l" else 116, rmin=16, rmax=36)))
+    L.update(K.shoe_layers(B, ("#F4E7D3", "#2EC4B6")))
+    lay = K.hair_short_m(B, "short")
+    hf, d = lay["hair_front"]
+    lay["hair_front"] = (hf + K.splats((CX - 320, B.T - 40, CX + 320, B.T + 220), 7, 117, rmin=18, rmax=36, op=0.75), d)
+    L.update(lay)
+    L["jewellery_head"] = (K.face_colour(B, 9), "")
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+def D1():
+    """Eid: off-white pathani kurta with a mint embroidered waistcoat, white salwar, tan juttis"""
+    ivory, mint, gold = "#F7F3EA", "#7FC3AA", "#D8B45A"
+    emb = scatter((CX - 420, B.nb - 60, CX + 420, B.waist_y + 300), 60,
+                  lambda x, y, r: '<path d="M %.1f %.1f l 10 -20 l 10 20 l -10 20 Z" fill="%s" stroke="%s" stroke-width="2"/>' % (x, y, gold, "#A8873A"), 131)
+    L = {"torso": K.bandhgala_layer(B, mint, gold, gold, hem=B.waist_y + 220, pattern=emb)}
+    L.update(K.arm_layers(B, ivory, ivory, sleeve_to=1.0, fore_to=0.96, fore_cuff="#E6DFCF"))
+    L["skirt"] = K.kurta_piece(B, ivory, 820)
+    L["pelvis"] = K.pelvis_layer(B, ivory, fly=False)
+    L.update(K.leg_layers(B, ivory, flare=1.2, r_th=(180, 160), r_sh=(150, 120)))
+    L.update(K.shoe_layers(B, ("#C98B5A", gold)))
+    L.update(with_moustache(K.hair_short_m(B, "neat")))
+    L["hand_l"] = K.hand_layer(B, "l", bangles=[("#3a3540", 52, 16)])
+    return L, []
+
+
+EVENTS = (("E1", E1), ("E2", E2), ("E3", E3), ("E4", E4), ("E5", E5), ("C1", C1), ("C2", C2), ("V1", V1), ("V2", V2),
+          ("X1", X1), ("N1", N1), ("F1", F1), ("R1", R1), ("H1", H1), ("D1", D1))
 
 
 def main(only=None):

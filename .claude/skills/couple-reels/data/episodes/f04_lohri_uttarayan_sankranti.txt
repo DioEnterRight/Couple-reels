@@ -1,0 +1,112 @@
+# Festivals - LOHRI (13 Jan), UTTARAYAN / MAKAR SANKRANTI (14 Jan), SANKRANTI / PONGAL (15 Jan 2027).
+# Look F1 (marigold festive kurtas). Lohri on the party terrace by the bonfire; kites on the kite terrace.
+
+= fest_lohri_bonfire | Lohri ki aag | party_terrace | F1
+V hook h=rewari: Abhishek, Lohri di lakh lakh vadhaiyan! | Happy Lohri!
+A happy/smile: Lohri Mubarak! Aag kitni pyaari lag rahi hai.
+V teasing/smile ins=bonfire: Chalo, rewari aur moongfali aag mein daalo.
+A p shy/laugh: Daalun ya khaaun?
+V p laugh/teasing: Pehle daalo. Phir khaana.
+A p proud/laugh: Aadhi daali, aadhi khaayi. Barabar.
+V s love/smile: Lohri ka matlab hai, sardi ki raat, garam dil.
+A s love/shy: Aur ek dusre ke saath, aag ke paas.
+V cta: Tumhari Lohri ki sabse pyaari yaad kya hai? Comment karo! | Lohri ki yaad?
+A btn: Moongfali khatam. Aag ko bhi nahi bachi.
+
+= fest_lohri_bhangra | Lohri pe bhangra | party_terrace | F1
+A hook: Vidhi, Lohri hai aur bhangra nahi? Aisa ho sakta hai? | Lohri ka bhangra!
+V shy/teasing: Mujhe bhangra nahi aata.
+A p proud/laugh: Bas kandhe upar neeche. Aur zor se balle balle.
+V p laugh/teasing: Itna hi?
+A teasing/smile: Haan. Baaki dil se.
+V s happy/love d=bhangra lo=3.4: Balle balle!
+A s happy/love d=bhangra fx=confetti lo=3.4: Shava shava!
+V p laugh/proud: Ye toh aasaan tha!
+A cta: Lohri pe kaun sabse zyada naachta hai? Comment karo! | Sabse zyada kaun naachta?
+V btn: Kal kandhe dard karenge. Lohri ka prasaad.
+
+= fest_uttarayan_morning | Kai po che! | kite_terrace | F1
+V hook h=kite: Happy Uttarayan, Abhishek! Chalo, pehli patang! | Happy Uttarayan!
+A excited/happy: Aaj poora din terrace pe!
+V teasing/smile: Sunscreen lagaya?
+A p proud/laugh: Sunscreen nahi, sunglasses. Style pehle.
+V p laugh/teasing: Shaam tak tum tamatar ho jaoge.
+A s love/shy: Tumhare saath tamatar bhi chalega.
+V s love/smile m=fly_kite fx=sparkle_burst: Dekho, meri patang sabse upar!
+A cta: Tumhare terrace pe aaj kitni patang udi? Comment karo! | Kitni patang udi?
+V btn: Aur haan, sunscreen bag mein hai. Lagao.
+
+= fest_uttarayan_firki | Firki kaun pakdega? | kite_terrace | F1
+A hook h=kite: Vidhi, tum firki pakdo. Main patang udata hoon. | Firki kaun pakdega?
+V pout/teasing h=firki: Har saal main hi firki pakadti hoon.
+A p proud/laugh m=fly_kite: Kyunki tum best firki pakadti ho.
+V p teasing/laugh: Ye taareef hai ya chaal?
+A p shy/laugh: Dono.
+V teasing/smile: Theek hai. Par agli patang main udaungi.
+A surprised/shy: Aur firki?
+V p wink/laugh: Tum pakdoge. Best wale.
+A s love/shy: Tumhare liye firki bhi, patang bhi.
+V cta: Tumhare ghar firki kaun pakadta hai? Comment karo! | Firki kaun pakadta?
+A btn: Manja ulajh gaya. Firki bhi naraz hai.
+
+= fest_uttarayan_kaipoche | Meri patang kaati! | kite_terrace | F1
+A hook h=kite: Vidhi, dekho meri patang kitni upar hai. | Patang ki ladai!
+V teasing/smile h=kite_green: Aur meri bhi. Thoda paas aane do.
+A surprised/pout m=fly_kite: Ruko! Mere manje ke paas mat aao!
+V p wink/laugh m=fly_kite: Lapet!
+A p shocked/laugh m=facepalm: Arre! Meri patang kat gayi!
+V p proud/laugh fx=confetti: Kai po che!
+A pout/teasing: Ye dhokha hai.
+V s love/smile: Patang gayi, par tumhari wali patang main hoon na.
+A s love/shy: Ye line patang se bhi upar gayi.
+V cta: Is saal kisne tumhari patang kaati? Comment karo! | Kisne patang kaati?
+A btn: Ab poore saal ye taana sunna padega. Kai po che.
+
+= fest_uttarayan_food | Undhiyu aur chikki | kite_terrace | F1
+V hook: Abhishek, patang chhodo. Undhiyu aa gaya! | Uttarayan ka khana
+A excited/happy ins=snacks: Undhiyu, jalebi, chikki! Patang baad mein!
+V p teasing/laugh: Pehle patang ke liye pagal the.
+A p proud/laugh h=laddoo_plate: Patang kat sakti hai. Chikki nahi.
+V teasing/smile: Til ke laddoo bhi hain.
+A p shy/laugh: Do mere, ek tumhara.
+V p laugh/pout: Aur hisaab?
+A s love/shy give: Theek hai. Saari plate tumhari. Bas ek laddoo wapas.
+V s love/smile: Uttarayan ka sabse meetha hissa, saath baithna.
+V cta: Uttarayan pe tumhara favourite khana kya hai? Comment karo! | Favourite Uttarayan khana?
+A btn: Ek laddoo bhi nahi bacha. Vidhi ne saare kha liye.
+
+= fest_uttarayan_tease | Kal Vasi Uttarayan | kite_terrace | F1
+V hook: Abhishek, shaam ho gayi. Par kal Vasi Uttarayan hai! | Kal phir terrace!
+A excited/surprised: Kal bhi? Mere haath mein manja ke nishaan hain.
+V teasing/smile: Toh kal tum firki, main patang.
+A p shy/laugh: Har baar firki main hi kyun?
+V p proud/laugh: Kyunki aaj tumhari patang kati.
+A s love/shy: Theek hai. Kal bhi terrace, kal bhi tum.
+V s love/smile fx=sparkle_burst: Aur kal til gud bhi. Meetha meetha bolna.
+A cta: Kal phir terrace pe milte hain. Follow karo! | Kal: Sankranti
+V btn: Sunscreen kal subah tumhare haath mein dungi.
+
+= fest_sankranti_tilgul | Til gud khao, meetha bolo | kite_terrace | F1
+V hook h=laddoo_plate: Happy Makar Sankranti, Abhishek! Til gud khao, meetha meetha bolo. | Happy Makar Sankranti!
+A happy/smile: Meetha meetha? Main toh hamesha meetha bolta hoon.
+V p teasing/laugh: Kal patang katne pe kya bola tha?
+A p shy/laugh m=facepalm: Woh gussa nahi tha. Woh sports spirit tha.
+V teasing/smile: Toh aaj sirf meetha.
+A s love/shy: Tum sabse pyaari ho. Tumhari chai bhi achhi hai.
+V p laugh/surprised: Ye kuch zyada hi meetha hai.
+A p proud/laugh: Til gud ka asar hai.
+V s love/smile: Aaj se suraj bhi naye raste pe, hum bhi.
+A cta: Tum aaj kisse meetha bologe? Comment karo! | Kisse meetha bologe?
+V btn: Chai wali baat pe ek laddoo aur.
+
+= fest_sankranti_pongal | Pongalo Pongal! | home | F1
+A hook: Vidhi, Pongal ban raha hai? Khushboo yahan tak aa rahi hai. | Happy Pongal!
+V excited/happy: Haan! Bas ubaal aane wala hai.
+A surprised/shy: Ubaal aa gaya! Doodh bahar gir raha hai!
+V p proud/laugh: Achha hai! Pongal pe ubaal aana shubh hota hai.
+A p shy/laugh: Matlab galti bhi shubh hai?
+V p laugh/teasing: Sirf aaj. Pongalo Pongal!
+A s love/shy: Pongalo Pongal! Ghar mein khushiyan ubaal ki tarah.
+V s love/smile fx=sparkle_burst: Aur meetha Pongal sabke liye.
+V cta: Tumhare ghar Sankranti kaise manate hain? Comment karo! | Kaise manate ho?
+A btn: Kal doodh main ubalunga. Shubh ke liye.

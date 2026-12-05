@@ -1,0 +1,170 @@
+{
+ "name": "kite_terrace",
+ "variant": "F",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#7EC3F0",
+ "planes": [
+  {
+   "img": "assets/sets/tex/fest_terrace_back.png",
+   "p00": [
+    -60,
+    34,
+    26
+   ],
+   "p10": [
+    60,
+    34,
+    26
+   ],
+   "p01": [
+    -60,
+    34,
+    -10
+   ],
+   "order": 34
+  },
+  {
+   "img": "assets/sets/tex/fest_parapet_back.png",
+   "p00": [
+    -10,
+    7.0,
+    1.1
+   ],
+   "p10": [
+    10,
+    7.0,
+    1.1
+   ],
+   "p01": [
+    -10,
+    7.0,
+    0
+   ],
+   "order": 7.0
+  },
+  {
+   "img": "assets/sets/tex/fest_parapet_l.png",
+   "p00": [
+    -10,
+    -8,
+    1.1
+   ],
+   "p10": [
+    -10,
+    7.0,
+    1.1
+   ],
+   "p01": [
+    -10,
+    -8,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_parapet_r.png",
+   "p00": [
+    10,
+    7.0,
+    1.1
+   ],
+   "p10": [
+    10,
+    -8,
+    1.1
+   ],
+   "p01": [
+    10,
+    7.0,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_terrace_floor.png",
+   "p00": [
+    -10,
+    7.0,
+    0.0
+   ],
+   "p10": [
+    10,
+    7.0,
+    0.0
+   ],
+   "p01": [
+    -10,
+    -8,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/fest_water_tank.png",
+   "x": -4.8,
+   "y": 5.4,
+   "h": 1.6,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_kite_table.png",
+   "x": 2.6,
+   "y": 1.6,
+   "h": 1.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_speaker.png",
+   "x": -2.8,
+   "y": 2.2,
+   "h": 1.2,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_speaker.png",
+   "x": 5.6,
+   "y": 4.8,
+   "h": 1.2,
+   "z": 0.0,
+   "anchor": "bottom",
+   "flip": true
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -8,
+    -3.5
+   ],
+   "y": [
+    3,
+    6.5
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    3.8,
+    8
+   ],
+   "y": [
+    3.5,
+    6.5
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

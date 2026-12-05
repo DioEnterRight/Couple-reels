@@ -15,6 +15,7 @@ import casual as CA  # noqa: E402
 import palace  # noqa: E402
 import props as PR  # noqa: E402
 import valentine as VA  # noqa: E402
+import festive as FE  # noqa: E402
 from setkit import OUT, REPO  # noqa: E402
 
 _done = {}
@@ -566,10 +567,133 @@ def valentine_cafe(variant="V", tod="night"):
     S.write()
 
 
+# ================================================================================================= festivals
+def living_room(S, tod, xmas=False):
+    S.back(tex(FE.living_back, "fest_living_back_%s%s" % (tod, "_xmas" if xmas else ""), tod, xmas=xmas), -6, 6, 6, 0, 4.2)
+    S.lwall(tex(FE.living_side, "fest_living_side_" + tod, tod=tod), -6, -8, 6, 0, 4.2)
+    S.rwall(tex(FE.living_side, "fest_living_side_" + tod, tod=tod), 6, -8, 6, 0, 4.2)
+    S.ceiling(tex(CA.white_ceiling, "white_ceiling"), -6, 6, -8, 6, 4.2)
+    S.floor(tex(FE.tile_floor, "fest_tile_floor"), -6, 6, -8, 6)
+    S.sp(prop(FE.sofa, "fest_sofa"), 0, 1.7)
+    S.sp(prop(FE.side_table, "fest_side_table"), -2.1, 1.0)
+    S.sp(prop(CA.monstera, "monstera"), 3.6, 3.8, flip=True)
+
+
+def home(variant="F", tod="day"):
+    """a living room by day: birthdays, Women's Day, Good Friday, Easter, Gudi Padwa, Ram Navami, Mahavir Jayanti"""
+    S = Set("home", variant, tod, kind="casual", clear="#f3e6d3")
+    living_room(S, tod)
+    S.sp(prop(FE.floor_lamp, "fest_floor_lamp"), 2.5, 1.6)
+    S.sp(prop(CA.monstera, "monstera"), -4.6, 3.0)
+    S.zone(-5, -3, 2.5, 5)
+    S.write()
+
+
+def christmas_home(variant="F", tod="night"):
+    S = Set("christmas_home", variant, tod, kind="casual", clear="#1a0f0c")
+    living_room(S, tod, xmas=True)
+    S.sp(prop(FE.xmas_tree, "fest_xmas_tree"), 2.4, 1.9)
+    for x in range(0, 5):
+        S.glow(1.9 + x * 0.25, 1.9, 0.8 + x * 0.35, 0.12, "#FFE29A", 0.8, 0.3)
+    S.glow(2.4, 1.9, 2.55, 0.2, "#FFD23F", 1.0, 0.2)
+    S.sp(prop(FE.presents, "fest_presents"), 2.2, 1.2)
+    S.sp(prop(FE.floor_lamp, "fest_floor_lamp"), -3.6, 2.6)
+    S.glow(-3.6, 2.6, 1.6, 0.3, "#FFD27A", 0.8)
+    S.glow(-3.6, 6.0, 0.6, 0.6, "#FF9A3A", 0.7, 0.4)
+    S.zone(-5, -3.2, 3.0, 5)
+    S.write()
+
+
+def kite_terrace(variant="F", tod="day"):
+    """Uttarayan / Sankranti / Republic Day: a rooftop under a sky full of kites"""
+    S = Set("kite_terrace", variant, tod, kind="casual", clear="#7EC3F0")
+    S.back(tex(FE.terrace_back, "fest_terrace_back"), -60, 60, 34, -10, 26)
+    S.back(tex(FE.parapet_wall, "fest_parapet_back", 20.0, seed=7), -10, 10, 7.0, 0, 1.1)
+    S.lwall(tex(FE.parapet_wall, "fest_parapet_l"), -10, -8, 7.0, 0, 1.1)
+    S.rwall(tex(FE.parapet_wall, "fest_parapet_r", seed=5), 10, -8, 7.0, 0, 1.1)
+    S.floor(tex(FE.terrace_floor, "fest_terrace_floor"), -10, 10, -8, 7.0)
+    S.sp(prop(FE.water_tank, "fest_water_tank"), -4.8, 5.4)
+    S.sp(prop(FE.kite_table, "fest_kite_table"), 2.6, 1.6)
+    S.sp(prop(FE.speaker, "fest_speaker"), -2.8, 2.2)
+    S.sp(prop(FE.speaker, "fest_speaker"), 5.6, 4.8, flip=True)
+    S.zone(-8, -3.5, 3, 6.5)
+    S.zone(3.8, 8, 3.5, 6.5)
+    S.write()
+
+
+def holi_gali(variant="F", tod="day"):
+    S = Set("holi_gali", variant, tod, kind="casual", clear="#9FD8F5")
+    S.back(tex(FE.gali_back, "fest_gali_back"), -10, 10, 9, 0, 8)
+    S.lwall(tex(FE.gali_back, "fest_gali_side_l", 22.0, 8.0, side=True, seed=6), -5, -10, 9, 0, 8)
+    S.rwall(tex(FE.gali_back, "fest_gali_side_r", 22.0, 8.0, side=True, seed=8), 5, -10, 9, 0, 8)
+    S.floor(tex(FE.lane_floor, "fest_lane_holi"), -5, 5, -10, 9)
+    S.sp(prop(FE.gulal_table, "fest_gulal_table"), 2.3, 1.6)
+    S.sp(prop(FE.water_drum, "fest_water_drum"), -2.4, 1.9)
+    S.sp(prop(FE.holi_balloons, "fest_holi_balloons"), -1.9, 0.9)
+    S.zone(-4.2, -1.6, 3, 8)
+    S.zone(1.6, 4.2, 3.5, 8)
+    S.write()
+
+
+def party_terrace(variant="F", tod="night"):
+    """New Year's Eve, birthdays, Lohri, Holika Dahan: a winter party rooftop with a bonfire"""
+    S = Set("party_terrace", variant, tod, kind="casual", clear="#0E1033")
+    S.back(tex(VA.rooftop_back, "val_rooftop_back"), -60, 60, 34, -12, 20)
+    S.back(tex(VA.railing, "val_railing"), -10, 10, 7.0, 0, 1.15)
+    S.lwall(tex(VA.parapet, "val_parapet_l"), -10, -8, 7.0, 0, 1.15)
+    S.rwall(tex(VA.parapet, "val_parapet_r", seed=4), 10, -8, 7.0, 0, 1.15)
+    S.floor(tex(VA.deck_floor, "val_deck", 20.0, 15.0), -10, 10, -8, 7.0)
+    pole = prop(VA.string_light_pole, "val_light_pole")
+    for x, y in ((-4.6, 0.0), (4.6, 0.0), (-4.6, 5.6), (4.6, 5.6)):
+        S.sp(pole, x, y)
+    can = prop(VA.light_canopy, "val_light_canopy", 9.2)
+    for y in (1.0, 3.0, 5.2):
+        S.sp(can, 0, y, z=3.05, anchor="top", shadow=False)
+        for x in range(-4, 5, 2):
+            S.glow(x, y, 2.6, 0.12, "#FFE29A", 0.7, 0.1)
+    S.sp(prop(FE.party_sign, "fest_party_sign"), 0, 6.6, z=1.15, shadow=False)
+    S.sp(prop(FE.bonfire, "fest_bonfire"), -2.7, 1.8)
+    S.glow(-2.7, 1.8, 0.7, 0.5, "#FF8A2A", 1.3, 0.6)
+    pool(S, -2.7, 1.8, 1.8, "#FF9A3A")
+    S.sp(prop(FE.party_cake_table, "fest_party_cake"), 2.6, 1.6)
+    S.sp(prop(FE.dj_table, "fest_dj_table"), 4.6, 3.8)
+    S.glow(4.6, 3.8, 1.2, 0.4, "#8338EC", 0.6)
+    gold = ("#E3B94F", "#FFFFFF", "#C9CED8", "#1A1A22", "#F6D77A")
+    S.sp(prop(VA.balloon_bunch, "fest_balloons_gold", cols=gold, seed=3), -4.6, 4.6)
+    S.sp(prop(VA.balloon_bunch, "fest_balloons_gold2", cols=gold, seed=8), 2.4, 6.0)
+    S.zone(-8, -4, 2.5, 6)
+    S.zone(3.2, 8, 1.0, 3.0)
+    S.write()
+
+
+def eid_lane(variant="F", tod="night"):
+    """Ramzan iftar, Chand Raat, Eid: an old lane at dusk under lanterns, a crescent moon"""
+    S = Set("eid_lane", variant, tod, kind="casual", clear="#2A1F5A")
+    S.back(tex(FE.eid_back, "fest_eid_back"), -30, 30, 16, -2, 18)
+    S.lwall(tex(FE.eid_side, "fest_eid_side_l"), -5, -8, 16, 0, 6)
+    S.rwall(tex(FE.eid_side, "fest_eid_side_r", seed=6), 5, -8, 16, 0, 6)
+    S.floor(tex(FE.lane_floor, "fest_lane_plain", holi=False), -5, 5, -8, 16)
+    ls = prop(FE.lantern_string, "fest_lantern_string")
+    for y in (1.5, 4.5, 8.0):
+        S.sp(ls, 0, y, z=4.2, anchor="top", shadow=False)
+        for x in range(-3, 4, 2):
+            S.glow(x, y, 3.6, 0.15, "#FFD27A", 0.8, 0.2)
+    S.sp(prop(FE.sweets_stall, "fest_sweets_stall"), -3.2, 3.2)
+    S.sp(prop(FE.iftar_table, "fest_iftar_table"), 2.5, 1.5)
+    lan = prop(VA.lantern, "val_lantern")
+    for x, y in ((-2.0, 0.4), (2.0, 0.2)):
+        S.sp(lan, x, y)
+        S.glow(x, y, 0.3, 0.1, "#FFD27A", 0.9, 0.3)
+        pool(S, x, y, 0.9, "#FFC861")
+    S.zone(-4.5, -1.6, 4, 12)
+    S.zone(1.6, 4.5, 4, 12)
+    S.write()
+
+
 def hand_props():
-    """the props they hold (rose, bouquet, ring box, chocolates, teddy, balloon...) -> assets/sets/props/hand/"""
+    """the props they hold (rose, bouquet, ring box, chocolates, teddy, kite, pichkari, diya...) -> assets/sets/props/hand/"""
     out = {}
-    for name, (fn, kw) in VA.HAND_PROPS.items():
+    for name, (fn, kw) in list(VA.HAND_PROPS.items()) + list(FE.HAND_PROPS.items()):
         sp = fn(**kw)
         path = os.path.join(OUT, "props", "hand", name + ".png")
         if not os.path.exists(path) or REBUILD:
@@ -593,7 +717,9 @@ def main(args):
             ("varmala", lambda: varmala("E4", "day")), ("mandap", lambda: mandap("E5", "night")),
             ("restaurant", restaurant), ("cinema", cinema), ("cinema", cinema_screen), ("boutique", boutique),
             ("valentine rose_garden", rose_garden), ("valentine rooftop", rooftop), ("valentine gift_shop", gift_shop),
-            ("valentine cafe", valentine_cafe), ("valentine hand_props", hand_props)]
+            ("valentine cafe", valentine_cafe), ("valentine festival hand_props", hand_props),
+            ("festival home", home), ("festival christmas", christmas_home), ("festival kite", kite_terrace),
+            ("festival holi", holi_gali), ("festival party", party_terrace), ("festival eid", eid_lane)]
     for key, fn in jobs:
         if not only or any(o in key for o in only):
             fn()

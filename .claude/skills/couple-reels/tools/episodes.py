@@ -18,7 +18,8 @@ Format (one episode):
            Valentine's Week: rose_garden / rooftop / gift_shop / valentine_cafe (or any casual set)
   outfit : E1 game day, E2 mehendi, E3 sangeet, E4 day wedding (they are GUESTS), E5 their dream wedding; casual = E1;
            or a casual look by name: V1 (red date night), V2 (matching pink day), C1, C2
-  Valentine's Week files are data/episodes/vNN_<day>.txt, keys val_*: file NN posts on 6 Feb + NN (7 a day, in order)
+  Valentine's Week (vNN_*.txt, keys val_*) and festivals (fNN_*.txt, keys fest_*) post on the dates and slots that
+  data/festivals.json gives them
   tags   : V / A speaker first; hook / q (card on beat 1, text after |); cta (text after |); btn (the gag after the CTA);
            p punch (crash zoom + cut to the listener), s sweet, r reveal; ex/ox faces (shy/laugh, - = default);
            m=motion o=listener-motion d=duet set= ins= shot= move= fx=a,b lo= slow=
@@ -85,6 +86,8 @@ def parse_file(path):
 def kind_of(ep):
     if ep["key"].startswith("val_"):                  # Valentine's Week (data/episodes/vNN_*.txt): posted on its own day
         return "valentine"
+    if ep["key"].startswith("fest_"):                 # festivals (data/episodes/fNN_*.txt): data/festivals.json says when
+        return "festival"
     if ep["where"] in CASUAL or ep["outfit"] == "E1":
         return "bfgf"
     return "dream" if ep["outfit"] == "E5" else "shaadi"

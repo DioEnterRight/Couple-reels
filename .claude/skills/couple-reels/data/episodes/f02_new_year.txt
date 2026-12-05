@@ -1,0 +1,78 @@
+# Festivals - NEW YEAR'S EVE (31 Dec 2026) and NEW YEAR (1 Jan 2027). Dates and slots: data/festivals.json.
+
+= fest_nye_resolutions | Resolutions ki list | home | C2
+V hook h=letter: Abhishek, naye saal ke resolutions likh liye. | Resolutions 2027
+A proud/smile: Main bhi. Pehla. Roz gym.
+V p teasing/laugh: Pichhle saal bhi yahi tha. Gym gaye the?
+A p shy/laugh: Ek baar. Membership lene.
+V teasing/smile: Mera pehla. Phone kam.
+A p laugh/teasing: Ye bolte hue bhi tum phone dekh rahi ho.
+V p shy/laugh m=facepalm: Kal se. Naya saal kal se hai.
+A s love/shy: Ek resolution dono ka. Har din thoda zyada hasna.
+V s love/smile: Ye wala pakka nibhayenge.
+A cta: Tumhara naye saal ka resolution kya hai? Comment karo! | Tumhara resolution?
+V btn: Aur gym wala? Pehli January ko dekhenge.
+
+= fest_nye_plans | Party ya kambal? | home | C1
+A hook: Vidhi, aaj raat party chalein? | Party ya kambal?
+V shy/teasing: Bahar itni sardi hai. Kambal, movie, maggi?
+A p teasing/laugh: Naye saal mein kambal mein?
+V p proud/laugh: Kambal bhi naya hai.
+A pout/surprised: Par barah baje countdown?
+V teasing/smile: Ghar pe bhi kar sakte hain. Das, nau, aath...
+A p laugh/shy: Haan, aur do baje so jaayenge.
+V s love/shy: Party wahan, jahan tum ho.
+A s love/shy: Theek hai. Party bhi, aur wapas aake kambal bhi.
+V cta: Tum party wale ho ya kambal wale? Comment karo! | Party ya kambal?
+A btn: Maggi meri taraf se. Do packet.
+
+= fest_nye_countdown | Countdown! | party_terrace | N1
+A hook h=sparkler: Vidhi, bas kuch hi second bache hain. Taiyaar? | Countdown!
+V excited/happy h=party_popper: Taiyaar! Popper bhi ready.
+A excited/surprised: Paanch!
+V excited/happy: Chaar!
+A p surprised/laugh: Teen! Ruko, mera popper kahan hai?
+V p laugh/teasing: Do! Tumhare haath mein hai!
+A excited/happy: Ek!
+V s happy/love d=cheer fx=fireworks lo=3.0: Happy New Year, Abhishek!
+A s love/shy fx=confetti: Happy New Year! Naye saal ki pehli muskaan, tumhari.
+V cta: Naye saal ki pehli wish kisko di? Comment karo! | Pehli wish kisko?
+A btn: Popper abhi bhi nahi chala. Naye saal mein chalega.
+
+= fest_ny_selfie | Naye saal ki pehli selfie | home | C2
+V hook h=phone: Abhishek, naye saal ki pehli selfie. Smile! | Pehli selfie 2027
+A shy/surprised: Ruko, baal theek kar loon.
+V p teasing/laugh: Naya saal hai, naye baal nahi.
+A p proud/laugh: Pichhle saal ki selfie mein aankh band thi.
+V teasing/smile: Is baar aankh khuli rakhna.
+A p shy/laugh: Ab khuli hai. Par muh khula hai.
+V p laugh/teasing: Perfect. Asli Abhishek.
+A s love/shy: Saal bhar is photo ko dekhoge?
+V s love/smile: Haan. Saal bhar.
+A cta: Tumhari naye saal ki pehli photo kaisi aayi? Comment karo! | Pehli photo kaisi?
+V btn: Wallpaper bana di. Muh khula wala.
+
+= fest_ny_gym | Gym ka pehla din | home | C1
+V hook: Abhishek, aaj pehli January hai. Gym? | Resolution ka pehla din
+A shy/surprised: Gym band hai. Chhutti hai.
+V p teasing/laugh: Gym kabhi band nahi hota.
+A p proud/laugh: Mera wala hota hai. Main hi band hoon.
+V teasing/smile: Toh ghar pe das push up.
+A p shy/laugh: Das? Naye saal mein shuruaat dheere.
+V p laugh/teasing: Kitne?
+A p proud/laugh: Ek. Aur ek kal.
+V s love/smile: Chalo, main bhi saath karti hoon.
+A s love/shy d=cheer fx=confetti: Saath mein ho toh das bhi chalenge.
+V cta: Tumhara gym resolution kitne din chala? Comment karo! | Kitne din chala?
+A btn: Ek push up ho gaya. Ab naashta.
+
+= fest_ny_promise | Naya saal, wahi tum | party_terrace | N1
+A hook h=balloons_2027: Vidhi, naya saal aa gaya. Kuch naya chahiye? | Naya saal, wahi tum
+V teasing/smile: Naya phone, nayi dress, naya trip.
+A p shy/laugh: Budget purana hai.
+V p laugh/teasing: Toh kya naya doge?
+A s love/shy: Naya kuch nahi. Wahi main. Par thoda behtar.
+V s love/shy: Aur main? Main bhi wahi.
+A s love/shy d=heart fx=fireworks lo=3.0: Isiliye toh naya saal achha lag raha hai.
+V cta: Naye saal mein kya nahi badalna chahiye? Comment karo! | Kya nahi badalna?
+A btn: Balloon ka bill bhi naye saal mein aayega.

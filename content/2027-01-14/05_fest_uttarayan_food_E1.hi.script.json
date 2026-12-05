@@ -1,0 +1,233 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_uttarayan_food",
+  "post_date": "2027-01-14",
+  "video_id": "2027-01-14-fest_uttarayan_food-E1",
+  "title": "Undhiyu aur chikki",
+  "beats": [
+    {
+      "line": "अभिषेक, पतंग छोड़ो। उंधियू आ गया!",
+      "caption": "Abhishek, patang chhodo. Undhiyu aa gaya!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Uttarayan ka khana",
+      "set": "kite_terrace",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "उंधियू, जलेबी, चिक्की! पतंग बाद में!",
+      "caption": "Undhiyu, jalebi, chikki! Patang baad mein!",
+      "speaker": "abhishek",
+      "shot": "insert",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "happy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "insert": "snacks",
+      "move": "push_in"
+    },
+    {
+      "line": "पहले पतंग के लिए पागल थे।",
+      "caption": "Pehle patang ke liye pagal the.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "पतंग कट सकती है। चिक्की नहीं।",
+      "caption": "Patang kat sakti hai. Chikki nahi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true,
+      "hold": {
+        "abhishek": "laddoo_plate"
+      }
+    },
+    {
+      "line": "तिल के लड्डू भी हैं।",
+      "caption": "Til ke laddoo bhi hain.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "दो मेरे, एक तुम्हारा।",
+      "caption": "Do mere, ek tumhara.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "और हिसाब?",
+      "caption": "Aur hisaab?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ठीक है। सारी प्लेट तुम्हारी। बस एक लड्डू वापस।",
+      "caption": "Theek hai. Saari plate tumhari. Bas ek laddoo wapas.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6,
+      "give": "abhishek"
+    },
+    {
+      "line": "उत्तरायण का सबसे मीठा हिस्सा, साथ बैठना।",
+      "caption": "Uttarayan ka sabse meetha hissa, saath baithna.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "उत्तरायण पे तुम्हारा फ़ेवरेट खाना क्या है? कमेंट करो!",
+      "caption": "Uttarayan pe tumhara favourite khana kya hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Favourite Uttarayan khana?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "एक लड्डू भी नहीं बचा। विधि ने सारे खा लिए।",
+      "caption": "Ek laddoo bhi nahi bacha. Vidhi ne saare kha liye.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "F1"
+}

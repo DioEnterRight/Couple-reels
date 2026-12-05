@@ -1,0 +1,76 @@
+# Festivals - CHRISTMAS EVE (24 Dec) and CHRISTMAS (25 Dec 2026). Dates and slots: data/festivals.json.
+# Look X1 (Christmas sweaters + Santa hats) in christmas_home. Format: tools/episodes.py
+
+= fest_xmas_eve_tree | Star kaun lagayega? | christmas_home | X1
+V hook: Abhishek, tree ready hai. Bas upar star lagana hai. | Star kaun lagayega?
+A proud/smile: Main lagaunga. Main lamba hoon.
+V p teasing/laugh: Tum? Pichhli baar stool se gire the.
+A p shy/laugh m=facepalm: Woh stool ki galti thi.
+V teasing/smile ins=tree: Toh is baar main lagaungi. Tum stool pakdo.
+A pout/teasing: Main sirf stool pakdunga?
+V s love/shy: Aur mujhe bhi. Girne nahi doge na?
+A s love/shy d=heart fx=sparkle_burst: Kabhi nahi. Star bhi, tum bhi, dono safe.
+V cta: Tumhare ghar star kaun lagata hai? Comment karo! | Star kaun lagata hai?
+A btn: Waise stool abhi bhi toota hua hai.
+
+= fest_xmas_eve_santa | Secret Santa ka secret | christmas_home | X1
+A hook h=gift_box: Vidhi, kal ke liye Secret Santa gift ready hai. | Secret Santa!
+V excited/surprised: Kya hai? Ek hint do!
+A p proud/laugh: Secret Santa ka matlab hai secret.
+V p pout/laugh: Toh tum mere Secret Santa ho?
+A p shocked/laugh m=facepalm: Ye toh maine khud hi bata diya.
+V p laugh/teasing: Haan. Bahut bure Santa ho.
+A s love/shy: Par gift achha hai. Promise.
+V s love/smile fx=snow_burst: Aaj raat neend nahi aayegi.
+A cta: Tumhara Secret Santa kaun hai? Comment karo! | Secret Santa kaun?
+V btn: Main bhi Secret Santa hoon. Tumhari. Ab barabar.
+
+= fest_xmas_morning | Merry Christmas! | christmas_home | X1
+V hook fx=snow_burst: Merry Christmas, Abhishek! | Merry Christmas!
+A excited/happy give=gift_box: Merry Christmas! Ye lo, tumhara gift.
+V excited/surprised: Kya hai isme? Bada hai!
+A p proud/laugh: Khol ke dekho.
+V p pout/laugh: Mozay? Christmas pe mozay?
+A p shy/laugh: Santa wale mozay. Garam hain. Sardi hai.
+V teasing/smile: Aur asli gift kahan hai?
+A s love/shy ins=gifts: Tree ke neeche. Sabse chamakdaar wala.
+V s love/shy fx=sparkle_burst: Tum sach mein Santa ho.
+V cta: Tumhe Christmas pe kya gift mila? Comment karo! | Kya gift mila?
+A btn: Mozay bhi pehenna. Santa naraz ho jayega.
+
+= fest_xmas_wishlist | Santa ko chitthi | christmas_home | X1
+A hook h=letter: Vidhi, tumne Santa ko chitthi likhi thi? Mujhe mil gayi. | Santa ko chitthi
+V shy/surprised: Tumne padh li?
+A p proud/laugh: Haan. Pehli wish. Abhishek kam sota rahe.
+V p teasing/laugh: Sahi hai. Har movie mein so jaate ho.
+A teasing/surprised: Doosri wish. Abhishek chai achhi banaye.
+V p laugh/proud: Ye toh Santa bhi nahi kar sakta.
+A pout/surprised: Aur teesri?
+V s love/shy: Teesri wish. Abhishek hamesha saath rahe.
+A s love/shy d=heart fx=hearts: Ye wali Santa ne pass kar di.
+V cta: Tum Santa se kya maangoge? Comment karo! | Santa se kya maangoge?
+A btn: Chai wali wish pe Santa abhi bhi soch raha hai.
+
+= fest_xmas_cocoa | Hot chocolate wali sardi | christmas_home | X1
+V hook h=hot_choco: Abhishek, sardi, Christmas aur hot chocolate. Perfect. | Perfect Christmas
+A happy/smile h=candy_cane: Aur candy cane bhi. Main laaya.
+V teasing/smile: Candy cane khaate ho ya sajate ho?
+A p proud/laugh: Pehle sajata hoon. Phir khaata hoon.
+V p laugh/teasing ins=tree: Tree pe ek bhi nahi bacha.
+A p shy/laugh m=facepalm: Tree bhi diet pe hai.
+V s love/smile: Aao, fireplace ke paas baitho. Garmi hai.
+A s love/shy: Tumhare paas zyada garmi hai.
+V cta: Christmas ki sardi mein tum kya peete ho? Comment karo! | Sardi ka drink?
+A btn: Candy cane khatam. Kal phir sajaunga.
+
+= fest_xmas_kindness | Christmas ka asli gift | christmas_home | X1
+V hook h=gift_box: Abhishek, ye saare gifts hum kal bachchon ko denge. | Christmas ka asli gift
+A surprised/smile: Kaun se bachche?
+V s love/smile: Paas wali basti ke. Unka bhi toh Christmas hai.
+A s love/shy: Tum sach mein Santa ho.
+V teasing/smile: Tum mere helper ho. Bag tum uthaoge.
+A p proud/laugh: Santa ka helper. Mera naya post.
+V s love/smile: Christmas ka matlab hai baantna.
+A s happy/love d=heart fx=snow_burst: Toh Merry Christmas, sabko!
+V cta: Is Christmas kisi ke chehre pe muskaan lao. Comment karo! | Kisi ko muskaan do
+A btn: Helper ki salary kab milegi?

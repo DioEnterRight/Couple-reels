@@ -1,0 +1,142 @@
+{
+ "name": "holi_gali",
+ "variant": "F",
+ "time_of_day": "day",
+ "kind": "casual",
+ "clear": "#9FD8F5",
+ "planes": [
+  {
+   "img": "assets/sets/tex/fest_gali_back.png",
+   "p00": [
+    -10,
+    9,
+    8
+   ],
+   "p10": [
+    10,
+    9,
+    8
+   ],
+   "p01": [
+    -10,
+    9,
+    0
+   ],
+   "order": 9
+  },
+  {
+   "img": "assets/sets/tex/fest_gali_side_l.png",
+   "p00": [
+    -5,
+    -10,
+    8
+   ],
+   "p10": [
+    -5,
+    9,
+    8
+   ],
+   "p01": [
+    -5,
+    -10,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_gali_side_r.png",
+   "p00": [
+    5,
+    9,
+    8
+   ],
+   "p10": [
+    5,
+    -10,
+    8
+   ],
+   "p01": [
+    5,
+    9,
+    0
+   ],
+   "order": 0.5,
+   "strips": 3
+  },
+  {
+   "img": "assets/sets/tex/fest_lane_holi.png",
+   "p00": [
+    -5,
+    9,
+    0.0
+   ],
+   "p10": [
+    5,
+    9,
+    0.0
+   ],
+   "p01": [
+    -5,
+    -10,
+    0.0
+   ],
+   "order": -1,
+   "strips": 4
+  }
+ ],
+ "sprites": [
+  {
+   "img": "assets/sets/props/fest_gulal_table.png",
+   "x": 2.3,
+   "y": 1.6,
+   "h": 1.25,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_water_drum.png",
+   "x": -2.4,
+   "y": 1.9,
+   "h": 1.3,
+   "z": 0.0,
+   "anchor": "bottom"
+  },
+  {
+   "img": "assets/sets/props/fest_holi_balloons.png",
+   "x": -1.9,
+   "y": 0.9,
+   "h": 0.5,
+   "z": 0.0,
+   "anchor": "bottom"
+  }
+ ],
+ "glows": [],
+ "crowd_zones": [
+  {
+   "x": [
+    -4.2,
+    -1.6
+   ],
+   "y": [
+    3,
+    8
+   ],
+   "seated": false,
+   "z": 0.0
+  },
+  {
+   "x": [
+    1.6,
+    4.2
+   ],
+   "y": [
+    3.5,
+    8
+   ],
+   "seated": false,
+   "z": 0.0
+  }
+ ],
+ "foreground": []
+}

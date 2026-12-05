@@ -306,6 +306,10 @@
         "devanagari"
       ],
       "description": "Hindi reels: on-screen text script (default roman = Hinglish in English letters)"
+    },
+    "music_mood": {
+      "type": "string",
+      "description": "a mood from data/music.json moods (festival days); default: the look's / casual set's mood"
     }
   }
 }

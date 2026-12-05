@@ -1,0 +1,202 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_republic_morning",
+  "post_date": "2027-01-26",
+  "video_id": "2027-01-26-fest_republic_morning-E1",
+  "title": "Jai Hind!",
+  "beats": [
+    {
+      "line": "हैप्पी रिपब्लिक डे, विधि!",
+      "caption": "Happy Republic Day, Vidhi!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Happy Republic Day!",
+      "set": "kite_terrace",
+      "move": "crash_zoom",
+      "fx": [
+        "tiranga"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "tiranga"
+      }
+    },
+    {
+      "line": "हैप्पी रिपब्लिक डे! परेड देखी सुबह?",
+      "caption": "Happy Republic Day! Parade dekhi subah?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाँ। हर साल देख के रोंगटे खड़े हो जाते हैं।",
+      "caption": "Haan. Har saal dekh ke rongte khade ho jaate hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तो आज एक सैल्यूट, सबके लिए जो देश के लिए खड़े हैं।",
+      "caption": "Toh aaj ek salute, sabke liye jo desh ke liye khade hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "salute",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "जय हिंद।",
+      "caption": "Jai Hind.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "salute",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "जय हिंद।",
+      "caption": "Jai Hind.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "tiranga"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "और हमारा तिरंगा, हमेशा ऊपर।",
+      "caption": "Aur hamara tiranga, hamesha upar.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "रिपब्लिक डे पे तुम्हारी फ़ेवरेट याद क्या है? कमेंट करो!",
+      "caption": "Republic Day pe tumhari favourite yaad kya hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Republic Day ki yaad?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वैसे स्कूल में परेड में मैं सबसे आगे था। सबसे छोटा था इसलिए।",
+      "caption": "Waise school mein parade mein main sabse aage tha. Sabse chhota tha isliye.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.5,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "R1",
+  "music_mood": "patriotic"
+}

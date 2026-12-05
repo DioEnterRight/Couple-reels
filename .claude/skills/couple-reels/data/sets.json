@@ -84,6 +84,30 @@
     "valentine_cafe": {
       "variant": "V",
       "use": "Valentine's Week (night, seated): a table for two - Chocolate Day, the Valentine's dinner, 'the bill' jokes"
+    },
+    "home": {
+      "variant": "F",
+      "use": "festival days at home (day): birthdays, Women's Day, Good Friday, Easter, Gudi Padwa, Ram Navami, Mahavir Jayanti"
+    },
+    "christmas_home": {
+      "variant": "F",
+      "use": "Christmas (night): a lit tree with a star, presents, fireplace with stockings, snow at the window"
+    },
+    "kite_terrace": {
+      "variant": "F",
+      "use": "Uttarayan / Makar Sankranti / Republic Day (day): a rooftop under a sky full of kites, snacks, kites"
+    },
+    "holi_gali": {
+      "variant": "F",
+      "use": "Holi (day): a lane of old houses splashed with colour, gulal plates, a water drum with pichkaris"
+    },
+    "party_terrace": {
+      "variant": "F",
+      "use": "New Year's Eve, birthdays, Lohri, Holika Dahan (night): balloons, lights, a bonfire brazier, cake table, DJ"
+    },
+    "eid_lane": {
+      "variant": "F",
+      "use": "Ramzan iftar, Chand Raat, Eid (dusk): lanterns over an old lane, arches, crescent moon, sweets stall, iftar table"
     }
   },
   "inserts": {
@@ -451,6 +475,163 @@
         "dist": 3.4,
         "lens": 32
       }
+    },
+    "home/F": {
+      "table": {
+        "look": [
+          -2.1,
+          1.0,
+          0.7
+        ],
+        "dist": 1.8,
+        "lens": 38
+      },
+      "window": {
+        "look": [
+          1.4,
+          6.0,
+          2.0
+        ],
+        "dist": 4.0,
+        "lens": 30
+      }
+    },
+    "christmas_home/F": {
+      "tree": {
+        "look": [
+          2.4,
+          1.9,
+          1.4
+        ],
+        "dist": 3.6,
+        "lens": 28
+      },
+      "gifts": {
+        "look": [
+          2.2,
+          1.2,
+          0.3
+        ],
+        "dist": 1.8,
+        "lens": 35
+      },
+      "fireplace": {
+        "look": [
+          -3.6,
+          6.0,
+          1.2
+        ],
+        "dist": 4.0,
+        "lens": 30
+      }
+    },
+    "kite_terrace/F": {
+      "kites": {
+        "look": [
+          0.0,
+          34.0,
+          9.0
+        ],
+        "dist": 16.0,
+        "lens": 24,
+        "rise": -2.0
+      },
+      "snacks": {
+        "look": [
+          2.6,
+          1.6,
+          0.5
+        ],
+        "dist": 1.9,
+        "lens": 36
+      }
+    },
+    "holi_gali/F": {
+      "gulal": {
+        "look": [
+          2.3,
+          1.6,
+          0.35
+        ],
+        "dist": 1.7,
+        "lens": 38
+      },
+      "drum": {
+        "look": [
+          -2.4,
+          1.9,
+          0.7
+        ],
+        "dist": 2.0,
+        "lens": 35
+      }
+    },
+    "party_terrace/F": {
+      "bonfire": {
+        "look": [
+          -2.7,
+          1.8,
+          0.8
+        ],
+        "dist": 2.4,
+        "lens": 34
+      },
+      "cake": {
+        "look": [
+          2.6,
+          1.6,
+          1.1
+        ],
+        "dist": 1.8,
+        "lens": 38
+      },
+      "sign": {
+        "look": [
+          0.0,
+          6.6,
+          1.7
+        ],
+        "dist": 4.0,
+        "lens": 30
+      },
+      "sky": {
+        "look": [
+          0.0,
+          34.0,
+          9.0
+        ],
+        "dist": 14.0,
+        "lens": 24
+      }
+    },
+    "eid_lane/F": {
+      "moon": {
+        "look": [
+          12.0,
+          16.0,
+          13.0
+        ],
+        "dist": 12.0,
+        "lens": 26
+      },
+      "iftar": {
+        "look": [
+          2.5,
+          1.5,
+          0.6
+        ],
+        "dist": 1.9,
+        "lens": 36
+      },
+      "sweets": {
+        "look": [
+          -3.2,
+          3.2,
+          1.1
+        ],
+        "dist": 2.6,
+        "lens": 32
+      }
     }
   },
   "looks": {
@@ -459,7 +640,7 @@
       "abhishek": "sky-blue oxford shirt, sleeves rolled + beige chinos + white canvas sneakers"
     },
     "C2": {
-      "vidhi": "peach sweetheart-neck top + white wide-leg trousers + nude flats (vegan), soft bun",
+      "vidhi": "coral sweetheart-neck top + white wide-leg trousers + nude flats (vegan), soft bun",
       "abhishek": "rust-maroon casual shirt + dark denim + tan vegan-suede loafers"
     },
     "V1": {
@@ -471,6 +652,36 @@
       "vidhi": "blush-pink knit sweater with a red heart, white pleated midi skirt, white sneakers with pink stripes, bob with a pink heart headband",
       "abhishek": "blush-pink crew sweatshirt with a red heart (matching hers), cream chinos, white sneakers with pink accents",
       "use": "Valentine week days (rose garden, gift shop) - the matching couple look"
+    },
+    "X1": {
+      "vidhi": "red snowflake knit sweater with a green zigzag band, green pleated midi skirt, white sneakers, Santa hat on the bob",
+      "abhishek": "green knit sweater with red and white zigzags and a red tree, dark jeans, red sneakers, Santa hat",
+      "use": "Christmas"
+    },
+    "N1": {
+      "vidhi": "gold sequinned sweetheart midi dress, black block heels, sparkly hair clip",
+      "abhishek": "black velvet blazer with satin peak lapels, white shirt, black bow tie, black trousers, oxfords",
+      "use": "New Year's Eve / New Year, birthday parties"
+    },
+    "F1": {
+      "vidhi": "marigold-yellow bandhani kurti, white palazzo, pink-and-orange dupatta, gold jhumkas, a flower in the bob",
+      "abhishek": "marigold kurta with an orange placket and hem, white churidar, tan juttis",
+      "use": "Lohri, Uttarayan, Sankranti, Baisakhi, Gudi Padwa, Ram Navami, Mahavir Jayanti"
+    },
+    "R1": {
+      "vidhi": "white chikan kurti and palazzo, a dupatta in saffron, white and green, a white flower",
+      "abhishek": "white kurta pyjama with a saffron, white and green stole",
+      "use": "Republic Day"
+    },
+    "H1": {
+      "vidhi": "white kurti and churidar covered in Holi colour splats, gulal on her cheeks",
+      "abhishek": "white kurta pyjama covered in Holi colour splats, gulal on his cheeks",
+      "use": "Holi"
+    },
+    "D1": {
+      "vidhi": "mint anarkali with gold embroidery, sheer gold-edged dupatta, gold jhumkas and bangles",
+      "abhishek": "off-white pathani kurta, mint embroidered waistcoat, white salwar, tan juttis",
+      "use": "Ramzan iftar, Chand Raat, Eid"
     }
   }
 }

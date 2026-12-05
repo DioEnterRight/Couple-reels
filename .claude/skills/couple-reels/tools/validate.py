@@ -25,7 +25,7 @@ import camera  # noqa: E402
 import choreo  # noqa: E402
 DUET_NAMES = set(choreo.DUETS)
 FX_CUES = {"confetti", "fireworks", "petal_shower", "sparkle_burst", "light_sweep", "hearts", "speed_lines", "heart_burst",
-           "rose_rain", "kiss_pop", "love_frame"}
+           "rose_rain", "kiss_pop", "love_frame", "gulal", "tiranga", "snow_burst"}
 CASUAL_WORDS = ["shirt", "jeans", "chinos", "crop top", "top", "trousers", "loafers", "denim", "शर्ट", "जींस"]
 CARDS = {"none", "hook", "question", "cta", "reveal"}
 SPEAKERS = {"narrator", "vidhi", "abhishek"}

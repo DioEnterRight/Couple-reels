@@ -25,8 +25,13 @@ X = {"vidhi": 0.42, "abhishek": -0.42}      # bride on the groom's left = viewer
 #   soft    - portrait look, crowd melts away (emotional close-ups, vows)
 CROWD_FOCUS = {"sharp": 2.5, "natural": 1.0, "soft": 0.25}
 # motions that are directional: which way they point when not mirrored (+1 viewer-right, -1 viewer-left)
+# gestures that lift a hand to the face / chest, by the arm they use (rig sides: Abhishek holds props in "l", Vidhi in
+# "r" - the inner hands). With a prop in that hand the prop would sweep over the face: the hands stay on the prop.
+FACE_ARMS = {"facepalm": "r", "whisper": "r", "salute": "r", "shy_smile": "r", "think": "lr", "eat_popcorn": "lr",
+             "cheeks": "lr", "blow_kiss": "lr", "phone": "lr"}
+PROP_HAND = {"abhishek": "l", "vidhi": "r"}
 TOWARD = {"couple_sway": +1, "high_five": +1, "look_at_partner": -1, "hold": +1, "hold_talk": +1, "offer": +1, "smell": +1,
-          "blow_kiss": +1, "phone": +1}
+          "blow_kiss": +1, "phone": +1, "hold_up": +1, "fly_kite": +1}
 GAZE = {"vidhi": "look_right", "abhishek": "look_left"}     # eyes toward the partner (character's right/left)
 END_CARD_S = 2.5          # trailing end card (wide pull-out); 1.2 s when a `button` gag already carries the card
 END_CARD_BUTTON_S = 1.2
@@ -177,11 +182,18 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
             hold_tl[g].append([tg, None])
             hold_tl[OTHER[g]].append([tg, gives[i][3]])
 
-    def held_motion(mo, prop_name):
-        """idle / talk become the prop's holding motions while the hands are full"""
-        if not prop_name or mo not in ("idle", "talk"):
+    def held_motion(mo, prop_name, who):
+        """idle / talk become the prop's holding motions while the hands are full. A gesture that lifts the prop hand
+        to the face (facepalm with Vidhi's right hand, think...) would sweep the prop over the face, and a raised prop
+        (kite: hold_up) sits over the face unless the arm stays up - the hands stay on the prop, the face acts"""
+        if not prop_name or mo.startswith("duet_"):
             return mo
-        return props[prop_name]["motion"] if mo == "idle" else props[prop_name].get("talk", "hold_talk")
+        pm = props[prop_name]
+        if pm["motion"] == "hold_up" and mo not in ("hold_up", "fly_kite"):
+            return "hold_up"
+        if mo in ("idle", "talk") or PROP_HAND[who] in FACE_ARMS.get(mo, ""):
+            return pm["motion"] if mo == "idle" else pm.get("talk", "hold_talk")
+        return mo
 
     chars = []
     for who in ("abhishek", "vidhi"):
@@ -197,13 +209,13 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
             if b.get("give") == who and mo in ("idle", "talk"):
                 mo = "offer"
             else:
-                mo = held_motion(mo, beat_hold[i][who])
+                mo = held_motion(mo, beat_hold[i][who], who)
             seg = {"start": round(s, 3), "motion": mo}
             if mo in TOWARD and TOWARD[mo] != side:
                 seg["mirror"] = True
             track.append(seg)
             if i in gives and gives[i][1] == who and not b.get("duet"):      # takes it: holds it for the rest of the beat
-                m2 = held_motion("idle", gives[i][3])
+                m2 = held_motion("idle", gives[i][3], who)
                 if mo in ("idle", "talk", "cheeks", "shy_smile"):
                     seg2 = {"start": gives[i][2], "motion": m2}
                     if m2 in TOWARD and TOWARD[m2] != side:

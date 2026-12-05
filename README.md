@@ -24,8 +24,10 @@ Every day 7 reels, taking turns: **shaadi gossip** episodes (the aunty's questio
 emergency, the uncle's one dance step, the late dulha, the photographer...) and **bf/gf** episodes (first message,
 late replies, "ek bite doge?", who says sorry, rapid fire, pahaad ya beach...). Every reel: a hook card in 2 s, a
 punchline, a sweet beat or a dance/reveal, a question for the comments, and the end card
-"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". **525 episodes** + **Valentine's Week** (56 reels, 7-14 Feb 2027,
-`data/episodes/v01..v08`; the regular order pauses that week and runs to 26 Feb 2027): 25 in
+"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". **525 episodes** + **Valentine's Week** (55 reels + 1 spare, 7-14 Feb 2027,
+`data/episodes/v01..v08`; the regular order pauses that week) + a **festival pack** (51 reels on 24 days, 24 Dec 2026 -
+19 Apr 2027: Christmas, New Year, two birthdays, Lohri, Uttarayan, Sankranti, Republic Day, Ramzan, Eid, Holi, Good
+Friday, Easter, Baisakhi... - `data/episodes/f01..f09`, dates and slots in `data/festivals.json`): 25 in
 `tools/content.py` + 500 in `.claude/skills/couple-reels/data/episodes/*.txt`, written in Roman Hinglish; the voice gets
 Devanagari from a checked lexicon (`data/hinglish.txt`, `tools/hinglish.py`). Every episode with its date:
 `content/LIBRARY.md`. The daily job makes a missing day's scripts by itself, so the posting never runs out (after the

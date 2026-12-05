@@ -1,0 +1,211 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "festival:fest_bday_dikshit_party",
+  "post_date": "2027-01-07",
+  "video_id": "2027-01-07-fest_bday_dikshit_party-E1",
+  "title": "Dikshit ke liye cake",
+  "beats": [
+    {
+      "line": "विधि, केक आ गया। दीक्षित के बर्थडे का।",
+      "caption": "Vidhi, cake aa gaya. Dikshit ke birthday ka.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Birthday cake ready!",
+      "set": "party_terrace",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "bday_cake"
+      }
+    },
+    {
+      "line": "कितना सुंदर है! कैंडल्स भी!",
+      "caption": "Kitna sundar hai! Candles bhi!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैंने ख़ुद चुना। तीन दुकान घूमा।",
+      "caption": "Maine khud chuna. Teen dukaan ghooma.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "और कितनी बार चखा?",
+      "caption": "Aur kitni baar chakha?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "दो बार। क्वालिटी चेक।",
+      "caption": "Do baar. Quality check.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "इसीलिए एक कोना ग़ायब है।",
+      "caption": "Isiliye ek kona gayab hai.",
+      "speaker": "vidhi",
+      "shot": "insert",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "insert": "cake",
+      "move": "crash_zoom",
+      "trans": "whip"
+    },
+    {
+      "line": "अब सब मिलके विश करते हैं।",
+      "caption": "Ab sab milke wish karte hain.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "हैप्पी बर्थडे, दीक्षित जैन! ये साल सबसे अच्छा हो।",
+      "caption": "Happy birthday, Dikshit Jain! Ye saal sabse achha ho.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "cheer",
+      "move": "slow_push",
+      "fx": [
+        "confetti"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 3.0
+    },
+    {
+      "line": "दीक्षित को एक विश भेजो। कमेंट करो!",
+      "caption": "Dikshit ko ek wish bhejo. Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Happy Birthday Dikshit",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वैसे कैंडल्स बुझाने का काम भी अभिषेक ने कर दिया।",
+      "caption": "Waise candles bujhane ka kaam bhi Abhishek ne kar diya.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.5,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "N1",
+  "music_mood": "party_night"
+}
