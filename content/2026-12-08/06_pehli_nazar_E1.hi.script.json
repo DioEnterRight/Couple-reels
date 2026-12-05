@@ -12,7 +12,7 @@
       "caption": "Pehli baar mujhe dekha, toh kya socha tha?",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 3.5,
+      "seconds": 3.4,
       "expr": {
         "vidhi": "smile",
         "abhishek": "shy"
@@ -67,7 +67,7 @@
       "caption": "Ab pata hai. Serious hai… par meri hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 6.0,
+      "seconds": 3.6,
       "expr": {
         "abhishek": "love",
         "vidhi": "shy"
@@ -104,7 +104,7 @@
       "caption": "Jodi goals? Save karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 5.4,
+      "seconds": 3.0,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -117,6 +117,28 @@
         "hearts"
       ],
       "min_s": 3.0
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो चाहिए? आपके नाम के साथ! डीएम करो, ऑर्डर।",
+      "caption": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
     }
   ],
   "crowd": {

@@ -12,7 +12,7 @@
       "caption": "Agla trip? Pahaad. Thand, chai, sukoon.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 4.7,
+      "seconds": 4.1,
       "expr": {
         "abhishek": "happy",
         "vidhi": "pout"
@@ -38,7 +38,7 @@
       "caption": "Beach. Dhoop, samundar, photos.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 3.5,
+      "seconds": 3.1,
       "expr": {
         "vidhi": "determined",
         "abhishek": "surprised"
@@ -104,7 +104,7 @@
       "caption": "Tum kya choose karoge? Pahaad ya beach? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 6.5,
+      "seconds": 4.4,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -118,6 +118,28 @@
       ],
       "min_s": 3.0,
       "hold": {
+        "abhishek": null
+      }
+    },
+    {
+      "line": "शादी की वीडियो, आपके नाम के साथ? डीएम करो, ऑर्डर!",
+      "caption": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
         "abhishek": null
       }
     }

@@ -138,6 +138,28 @@
       },
       "move": "slow_push",
       "button": true
+    },
+    {
+      "line": "आपके प्यार की कहानी, आपके नाम के साथ। डीएम करो।",
+      "caption": "Aapke pyaar ki kahani, aapke naam ke saath. DM karo.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "namaste",
+        "vidhi": "namaste"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
     }
   ],
   "crowd": {

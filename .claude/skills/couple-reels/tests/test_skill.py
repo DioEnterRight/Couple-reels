@@ -367,12 +367,13 @@ def every_set_renders_in_3d():
 
 @test
 def retime_button_and_reaction_cut():
-    """dead air is cut after the voice, punchlines cut to the listener, the end card rides on the button gag"""
+    """dead air is cut after the voice, punchlines cut to the listener, the button gag follows the CTA and the spoken
+    order pitch closes the reel with the end card on it"""
     import numpy as np
     import content
     import retime
     s = content.build("sorry", datetime.date(2026, 12, 10), 2)
-    assert s["beats"][-1].get("button") and s["beats"][-2].get("card") == "cta"
+    assert s["beats"][-1].get("card") == "pitch" and s["beats"][-2].get("button") and s["beats"][-3].get("card") == "cta"
     assert any(b.get("react") for b in s["beats"])
     sr, words, t = 8000, [], 0.0
     for i, b in enumerate(s["beats"]):           # fake voice: every line is 60% of its generous beat
@@ -384,14 +385,14 @@ def retime_button_and_reaction_cut():
     for i, b in enumerate(s2["beats"]):          # a breath after each line; react beats keep room for the listener
         st = sum(after[:i])
         gap = st + after[i] - w2[i]["end"]
-        assert gap >= 0.29 and (gap <= 1.1 or b.get("min_s") or b.get("react") or b.get("card") == "cta"), (i, gap)
+        assert gap >= 0.29 and (gap <= 1.1 or b.get("min_s") or b.get("react") or b.get("card") in ("cta", "pitch")), (i, gap)
     assert abs(len(a2) / sr - (sum(after) + make_plan.end_card_s(s2))) < 0.01
     p = make_plan.build(s2, w2, fixed=True)
     assert any(sh.get("react") for sh in p["shots"])
     for a_, b_ in zip(p["shots"], p["shots"][1:]):
         assert abs(a_["end"] - b_["start"]) < 1e-6
     end = [o for o in p["overlays"] if o["kind"] == "end_card"][0]
-    assert end["start"] < sum(after) - after[-1] + 0.5 and 25 <= p["seconds"] <= 45
+    assert abs(end["start"] - (sum(after) - after[-1] + 0.15)) < 0.01 and 25 <= p["seconds"] <= 50
 
 
 @test
@@ -571,7 +572,9 @@ def festival_looks_sets_and_props():
         assert name in props, name
     p = make_plan.build(content.build("fest_uttarayan_kaipoche", datetime.date(2027, 1, 14), 4), fixed=True)
     for c in p["characters"]:                     # a held kite stays up (lower, it sits over the face), facepalm too
-        assert all(t["motion"] in ("idle", "hold_up", "fly_kite") or t["motion"].startswith("duet_") for t in c["track"]), c["track"]
+        free = next((t0 for t0, pr in c.get("hold", []) if pr is None), 1e9)      # the order pitch frees the hands
+        assert all(t["motion"] in ("idle", "hold_up", "fly_kite") or t["motion"].startswith("duet_")
+                   for t in c["track"] if t["start"] < free - 0.3), c["track"]
     for o in content.load("festivals")["occasions"]:
         d = datetime.date.fromisoformat(o["date"])
         for k in o["episodes"]:
@@ -856,6 +859,47 @@ def wide_world_pack():
         for b in sc["beats"]:
             assert not b.get("duet") and "hearts" not in (b.get("fx") or []) and b.get("trans") != "whip", e["key"]
             assert not set((b.get("motion") or {}).values()) & set(content.LOUD_MOVES), e["key"]
+
+
+@test
+def order_pitch_closes_every_reel():
+    """Dec 2026 (owner): every reel ends with the order pitch - one of them SAYS it to the viewer (pointing at the lens,
+    hands free) while the card shows "Apni shaadi ki aisi video chahiye? / Aapke naam ke saath! / DM "ORDER"
+    @FlatFrameDocs / Custom videos for your wedding or with your names" at the bottom (faces free, no subtitle on it);
+    quiet days and the mandir get the soft line with folded hands; the voice is Devanagari, the card Roman"""
+    import content
+    import finish
+    brand = load("brand")
+    assert brand["end_card"] == ["Apni shaadi ki aisi video chahiye?", "Aapke naam ke saath!", 'DM "ORDER" @FlatFrameDocs',
+                                 "Custom videos for your wedding or with your names"]
+    speakers = set()
+    for key, day in (("sorry", datetime.date(2026, 12, 10)), ("world_cricket_first_ball", content.WORLD_FROM),
+                     ("val_rose_kickoff", datetime.date(2027, 2, 7)), ("fest_good_friday", datetime.date(2027, 3, 26))):
+        if key not in content.EPISODES:
+            continue
+        s = content.build(key, day, 1)
+        last = s["beats"][-1]
+        assert last["card"] == "pitch" and sum(b.get("card") == "pitch" for b in s["beats"]) == 1, key
+        assert not validate.LATIN.search(last["line"]) and "DM" in last["caption"], last
+        assert last["hold"] == {"vidhi": None, "abhishek": None}
+        speakers.add(last["speaker"])
+        assert script_rc(s)[0] == 0, (key, script_rc(s)[1])
+        p = make_plan.build(s, fixed=True)
+        end = [o for o in p["overlays"] if o["kind"] == "end_card"][0]
+        caps = [o for o in p["overlays"] if o["kind"] == "caption"]
+        assert end["lines"] == brand["end_card"] and end["style"] and caps[-1]["end"] <= end["start"], key
+        assert p["seconds"] - end["start"] > 2.5, key                   # the card stays up through the pitch
+    gentle = content.build("world_mandir_aarti", content.WORLD_FROM, 1)["beats"][-1]
+    assert set(gentle["motion"].values()) == {"namaste"} and "shaadi" not in gentle["caption"].lower()
+    lines = [x["rom"] for x in brand["pitch"]["lines"]]
+    assert all("DM" in x for x in lines) and {x["who"] for x in brand["pitch"]["lines"]} == {"vidhi", "abhishek"}
+    keys = [k for k in content.ORDER[:60]]
+    who = {content.build(k, datetime.date(2026, 12, 20), 1)["beats"][-1]["speaker"] for k in keys}
+    assert who == {"vidhi", "abhishek"}                                 # both say it, reel by reel
+    img = finish.draw_overlay({"lang": "hi", "screen_script": "roman"},
+                              {"kind": "end_card", "lines": brand["end_card"], "style": brand["end_card_style"]}, 1080, 1920)
+    box = img.getbbox()
+    assert box[1] > 1920 * 0.45, "the pitch card sits low - the faces stay free"
 
 
 @test

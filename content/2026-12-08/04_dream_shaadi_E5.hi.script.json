@@ -85,7 +85,7 @@
       "caption": "Aur main aisi dikhungi.",
       "speaker": "vidhi",
       "shot": "low_hero",
-      "seconds": 4.8,
+      "seconds": 3.6,
       "expr": {
         "vidhi": "love",
         "abhishek": "surprised"
@@ -108,7 +108,7 @@
       "caption": "…Teen sau kam hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 3.8,
+      "seconds": 2.6,
       "expr": {
         "abhishek": "love",
         "vidhi": "shy"
@@ -129,7 +129,7 @@
       "caption": "Tumhari dream shaadi mein kitne log? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 5.5,
+      "seconds": 4.3,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -142,6 +142,28 @@
         "fireworks"
       ],
       "min_s": 3.0
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
     }
   ],
   "crowd": {

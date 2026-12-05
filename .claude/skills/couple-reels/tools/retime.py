@@ -41,7 +41,7 @@ def retime(script, words, audio, sr):
         ws = [w for w in words if w.get("beat") == i]
         keep = max(FLOOR, float(b.get("min_s", 0)))
         if ws:
-            tail = CTA_TAIL if b.get("card") == "cta" else BUTTON_TAIL if b.get("button") else TAIL
+            tail = CTA_TAIL if b.get("card") in ("cta", "pitch") else BUTTON_TAIL if b.get("button") else TAIL
             if b.get("react"):
                 tail += REACT
             need = ws[-1]["end"] - s0 + tail

@@ -183,7 +183,7 @@ def inline_tags(cfg, beats):
         tag = it.get("speaker", {}).get(expr)
         if isinstance(tag, dict):
             tag = tag.get(who)
-        if not tag or b.get("card") == "cta" or n >= it.get("max_per_reel", 3) or b.get("_quiet"):
+        if not tag or b.get("card") in ("cta", "pitch") or n >= it.get("max_per_reel", 3) or b.get("_quiet"):
             continue
         out[i] = "[%s]" % tag if square else "<%s>" % tag
         n += 1
@@ -204,7 +204,7 @@ def conversation(cfg, beats, cache_dir):
         who = b.get("speaker", "narrator")
         expr = (b.get("expr") or {}).get(who, "smile")
         mood = cfg["styles"].get(expr, cfg["styles"]["smile"])
-        if b.get("card") == "cta":
+        if b.get("card") in ("cta", "pitch"):
             mood += ", " + cfg.get("cta_style", "")
         notes.append("  turn %d (%s): %s" % (i + 1, NAMES[who], mood.strip(", ")))
         turns.append("%s: %s%s" % (NAMES[who], (b["_vtag"] + " ") if b.get("_vtag") else "", b["line"]))
@@ -469,7 +469,7 @@ def main(argv):
             who = b.get("speaker", "narrator")
             voice = cfg["voices"].get(who, cfg["voices"]["narrator"])
             expr = (b.get("expr") or {}).get(who, "smile")
-            extra = cfg.get("cta_style", "") if b.get("card") == "cta" else ""
+            extra = cfg.get("cta_style", "") if b.get("card") in ("cta", "pitch") else ""
             room = sec - lead - TAIL
             style = direction(cfg, who, expr, extra)
             if takes is not None:

@@ -51,6 +51,8 @@
   scene; tested against a mock of the API (Google is not reachable from the build sandbox)
 - ✅ Offline fallback Kokoro (used for the sample reels) · 🟡 edge-tts fallback
 - ✅ Roman-Hinglish subtitles on every line, hook / reveal / CTA cards, page end card, -14 LUFS, spec check
+- ✅ Order pitch on every reel (Dec 2026): spoken by Vidhi or Abhishek + the "DM ORDER" card (`data/brand.json`)
+- ⏳ Answer the DMs that say ORDER (price list, delivery time, samples) - say if you want an auto-reply or an order tool
 
 ## Posting
 - ✅ `tools/post_instagram.py` + `.github/workflows/post.yml`: 7 posts a day, 09:01-19:31 IST (each run the next

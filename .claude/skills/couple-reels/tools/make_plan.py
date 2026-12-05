@@ -39,10 +39,13 @@ TOWARD = {"couple_sway": +1, "high_five": +1, "look_at_partner": -1, "hold": +1,
 GAZE = {"vidhi": "look_right", "abhishek": "look_left"}     # eyes toward the partner (character's right/left)
 END_CARD_S = 2.5          # trailing end card (wide pull-out); 1.2 s when a `button` gag already carries the card
 END_CARD_BUTTON_S = 1.2
+END_CARD_PITCH_S = 1.2    # the spoken order pitch (card "pitch", content.pitch) already carries the end card
 OTHER = {"vidhi": "abhishek", "abhishek": "vidhi"}
 
 
 def end_card_s(script):
+    if any(b.get("card") == "pitch" for b in script["beats"]):
+        return END_CARD_PITCH_S
     return END_CARD_BUTTON_S if any(b.get("button") for b in script["beats"]) else END_CARD_S
 
 
@@ -187,6 +190,8 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         for who_, pr in (b.get("hold") or {}).items():
             if pr is not None and pr not in props:
                 raise PlanError("beat %d: %s holds %r, not in data/props.json" % (i + 1, who_, pr))
+            if pr == cur_hold[who_]:                     # no change (the pitch frees hands that may be empty)
+                continue
             cur_hold[who_] = pr
             hold_tl[who_].append([round(s0, 3), pr])
         beat_hold.append(dict(cur_hold))
@@ -322,14 +327,16 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         st, en_ = round(times[i][0] + (0.05 if k == "hook" else 0.2), 3), round(times[i][1], 3)
         if k in ("hook", "question", "cta", "reveal"):
             overlays.append({"kind": k, "start": st, "end": en_, "text": b.get("card_text") or script["title"]})
-        elif k not in (None, "none"):
-            raise PlanError("beat %d card %r: cards are hook / question / reveal / cta" % (i + 1, k))
-        if captions and b.get("caption"):
+        elif k not in (None, "none", "pitch"):
+            raise PlanError("beat %d card %r: cards are hook / question / reveal / cta / pitch" % (i + 1, k))
+        if captions and b.get("caption") and k != "pitch":          # the pitch: the end card shows it, no subtitle
             overlays.append({"kind": "caption", "start": round(times[i][0], 3), "end": round(times[i][1], 3),
                              "text": b["caption"]})
+    pi = next((i for i, b in enumerate(script["beats"]) if b.get("card") == "pitch"), None)
     bi = next((i for i, b in enumerate(script["beats"]) if b.get("button")), None)
-    overlays.append({"kind": "end_card", "start": round((times[bi][0] + 0.3) if bi is not None else (times[-1][1] + 0.2), 3), "end": seconds,
-                     "lines": brand["end_card_hi" if dev else "end_card"]})
+    start = (times[pi][0] + 0.15) if pi is not None else (times[bi][0] + 0.3) if bi is not None else (times[-1][1] + 0.2)
+    overlays.append({"kind": "end_card", "start": round(start, 3), "end": seconds,
+                     "lines": brand["end_card_hi" if dev else "end_card"], "style": brand.get("end_card_style", [])})
 
     crowd = script.get("crowd", {})
     for k, (key, kind) in enumerate(dict.fromkeys(beat_sets)):

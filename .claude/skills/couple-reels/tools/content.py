@@ -25,6 +25,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load, write_json  # noqa: E402
+import hinglish  # noqa: E402
 
 START = dt.date(2026, 12, 4)
 # reels a day, from a date on. A change never skips or repeats an episode: the posting order runs on from where the
@@ -65,6 +66,19 @@ def btn(who, rom, dev, ex="laugh", ox="smile", **kw):
     kw.setdefault("m", "talk")
     kw.setdefault("o", "laugh_bounce")
     return S(who, rom, dev, ex, ox, tag="button", button=True, lo=1.8, **kw)
+
+
+def pitch(video_id, gentle=False):
+    """the order pitch that closes EVERY reel (data/brand.json pitch): one of them says it to the viewer, pointing at
+    the lens, hands free; the end card with the DM line is on screen from this beat. Quiet / devotional reels get a
+    soft line with folded hands."""
+    cfg = load("brand")["pitch"]
+    opts = cfg["gentle" if gentle else "lines"]
+    p = opts[int(hashlib.md5(("pitch-" + video_id).encode()).hexdigest(), 16) % len(opts)]
+    m, o = ("namaste", "namaste") if gentle else ("point_cam", "idle")
+    b = S(p["who"], p["rom"], hinglish.to_dev(p["rom"]), "happy", "smile", m=m, o=o, tag="pitch", lo=2.6, card="pitch",
+          hold={"vidhi": None, "abhishek": None})
+    return b
 
 
 def ev_set(e, k=0):
@@ -561,6 +575,9 @@ def direct(raw, first_set):
             b.setdefault("crowd_focus", "soft")
             b.setdefault("fx", ["hearts"])
             lo = max(lo, 2.6)
+        elif tag == "pitch":
+            b.setdefault("shot", "two_shot")
+            b.setdefault("move", "slow_push")
         elif tag == "button":
             b.setdefault("shot", "two_shot")
             b.setdefault("move", "slow_push")
@@ -593,8 +610,9 @@ def direct(raw, first_set):
 def finalize(beats):
     """the voice-fit window (retime.py cuts the dead air after the voice exists): 25 s minimum incl. the end card"""
     total = sum(b["seconds"] for b in beats)
-    lo_total = 25.2 - (1.2 if any(b.get("button") for b in beats) else 2.5)
-    if total > 41.5:
+    end_s = 1.2 if any(b.get("button") or b.get("card") == "pitch" for b in beats) else 2.5
+    lo_total = 25.2 - end_s
+    if total > 49.7 - end_s:                         # story <= 45 s + the ~4 s order pitch
         raise ValueError("%.1f s of beats: too long for a 45 s reel - cut a line" % total)
     if total < lo_total:      # give the time to the sweet / reveal / dance / CTA beats, not to the jokes
         need = lo_total - total
@@ -686,6 +704,12 @@ def build(key, day, k=1):
     occ = OCCASION.get(key)
     if not (occ and occ.get("music") == "reflective"):
         auto_props(raw, first)
+    quiet = bool(occ and occ.get("music") == "reflective")
+    last_set = first
+    for b in raw:
+        last_set = b.get("set") or last_set
+    sacred = last_set in SACRED_SETS
+    raw.append(pitch("%s-%s-%d" % (day.isoformat(), key, k), gentle=quiet or sacred))
     beats = finalize(direct(raw, first))
     last = first
     for b in beats:

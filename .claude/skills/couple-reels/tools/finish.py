@@ -9,7 +9,7 @@
   -> a silent track (platforms expect one). Use only original or licensed music.
 - One picture, two languages: plans built with make_plan.py --fixed-timing share the frames; this tool checks the
   frame count against the plan, so a mismatched pair fails instead of drifting.
-- Output is checked with ffprobe: 1080x1920, 30 fps, 25-45 s. Exit 2 on any failure.
+- Output is checked with ffprobe: 1080x1920, 30 fps, 25-50 s (story + the spoken order pitch). Exit 2 on any failure.
 """
 import argparse
 import glob
@@ -73,6 +73,76 @@ def text_block(img, lines_fonts, cx, top, max_w, fill=(255, 255, 255), stroke=6,
     return y
 
 
+def icon(kind, h):
+    """small drawn icons for the end card (no emoji font needed on the render machine): a ring, an envelope"""
+    s = 4                                                   # drawn big, scaled down: smooth edges
+    H_ = h * s
+    im = Image.new("RGBA", (int(H_ * 1.15), H_), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    w = im.width
+    if kind == "ring":
+        r = H_ * 0.30
+        cx, cy = w / 2, H_ * 0.62
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=INK + (255,), width=int(H_ * 0.16))
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=GOLD + (255,), width=int(H_ * 0.10))
+        g = [(cx, H_ * 0.06), (cx + H_ * 0.17, H_ * 0.22), (cx, H_ * 0.40), (cx - H_ * 0.17, H_ * 0.22)]
+        d.polygon(g, fill=(190, 235, 255, 255), outline=INK + (255,), width=int(H_ * 0.035))
+        d.line([g[1], g[3]], fill=INK + (255,), width=int(H_ * 0.025))
+    elif kind == "mail":
+        x0, y0, x1, y1 = w * 0.06, H_ * 0.22, w * 0.94, H_ * 0.86
+        d.rounded_rectangle([x0, y0, x1, y1], int(H_ * 0.08), fill=(255, 255, 255, 255), outline=INK + (255,), width=int(H_ * 0.06))
+        d.line([(x0 + H_ * 0.05, y0 + H_ * 0.05), ((x0 + x1) / 2, (y0 + y1) / 2 + H_ * 0.04), (x1 - H_ * 0.05, y0 + H_ * 0.05)],
+               fill=(230, 57, 70, 255), width=int(H_ * 0.07), joint="curve")
+    return im.resize((max(1, w // s), max(1, h)), Image.LANCZOS)
+
+
+COLORS = {"gold": (255, 214, 63), "soft": (236, 226, 238), "white": (255, 255, 255)}
+
+
+def end_card_block(img, plan, lines, styles, cx, bottom, max_w):
+    """the order pitch card: one row per line (size / colour / bold / an icon before or after), on a dark gold-edged
+    panel at the BOTTOM of the safe zone - the faces stay free while one of them says the pitch (no subtitle then)"""
+    d = ImageDraw.Draw(img)
+    rows = []                                   # (text, font, fill, stroke, icon_before, icon_after)
+    for i, text in enumerate(lines):
+        st = styles[i] if i < len(styles) else {}
+        size = st.get("size", 60 if i == 0 else 40)
+        fnt = font(plan, size, st.get("bold", True))
+        fill = COLORS.get(st.get("color", "white"), COLORS["white"])
+        stroke = 5 if size >= 44 else 3
+        pre, post = st.get("icon_before"), st.get("icon_after")
+        room = max_w - (size * 1.25 if pre else 0) - (size * 1.25 if post else 0)
+        parts = wrap(d, text, fnt, room)
+        for j, ln in enumerate(parts):
+            rows.append((ln, fnt, fill, stroke, pre if j == 0 else None, post if j == len(parts) - 1 else None, size))
+    gap, pad = 14, 34
+    meas = []
+    for ln, fnt, fill, stroke, pre, post, size in rows:
+        box = d.textbbox((0, 0), ln, font=fnt, stroke_width=stroke)
+        ic = int(size * 1.0)
+        tw = (box[2] - box[0]) + (ic * 1.15 + 12 if pre else 0) + (ic * 1.15 + 12 if post else 0)
+        meas.append((box, tw, max(box[3] - box[1], ic if (pre or post) else 0), ic))
+    h = sum(m[2] for m in meas) + gap * (len(rows) - 1)
+    w = max(m[1] for m in meas)
+    top = bottom - pad - h
+    d.rounded_rectangle([cx - w / 2 - pad, top - pad, cx + w / 2 + pad, top + h + pad], 36, fill=(20, 12, 18, 190),
+                        outline=GOLD + (255,), width=5)
+    y = top
+    for (ln, fnt, fill, stroke, pre, post, size), (box, tw, hh, ic) in zip(rows, meas):
+        x = cx - tw / 2
+        th = box[3] - box[1]
+        if pre:
+            im = icon(pre, ic)
+            img.alpha_composite(im, (int(x), int(y + (hh - ic) / 2)))
+            x += im.width + 12
+        d.text((x - box[0], y + (hh - th) / 2 - box[1]), ln, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=INK)
+        x += box[2] - box[0] + 12
+        if post:
+            img.alpha_composite(icon(post, ic), (int(x), int(y + (hh - ic) / 2)))
+        y += hh + gap
+    return y
+
+
 def draw_overlay(plan, o, W, H):
     sz = load("render")["safe_zone"]
     x0, x1 = sz["x"][0] * W, sz["x"][1] * W
@@ -91,9 +161,12 @@ def draw_overlay(plan, o, W, H):
         top = y1 - 70 - n * (hh[3] - hh[1]) - 12 * (n - 1)
         text_block(img, [(o["text"], fnt)], cx, top, max_w - 60, stroke=6, gap=12, panel=((12, 8, 14, 120), None))
     elif k == "end_card":
-        f1, f2 = font(plan, 60), font(plan, 40, False)
-        text_block(img, [(o["lines"][0], f1)] + [(t, f2) for t in o["lines"][1:]], cx, y0 + 10, max_w,
-                   fill=(255, 255, 255), stroke=5, gap=16, panel=((20, 12, 18, 170), GOLD + (255,)))
+        if o.get("style"):                   # the order pitch card (data/brand.json end_card_style)
+            end_card_block(img, plan, o["lines"], o["style"], cx, y1 - 30, max_w)
+        else:
+            f1, f2 = font(plan, 60), font(plan, 40, False)
+            text_block(img, [(o["lines"][0], f1)] + [(t, f2) for t in o["lines"][1:]], cx, y0 + 10, max_w,
+                       fill=(255, 255, 255), stroke=5, gap=16, panel=((20, 12, 18, 170), GOLD + (255,)))
     elif k in ("hook", "question"):          # the scroll-stopper: big, bold, at the very top of the safe zone (above the heads)
         text_block(img, [(o["text"], font(plan, 90))], cx, y0 + 10, max_w, fill=(255, 214, 63) if k == "hook" else (255, 255, 255), stroke=10, gap=8)
     elif k == "reveal":

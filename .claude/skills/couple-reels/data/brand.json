@@ -1,17 +1,69 @@
 {
-  "_doc": "The Instagram page and the couple. The end card of every reel shows end_card (Roman) - change the handle here.",
+  "_doc": "The Instagram page and the couple. Every reel ends on the order pitch: one character SAYS a pitch line (pitch.lines, picked per reel) while end_card shows on screen (end_card_style: size / colour / icon per line). Change the handle or the wording here.",
   "page": "@FlatFrameDocs",
   "couple": "Abhishek & Vidhi",
   "end_card": [
-    "Abhishek & Vidhi",
-    "Aur kahaniyan? Follow karo",
-    "@FlatFrameDocs"
+    "Apni shaadi ki aisi video chahiye?",
+    "Aapke naam ke saath!",
+    "DM \"ORDER\" @FlatFrameDocs",
+    "Custom videos for your wedding or with your names"
+  ],
+  "end_card_style": [
+    {
+      "size": 54,
+      "icon_after": "ring"
+    },
+    {
+      "size": 56,
+      "color": "gold"
+    },
+    {
+      "size": 48,
+      "icon_before": "mail"
+    },
+    {
+      "size": 30,
+      "bold": false,
+      "color": "soft"
+    }
   ],
   "end_card_hi": [
-    "अभिषेक और विधि",
-    "और कहानियाँ? फ़ॉलो करो",
-    "@FlatFrameDocs"
+    "अपनी शादी की ऐसी वीडियो चाहिए?",
+    "आपके नाम के साथ!",
+    "DM \"ORDER\" @FlatFrameDocs",
+    "Custom videos for your wedding or with your names"
   ],
+  "pitch": {
+    "_doc": "the spoken order pitch at the end of EVERY reel (owner, Dec 2026): one line, said to the viewer, picked per reel from `lines` (who says it + the Roman Hinglish line; the voice gets Devanagari from the lexicon). Quiet / devotional reels (Good Friday, the home mandir) use the softer `gentle` lines.",
+    "lines": [
+      {
+        "who": "vidhi",
+        "rom": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER."
+      },
+      {
+        "who": "abhishek",
+        "rom": "Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!"
+      },
+      {
+        "who": "vidhi",
+        "rom": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!"
+      },
+      {
+        "who": "abhishek",
+        "rom": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!"
+      }
+    ],
+    "gentle": [
+      {
+        "who": "vidhi",
+        "rom": "Apni kahani bhi aisi video mein, aapke naam ke saath. DM karo."
+      },
+      {
+        "who": "abhishek",
+        "rom": "Aapke pyaar ki kahani, aapke naam ke saath. DM karo."
+      }
+    ]
+  },
   "hashtags": [
     "#AbhishekVidhi",
     "#FlatFrameDocs",

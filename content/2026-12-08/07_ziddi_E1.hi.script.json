@@ -12,7 +12,7 @@
       "caption": "Hum dono mein zyada ziddi kaun hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 3.7,
+      "seconds": 3.1,
       "expr": {
         "abhishek": "teasing",
         "vidhi": "pout"
@@ -35,7 +35,7 @@
       "caption": "Tum.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 2.1,
+      "seconds": 1.5,
       "expr": {
         "vidhi": "determined",
         "abhishek": "surprised"
@@ -51,7 +51,7 @@
       "caption": "Nahi, tum.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
-      "seconds": 2.2,
+      "seconds": 1.6,
       "expr": {
         "abhishek": "determined",
         "vidhi": "pout"
@@ -67,7 +67,7 @@
       "caption": "Tum!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 2.1,
+      "seconds": 1.5,
       "expr": {
         "vidhi": "pout",
         "abhishek": "determined"
@@ -85,7 +85,7 @@
       "caption": "Theek hai… main.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
-      "seconds": 2.4,
+      "seconds": 1.8,
       "expr": {
         "abhishek": "shy",
         "vidhi": "proud"
@@ -101,7 +101,7 @@
       "caption": "Dekha? Main jeet gayi. Kyunki main ziddi hoon.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
-      "seconds": 3.7,
+      "seconds": 3.6,
       "expr": {
         "vidhi": "laugh",
         "abhishek": "laugh"
@@ -119,7 +119,7 @@
       "caption": "Tumhari jodi mein ziddi kaun? Comment karo!",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 6.5,
+      "seconds": 5.6,
       "expr": {
         "abhishek": "happy",
         "vidhi": "love"
@@ -132,6 +132,28 @@
         "confetti"
       ],
       "min_s": 3.0
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
     }
   ],
   "crowd": {

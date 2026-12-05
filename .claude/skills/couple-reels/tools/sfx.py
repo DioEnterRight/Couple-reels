@@ -607,6 +607,8 @@ def plan_events(plan, script, words, cfg):
             ev.append((o["start"] + 0.05, "ding2" if k == "question" else "ding", -14, 0.0))
         elif k == "cta":
             ev.append((o["start"], "pop", -12, 0.0))
+        elif k == "end_card":                                 # the order pitch card lands with a soft chime
+            ev.append((o["start"], "chime" if gentle else "sparkle", -15, 0.0))
         elif k in ("reveal", "info"):
             ev.append((o["start"], "sparkle", -14, 0.0))
     fxmap = cfg["fx"]

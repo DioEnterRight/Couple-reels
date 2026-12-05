@@ -23,8 +23,10 @@ license, no copyright claims. Turn it off: `data/music.json` `"enabled": false`.
 Every day 7 reels, taking turns: **shaadi gossip** episodes (the aunty's question, "khana kab khulega?", the same-lehenga
 emergency, the uncle's one dance step, the late dulha, the photographer...) and **bf/gf** episodes (first message,
 late replies, "ek bite doge?", who says sorry, rapid fire, pahaad ya beach...). Every reel: a hook card in 2 s, a
-punchline, a sweet beat or a dance/reveal, a question for the comments, and the end card
-"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". **525 episodes** + **Valentine's Week** (55 reels + 1 spare, 7-14 Feb 2027,
+punchline, a sweet beat or a dance/reveal, a question for the comments, and then the **order pitch**: Vidhi or
+Abhishek says it to the viewer ("Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.") while the
+card shows "Apni shaadi ki aisi video chahiye? · Aapke naam ke saath! · DM "ORDER" @FlatFrameDocs · Custom videos for
+your wedding or with your names" (wording in `data/brand.json`; quiet days and the mandir get a soft line). **525 episodes** + **Valentine's Week** (55 reels + 1 spare, 7-14 Feb 2027,
 `data/episodes/v01..v08`; the regular order pauses that week) + a **festival pack** (51 reels on 24 days, 24 Dec 2026 -
 19 Apr 2027: Christmas, New Year, two birthdays, Lohri, Uttarayan, Sankranti, Republic Day, Ramzan, Eid, Holi, Good
 Friday, Easter, Baisakhi... - `data/episodes/f01..f09`, dates and slots in `data/festivals.json`): 25 in

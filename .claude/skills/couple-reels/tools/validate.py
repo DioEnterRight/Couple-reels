@@ -27,7 +27,7 @@ DUET_NAMES = set(choreo.DUETS)
 FX_CUES = {"confetti", "fireworks", "petal_shower", "sparkle_burst", "light_sweep", "hearts", "speed_lines", "heart_burst",
            "rose_rain", "kiss_pop", "love_frame", "gulal", "tiranga", "snow_burst"}
 CASUAL_WORDS = ["shirt", "jeans", "chinos", "crop top", "top", "trousers", "loafers", "denim", "शर्ट", "जींस"]
-CARDS = {"none", "hook", "question", "cta", "reveal"}
+CARDS = {"none", "hook", "question", "cta", "reveal", "pitch"}
 SPEAKERS = {"narrator", "vidhi", "abhishek"}
 LOCK_KEYS = {"outfit", "outfits", "costume", "costumes", "clothes", "wardrobe", "dress"}
 OUTFIT_WORDS = ["tracksuit", "track suit", "co-ord", "athleisure", "sneakers", "lehenga", "blouse", "dupatta", "tassel",
@@ -115,8 +115,9 @@ def check_script(path):
     if not s.get("title"):
         r.err("title missing")
     beats = s.get("beats") or []
-    if not 4 <= len(beats) <= 14:
-        r.err("%d beats; use 4-14 for a 25-45 s video" % len(beats))
+    n_story = len(beats) - (1 if beats and beats[-1].get("card") == "pitch" else 0)
+    if not 4 <= n_story <= 14:
+        r.err("%d beats; use 4-14 for a 25-45 s video (plus the order pitch)" % n_story)
     sets = load("sets")
     allowed_sets = set(sets["look_sets"][s["outfit"]]) | set(sets["casual_sets"])
     look = s.get("look")
@@ -222,13 +223,18 @@ def check_script(path):
         r.warn("Vidhi is never named")
     if not any(w in (s.get("title", "") + " ".join(b.get("line", "") for b in beats)).lower() for w in ("abhishek", "अभिषेक")):
         r.warn("Abhishek is never named")
-    btn = [i for i, b in enumerate(beats, 1) if b.get("button")]
-    if btn and (btn != [len(beats)] or len(beats) < 2 or beats[-2].get("card") != "cta"):
-        r.err("a button beat must be the LAST beat, right after the CTA beat")
-    end_s = 1.2 if btn else 2.5
+    pit = [i for i, b in enumerate(beats, 1) if b.get("card") == "pitch"]
+    if pit and pit != [len(beats)]:
+        r.err("the order pitch (card pitch) must be the LAST beat, and only one")
+    body = beats[:-1] if pit else beats                  # the story before the pitch
+    btn = [i for i, b in enumerate(body, 1) if b.get("button")]
+    if btn and (btn != [len(body)] or len(body) < 2 or body[-2].get("card") != "cta"):
+        r.err("a button beat must be the last story beat, right after the CTA beat")
+    end_s = 1.2 if (btn or pit) else 2.5
     est = total + end_s
-    if not 25 <= est <= 45:
-        r.err("estimated length %.1f s (beats %.1f + %.1f s end card) is outside 25-45 s" % (est, total, end_s))
+    hi = 50 if pit else 45                               # the spoken order pitch adds its ~4 s after the story
+    if not 25 <= est <= hi:
+        r.err("estimated length %.1f s (beats %.1f + %.1f s end card) is outside 25-%d s" % (est, total, end_s, hi))
     return r.done("script")
 
 

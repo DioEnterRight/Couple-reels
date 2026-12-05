@@ -104,7 +104,7 @@
       "caption": "Chalo, dono uncle-aunty dance karte hain!",
       "speaker": "abhishek",
       "shot": "wide",
-      "seconds": 4.0,
+      "seconds": 3.4,
       "expr": {
         "abhishek": "excited",
         "vidhi": "laugh"
@@ -122,7 +122,7 @@
       "caption": "Us uncle ko tag karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 3.6,
+      "seconds": 3.0,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -135,6 +135,28 @@
         "sparkle_burst"
       ],
       "min_s": 3.0
+    },
+    {
+      "line": "आपके नाम के साथ ऐसी वीडियो चाहिए? हमें डीएम करो, ऑर्डर!",
+      "caption": "Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
     }
   ],
   "crowd": {

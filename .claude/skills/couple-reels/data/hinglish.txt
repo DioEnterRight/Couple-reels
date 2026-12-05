@@ -3382,3 +3382,6 @@ wicket विकेट
 work वर्क
 zameen ज़मीन
 zimmedari ज़िम्मेदारी
+# --- batch pitch (order DM line) ---
+dm डीएम
+banwani बनवानी
