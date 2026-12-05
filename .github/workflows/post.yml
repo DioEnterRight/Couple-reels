@@ -26,6 +26,7 @@ permissions:
 concurrency: {group: instagram-post, cancel-in-progress: false}
 env:
   T: .claude/skills/couple-reels/tools
+  POST_FROM: "2026-12-06"           # owner, 6 Dec 2026: forget 5 Dec - nothing from before this day is ever posted
 jobs:
   post:
     if: vars.IG_AUTOPOST != 'off'
@@ -48,7 +49,13 @@ jobs:
               DAY=$(TZ=Asia/Kolkata date -d yesterday +%F)
             fi
           fi
+          if [[ "$DAY" < "$POST_FROM" ]]; then
+            echo "::notice::$DAY is before $POST_FROM - not posted (owner's choice)"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
+          if [ -z "$ASSETS" ] && [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" != "$(TZ=Asia/Kolkata date +%F)" ]; then
+            echo "::notice::nothing left from $DAY"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           if [ -z "$ASSETS" ]; then                      # the day's render has not happened (late / dropped schedule)
             if [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" = "$(TZ=Asia/Kolkata date +%F)" ]; then
               RUNNING=$(gh run list --workflow daily.yml --limit 5 --json status -q '[.[] | select(.status != "completed")] | length' || echo 0)
