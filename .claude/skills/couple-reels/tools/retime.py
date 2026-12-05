@@ -15,7 +15,6 @@ import os
 import sys
 
 import numpy as np
-import soundfile as sf
 
 T = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, T)
@@ -91,6 +90,7 @@ def main(argv):
     if len(argv) < 2:
         print(__doc__)
         return 2
+    import soundfile as sf                        # only the CLI touches audio files (the core is plain numpy)
     script, work = read_json(argv[0]), argv[1]
     words = read_json(os.path.join(work, "words.json"))
     audio, sr = sf.read(os.path.join(work, "voice.wav"), always_2d=True)
