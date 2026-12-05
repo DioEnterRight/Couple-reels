@@ -23,10 +23,11 @@ Uses Facebook Login: the MP4 is uploaded straight from GitHub to Meta.
    `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management`
    → Generate → allow your Page and Instagram account.
 5. Make it long-lived: open the token in **Access Token Debugger** → *Extend Access Token* → copy the new token.
-6. In Graph API Explorer, with that long-lived token, run `me/accounts` → copy your Page's **`access_token`**
-   (a Page token made from a long-lived user token does not expire) and the Page **`id`**.
-7. Run `<PAGE_ID>?fields=instagram_business_account` → the number in `instagram_business_account.id` is **`IG_USER_ID`**.
-8. Save the Page token as **`IG_ACCESS_TOKEN`** and the number as **`IG_USER_ID`**.
+6. Paste the long-lived token back into Graph API Explorer and run ONE query:
+   `me/accounts?fields=id,name,access_token,instagram_business_account`
+   → your Page's **`access_token`** (a Page token made from a long-lived user token normally does not expire) and
+   `instagram_business_account.id` (the **`IG_USER_ID`**), both in the same answer.
+7. Save them straight into GitHub (never in a chat or a file): Page token → **`IG_ACCESS_TOKEN`**, number → **`IG_USER_ID`**.
 
 ## Way B — simpler token, but the repo must be PUBLIC
 Uses Instagram Login; Meta downloads the video from the public GitHub Release link.
