@@ -3,7 +3,8 @@
 How it runs: `daily reels` renders the day's 2 reels at 06:01 India time → `post to instagram` posts them at
 **13:01 and 20:01** (reel 01 and 02) on @FlatFrameDocs, each with its Hinglish caption from
 `content/<date>/captions.json`. Each posted reel is marked on its GitHub Release (`posted-NN.json`), so nothing posts twice.
-Voice only: Instagram's music library can't be added through the API.
+Music is baked in (original, made in code - `tools/music.py`). Instagram's own music library can't be added through the
+API; if you want a trending Instagram sound instead, set `data/music.json` `"enabled": false` and add it in the app.
 
 You need two GitHub secrets: **`IG_ACCESS_TOKEN`** and **`IG_USER_ID`**
 (repo → Settings → Secrets and variables → Actions → New repository secret).

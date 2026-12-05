@@ -3,6 +3,7 @@ numpy>=1.26           # fx.py look pass
 edge-tts>=7.0         # free online Indian voices (voice.py)
 kokoro-onnx>=0.4      # offline voice fallback (voice_local.py); model files: see tools/voice_local.py
 soundfile>=0.12
+scipy>=1.10
 # 3D stage renderer: pillow + numpy only (no Blender)
 # dance from video (optional): pip install mediapipe opencv-python
 # art regeneration (optional): pip install cairosvg

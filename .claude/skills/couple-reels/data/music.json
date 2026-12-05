@@ -1,0 +1,493 @@
+{
+  "_doc": "Original background music, made in code by tools/music.py (no samples, no stock tracks: nothing to license, no copyright claims). One mood per look (looks.json music_mood) or casual set. Drum rows: 16 steps per bar, '.' rest, 'o' soft, 'x' normal, 'X' accent. bass: [step, semitones above the chord root, length in steps]. Degrees = chords per bar as scale degrees (0 = I). Gains in dB inside the music; finish.py ducks the whole track under the voice. Balance (measured): music ~15 dB under the voice while someone talks, ~7 dB under in the pauses.",
+  "enabled": true,
+  "level_db": -5,
+  "duck": {
+    "threshold": 0.04,
+    "ratio": 2.5,
+    "attack_ms": 12,
+    "release_ms": 380
+  },
+  "casual": {
+    "restaurant": "lofi_cute",
+    "cinema": "lofi_cute",
+    "cinema_screen": "lofi_cute",
+    "boutique": "playful_pop"
+  },
+  "moods": {
+    "upbeat_sport": {
+      "bpm": 118,
+      "scale": "major",
+      "degrees": [
+        0,
+        4,
+        5,
+        3
+      ],
+      "keys": [
+        60,
+        62,
+        63,
+        65
+      ],
+      "drums": {
+        "kick": "X.....x...x.x...",
+        "clap": "....X.......X...",
+        "hat": "o.x.o.x.o.x.o.x.",
+        "shaker": "..........o....o"
+      },
+      "bass": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          2
+        ],
+        [
+          8,
+          0,
+          2
+        ],
+        [
+          11,
+          0,
+          2
+        ],
+        [
+          14,
+          12,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "pluck",
+        "steps": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "len": 2
+      },
+      "pad": "pad",
+      "arp": null,
+      "lead": "pluck_lead",
+      "lead_mid": 72,
+      "drone": false,
+      "swing": 0.0,
+      "mix": {
+        "drums": 0,
+        "bass": -4,
+        "comp": -9,
+        "pad": -16,
+        "arp": -12,
+        "lead": -9,
+        "drone": -18
+      },
+      "reverb": 0.14
+    },
+    "carnival_fusion": {
+      "bpm": 112,
+      "scale": "minor",
+      "degrees": [
+        0,
+        6,
+        5,
+        6
+      ],
+      "keys": [
+        57,
+        59,
+        60,
+        62
+      ],
+      "drums": {
+        "dha": "X.....x.X.....x.",
+        "na": "...X..o....X..o.",
+        "ge": "..........o.....",
+        "clap": "....x.......x..."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          6,
+          0,
+          2
+        ],
+        [
+          8,
+          0,
+          3
+        ],
+        [
+          14,
+          7,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "harmonium",
+        "steps": [
+          0
+        ],
+        "len": 15
+      },
+      "pad": null,
+      "arp": "santoor",
+      "lead": "flute",
+      "lead_mid": 76,
+      "drone": false,
+      "swing": 0.12,
+      "mix": {
+        "drums": 0,
+        "bass": -5,
+        "comp": -11,
+        "pad": -16,
+        "arp": -11,
+        "lead": -9,
+        "drone": -18
+      },
+      "reverb": 0.16
+    },
+    "retro_dance": {
+      "bpm": 124,
+      "scale": "minor",
+      "degrees": [
+        0,
+        5,
+        2,
+        6
+      ],
+      "keys": [
+        57,
+        60,
+        62
+      ],
+      "drums": {
+        "kick": "X...X...X...X...",
+        "clap": "....X.......X...",
+        "hat": "x.o.x.o.x.o.x.o.",
+        "ohat": "..x...x...x...x."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          1.5
+        ],
+        [
+          2,
+          12,
+          1.5
+        ],
+        [
+          4,
+          0,
+          1.5
+        ],
+        [
+          6,
+          12,
+          1.5
+        ],
+        [
+          8,
+          0,
+          1.5
+        ],
+        [
+          10,
+          12,
+          1.5
+        ],
+        [
+          12,
+          0,
+          1.5
+        ],
+        [
+          14,
+          12,
+          1.5
+        ]
+      ],
+      "comp": {
+        "inst": "brass",
+        "steps": [
+          0,
+          3,
+          6,
+          10
+        ],
+        "len": 1.5
+      },
+      "pad": "strings",
+      "arp": null,
+      "lead": "synth_lead",
+      "lead_mid": 72,
+      "drone": false,
+      "swing": 0.0,
+      "mix": {
+        "drums": 0,
+        "bass": -5,
+        "comp": -11,
+        "pad": -15,
+        "arp": -12,
+        "lead": -10,
+        "drone": -18
+      },
+      "reverb": 0.15
+    },
+    "shehnai_soft": {
+      "bpm": 96,
+      "scale": "major",
+      "degrees": [
+        0,
+        3,
+        0,
+        4
+      ],
+      "keys": [
+        60,
+        61,
+        62
+      ],
+      "drums": {
+        "t_dha": "X...............",
+        "t_ge": "..o.......o.....",
+        "t_na": "....x...x.....o.",
+        "t_ti": "......o.........",
+        "t_dhi": "............x..."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          14
+        ]
+      ],
+      "comp": {
+        "inst": "harmonium",
+        "steps": [
+          0
+        ],
+        "len": 15
+      },
+      "pad": null,
+      "arp": null,
+      "lead": "shehnai",
+      "lead_mid": 69,
+      "drone": true,
+      "swing": 0.0,
+      "mix": {
+        "drums": -3,
+        "bass": -12,
+        "comp": -12,
+        "pad": -16,
+        "arp": -12,
+        "lead": -8,
+        "drone": -13
+      },
+      "reverb": 0.22
+    },
+    "grand_romantic": {
+      "bpm": 84,
+      "scale": "major",
+      "degrees": [
+        0,
+        5,
+        3,
+        4
+      ],
+      "keys": [
+        58,
+        60,
+        62
+      ],
+      "drums": {
+        "dha": "X.........o.....",
+        "na": "..........x.....",
+        "shaker": "..o...o...o...o."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          7
+        ],
+        [
+          8,
+          0,
+          7
+        ]
+      ],
+      "comp": {
+        "inst": null,
+        "steps": [],
+        "len": 0
+      },
+      "pad": "strings",
+      "arp": "santoor",
+      "lead": "flute",
+      "lead_mid": 74,
+      "drone": false,
+      "swing": 0.0,
+      "mix": {
+        "drums": -4,
+        "bass": -6,
+        "comp": -12,
+        "pad": -10,
+        "arp": -10,
+        "lead": -9,
+        "drone": -18
+      },
+      "reverb": 0.26
+    },
+    "lofi_cute": {
+      "bpm": 86,
+      "scale": "major",
+      "degrees": [
+        1,
+        4,
+        0,
+        5
+      ],
+      "sevenths": true,
+      "keys": [
+        60,
+        62,
+        63,
+        65
+      ],
+      "drums": {
+        "kick": "X......x..x.....",
+        "rim": "....x.......x...",
+        "hat": "x.o.x.o.x.o.x.o."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          5
+        ],
+        [
+          7,
+          7,
+          3
+        ],
+        [
+          10,
+          0,
+          3
+        ],
+        [
+          14,
+          7,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "ep",
+        "steps": [
+          0,
+          6,
+          10
+        ],
+        "len": 4
+      },
+      "pad": null,
+      "arp": null,
+      "lead": "bell",
+      "lead_mid": 79,
+      "drone": false,
+      "swing": 0.16,
+      "mix": {
+        "drums": -2,
+        "bass": -5,
+        "comp": -7,
+        "pad": -16,
+        "arp": -12,
+        "lead": -14,
+        "drone": -18
+      },
+      "reverb": 0.2,
+      "master_lp": 6500
+    },
+    "playful_pop": {
+      "bpm": 104,
+      "scale": "major",
+      "degrees": [
+        0,
+        3,
+        4,
+        0
+      ],
+      "keys": [
+        62,
+        64,
+        65
+      ],
+      "drums": {
+        "kick": "X.......X.......",
+        "clap": "....x.......x...",
+        "shaker": "o.o.o.o.o.o.o.o."
+      },
+      "bass": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          4,
+          7,
+          2
+        ],
+        [
+          8,
+          0,
+          2
+        ],
+        [
+          12,
+          7,
+          2
+        ]
+      ],
+      "comp": {
+        "inst": "pizz",
+        "steps": [
+          2,
+          6,
+          10,
+          14
+        ],
+        "len": 1
+      },
+      "pad": null,
+      "arp": null,
+      "lead": "bell",
+      "lead_mid": 76,
+      "drone": false,
+      "swing": 0.08,
+      "mix": {
+        "drums": -1,
+        "bass": -4,
+        "comp": -8,
+        "pad": -16,
+        "arp": -12,
+        "lead": -11,
+        "drone": -18
+      },
+      "reverb": 0.15
+    }
+  }
+}

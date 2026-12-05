@@ -70,8 +70,6 @@ def main():
             assert json.load(open(f))["frames"]
         except Exception as e:                      # noqa: BLE001
             missing.append("motion %s unreadable: %s" % (os.path.basename(f), e))
-    if not glob.glob(os.path.join(ASSETS, "music", "*.*")):
-        todo.append("music: add original or licensed tracks to assets/music/ (none yet)")
     for m in missing:
         print("MISSING", m)
     for t in todo:

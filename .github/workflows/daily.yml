@@ -42,7 +42,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 && pip install pillow numpy edge-tts kokoro-onnx soundfile
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 && pip install pillow numpy scipy edge-tts kokoro-onnx soundfile
       - uses: actions/cache@v4
         with: {path: ~/.cache/kokoro, key: kokoro-v1.0}
       - name: Offline voice model (fallback when edge-tts is unreachable)

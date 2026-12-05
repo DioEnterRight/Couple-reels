@@ -359,6 +359,29 @@ def retime_button_and_reaction_cut():
     assert end["start"] < sum(after) - after[-1] + 0.5 and 25 <= p["seconds"] <= 45
 
 
+@test
+def music_original_per_reel_and_timed():
+    """every look / casual set has a mood; tracks are exact length, clean, different per reel, quiet on reaction shots"""
+    import numpy as np
+    import content
+    import music
+    looks = load("looks")["looks"]
+    moods = load("music")["moods"]
+    for e, lk in looks.items():
+        assert lk["music_mood"] in moods, e
+    for k in content.ORDER:
+        assert music.mood_for(content.build(k, datetime.date(2026, 12, 10), 1)) in moods, k
+    a, info = music.compose("carnival_fusion", 12.0, "t1", react=[(5.0, 6.5)], end_card=10.0)
+    b, _ = music.compose("carnival_fusion", 12.0, "t2")
+    assert a.shape == (12 * music.SR, 2) and np.isfinite(a).all() and np.abs(a).max() < 0.99
+    assert info["end_hit"] >= 9.7 and not np.allclose(a[:music.SR], b[:music.SR])
+    rms = lambda x: float(np.sqrt(np.mean(x ** 2)))
+    assert rms(a[int(5.3 * music.SR):int(6.2 * music.SR)]) < 0.7 * rms(a[int(3.0 * music.SR):int(4.5 * music.SR)])
+    for m in moods:
+        y, _ = music.compose(m, 6.0, "t-" + m)
+        assert np.isfinite(y).all() and rms(y) > 0.05, m
+
+
 if __name__ == "__main__":
     print("%d failed" % len(FAILS) if FAILS else "all passed")
     sys.exit(1 if FAILS else 0)

@@ -55,4 +55,6 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
 - M25 Reel died after the CTA (3.5 s of card) → a `button` gag beat after the CTA carries the end card; 1.2 s tail.
 - M26 Abhishek in a safa at the day wedding read as the groom → guests never wear a safa.
 - M27 Laugh eyes (^^) held for whole beats → happy-eyes open again after 1.1 s; close-ups framed looser.
-
+- M28 Voice-only reels felt empty → original music per reel (`tools/music.py`, made in code, no samples or stock
+  tracks), mood per look, ~15 dB under the voice while someone talks, ~7 dB in pauses; drops out on reaction shots;
+  tonic hit on the end card. Never use film songs or downloaded tracks (copyright claims, muted reels).

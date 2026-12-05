@@ -35,6 +35,8 @@ python3 $T/animatic.py out/X/plan.json out/X/raw --scale 1.0          # the 3D s
 python3 $T/fx.py out/X/plan.json out/X/raw out/X/fx                   # grade, glow, particles, transitions
 python3 $T/finish.py out/X/plan.json out/X/fx out/X.mp4               # cards, Hinglish subtitles, voice, end card
 # (reel.py runs voice -> retime.py (cuts dead air, rewrites out/X/script.json) -> make_plan on the retimed script)
+# then music.py track (original music for that reel, timed to its plan) -> finish.py mixes it under the voice
+# python3 $T/music.py onto old.mp4 out/X/plan.json new.mp4 --script out/X/script.json   # add music to a finished reel
 python3 $T/post_instagram.py out/X.mp4 --caption-file c.txt            # IG_ACCESS_TOKEN + IG_USER_ID
 ```
 Art: `python3 art/chibi/build_all.py` (characters, looks, guests) and `python3 art/sets/build_sets.py` (sets).

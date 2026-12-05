@@ -209,15 +209,14 @@ def main():
         vi = n_in
         n_in += 1
     if music:
-        cmd += ["-stream_loop", "-1", "-i", music]
+        cmd += ["-i", music]
         mi = n_in
         n_in += 1
     lufs = au.get("lufs", -14)
-    if voice and music:
-        filt.append("[%d:a]aresample=48000,apad,atrim=0:%.3f,asplit=2[va][vs]" % (vi, dur))
-        filt.append("[%d:a]aresample=48000,atrim=0:%.3f,volume=-%sdB,afade=out:st=%.3f:d=1.5[mu]" % (mi, dur, au.get("duck_db", 18) - 10, dur - 1.5))
-        filt.append("[mu][vs]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[md]")
-        filt.append("[va][md]amix=inputs=2:normalize=0,loudnorm=I=%s:TP=-1.5:LRA=11[aout]" % lufs)
+    if voice and music:                      # music ducked under the voice (data/music.json: level + duck)
+        import music as _m
+        mc = load("music")
+        filt.append(_m.mix_filter(vi, mi, dur, mc["duck"], mc["level_db"], lufs))
     elif voice or music:
         src = vi if voice else mi
         filt.append("[%d:a]aresample=48000,apad,atrim=0:%.3f,afade=out:st=%.3f:d=1.0,loudnorm=I=%s:TP=-1.5:LRA=11[aout]" % (src, dur, dur - 1.0, lufs))

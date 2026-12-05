@@ -6,7 +6,8 @@
 
 Hindi only (no English versions). Voice = the Devanagari `line` (Hinglish as spoken); on screen = Roman Hinglish
 captions/cards. Steps: validate -> voice (Gemini Flash TTS with GEMINI_API_KEY, else edge-tts Indian voices, else offline
-Kokoro; a line that does not fit its beat also falls back) -> retime (cut the dead air) -> plan -> frames (3D stage renderer, split across --jobs processes) -> fx look pass ->
+Kokoro; a line that does not fit its beat also falls back) -> retime (cut the dead air) -> plan -> music (original, made
+in code, tools/music.py) -> frames (3D stage renderer, split across --jobs processes) -> fx look pass ->
 finish.py (cards, Hinglish subtitles, voice). Stops on the first failed check.
 """
 import argparse
@@ -19,7 +20,7 @@ import time
 
 T = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, T)
-from common import REPO, read_json  # noqa: E402
+from common import REPO, load, read_json, write_json  # noqa: E402
 
 
 def run(cmd, quiet=False, silent_fail=False):
@@ -90,7 +91,17 @@ def parallel(tool, plan, src, dst, total, jobs, only=None):
             raise SystemExit("%s failed" % tool)
 
 
-def make(base, outdir, jobs, voice, keep):
+def add_music(work):
+    """original background music for this reel (tools/music.py), written into the plan for finish.py"""
+    plan = os.path.join(work, "plan.json")
+    wav = os.path.join(work, "music.wav")
+    run([os.path.join(T, "music.py"), "track", os.path.join(work, "script.json"), wav, "--plan", plan])
+    p = read_json(plan)
+    p["audio"]["music"] = os.path.relpath(wav, REPO)
+    write_json(plan, p)
+
+
+def make(base, outdir, jobs, voice, keep, music=True):
     name = os.path.basename(base)
     script = base + ".hi.script.json"
     day = os.path.basename(os.path.dirname(os.path.abspath(base)))
@@ -101,6 +112,8 @@ def make(base, outdir, jobs, voice, keep):
     print("==", day, name)
     run([os.path.join(T, "validate.py"), "script", script], quiet=True)
     voice_and_plan(script, os.path.join(work, "hi"), voice)
+    if music and load("music").get("enabled", True):
+        add_music(os.path.join(work, "hi"))
     plan = os.path.join(work, "hi", "plan.json")
     p = read_json(plan)
     for c in p["characters"]:
@@ -128,6 +141,7 @@ def main():
     ap.add_argument("--voice", choices=["auto", "gemini", "edge", "local"], default="auto",
                     help="auto = Gemini (if GEMINI_API_KEY) -> edge-tts -> Kokoro")
     ap.add_argument("--keep", action="store_true", help="keep the frame folders")
+    ap.add_argument("--no-music", action="store_true", help="voice only (data/music.json enabled=false does the same)")
     a = ap.parse_args()
     tgt = os.path.join(REPO, a.target) if not os.path.isabs(a.target) else a.target
     if os.path.isdir(tgt):
@@ -137,7 +151,7 @@ def main():
     if not bases:
         raise SystemExit("no scripts in %s" % a.target)
     for b in bases:
-        make(b, a.out, a.jobs, a.voice, a.keep)
+        make(b, a.out, a.jobs, a.voice, a.keep, not a.no_music)
 
 
 if __name__ == "__main__":

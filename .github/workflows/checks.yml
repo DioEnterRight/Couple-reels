@@ -7,7 +7,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install pillow numpy soundfile
+      - run: pip install pillow numpy scipy soundfile
       - name: Build rigs, test, validate every script
         run: |
           T=.claude/skills/couple-reels/tools

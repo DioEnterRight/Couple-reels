@@ -4,7 +4,9 @@
 on dates and gossip at the weddings they go to as guests. Their own chibi character cards (same face and body in
 every reel, one locked outfit per look) act and dance in 3D drawn sets — a restaurant, a cinema and a boutique for
 date life, a storybook wedding palace with well-dressed guests for the shaadi episodes. Voice = Hinglish (Gemini Flash
-TTS), every spoken line subtitled in Roman Hinglish, page end card. Voice only (add music in Instagram). No animals.
+TTS), every spoken line subtitled in Roman Hinglish, page end card. Original background music made in code per reel
+(`tools/music.py`: dhol, tabla, harmonium, shehnai, flute, santoor, lo-fi keys), ducked under the voice: nothing to
+license, no copyright claims. Turn it off: `data/music.json` `"enabled": false`. No animals.
 
 | file | what |
 |---|---|
