@@ -101,6 +101,17 @@ def add_music(work):
     write_json(plan, p)
 
 
+def ensure_rigs(script_path):
+    """the rigs (assets/characters/*/build/, not in git) for every look this reel uses - BEFORE the plan is validated
+    (a fresh GitHub checkout has none)"""
+    s = read_json(script_path)
+    looks = {s["outfit"]} | ({s["look"]} if s.get("look") else set())
+    for who in ("vidhi", "abhishek"):
+        for look in sorted(looks):
+            if not os.path.exists(os.path.join(REPO, "assets", "characters", who, "build", look, "rig.json")):
+                run([os.path.join(T, "prep_assets.py"), who, look], quiet=True)
+
+
 def make(base, outdir, jobs, voice, keep, music=True):
     name = os.path.basename(base)
     script = base + ".hi.script.json"
@@ -111,6 +122,7 @@ def make(base, outdir, jobs, voice, keep, music=True):
     t0 = time.time()
     print("==", day, name)
     run([os.path.join(T, "validate.py"), "script", script], quiet=True)
+    ensure_rigs(script)
     voice_and_plan(script, os.path.join(work, "hi"), voice)
     if music and load("music").get("enabled", True):
         add_music(os.path.join(work, "hi"))
