@@ -541,6 +541,42 @@ def props_hold_give_and_valentine_sets():
             assert os.path.exists(os.path.join(REPO, "assets", "characters", who, "outfits", lk, "torso.png")), (who, lk)
 
 
+# every move used while people TALK or LISTEN: the hands must stay in front of the body, every frame
+CONVERSATION_MOVES = ("idle", "talk", "hold", "hold_talk", "think", "whisper", "facepalm", "shy_smile", "laugh_bounce",
+                      "look_at_partner", "eat_popcorn", "phone", "smell", "cheeks", "hug_prop", "namaste", "bow",
+                      "hand_heart", "sway")
+
+
+@test
+def hands_stay_in_front_of_the_body():
+    """Dec 2026 (user): "the boy's hand goes left, it should go right" - the talk gesture pointed the forearm straight
+    out sideways, so in every spoken line a hand flew off the body (and out of close-ups). Conversation moves must keep
+    both hands inside the body's outline: shoulders + 10 cm below the neck, the (wide chibi) head + 6 cm above it."""
+    import content
+    import motions
+    import preview2d
+    assert content.S("vidhi", "a", "अ")["motion"] == {"vidhi": "talk", "abhishek": "idle"}      # the defaults are checked
+    for who, look in (("abhishek", "V2"), ("vidhi", "V1"), ("abhishek", "C1"), ("vidhi", "E2")):
+        rig = read_json(os.path.join(REPO, "assets", "characters", who, "build", look, "rig.json"))
+        rest = motions.rest_angles(rig)
+        hands = {p["name"]: p for p in rig["parts"] if p["name"] in ("hand_l", "hand_r")}
+        head = next(p for p in rig["parts"] if p["name"] == "head")
+        sh, neck = abs(rig["joints"]["shoulder_l"][0]), rig["joints"]["neck"][1]
+        for name in CONVERSATION_MOVES:
+            for k in range(45):
+                pose = motions.resolve(motions.motion_pose(name, k * 0.1, 110, 0.4), rest)
+                wb = preview2d.world_bones(rig, pose)
+                for side, sign in (("l", 1), ("r", -1)):
+                    hp = hands["hand_" + side]
+                    bx, bz, ba = wb[hp["bone"]]
+                    piv = rig["bones"][hp["bone"]]["pivot"]
+                    ox, oz = preview2d.rot((hp["cx"] - piv[0], hp["cz"] - piv[1]), ba)
+                    x, z = bx + ox, bz + oz
+                    lim = head["w"] / 2 + 0.06 if z > neck - 0.05 else sh + 0.10
+                    assert x * sign <= lim, "%s %s: %s's %s hand %.2f m out at %.1f s (limit %.2f)" % (
+                        who, look, name, side, x * sign, k * 0.1, lim)
+
+
 if __name__ == "__main__":
     print("%d failed" % len(FAILS) if FAILS else "all passed")
     sys.exit(1 if FAILS else 0)

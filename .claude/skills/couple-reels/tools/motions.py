@@ -25,6 +25,9 @@ def zero():
     return p
 
 
+# HANDS STAY IN FRONT OF THE BODY in every conversation move (talk, think, facepalm, whisper, hold...): a forearm that
+# comes up travels INWARD (via -180, across the front), never out through 0 - a hand flung out sideways reads as a
+# broken arm and leaves the frame in close-ups. tests/test_skill.py (hands_stay_in_front_of_the_body) checks it.
 # Limb directions are ABSOLUTE in the character's body frame and mirrored per side, so a motion works on any art:
 #   0 = straight out to that side, +90 = straight up, -90 = straight down, below -90 = across the front of the body
 #   (-180 = pointing at the other side, -225 = up and across). Angles are continuous - never wrapped - so the author
@@ -441,11 +444,14 @@ def m_phone(t, bpm, seed):
 
 
 def m_talk(t, bpm, seed):
-    """talking with the hands: one forearm comes up and gestures in small beats, head nods along"""
+    """talking with the hands: the elbow stays by the side and the forearm comes up IN FRONT of the body (inward,
+    towards the body's middle - never straight out sideways), gesturing in small beats; head nods along.
+    (Dec 2026: the forearm used to point out to the side - the hand flew off-screen in every close-up.)"""
+    k = ease(min(1.0, t / 0.35))
     p = base(t, seed)
     g = S(t * 2 * PI / 1.1 + seed)
     g2 = S(t * 2 * PI / 0.7 + seed * 2)
-    arm(p, "r", -70 + 6 * g, -10 + 18 * g2)
+    arm(p, "r", -84 + k * (12 + 4 * g), -88 - k * (92 + 16 * g2 + 8 * max(0.0, g)))
     arm(p, "l", -82 + 3 * g2, -95 - 25 * max(0.0, g))
     p["head"] = 3 * S(t * 2 * PI / 0.9 + seed) + 1.5 * g2
     p["torso"] = 1.5 * g
@@ -467,7 +473,7 @@ def m_facepalm(t, bpm, seed):
     """hand up to the forehead, head down a little - comic despair"""
     k = ease(min(1.0, t / 0.45))
     p = base(t, seed)
-    arm(p, "r", -84 + 40 * k, -88 + 210 * k)
+    arm(p, "r", -84 + 40 * k, -88 - 150 * k)                     # forearm sweeps up IN FRONT (not out) to the forehead
     p["head"] = -9 * k + 1.5 * S(t * 2)
     p["torso"] = -2 * k
     return p
@@ -477,7 +483,7 @@ def m_think(t, bpm, seed):
     """hand to the chin, head tilted, eyes up"""
     k = ease(min(1.0, t / 0.5))
     p = base(t, seed)
-    arm(p, "l", -84 - 10 * k, -88 + 175 * k)
+    arm(p, "l", -84 - 10 * k, -88 - 185 * k)                     # hand rises in front of the chest to the chin
     arm(p, "r", -84 - 25 * k, -88 - 85 * k)
     p["head"] = 7 * k + 2 * S(t * 1.3)
     return p
@@ -487,7 +493,7 @@ def m_whisper(t, bpm, seed):
     """hand at the side of the mouth, leaning in (the plan turns them toward the partner)"""
     k = ease(min(1.0, t / 0.4))
     p = base(t, seed)
-    arm(p, "r", -84 + 30 * k, -88 + 200 * k)
+    arm(p, "r", -84 + 30 * k, -88 - 160 * k)                     # up in front of the body to the mouth
     p["head"] = 6 * k
     p["torso"] = 4 * k
     return p
@@ -498,7 +504,7 @@ def m_eat_popcorn(t, bpm, seed):
     ph = (t % 1.4) / 1.4
     k = ease(min(1.0, ph / 0.35)) - ease(max(0.0, (ph - 0.55) / 0.35))
     p = base(t, seed)
-    arm(p, "r", -84 - 20 * (1 - k) + 25 * k, -100 - 60 * (1 - k) + 220 * k)
+    arm(p, "r", -84 - 20 * (1 - k) + 25 * k, -160 - 80 * k)       # lap -> mouth, in front of the body
     arm(p, "l", -84 - 25, -88 - 80)
     p["head"] = 2 * k
     return p

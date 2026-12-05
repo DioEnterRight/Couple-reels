@@ -67,3 +67,8 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
 - M31 A hugged giant teddy covered Abhishek's face, a held bouquet sat over his chin → props are drawn at `h_m` with a
   grip point (`data/props.json`); the chest grip sits under the chin. A slow duet looped every 2 s at 118 bpm → the
   Valentine duets run half-time. A teddy is a stitched plush toy (button eyes, seams) - never a real animal.
+- M32 (user, Dec 2026: "the boy's hand goes left, it should go right") The talk gesture - used on EVERY spoken line -
+  pointed the forearm straight out sideways: the speaker's hand shot off the body to the screen-left, out of every
+  close-up (and poked at the partner in two-shots). Facepalm / think / whisper / popcorn flicked the hand out on the way
+  up. → conversation moves keep the hands IN FRONT of the body; a rising forearm travels inward (via -180), never out
+  through 0. Test `hands_stay_in_front_of_the_body` checks every conversation move, both characters, every 0.1 s.
