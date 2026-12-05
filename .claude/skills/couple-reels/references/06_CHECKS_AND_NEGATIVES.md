@@ -91,6 +91,9 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
   (palms never met) → angles solved on the rigs; a raised-arm stretch covered the face (chibi arms end at the eyes) →
   a V over the head; a phone at the ear sat on the cheek → elbow out; a tasting spoon poked the eye (the ladle turns
   with the hand) → the free hand tastes; the bat's drive left the frame → it ends low; thali plates were cropped →
-  redrawn; "cricket_ground" tripped the animal-sound check → the check reads whole set names.
+  redrawn; "cricket_ground" tripped the animal-sound check → the check reads whole set names. Sample reels: the mandir
+  CTA had the hug duet + floating hearts in front of the murti and a bouncing laugh on "Ganpati Bappa Morya" →
+  `content.devotional()`: folded hands, sparkles, no whip / speed lines, devotional music, no comic stings; the
+  victory jump and fist pump covered the face (chibi arms end at the eyes) → a V beside the head.
 - M36 "What if the scripts run out?" → runway count + alert, a checked Gemini writer that appends to the END of the
   order (no planned day moves), remixed reruns as the last resort. Never a missed day.

@@ -34,6 +34,7 @@ from common import REPO, load, read_json  # noqa: E402
 
 SR = 44100
 QUIET_MOODS = ("reflective",)
+GENTLE_MOODS = ("devotional",)       # the home mandir: soft laughs are fine, comic stings and party pops are not
 
 
 # ------------------------------------------------------------------------------------------------ dsp helpers
@@ -589,6 +590,7 @@ def plan_events(plan, script, words, cfg):
     ev = []
     mood = (script or {}).get("music_mood") or ""
     quiet = mood in QUIET_MOODS
+    gentle = quiet or mood in GENTLE_MOODS
     seed = plan.get("video_id") or (script or {}).get("video_id") or "x"
     r = Rnd("ev-" + str(seed))
     shots = plan.get("shots", [])
@@ -610,7 +612,7 @@ def plan_events(plan, script, words, cfg):
     fxmap = cfg["fx"]
     for c in plan.get("fx_cues", []):
         snd = fxmap.get(c["kind"])
-        if snd and not (quiet and snd in ("popper", "firework", "boing")):
+        if snd and not (gentle and snd in ("popper", "firework", "boing", "heart_pop")):
             ev.append((c["start"], snd, cfg["gain"].get(snd, -10), r.u(-0.3, 0.3)))
     chars = {c["who"]: c for c in plan.get("characters", [])}
     for c in plan.get("characters", []):                   # a prop changes hands: a little pop
@@ -636,7 +638,7 @@ def plan_events(plan, script, words, cfg):
             listener = sh.get("react_who") or sh["name"].replace("close_", "")
             ex = sh.get("react_expr") or "smile"
             st = stings.get(ex)
-            if st and t_react - last_sting > 4.0 and n_st < cfg.get("max_stings", 2):
+            if st and not gentle and t_react - last_sting > 4.0 and n_st < cfg.get("max_stings", 2):
                 ev.append((t_react, st, cfg["gain"].get(st, -14), 0.0))
                 last_sting, n_st = t_react, n_st + 1
             kinds = cfg["reactions"].get(ex) or []

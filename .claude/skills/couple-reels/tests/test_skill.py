@@ -848,6 +848,14 @@ def wide_world_pack():
     assert gaps[0] == gaps[-1] == content.WORLD_EVERY + 1, gaps[:3]
     cap = content.post_caption(content.build("world_cricket_first_ball", content.WORLD_FROM, 3))
     assert "#Cricket" in cap and "#IPL" not in cap
+    for e in world:                                   # in front of the murti: folded hands, no hearts, hug or bounce
+        if e["where"] != "prayer_room":
+            continue
+        sc = content.build(e["key"], content.WORLD_FROM, 1)
+        assert sc["end_motion"] == {"vidhi": "namaste", "abhishek": "namaste"} and sc["music_mood"] == "devotional"
+        for b in sc["beats"]:
+            assert not b.get("duet") and "hearts" not in (b.get("fx") or []) and b.get("trans") != "whip", e["key"]
+            assert not set((b.get("motion") or {}).values()) & set(content.LOUD_MOVES), e["key"]
 
 
 @test

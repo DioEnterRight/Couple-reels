@@ -631,6 +631,44 @@ def script(series, e, day, k, title, beats, look=None, end_fx=None, seated_end=F
     return s
 
 
+SACRED_SETS = ("prayer_room",)       # the home mandir with Ganpati ji's murti
+LOUD_MOVES = ("laugh_bounce", "victory_jump", "cheer_jump", "fist_pump", "thumka", "fan_cheer", "shoulder_shimmy",
+              "hop_back", "challenge_point", "retro_twist", "bhangra_shoulders", "baraat_dance", "twirl")
+
+
+def devotional(s):
+    """in front of the murti the reel turns gentle: no hearts, no hug duet, no bouncing laugh, no speed lines or whip
+    cuts - folded hands, a soft push, a few sparkles, the devotional music and no comic stings (sfx.py)"""
+    cur, any_ = None, False
+    for b in s["beats"]:
+        cur = b.get("set") or cur
+        if cur not in SACRED_SETS:
+            continue
+        any_ = True
+        fx = [("sparkle_burst" if f == "hearts" else f) for f in (b.get("fx") or []) if f != "speed_lines"]
+        if fx:
+            b["fx"] = list(dict.fromkeys(fx))
+        else:
+            b.pop("fx", None)
+        if b.get("move") == "crash_zoom":
+            b["move"] = "slow_push"
+        if b.get("trans") == "whip":
+            b.pop("trans")
+        if b.get("duet"):
+            b.pop("duet")
+            b["motion"] = {"vidhi": "namaste", "abhishek": "namaste"}
+        mo = b.get("motion") or {}
+        folded = any(m in ("namaste", "pray", "aarti") for m in mo.values())
+        for who, m in list(mo.items()):
+            if m in LOUD_MOVES:
+                mo[who] = "namaste" if folded else "idle"
+    if any_:
+        s["end_motion"] = {"vidhi": "namaste", "abhishek": "namaste"}
+        s["end_fx"] = ["sparkle_burst"]
+        s.setdefault("music_mood", "devotional")
+    return s
+
+
 def build(key, day, k=1):
     """one episode -> one script (Hindi/Hinglish)"""
     fn, title, kind, where, outfit = EPISODES[key]
@@ -657,7 +695,7 @@ def build(key, day, k=1):
     s["series"] = "%s:%s" % (kind, key)
     if occ and occ.get("music"):                       # a festival day's own music mood (patriotic, reflective...)
         s["music_mood"] = occ["music"]
-    return s
+    return devotional(s)
 
 
 def cycle_of(key, day):

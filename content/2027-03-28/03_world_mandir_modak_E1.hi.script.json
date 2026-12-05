@@ -24,10 +24,7 @@
       "card": "hook",
       "card_text": "Ghar ke modak",
       "set": "prayer_room",
-      "move": "crash_zoom",
-      "fx": [
-        "speed_lines"
-      ],
+      "move": "slow_push",
       "min_s": 2.6,
       "hold": {
         "abhishek": "modak_plate"
@@ -63,8 +60,7 @@
         "abhishek": "talk",
         "vidhi": "idle"
       },
-      "move": "crash_zoom",
-      "trans": "whip",
+      "move": "slow_push",
       "react": true
     },
     {
@@ -81,8 +77,7 @@
         "vidhi": "talk",
         "abhishek": "idle"
       },
-      "move": "crash_zoom",
-      "trans": "whip",
+      "move": "slow_push",
       "react": true
     },
     {
@@ -117,7 +112,7 @@
       },
       "move": "slow_push",
       "fx": [
-        "hearts"
+        "sparkle_burst"
       ],
       "crowd_focus": "soft",
       "min_s": 2.6
@@ -132,14 +127,17 @@
         "vidhi": "happy",
         "abhishek": "love"
       },
-      "duet": "heart",
       "card": "cta",
       "card_text": "Favourite prasad?",
       "move": "pull_out",
       "fx": [
-        "hearts"
+        "sparkle_burst"
       ],
-      "min_s": 3.0
+      "min_s": 3.0,
+      "motion": {
+        "vidhi": "namaste",
+        "abhishek": "namaste"
+      }
     },
     {
       "line": "अगले साल हम दोनों मिलके बनाएँगे।",
@@ -153,7 +151,7 @@
       },
       "motion": {
         "vidhi": "namaste",
-        "abhishek": "laugh_bounce"
+        "abhishek": "namaste"
       },
       "move": "slow_push",
       "button": true
@@ -164,11 +162,12 @@
     "focus": "natural"
   },
   "end_fx": [
-    "hearts"
+    "sparkle_burst"
   ],
   "end_motion": {
-    "vidhi": "duet_heart@vidhi",
-    "abhishek": "duet_heart@abhishek"
+    "vidhi": "namaste",
+    "abhishek": "namaste"
   },
-  "look": "F1"
+  "look": "F1",
+  "music_mood": "devotional"
 }

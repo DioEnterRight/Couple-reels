@@ -247,7 +247,7 @@ def m_slow_twirl(t, bpm, seed):
 def m_fist_pump(t, bpm, seed):
     k = 0.5 + 0.5 * S(t / (60.0 / bpm) * 2 * PI)
     p = base(t, seed)
-    arm(p, "r", 55 + 20 * k, 95 + 25 * k)
+    arm(p, "r", 28 + 14 * k, 56 + 30 * k)                 # the fist pumps up beside the head, never over the face
     arm(p, "l", -45, -160)
     p["root_dz"] = -0.02 * (1 - k)
     p["head"] = 4 * k
@@ -267,8 +267,8 @@ def m_victory_jump(t, bpm, seed):
     ph = (t % (2 * 60.0 / bpm)) / (2 * 60.0 / bpm)
     h = max(0.0, S(PI * min(1.0, ph * 1.6)))
     p = base(t, seed)
-    for s in "lr":
-        arm(p, s, 20 + 50 * h, 40 + 50 * h)
+    for s in "lr":                                    # a V over the head: chibi arms straight up would cover the face
+        arm(p, s, 18 + 22 * h, 40 + 26 * h)
         leg(p, s, -87 + 12 * h, -89 - 20 * h)
     p["root_dz"] = 0.16 * h
     return p

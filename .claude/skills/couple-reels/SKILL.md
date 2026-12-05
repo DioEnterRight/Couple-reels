@@ -104,7 +104,8 @@ shuffle_cards, check_watch, wipe_sweat, point_far, shield_eyes, rub_hands, sip, 
 cheer_jump - arm angles solved on the rigs: chibi arms are short, so a hand reaches the lips with the elbow up);
 74 episodes (`data/episodes/n*.txt`, `world_*`) woven into the order from `content.WORLD_FROM`. Rules: generic only (no
 league, team, brand, ship line or real place - "pahaad", "barf wale pahaad"), the mandir is always respectful (the
-humour is about the couple, never the murti, puja or prasad), game night is play chips for fun - never real money.
+humour is about the couple, never the murti, puja or prasad; `content.devotional()` keeps the mandir reels gentle -
+folded hands, sparkles not hearts, no hug duet or bounce, devotional music, no comic stings), game night is play chips for fun - never real money.
 
 **When the scripts run out (`tools/writer.py`):** runway = days of new episodes left (printed daily; a GitHub issue under
 30); under 21 days Gemini writes new episodes, each checked like a hand-written one, appended to the END of the order
