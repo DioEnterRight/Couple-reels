@@ -11,11 +11,12 @@
 
 ## Content
 - ✅ 525 Hinglish episodes (25 in `tools/content.py` + 500 in `data/episodes/`): 250 wedding gossip / dream, 275 date
-  life; posting order to Aug 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 2 a day,
+  life; posting order to 18 Feb 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 7 a day,
   all validated; dialogue book `content/SCRIPTS.md`; captions + hashtags `content/<date>/captions.json`
 - ⏳ Skim `content/LIBRARY.md` and say which jokes to change (edit `data/episodes/*.txt`, run `episodes.py check`)
 - ✅ Gemini voice = ONE request per reel (the whole scene as a two-voice dialogue, cut back into lines and pitch-checked),
-  so the free tier's ~10 requests a day covers both reels
+  so the free tier's ~10 requests a day covers the 7 reels (a same-day re-run can go over:
+  then the backup voice speaks); the 7 render jobs start 20 s apart
 
 ## Voice + text
 - 🟡 Gemini Flash TTS (`voice_gemini.py`, Vidhi = Leda, Abhishek = Puck), acted per line from the face in the
@@ -24,7 +25,8 @@
 - ✅ Roman-Hinglish subtitles on every line, hook / reveal / CTA cards, page end card, -14 LUFS, spec check
 
 ## Posting
-- ✅ `tools/post_instagram.py` + `.github/workflows/post.yml`: 2 posts a day (13:01, 20:01 IST), never twice;
+- ✅ `tools/post_instagram.py` + `.github/workflows/post.yml`: 7 posts a day, 09:01-19:31 IST (each run the next
+  reel not posted yet), never twice;
   tested against a mock of Meta's API
 - ⏳ Push the repo, add secrets `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`), dry run, post
 - ⏳ Music: add it in Instagram when posting by hand (the API cannot add Instagram's music library)

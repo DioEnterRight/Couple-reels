@@ -1,0 +1,170 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:game2_sixer",
+  "post_date": "2026-12-16",
+  "video_id": "2026-12-16-game2_sixer-E1",
+  "title": "Chhakka",
+  "beats": [
+    {
+      "line": "विधि, देखो, छक्का!",
+      "caption": "Vidhi, dekho, chhakka!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Abhishek ka chhakka",
+      "set": "palace_lawn",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "बॉल कहाँ गई?",
+      "caption": "Ball kahan gayi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "ऊपर। बहुत ऊपर।",
+      "caption": "Upar. Bahut upar.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "वो दूल्हे के चाचाजी की प्लेट में गिरी!",
+      "caption": "Wo dulhe ke chachaji ki plate mein giri!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "चाचाजी अब गुस्सा हैं।",
+      "caption": "Chachaji ab gussa hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "छक्का भी, चाचाजी भी। दो रन।",
+      "caption": "Chhakka bhi, chachaji bhi. Do run.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "कभी गेम में किसी का कुछ तोड़ा है? कमेंट करो!",
+      "caption": "Kabhi game mein kisi ka kuch toda hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Game mein nuksaan?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "चाचाजी ने बॉल वापस नहीं दी। गेम ख़त्म।",
+      "caption": "Chachaji ne ball wapas nahi di. Game khatam.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

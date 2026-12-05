@@ -1,9 +1,9 @@
-# Every morning at 6:01 AM India time: render that day's reels (content/<date>/, Hindi/Hinglish) and publish
+# Every morning at 6:01 AM India time: render that day's 7 reels (content/<date>/, Hindi/Hinglish) and publish
 # them as a GitHub Release "reels-<date>", so the MP4s download straight to your phone from the Releases page.
 # Manual run: Actions -> daily reels -> Run workflow (any date, e.g. to render tomorrow's in advance).
 # Voices: add the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions) for Gemini Flash TTS.
-# Cost: ~10-15 runner minutes per reel (2 a day) (3D sets, 4 cores). Public repo = free; private = 2,000 free min/month
-# covers about 3-4 reels a day for a few weeks - make the repo public or add minutes for 4-5 a day.
+# The 7 render side by side (~10-15 runner minutes each, 3D sets, 4 cores), so they are ready well before the 09:01 post.
+# Public repo = free runner minutes; a private repo would run out of its 2,000 free minutes a month in about 2 weeks.
 name: daily reels
 on:
   schedule:
@@ -57,6 +57,7 @@ jobs:
       - name: Render ${{ matrix.reel }}
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}     # Gemini Flash TTS voices; without it: edge-tts / Kokoro
         run: |
+          sleep $(( ${{ strategy.job-index }} * 20 ))    # Gemini free tier takes a few requests a minute: don't all ask at once
           D=${{ needs.list.outputs.day }}; [ -d content/$D ] || python3 $T/content.py calendar $D $D --no-docs
           python3 $T/reel.py content/${{ needs.list.outputs.day }}/${{ matrix.reel }} --out out/reels --jobs 4
           python3 $T/cover.py --auto out/work/${{ needs.list.outputs.day }}/${{ matrix.reel }}/hi/plan.json out/reels/${{ needs.list.outputs.day }}/${{ matrix.reel }}_cover.png || true

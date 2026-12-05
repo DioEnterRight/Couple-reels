@@ -207,6 +207,39 @@ def content_calendar_is_hindi_and_valid():
 
 
 @test
+def seven_a_day_without_gaps_or_repeats():
+    import content
+    D = datetime.date
+    O = content.ORDER
+    assert content.plan_day(D(2026, 12, 4)) == O[0:2] and content.plan_day(D(2026, 12, 5)) == O[2:4]   # as before
+    assert content.plan_day(D(2026, 12, 6)) == O[4:11] and content.plan_day(D(2026, 12, 7)) == O[11:18]
+    seen, d = [], D(2026, 12, 4)
+    while len(seen) < len(O):
+        seen += content.plan_day(d)
+        d += datetime.timedelta(days=1)
+    assert seen[:len(O)] == O                      # every episode once, in order, before any repeat
+
+
+@test
+def workflows_render_at_six_and_post_seven_between_9_and_8():
+    import re
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", ".github", "workflows")
+    def ist(path):
+        out = []
+        for m, h in re.findall(r'cron: "(\d+) (\d+) \* \* \*"', open(os.path.join(root, path)).read()):
+            t = (int(h) * 60 + int(m) + 330) % 1440
+            out.append(t)
+        return out
+    assert ist("daily.yml") == [6 * 60 + 1]
+    posts = ist("post.yml")
+    assert len(posts) == 7 == len(set(posts)) and all(9 * 60 <= t <= 20 * 60 for t in posts), posts
+    import content
+    assert content.reels_on(datetime.date(2026, 12, 20)) == 7
+    times = ["%02d:%02d" % divmod(t, 60) for t in sorted(posts)]
+    assert all(x in content.POST_TIMES for x in times), times
+
+
+@test
 def gemini_audio_both_api_shapes():
     import base64 as b64
     import io

@@ -1,0 +1,148 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:ziddi",
+  "post_date": "2026-12-08",
+  "video_id": "2026-12-08-ziddi-E1",
+  "title": "Ziddi kaun?",
+  "beats": [
+    {
+      "line": "हम दोनों में ज़्यादा ज़िद्दी कौन है?",
+      "caption": "Hum dono mein zyada ziddi kaun hai?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.7,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "question",
+      "card_text": "Ziddi kaun?",
+      "set": "palace_courtyard",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम।",
+      "caption": "Tum.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "challenge_point",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "नहीं, तुम।",
+      "caption": "Nahi, tum.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.2,
+      "expr": {
+        "abhishek": "determined",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "challenge_point",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तुम!",
+      "caption": "Tum!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "determined"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ठीक है… मैं।",
+      "caption": "Theek hai… main.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "proud"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "देखा? मैं जीत गई। क्योंकि मैं ज़िद्दी हूँ।",
+      "caption": "Dekha? Main jeet gayi. Kyunki main ziddi hoon.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.7,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "facepalm"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम्हारी जोड़ी में ज़िद्दी कौन? कमेंट करो!",
+      "caption": "Tumhari jodi mein ziddi kaun? Comment karo!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 6.5,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Ziddi kaun? Comment karo",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

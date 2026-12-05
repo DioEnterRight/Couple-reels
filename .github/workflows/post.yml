@@ -1,17 +1,24 @@
-# Instagram auto-post for @FlatFrameDocs: 2 reels a day (India time 13:01 -> reel 01, 20:01 -> reel 02). Takes the MP4
-# from the Release "reels-<date>" that daily.yml made at 06:01, the caption from content/<date>/captions.json, posts it
-# with tools/post_instagram.py, and marks it posted (asset posted-NN.json on the release) so nothing posts twice.
+# Instagram auto-post for @FlatFrameDocs: 7 reels a day, India time 09:01 10:46 12:31 14:16 16:01 17:46 19:31.
+# Each run posts the day's NEXT reel not posted yet (01, 02 ... 07), so a late or skipped GitHub run never loses one.
+# Takes the MP4 from the Release "reels-<date>" that daily.yml made at 06:01, the caption from
+# content/<date>/captions.json, posts it with tools/post_instagram.py, and marks it posted (asset posted-NN.json on the
+# release) so nothing posts twice.
 # Needs repo secrets IG_ACCESS_TOKEN + IG_USER_ID (INSTAGRAM_SETUP.md). Turn off: repo variable IG_AUTOPOST = off.
 # Manual: Actions -> post to instagram -> Run workflow (date + slot, or "dry run" to test without posting).
 name: post to instagram
 on:
   schedule:
-    - cron: "31 7 * * *"            # 13:01 IST -> 01
-    - cron: "31 14 * * *"           # 20:01 IST -> 02
+    - cron: "31 3 * * *"            # 09:01 IST
+    - cron: "16 5 * * *"            # 10:46 IST
+    - cron: "1 7 * * *"             # 12:31 IST
+    - cron: "46 8 * * *"            # 14:16 IST
+    - cron: "31 10 * * *"           # 16:01 IST
+    - cron: "16 12 * * *"           # 17:46 IST
+    - cron: "1 14 * * *"            # 19:31 IST
   workflow_dispatch:
     inputs:
       date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
-      slot: {description: "01 or 02 (blank = by the clock)", required: false, default: ""}
+      slot: {description: "01-07 (blank = the next one not posted yet)", required: false, default: ""}
       dry: {description: "dry run (no post)", type: boolean, default: false}
 permissions:
   contents: write
@@ -32,13 +39,19 @@ jobs:
             echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
           fi
           DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
+          ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
+          [ -n "$ASSETS" ] || { echo "::error::no release reels-$DAY yet - run Actions -> daily reels"; exit 1; }
           SLOT="${{ inputs.slot }}"
-          if [ -z "$SLOT" ]; then
-            H=$(date -u +%H); H=$((10#$H))
-            if [ $H -lt 12 ]; then SLOT=01; else SLOT=02; fi
+          if [ -z "$SLOT" ]; then                       # the first rendered reel of the day not posted yet
+            for N in $(echo "$ASSETS" | sed -n 's/^\([0-9][0-9]\)_.*\.mp4$/\1/p' | sort -u); do
+              echo "$ASSETS" | grep -qx "posted-$N.json" || { SLOT=$N; break; }
+            done
+            if [ -z "$SLOT" ]; then
+              echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "every reel of $DAY is posted"; exit 0
+            fi
           fi
           echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
-          if gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null | grep -qx "posted-$SLOT.json"; then
+          if echo "$ASSETS" | grep -qx "posted-$SLOT.json"; then
             echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "reel $SLOT of $DAY is already posted"
           fi
       - name: Get reel ${{ steps.pick.outputs.slot }} of ${{ steps.pick.outputs.day }}

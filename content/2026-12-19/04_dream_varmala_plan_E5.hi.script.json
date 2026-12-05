@@ -1,0 +1,186 @@
+{
+  "outfit": "E5",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "dream:dream_varmala_plan",
+  "post_date": "2026-12-19",
+  "video_id": "2026-12-19-dream_varmala_plan-E5",
+  "title": "Varmala ka plan",
+  "beats": [
+    {
+      "line": "विधि, वरमाला पे मेरे दोस्त मुझे ऊपर उठाएँगे।",
+      "caption": "Vidhi, varmala pe mere dost mujhe upar uthayenge.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Varmala strategy",
+      "set": "palace_courtyard",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "तो मेरे भाई मुझे उठाएँगे।",
+      "caption": "Toh mere bhai mujhe uthayenge.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "फिर मेरे दोस्त टेबल पे चढ़ जाएँगे।",
+      "caption": "Phir mere dost table pe chadh jayenge.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "फिर मैं क्रेन मँगवा लूँगी।",
+      "caption": "Phir main crane mangwa lungi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "क्रेन?",
+      "caption": "Crane?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "हाँ। मैं हारने वाली नहीं।",
+      "caption": "Haan. Main haarne wali nahi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ठीक है। मैं ख़ुद झुक जाता हूँ। तुमसे जीतने का मज़ा ही नहीं।",
+      "caption": "Theek hai. Main khud jhuk jaata hoon. Tumse jeetne ka maza hi nahi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "वरमाला पे कौन झुकेगा तुम्हारी शादी में? कमेंट करो!",
+      "caption": "Varmala pe kaun jhukega tumhari shaadi mein? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kaun jhukega?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "हम दोनों झुक जाएँगे। बराबर।",
+      "caption": "Hum dono jhuk jayenge. Barabar.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

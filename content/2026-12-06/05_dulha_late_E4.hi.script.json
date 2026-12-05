@@ -1,0 +1,147 @@
+{
+  "outfit": "E4",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:dulha_late",
+  "post_date": "2026-12-06",
+  "video_id": "2026-12-06-dulha_late-E4",
+  "title": "Dulha abhi tak nahi aaya",
+  "beats": [
+    {
+      "line": "दूल्हा एक घंटे से लेट है।",
+      "caption": "Dulha ek ghante se late hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Dulha abhi tak nahi aaya…",
+      "set": "palace_gate",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "बारात वाले गेट पे ही नाच रहे हैं।",
+      "caption": "Baraat wale gate pe hi naach rahe hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "bhangra_shoulders",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हमारी शादी में तुम ऐसे लेट मत आना।",
+      "caption": "Hamari shaadi mein tum aise late mat aana.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "challenge_point",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मैं? बिल्कुल टाइम पे आऊँगा।",
+      "caption": "Main? Bilkul time pe aaunga.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "तुम तो डेट पे भी बीस मिनट लेट आते हो।",
+      "caption": "Tum toh date pe bhi bees minute late aate ho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "facepalm"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "वो… ट्रैफ़िक था।",
+      "caption": "Woh… traffic tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.0,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "drift",
+      "min_s": 2.0
+    },
+    {
+      "line": "तुम्हारा पार्टनर कितना लेट आता है? कमेंट करो!",
+      "caption": "Tumhara partner kitna late aata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Late wala partner?",
+      "move": "pull_out",
+      "fx": [
+        "petal_shower"
+      ],
+      "min_s": 3.0
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "petal_shower"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

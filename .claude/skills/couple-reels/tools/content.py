@@ -2,7 +2,7 @@
 Written language-first: every line is authored as Hinglish dialogue, twice: what the voice SAYS (Devanagari, so the Hindi
 voices pronounce it - English words written as said) and what the screen SHOWS (Roman Hinglish subtitle). Then directed.
 
-  python3 tools/content.py calendar 2026-12-04 2026-12-15 --per-day 2   # content/<date>/NN_<episode>_<outfit>.hi.script.json
+  python3 tools/content.py calendar 2026-12-06 2026-12-20               # content/<date>/NN_<episode>_<outfit>.hi.script.json
   python3 tools/content.py one aunty_sawaal 2026-12-04                     # one reel, printed
   python3 tools/content.py list                                            # every episode
 
@@ -26,6 +26,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load, write_json  # noqa: E402
 
 START = dt.date(2026, 12, 4)
+# reels a day, from a date on. A change never skips or repeats an episode: the posting order runs on from where the
+# day before stopped. Post times (India): .github/workflows/post.yml.
+PER_DAY = [(START, 2), (dt.date(2026, 12, 6), 7)]
+POST_TIMES = "09:01, 10:46, 12:31, 14:16, 16:01, 17:46 and 19:31"
 
 AK = re.compile(r"[अ-औक-हक़-य़]")
 PAUSE = re.compile(r"[,।?!…:]")
@@ -446,7 +450,7 @@ HAND_ORDER = ["aunty_sawaal", "pehla_message", "khana_kab", "late_reply", "same_
 
 def _library():
     """the written episode library (data/episodes/*.txt, tools/episodes.py) after the 25 hand-made ones; posting order
-    alternates a wedding-gossip reel (slot 01, 13:01) and a date-life reel (slot 02, 20:01)"""
+    alternates a date-life reel and a wedding-gossip reel"""
     import episodes
     eps = episodes.load_all()
     reg = {}
@@ -464,8 +468,8 @@ def _library():
     shaadi = rotate([e for e in eps if episodes.kind_of(e) != "bfgf"])
     bfgf = rotate([e for e in eps if episodes.kind_of(e) == "bfgf"])
     order = []
-    for k in range(max(len(shaadi), len(bfgf))):       # after the 25 hand-made ones (odd count): date life first, so
-        order += bfgf[k:k + 1] + shaadi[k:k + 1]       # wedding gossip lands in slot 01 (13:01), date life in 02 (20:01)
+    for k in range(max(len(shaadi), len(bfgf))):       # after the 25 hand-made ones (odd count): date life first,
+        order += bfgf[k:k + 1] + shaadi[k:k + 1]       # so the two kinds keep taking turns
     return reg, order
 
 
@@ -602,10 +606,31 @@ def build(key, day, k=1):
     return s
 
 
-def plan_day(day, per_day):
-    """per_day reels from the posting order (a shaadi-gossip reel and a bf/gf reel each day by default)"""
-    i = (day - START).days
-    return [ORDER[(i * per_day + n) % len(ORDER)] for n in range(per_day)]
+def reels_on(day):
+    """how many reels go out that day (PER_DAY)"""
+    n = PER_DAY[0][1]
+    for d0, k in PER_DAY:
+        if day >= d0:
+            n = k
+    return n
+
+
+def day_start(day):
+    """index in ORDER of the day's first reel: every reel of the days before, at that day's rate"""
+    if day < START:
+        return (day - START).days * PER_DAY[0][1]
+    i = 0
+    for j, (d0, k) in enumerate(PER_DAY):
+        d1 = min(PER_DAY[j + 1][0] if j + 1 < len(PER_DAY) else day, day)
+        if d1 > d0:
+            i += (d1 - d0).days * k
+    return i
+
+
+def plan_day(day, per_day=None):
+    """the day's reels from the posting order (reels_on(day) of them unless per_day is given)"""
+    i = day_start(day)
+    return [ORDER[(i + n) % len(ORDER)] for n in range(per_day or reels_on(day))]
 
 
 def post_caption(s):
@@ -640,13 +665,18 @@ def write_library_book(root):
     who = {"V": "Vidhi", "A": "Abhishek"}
     import episodes
     by_key = {e["key"]: e for e in episodes.load_all()}
-    per = 2
+    days, d = [], START                              # the posting day of each episode
+    while len(days) < len(ORDER):
+        days += [d] * reels_on(d)
+        d += dt.timedelta(days=1)
+    d0, n = PER_DAY[-1]
     with open(os.path.join(root, "LIBRARY.md"), "w", encoding="utf-8") as f:
-        f.write("# Episode library - %d episodes, posting order (2 a day from %s)\n\n" % (len(ORDER), START.isoformat()))
+        f.write("# Episode library - %d episodes, posting order (%d a day from %s; posted %s India time)\n\n" % (
+            len(ORDER), n, d0.isoformat(), POST_TIMES))
         f.write("Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hinglish; the voice gets Devanagari "
                 "from data/hinglish.txt). The first 25 are in tools/content.py.\n")
         for i, key in enumerate(ORDER):
-            day = START + dt.timedelta(days=i // per)
+            day = days[i]
             fn, title, kind, where, outfit = EPISODES[key]
             f.write("\n## %d. %s - %s (%s, %s %s)\n" % (i + 1, day.isoformat(), title, kind, where, outfit))
             ep = by_key.get(key)
@@ -667,7 +697,7 @@ def main(argv):
     c = sub.add_parser("calendar")
     c.add_argument("start")
     c.add_argument("end")
-    c.add_argument("--per-day", type=int, default=2)
+    c.add_argument("--per-day", type=int, default=0, help="reels a day (default: PER_DAY in this file)")
     c.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "content"))
     c.add_argument("--no-docs", action="store_true", help="only the day folders (GitHub Actions makes a missing day on the fly)")
     c.add_argument("--docs-days", type=int, default=0, help="CALENDAR.md / SCRIPTS.md cover this many days from start (default: the range)")
@@ -708,8 +738,9 @@ def main(argv):
             d += dt.timedelta(days=1)
     with open(os.path.join(out, "CALENDAR.md"), "w", encoding="utf-8") as f:
         f.write("# Posting calendar - %d reels for %s (Hinglish)\n\n" % (len(rows), load("brand")["page"]))
-        f.write("Rendered by .github/workflows/daily.yml, posted by post.yml (13:01 and 20:01 India time). Captions to paste: "
-                "content/<date>/captions.json. Dialogue of every reel: SCRIPTS.md.\n\n")
+        f.write("Rendered by .github/workflows/daily.yml at 06:01, posted by post.yml (%s India time, the next reel not "
+                "posted yet each time). Captions to paste: content/<date>/captions.json. Dialogue of every reel: "
+                "SCRIPTS.md.\n\n" % POST_TIMES)
         f.write("| date | # | episode | title | hook |\n|---|---|---|---|---|\n")
         for r in rows:
             f.write("| %s | %d | %s | %s | %s |\n" % r)

@@ -14,17 +14,17 @@ license, no copyright claims. Turn it off: `data/music.json` `"enabled": false`.
 | `INSTAGRAM_SETUP.md` | Gemini + Meta keys for auto-posting (one time, ~20 min) |
 | `ASSET_GUIDE.md` | how the characters, expressions, dances, crowd and sets are made |
 | `.claude/skills/couple-reels/` | the skill: rules, data, tools, prompts, tests |
-| `content/` | **the posting plan**: 24 reels (4-15 Dec, 2 a day), `CALENDAR.md`, `SCRIPTS.md` (all dialogue), captions |
+| `content/` | **the posting plan**: day folders to 31 Dec (7 a day from 6 Dec), `CALENDAR.md`, `SCRIPTS.md` (all dialogue), captions |
 | `scripts/` | two example scripts (`shaadi.hi.script.json`, `bfgf.hi.script.json`) |
 | `assets/` | art: Abhishek + Vidhi (7 looks each), guests, 3D sets + props, motions, fonts |
 | `art/` | the code that draws it all: `art/chibi/` (people), `art/sets/` (sets and props) |
 
 ## The show
-Every day two reels: one **shaadi gossip** episode (the aunty's question, "khana kab khulega?", the same-lehenga
-emergency, the uncle's one dance step, the late dulha, the photographer...) and one **bf/gf** episode (first message,
+Every day 7 reels, taking turns: **shaadi gossip** episodes (the aunty's question, "khana kab khulega?", the same-lehenga
+emergency, the uncle's one dance step, the late dulha, the photographer...) and **bf/gf** episodes (first message,
 late replies, "ek bite doge?", who says sorry, rapid fire, pahaad ya beach...). Every reel: a hook card in 2 s, a
 punchline, a sweet beat or a dance/reveal, a question for the comments, and the end card
-"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". **525 episodes** (about 8 months at 2 a day): 25 in
+"Abhishek & Vidhi · Aur kahaniyan? Follow karo · @FlatFrameDocs". **525 episodes** (75 days at 7 a day, to 18 Feb 2027): 25 in
 `tools/content.py` + 500 in `.claude/skills/couple-reels/data/episodes/*.txt`, written in Roman Hinglish; the voice gets
 Devanagari from a checked lexicon (`data/hinglish.txt`, `tools/hinglish.py`). Every episode with its date:
 `content/LIBRARY.md`. The daily job makes a missing day's scripts by itself, so the posting never runs out (after the
@@ -32,7 +32,8 @@ last episode the order starts again). The page and hashtags in `data/brand.json`
 
 ## Daily, automatic
 **Actions -> daily reels** renders the day's reels + covers at 6:01 AM India time (Releases -> reels-<date>) and
-**Actions -> post to instagram** posts them at 13:01 and 20:01 with their captions (`content/<date>/captions.json`).
+**Actions -> post to instagram** posts 7 a day between 9 AM and 8 PM (09:01, 10:46, 12:31, 14:16, 16:01,
+17:46, 19:31; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).
 Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`). Pause posting: repo variable
 `IG_AUTOPOST=off`. Run either workflow by hand for any date.
 
