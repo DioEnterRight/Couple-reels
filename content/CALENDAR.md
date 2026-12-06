@@ -1,6 +1,6 @@
 # Posting calendar - 949 reels for @FlatFrameDocs (Hinglish)
 
-Rendered by .github/workflows/daily.yml at 06:01, posted by post.yml (09:01, 10:46, 12:31, 14:16, 16:01, 17:46 and 19:31 India time, the next reel not posted yet each time). Captions to paste: content/<date>/captions.json. Dialogue of every reel: SCRIPTS.md.
+Rendered by .github/workflows/daily.yml one reel at a time from 06:01 (~3 h before its slot), posted by post.yml (09:01, 10:46, 12:31, 14:16, 16:01, 17:46 and 19:31 India time, the next reel not posted yet each time). Captions to paste: content/<date>/captions.json. Dialogue of every reel: SCRIPTS.md.
 
 | date | # | episode | title | hook |
 |---|---|---|---|---|

@@ -1,6 +1,7 @@
 # Instagram auto-post for @FlatFrameDocs: 7 reels a day, India time 09:01 10:46 12:31 14:16 16:01 17:46 19:31.
 # Each run posts the day's NEXT reel not posted yet (01, 02 ... 07), so a late or skipped GitHub run never loses one.
-# Takes the MP4 from the Release "reels-<date>" that daily.yml made at 06:01, the caption from
+# Takes the MP4 from the Release "reels-<date>" (daily.yml renders one reel at a time from 06:01, ~3 h before its
+# slot; if that render has not happened yet, this run renders the reel itself first and then posts it), the caption from
 # content/<date>/captions.json, posts it with tools/post_instagram.py, and marks it posted (asset posted-NN.json on the
 # release) so nothing posts twice.
 # Needs repo secrets IG_ACCESS_TOKEN + IG_USER_ID (INSTAGRAM_SETUP.md). Turn off: repo variable IG_AUTOPOST = off.
@@ -52,27 +53,37 @@ jobs:
           if [[ "$DAY" < "$POST_FROM" ]]; then
             echo "::notice::$DAY is before $POST_FROM - not posted (owner's choice)"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
           fi
+          [ -d content/$DAY ] || python3 $T/content.py calendar $DAY $DAY --no-docs
+          ALL=$(ls content/$DAY/*.hi.script.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.hi\.script\.json$//' | sort)
           ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
           if [ -z "$ASSETS" ] && [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" != "$(TZ=Asia/Kolkata date +%F)" ]; then
             echo "::notice::nothing left from $DAY"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
           fi
-          if [ -z "$ASSETS" ]; then                      # the day's render has not happened (late / dropped schedule)
-            if [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" = "$(TZ=Asia/Kolkata date +%F)" ]; then
-              RUNNING=$(gh run list --workflow daily.yml --limit 5 --json status -q '[.[] | select(.status != "completed")] | length' || echo 0)
-              [ "$RUNNING" != "0" ] || gh workflow run daily.yml || true
-              echo "::notice::reels-$DAY is not rendered yet - the daily render is running; the next slot posts it"
-              echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
-            fi
-            echo "::error::no release reels-$DAY yet - run Actions -> daily reels"; exit 1
-          fi
           SLOT="${{ inputs.slot }}"
-          if [ -z "$SLOT" ]; then                       # the first rendered reel of the day not posted yet
-            for N in $(echo "$ASSETS" | sed -n 's/^\([0-9][0-9]\)_.*\.mp4$/\1/p' | sort -u); do
+          if [ -z "$SLOT" ]; then                       # the day's first reel not posted yet
+            for R in $ALL; do
+              N=${R:0:2}
               echo "$ASSETS" | grep -qx "posted-$N.json" || { SLOT=$N; break; }
             done
             if [ -z "$SLOT" ]; then
               echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "every reel of $DAY is posted"; exit 0
             fi
+          fi
+          REEL=$(echo "$ALL" | grep "^$SLOT" | head -1)
+          if [ -n "$REEL" ] && ! echo "$ASSETS" | grep -qx "$REEL.mp4"; then
+            # not rendered yet (its render run came late or was dropped): wait for a render already running, else render it now
+            for TRY in 1 2; do
+              RUN=$(gh run list --workflow daily.yml --limit 10 --json databaseId,status -q '[.[] | select(.status != "completed")][0].databaseId' || true)
+              if [ -z "$RUN" ] || [ "$RUN" = "null" ]; then
+                gh workflow run daily.yml -f date=$DAY -f reel=$SLOT; sleep 20
+                RUN=$(gh run list --workflow daily.yml --limit 10 --json databaseId,status -q '[.[] | select(.status != "completed")][0].databaseId' || true)
+              fi
+              echo "waiting for render run $RUN ($REEL)"
+              [ -n "$RUN" ] && [ "$RUN" != "null" ] && gh run watch "$RUN" --interval 30 >/dev/null 2>&1 || true
+              ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
+              echo "$ASSETS" | grep -qx "$REEL.mp4" && break
+            done
+            echo "$ASSETS" | grep -qx "$REEL.mp4" || { echo "::error::$REEL could not be rendered - see Actions -> daily reels"; exit 1; }
           fi
           echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
           if echo "$ASSETS" | grep -qx "posted-$SLOT.json"; then

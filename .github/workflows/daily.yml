@@ -1,16 +1,24 @@
-# Every morning at 6:01 AM India time: render that day's 7 reels (content/<date>/, Hindi/Hinglish) and publish
-# them as a GitHub Release "reels-<date>", so the MP4s download straight to your phone from the Releases page.
-# Manual run: Actions -> daily reels -> Run workflow (any date, e.g. to render tomorrow's in advance).
+# One reel at a time through the day (owner, 6 Dec 2026): each scheduled run renders the day's NEXT reel not rendered
+# yet (content/<date>/, Hindi/Hinglish) into the GitHub Release "reels-<date>", about 3 hours before its post slot:
+#   reel 1 06:01 -> posts 09:01 | 2 07:46 -> 10:46 | 3 09:31 -> 12:31 | 4 11:16 -> 14:16 | 5 13:01 -> 16:01 |
+#   6 14:46 -> 17:46 | 7 16:31 -> 19:31   (India time; post.yml also renders its reel itself if a run came late)
+# Manual run: Actions -> daily reels -> Run workflow (date, and reel = 01-07 for one; blank = all of that day's reels).
 # Voices: add the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions) for Gemini Flash TTS.
-# The 7 render side by side (~10-15 runner minutes each, 3D sets, 4 cores), so they are ready well before the 09:01 post.
 # Public repo = free runner minutes; a private repo would run out of its 2,000 free minutes a month in about 2 weeks.
 name: daily reels
 on:
   schedule:
-    - cron: "31 0 * * *"            # 00:31 UTC = 06:01 IST
+    - cron: "31 0 * * *"            # 06:01 IST  reel 1
+    - cron: "16 2 * * *"            # 07:46 IST  reel 2
+    - cron: "1 4 * * *"             # 09:31 IST  reel 3
+    - cron: "46 5 * * *"            # 11:16 IST  reel 4
+    - cron: "31 7 * * *"            # 13:01 IST  reel 5
+    - cron: "16 9 * * *"            # 14:46 IST  reel 6
+    - cron: "1 11 * * *"            # 16:31 IST  reel 7
   workflow_dispatch:
     inputs:
       date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
+      reel: {description: "01-07 = just that reel (blank = every reel of the day)", required: false, default: ""}
 permissions:
   contents: write
   issues: write
@@ -26,14 +34,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: d
+        env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
           [ -d content/$DAY ] || python3 $T/content.py calendar $DAY $DAY --no-docs     # the library never runs out
           echo "day=$DAY" >> "$GITHUB_OUTPUT"
-          echo "matrix=$(python3 -c "import glob,json,os;print(json.dumps({'reel':sorted({os.path.basename(f)[:-15] for f in glob.glob('content/$DAY/*.hi.script.json')})}))")" >> "$GITHUB_OUTPUT"
-          echo "count=$(ls content/$DAY/*.hi.script.json 2>/dev/null | wc -l)" >> "$GITHUB_OUTPUT"
-          ls content/$DAY || echo "no reels planned for $DAY"
+          HAVE=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
+          ALL=$(ls content/$DAY/*.hi.script.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.hi\.script\.json$//' | sort)
+          WANT="${{ inputs.reel }}"
+          if [ -n "$WANT" ]; then                                   # one reel by number (or full name)
+            PICK=$(echo "$ALL" | grep "^${WANT}" | head -1)
+          elif [ "${{ github.event_name }}" = "schedule" ]; then    # the day's next reel not rendered yet
+            PICK=""
+            for R in $ALL; do echo "$HAVE" | grep -qx "$R.mp4" || { PICK=$R; break; }; done
+            [ -n "$PICK" ] || echo "every reel of $DAY is rendered already"
+          else
+            PICK="$ALL"                                             # manual run: the whole day
+          fi
+          FIRST=$(echo "$ALL" | head -1)
+          echo "$PICK" | grep -qx "$FIRST" && echo "first=yes" >> "$GITHUB_OUTPUT"
+          echo "matrix=$(echo "$PICK" | python3 -c "import json,sys;print(json.dumps({'reel':[l.strip() for l in sys.stdin if l.strip()]}))")" >> "$GITHUB_OUTPUT"
+          echo "count=$(echo "$PICK" | grep -c . || true)" >> "$GITHUB_OUTPUT"
+          echo "rendering: $(echo $PICK)"
       - name: Script runway (the backup plan - tools/writer.py)
+        if: steps.d.outputs.first == 'yes'                  # once a day, with the day's first reel
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GH_TOKEN: "${{ github.token }}"}
         run: |
           pip install numpy scipy >/dev/null 2>&1 || true
@@ -49,6 +73,7 @@ jobs:
           The daily job tops the library up with tools/writer.py when GEMINI_API_KEY is set; without new episodes the posting order starts again with remixed reruns (never a missed day). Write more by hand in .claude/skills/couple-reels/data/episodes/ or run Actions -> write episodes." || true
           fi
       - name: Vocal reaction pack (first time only - one Gemini request, committed)
+        if: steps.d.outputs.first == 'yes'
         timeout-minutes: 5                # never hold up the day's reels (Gemini rate limit once hung it 22 min)
         continue-on-error: true
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}

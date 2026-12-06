@@ -40,7 +40,7 @@ The daily job makes a missing day's scripts by itself, so the posting never runs
 last episode the order starts again). The page and hashtags in `data/brand.json`.
 
 ## Daily, automatic
-**Actions -> daily reels** renders the day's reels + covers at 6:01 AM India time (Releases -> reels-<date>) and
+**Actions -> daily reels** renders the day's reels + covers one at a time from 6:01 AM India time, about 3 hours before each post (Releases -> reels-<date>) and
 **Actions -> post to instagram** posts 7 a day between 9 AM and 8 PM (09:01, 10:46, 12:31, 14:16, 16:01,
 17:46, 19:31; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).
 Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`). Pause posting: repo variable

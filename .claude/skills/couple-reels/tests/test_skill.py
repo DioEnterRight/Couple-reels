@@ -222,7 +222,7 @@ def seven_a_day_without_gaps_or_repeats():
 
 
 @test
-def workflows_render_at_six_and_post_seven_between_9_and_8():
+def workflows_render_from_six_one_reel_3h_before_each_post():
     import re
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", ".github", "workflows")
     def ist(path):
@@ -231,9 +231,12 @@ def workflows_render_at_six_and_post_seven_between_9_and_8():
             t = (int(h) * 60 + int(m) + 330) % 1440
             out.append(t)
         return out
-    assert ist("daily.yml") == [6 * 60 + 1]
     posts = ist("post.yml")
     assert len(posts) == 7 == len(set(posts)) and all(9 * 60 <= t <= 20 * 60 for t in posts), posts
+    renders = ist("daily.yml")                       # owner, 6 Dec 2026: one reel at a time from 06:01, 3 h before its slot
+    assert sorted(renders)[0] == 6 * 60 + 1 and sorted(renders) == [t - 180 for t in sorted(posts)], renders
+    wf = open(os.path.join(root, "post.yml")).read()
+    assert "gh workflow run daily.yml -f date=$DAY -f reel=$SLOT" in wf       # a late render never loses a slot
     import content
     assert content.reels_on(datetime.date(2026, 12, 20)) == 7
     times = ["%02d:%02d" % divmod(t, 60) for t in sorted(posts)]
