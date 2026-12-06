@@ -71,7 +71,7 @@ def post(url, body, tries=5):
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "replace")[:400]
             if e.code in (429, 500, 502, 503, 504) and n < tries - 1:          # rate limit / busy: wait and retry
-                wait = float(e.headers.get("Retry-After") or 0) or min(60, 4 * 2 ** n)
+                wait = min(60, float(e.headers.get("Retry-After") or 0) or 4 * 2 ** n)      # never trust a huge Retry-After
                 print("    gemini %d, retry in %.0f s" % (e.code, wait))
                 time.sleep(wait)
                 continue

@@ -49,6 +49,8 @@ jobs:
           The daily job tops the library up with tools/writer.py when GEMINI_API_KEY is set; without new episodes the posting order starts again with remixed reruns (never a missed day). Write more by hand in .claude/skills/couple-reels/data/episodes/ or run Actions -> write episodes." || true
           fi
       - name: Vocal reaction pack (first time only - one Gemini request, committed)
+        timeout-minutes: 5                # never hold up the day's reels (Gemini rate limit once hung it 22 min)
+        continue-on-error: true
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
         run: |
           [ -s assets/audio/reactions/vidhi/laugh.wav ] && exit 0
