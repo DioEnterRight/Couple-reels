@@ -80,7 +80,9 @@ def wait_ready(base, cid, token, timeout=900):
     raise PostError("the video was still processing after %d s" % timeout)
 
 
-def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False):
+def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False, cover_url=None):
+    """cover_url = public JPEG (the designed cover card); if Meta cannot use it the reel goes out with the
+    thumb_ms frame instead - a cover never blocks a post"""
     ig_login = token.startswith("IG")
     base = GRAPH_IG if ig_login else GRAPH_FB
     fields = {"media_type": "REELS", "caption": caption, "share_to_feed": "true", "thumb_offset": str(thumb_ms)}
@@ -89,25 +91,40 @@ def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False)
         raise PostError("an Instagram-Login token needs --video-url (a public link to the MP4, e.g. a public repo's release "
                         "asset). With a private repo use a Facebook-Login (Page) token instead - see INSTAGRAM_SETUP.md")
     if dry:
-        print("dry run: would post %s (%.1f MB) via %s as %s" % (os.path.basename(mp4), size / 1e6, base, ig_user))
+        print("dry run: would post %s (%.1f MB) via %s as %s%s" % (os.path.basename(mp4), size / 1e6, base, ig_user,
+                                                               (" with cover " + cover_url) if cover_url else ""))
         print("caption:\n" + caption)
         return {"dry_run": True}
-    if video_url:                                                      # Meta downloads it
-        c = call("POST", "%s/%s/%s/media" % (base, VERSION, ig_user), token, params=dict(fields, video_url=video_url))
-        cid = c["id"]
-    else:                                                              # resumable upload of the local file
-        c = call("POST", "%s/%s/%s/media" % (base, VERSION, ig_user), token, params=dict(fields, upload_type="resumable"))
-        cid = c["id"]
-        uri = c.get("uri") or "%s/ig-api-upload/%s/%s" % (RUPLOAD, VERSION, cid)
-        if uri.startswith("/") or not uri.startswith("http"):
-            uri = "%s/ig-api-upload/%s" % (RUPLOAD, uri.lstrip("/"))
-        with open(mp4, "rb") as f:
-            up = call("POST", uri, token, data=f.read(), auth="OAuth",
-                      headers={"offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"})
-        if up.get("success") is False:
-            raise PostError("upload refused: %s" % up)
-        print("  uploaded %.1f MB" % (size / 1e6))
-    wait_ready(base, cid, token)
+
+    def container(flds):
+        if video_url:                                                  # Meta downloads it
+            c = call("POST", "%s/%s/%s/media" % (base, VERSION, ig_user), token, params=dict(flds, video_url=video_url))
+            cid = c["id"]
+        else:                                                          # resumable upload of the local file
+            c = call("POST", "%s/%s/%s/media" % (base, VERSION, ig_user), token, params=dict(flds, upload_type="resumable"))
+            cid = c["id"]
+            uri = c.get("uri") or "%s/ig-api-upload/%s/%s" % (RUPLOAD, VERSION, cid)
+            if uri.startswith("/") or not uri.startswith("http"):
+                uri = "%s/ig-api-upload/%s" % (RUPLOAD, uri.lstrip("/"))
+            with open(mp4, "rb") as f:
+                up = call("POST", uri, token, data=f.read(), auth="OAuth",
+                          headers={"offset": "0", "file_size": str(size), "Content-Type": "application/octet-stream"})
+            if up.get("success") is False:
+                raise PostError("upload refused: %s" % up)
+            print("  uploaded %.1f MB" % (size / 1e6))
+        wait_ready(base, cid, token)
+        return cid
+
+    cover_used = False
+    if cover_url:
+        try:
+            cid = container(dict(fields, cover_url=cover_url))
+            cover_used = True
+        except PostError as e:
+            print("  cover not accepted (%s) - posting with the %d ms frame instead" % (e, thumb_ms))
+            cid = container(fields)
+    else:
+        cid = container(fields)
     pub = call("POST", "%s/%s/%s/media_publish" % (base, VERSION, ig_user), token, params={"creation_id": cid})
     mid = pub["id"]
     link = ""
@@ -116,7 +133,7 @@ def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False)
     except PostError:
         pass
     print("posted: %s %s" % (mid, link))
-    return {"media_id": mid, "permalink": link, "file": os.path.basename(mp4), "time": int(time.time())}
+    return {"media_id": mid, "permalink": link, "file": os.path.basename(mp4), "time": int(time.time()), "cover": cover_used}
 
 
 def main(argv):
@@ -127,6 +144,7 @@ def main(argv):
     g.add_argument("--caption-file")
     ap.add_argument("--video-url", help="public URL of the same MP4 (needed with an Instagram-Login token)")
     ap.add_argument("--thumb-ms", type=int, default=1000, help="cover frame, ms into the reel (the hook card)")
+    ap.add_argument("--cover-url", help="public JPEG to use as the cover (the designed cover card); wins over --thumb-ms")
     ap.add_argument("--out", help="write the result JSON here")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
@@ -136,7 +154,8 @@ def main(argv):
         print("IG_ACCESS_TOKEN and IG_USER_ID are not set (GitHub: Settings -> Secrets and variables -> Actions)")
         return 2
     try:
-        res = post(a.mp4, caption[:2200], token or "EA-dry", ig_user or "IG_USER_ID", a.video_url, a.thumb_ms, a.dry_run)
+        res = post(a.mp4, caption[:2200], token or "EA-dry", ig_user or "IG_USER_ID", a.video_url, a.thumb_ms, a.dry_run,
+                   a.cover_url)
     except PostError as e:
         print("instagram: %s" % e)
         return 2

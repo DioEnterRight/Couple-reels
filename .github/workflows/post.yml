@@ -1,6 +1,7 @@
 # Instagram auto-post for @FlatFrameDocs: 7 reels a day, India time 09:01 10:46 12:31 14:16 16:01 17:46 19:31.
 # Each run posts the day's NEXT reel not posted yet (01, 02 ... 07), so a late or skipped GitHub run never loses one.
-# Takes the MP4 from the Release "reels-<date>" (daily.yml renders one reel at a time from 06:01, ~3 h before its
+# Cover = the reel's designed cover card (NAME_cover.png -> JPEG on the release, --cover-url); if Instagram refuses it the
+# reel still posts with the 1 s frame. Takes the MP4 from the Release "reels-<date>" (daily.yml renders one reel at a time from 06:01, ~3 h before its
 # slot; if that render has not happened yet, this run renders the reel itself first and then posts it), the caption from
 # content/<date>/captions.json, posts it with tools/post_instagram.py, and marks it posted (asset posted-NN.json on the
 # release) so nothing posts twice.
@@ -105,6 +106,14 @@ jobs:
           python3 -c "import json,sys; print(json.load(open('content/$DAY/captions.json', encoding='utf-8'))['$NAME'])" > caption.txt
           echo "file=$F" >> "$GITHUB_OUTPUT"; echo "name=$NAME" >> "$GITHUB_OUTPUT"
           echo "url=https://github.com/${{ github.repository }}/releases/download/reels-$DAY/$NAME.mp4" >> "$GITHUB_OUTPUT"
+          # the designed cover card -> a public JPEG on the release (Instagram takes JPEG covers only)
+          if gh release download "reels-$DAY" --pattern "${NAME}_cover.png" -D reel 2>/dev/null; then
+            pip install -q pillow >/dev/null 2>&1 || true
+            if python3 -c "from PIL import Image; Image.open('reel/${NAME}_cover.png').convert('RGB').save('reel/${NAME}_cover.jpg', quality=92)"; then
+              gh release upload "reels-$DAY" "reel/${NAME}_cover.jpg" --clobber && \
+                echo "cover=https://github.com/${{ github.repository }}/releases/download/reels-$DAY/${NAME}_cover.jpg" >> "$GITHUB_OUTPUT"
+            fi
+          fi
       - name: Post to Instagram
         if: steps.pick.outputs.skip != 'yes'
         env:
@@ -115,6 +124,7 @@ jobs:
           DAY=${{ steps.pick.outputs.day }}; SLOT=${{ steps.pick.outputs.slot }}
           ARGS="${{ steps.get.outputs.file }} --caption-file caption.txt --out posted-$SLOT.json"
           case "$IG_ACCESS_TOKEN" in IG*) ARGS="$ARGS --video-url ${{ steps.get.outputs.url }}";; esac
+          [ -n "${{ steps.get.outputs.cover }}" ] && ARGS="$ARGS --cover-url ${{ steps.get.outputs.cover }}"
           if [ "${{ inputs.dry }}" = "true" ]; then python3 $T/post_instagram.py $ARGS --dry-run; exit 0; fi
           python3 $T/post_instagram.py $ARGS
           gh release upload "reels-$DAY" "posted-$SLOT.json" --clobber
