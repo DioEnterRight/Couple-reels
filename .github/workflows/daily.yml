@@ -60,6 +60,15 @@ jobs:
           echo "count=$(echo "$PICK" | grep -c . || true)" >> "$GITHUB_OUTPUT"
           echo "pick=$(echo "$PICK" | head -1)" >> "$GITHUB_OUTPUT"
           echo "rendering: $(echo $PICK)"
+      - name: Heartbeat (GitHub switches off the cron schedules of a repo with no commits for 60 days)
+        if: steps.d.outputs.first == 'yes'
+        run: |
+          D=$(TZ=Asia/Kolkata date +%-d)
+          if [ "$D" = "1" ] || [ "$D" = "15" ]; then
+            git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+            TZ=Asia/Kolkata date +%F > .github/heartbeat
+            git add .github/heartbeat; git diff --cached --quiet || { git commit -m "heartbeat $(cat .github/heartbeat)"; git push || true; }
+          fi
       - name: Script runway (the backup plan - tools/writer.py)
         if: steps.d.outputs.first == 'yes'                  # once a day, with the day's first reel
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", GH_TOKEN: "${{ github.token }}"}

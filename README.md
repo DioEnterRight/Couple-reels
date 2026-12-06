@@ -40,6 +40,13 @@ The daily job makes a missing day's scripts by itself, so the posting never runs
 last episode the order starts again). The page and hashtags in `data/brand.json`.
 
 ## Daily, automatic
+**Runs by itself** (no Claude, no laptop, nothing to click): GitHub renders, posts and keeps its own clock - each post
+starts the next slot's post at its time, the last post of the day hands over to the `clock` workflow, which starts the
+next morning's 06:01 render (the cron schedules are only a backup, GitHub can run them hours late). Scripts are in
+`content/` through 14 Feb 2027 and the episode library covers new reels until mid-March 2027; after that the order
+remixes reruns, so a day is never missed. Voices: Gemini TTS, else edge-tts, else the offline Kokoro model.
+To stop everything: repo variable `IG_AUTOPOST = off`. To post several in a row: Actions -> post in a row.
+
 **Actions -> daily reels** renders the day's reels + covers one at a time from 6:01 AM India time, about 3 hours before each post (Releases -> reels-<date>) and
 **Actions -> post to instagram** posts 7 a day between 9 AM and 8 PM (09:01, 10:46, 12:31, 14:16, 16:01,
 17:46, 19:31; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).

@@ -42,6 +42,7 @@ jobs:
       day: ${{ steps.pick.outputs.day }}
       slot: ${{ steps.pick.outputs.slot }}
       count: ${{ steps.pick.outputs.count }}
+      skip: ${{ steps.pick.outputs.skip }}
       posted: ${{ steps.ig.outputs.posted }}
     steps:
       - uses: actions/checkout@v4
@@ -150,7 +151,8 @@ jobs:
           echo "posted=yes" >> "$GITHUB_OUTPUT"
   next:                             # the day's own clock: start the next slot's post at its time (GitHub cron = backup)
     needs: post
-    if: needs.post.outputs.posted == 'yes' && (github.event_name == 'schedule' || inputs.chain)
+    # also after a FAILED post (the reel is tried again at the next slot; the clock never stops on one bad run)
+    if: always() && needs.post.outputs.slot != '' && needs.post.outputs.skip != 'yes' && !inputs.dry && (github.event_name == 'schedule' || inputs.chain)
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     steps:
