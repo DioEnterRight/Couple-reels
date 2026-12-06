@@ -150,7 +150,7 @@ jobs:
           fi
   kick:                             # GitHub's own clock: a scheduled render wakes its reel's post at the slot time
     needs: [list, publish]
-    if: (github.event_name == 'schedule' || inputs.chain) && needs.list.outputs.count == '1'
+    if: always() && (github.event_name == 'schedule' || inputs.chain) && needs.list.outputs.count == '1'     # even if the render failed: the post renders it again itself
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     steps:
