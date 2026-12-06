@@ -1,0 +1,224 @@
+{
+  "outfit": "E3",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:sangeet_proposal_vibe",
+  "post_date": "2027-02-02",
+  "video_id": "2027-02-02-sangeet_proposal_vibe-E3",
+  "title": "Proposal ka mahaul",
+  "beats": [
+    {
+      "line": "अभिषेक, सब बोल रहे हैं संगीत पे प्रपोज़ल होना चाहिए।",
+      "caption": "Abhishek, sab bol rahe hain sangeet pe proposal hona chahiye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Sangeet pe proposal?",
+      "set": "corridor",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "किसका?",
+      "caption": "Kiska?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "पता नहीं। बस माहौल है।",
+      "caption": "Pata nahi. Bas mahaul hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "माहौल तो अच्छा है।",
+      "caption": "Mahaul toh accha hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "तो?",
+      "caption": "Toh?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "तो मैं एक गुलाब जामुन और ले आता हूँ।",
+      "caption": "Toh main ek gulab jamun aur le aata hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "माहौल गुलाब जामुन के लिए नहीं था।",
+      "caption": "Mahaul gulab jamun ke liye nahi tha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "facepalm",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "एक तुम्हारे लिए। पहले खिलाऊँगा, फिर सोचेंगे।",
+      "caption": "Ek tumhare liye. Pehle khilaunga, phir sochenge.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी में किसी का प्रपोज़ल देखा है? कमेंट करो!",
+      "caption": "Shaadi mein kisi ka proposal dekha hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Proposal dekha?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "गुलाब जामुन ख़त्म। माहौल भी।",
+      "caption": "Gulab jamun khatam. Mahaul bhi.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो चाहिए? आपके नाम के साथ! डीएम करो, ऑर्डर।",
+      "caption": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

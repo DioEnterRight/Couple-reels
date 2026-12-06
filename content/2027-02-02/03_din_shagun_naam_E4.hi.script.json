@@ -1,0 +1,224 @@
+{
+  "outfit": "E4",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:din_shagun_naam",
+  "post_date": "2027-02-02",
+  "video_id": "2027-02-02-din_shagun_naam-E4",
+  "title": "Lifafe pe naam",
+  "beats": [
+    {
+      "line": "विधि, लिफ़ाफ़े पे नाम क्या लिखें?",
+      "caption": "Vidhi, lifafe pe naam kya likhein?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Lifafe pe kiska naam?",
+      "set": "palace_gate",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "अभिषेक और विधि।",
+      "caption": "Abhishek aur Vidhi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "पहले किसका नाम?",
+      "caption": "Pehle kiska naam?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "पहले मेरा। लेडीज़ फ़र्स्ट।",
+      "caption": "Pehle mera. Ladies first.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "पैसे मेरे हैं।",
+      "caption": "Paise mere hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "तो पैसे तुम्हारे, नाम मेरा।",
+      "caption": "Toh paise tumhare, naam mera.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "ये डील कब हुई?",
+      "caption": "Ye deal kab hui?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.9,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अभी। तुमने स्माइल की, डील पक्की।",
+      "caption": "Abhi. Tumne smile ki, deal pakki.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "कपल में लिफ़ाफ़े पे पहले किसका नाम जाता है? कमेंट करो!",
+      "caption": "Couple mein lifafe pe pehle kiska naam jaata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Pehle kiska naam?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "नेक्स्ट टाइम मैं बिना स्माइल के आऊँगा।",
+      "caption": "Next time main bina smile ke aaunga.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "शादी की वीडियो, आपके नाम के साथ? डीएम करो, ऑर्डर!",
+      "caption": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}
