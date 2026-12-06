@@ -34,6 +34,7 @@ jobs:
       matrix: ${{ steps.d.outputs.matrix }}
       count: ${{ steps.d.outputs.count }}
       pick: ${{ steps.d.outputs.pick }}
+      first: ${{ steps.d.outputs.first }}
     steps:
       - uses: actions/checkout@v4
       - id: d
@@ -148,9 +149,9 @@ jobs:
           else
             gh release create "reels-$DAY" reels/$DAY/* --title "Reels $DAY" --notes-file notes.md
           fi
-  kick:                             # GitHub's own clock: a scheduled render wakes its reel's post at the slot time
+  kick:                             # GitHub's own clock: the day's first render wakes the 09:01 post (the posts chain on from there)
     needs: [list, publish]
-    if: always() && (github.event_name == 'schedule' || inputs.chain) && needs.list.outputs.count == '1'     # even if the render failed: the post renders it again itself
+    if: always() && (inputs.chain || (github.event_name == 'schedule' && needs.list.outputs.first == 'yes')) && needs.list.outputs.count == '1'     # even if the render failed: the post renders it again itself
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     steps:

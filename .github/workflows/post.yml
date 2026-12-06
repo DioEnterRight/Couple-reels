@@ -37,7 +37,7 @@ jobs:
   post:
     if: vars.IG_AUTOPOST != 'off'
     runs-on: ubuntu-24.04
-    concurrency: {group: instagram-post, cancel-in-progress: false}
+    concurrency: {group: "instagram-post-${{ inputs.dry && 'dry' || 'live' }}", cancel-in-progress: false}
     outputs:
       day: ${{ steps.pick.outputs.day }}
       slot: ${{ steps.pick.outputs.slot }}
@@ -56,10 +56,10 @@ jobs:
           DAY="${{ inputs.date }}"
           if [ -z "$DAY" ]; then
             DAY=$(TZ=Asia/Kolkata date +%F)
-            # GitHub can start a scheduled run hours late: one that lands after midnight (before the 06:01 render)
-            # belongs to the evening slots of the day before - it posts that day's next reel, not a missing one
+            # GitHub can start a scheduled run hours late: one that lands after midnight belongs to the evening before
             if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Asia/Kolkata date +%-H)" -lt 7 ]; then
-              DAY=$(TZ=Asia/Kolkata date -d yesterday +%F)
+              echo "::notice::a late scheduled run in the night - nothing is posted while people sleep"
+              echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
             fi
           fi
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" = "2026-12-06" ]; then     # owner: 6 Dec only, posted by hand 15 min apart
@@ -92,25 +92,20 @@ jobs:
               echo "::notice::reel $SLOT of $DAY is due at $AT IST - not yet"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
             fi
           fi
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
           REEL=$(echo "$ALL" | grep "^$SLOT" | head -1)
+          if echo "$ASSETS" | grep -qx "posted-$SLOT.json"; then
+            echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "reel $SLOT of $DAY is already posted"; exit 0
+          fi
           if [ -n "$REEL" ] && ! echo "$ASSETS" | grep -qx "$REEL.mp4"; then
-            # not rendered yet (its render run came late or was dropped): wait for a render already running, else render it now
-            for TRY in 1 2; do
-              RUN=$(gh run list --workflow daily.yml --limit 10 --json databaseId,status -q '[.[] | select(.status != "completed")][0].databaseId' || true)
-              if [ -z "$RUN" ] || [ "$RUN" = "null" ]; then
-                gh workflow run daily.yml -f date=$DAY -f reel=$SLOT; sleep 20
-                RUN=$(gh run list --workflow daily.yml --limit 10 --json databaseId,status -q '[.[] | select(.status != "completed")][0].databaseId' || true)
-              fi
-              echo "waiting for render run $RUN ($REEL)"
-              [ -n "$RUN" ] && [ "$RUN" != "null" ] && gh run watch "$RUN" --interval 30 >/dev/null 2>&1 || true
+            # not rendered yet (its render came late or was dropped): render it now and wait for the file (max 40 min)
+            gh workflow run daily.yml -f date=$DAY -f reel=$SLOT
+            for TRY in $(seq 1 80); do
+              sleep 30
               ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
               echo "$ASSETS" | grep -qx "$REEL.mp4" && break
             done
             echo "$ASSETS" | grep -qx "$REEL.mp4" || { echo "::error::$REEL could not be rendered - see Actions -> daily reels"; exit 1; }
-          fi
-          echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
-          if echo "$ASSETS" | grep -qx "posted-$SLOT.json"; then
-            echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "reel $SLOT of $DAY is already posted"
           fi
       - name: Get reel ${{ steps.pick.outputs.slot }} of ${{ steps.pick.outputs.day }}
         if: steps.pick.outputs.skip != 'yes'
