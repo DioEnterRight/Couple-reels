@@ -1,0 +1,28 @@
+# Post several reels in a row, N minutes apart (runs entirely on GitHub - no one needs to be online).
+# Actions -> post in a row -> Run workflow: date (blank = today in India), count, gap in minutes.
+# Each step starts "post to instagram" for the day's next reel not posted yet, so nothing ever posts twice.
+name: post in a row
+on:
+  workflow_dispatch:
+    inputs:
+      date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
+      count: {description: "how many reels", required: false, default: "7"}
+      gap: {description: "minutes between posts", required: false, default: "15"}
+permissions:
+  actions: write
+  contents: read
+jobs:
+  burst:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
+          N=${{ inputs.count }}; GAP=${{ inputs.gap }}
+          for i in $(seq 1 $N); do
+            gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY
+            echo "post $i/$N of $DAY started at $(TZ=Asia/Kolkata date +%H:%M) IST"
+            [ "$i" -lt "$N" ] && sleep $(( GAP * 60 ))
+          done
+          echo "done"
