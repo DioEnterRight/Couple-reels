@@ -7,6 +7,9 @@
 # release) so nothing posts twice.
 # Needs repo secrets IG_ACCESS_TOKEN + IG_USER_ID (INSTAGRAM_SETUP.md). Turn off: repo variable IG_AUTOPOST = off.
 # Manual: Actions -> post to instagram -> Run workflow (date + slot, or "dry run" to test without posting).
+# Its own clock (no one needs to be online, and GitHub's cron can run hours late): after a scheduled or chained post,
+# the "next" job sleeps until the next slot and starts that post itself; a scheduled / chained run never posts a reel
+# before its slot time, so a late cron is only a backup. daily.yml wakes each reel's post the same way.
 name: post to instagram
 on:
   schedule:
@@ -22,17 +25,24 @@ on:
       date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
       slot: {description: "01-07 (blank = the next one not posted yet)", required: false, default: ""}
       dry: {description: "dry run (no post)", type: boolean, default: false}
+      chain: {description: "keep the day's clock (start the next slot's post at its time)", type: boolean, default: false}
 permissions:
   contents: write
   actions: write                    # a missing day render is started from here (gh workflow run daily.yml)
-concurrency: {group: instagram-post, cancel-in-progress: false}
 env:
   T: .claude/skills/couple-reels/tools
+  POST_TIMES: "09:01 10:46 12:31 14:16 16:01 17:46 19:31"      # India time, reel 01 .. 07
   POST_FROM: "2026-12-06"           # owner, 6 Dec 2026: forget 5 Dec - nothing from before this day is ever posted
 jobs:
   post:
     if: vars.IG_AUTOPOST != 'off'
     runs-on: ubuntu-24.04
+    concurrency: {group: instagram-post, cancel-in-progress: false}
+    outputs:
+      day: ${{ steps.pick.outputs.day }}
+      slot: ${{ steps.pick.outputs.slot }}
+      count: ${{ steps.pick.outputs.count }}
+      posted: ${{ steps.ig.outputs.posted }}
     steps:
       - uses: actions/checkout@v4
       - id: pick
@@ -71,6 +81,14 @@ jobs:
             done
             if [ -z "$SLOT" ]; then
               echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "every reel of $DAY is posted"; exit 0
+            fi
+          fi
+          echo "count=$(echo "$ALL" | grep -c .)" >> "$GITHUB_OUTPUT"
+          if { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.chain }}" = "true" ]; } && [ -z "${{ inputs.slot }}" ] \
+             && [ "$DAY" = "$(TZ=Asia/Kolkata date +%F)" ]; then                 # never before its slot time
+            AT=$(echo $POST_TIMES | cut -d' ' -f$((10#$SLOT)))
+            if [ -n "$AT" ] && [ $(date +%s) -lt $(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - 180 )) ]; then
+              echo "::notice::reel $SLOT of $DAY is due at $AT IST - not yet"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
             fi
           fi
           REEL=$(echo "$ALL" | grep "^$SLOT" | head -1)
@@ -116,6 +134,7 @@ jobs:
           fi
       - name: Post to Instagram
         if: steps.pick.outputs.skip != 'yes'
+        id: ig
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -128,3 +147,22 @@ jobs:
           if [ "${{ inputs.dry }}" = "true" ]; then python3 $T/post_instagram.py $ARGS --dry-run; exit 0; fi
           python3 $T/post_instagram.py $ARGS
           gh release upload "reels-$DAY" "posted-$SLOT.json" --clobber
+          echo "posted=yes" >> "$GITHUB_OUTPUT"
+  next:                             # the day's own clock: start the next slot's post at its time (GitHub cron = backup)
+    needs: post
+    if: needs.post.outputs.posted == 'yes' && (github.event_name == 'schedule' || inputs.chain)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          DAY=${{ needs.post.outputs.day }}; SLOT=${{ needs.post.outputs.slot }}; COUNT=${{ needs.post.outputs.count }}
+          N=$((10#$SLOT + 1))
+          [ "$N" -le "$COUNT" ] || { echo "reel $SLOT was the last of $DAY"; exit 0; }
+          AT=$(echo $POST_TIMES | cut -d' ' -f$N)
+          [ -n "$AT" ] || exit 0
+          WAIT=$(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - $(date +%s) ))
+          [ "$WAIT" -lt 900 ] && WAIT=900                  # running late: still keep 15 minutes between posts
+          echo "next post (reel $(printf %02d $N)) at $(TZ=Asia/Kolkata date -d "@$(( $(date +%s) + WAIT ))" +%H:%M) IST"
+          sleep $WAIT
+          gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true

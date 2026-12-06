@@ -24,6 +24,7 @@ permissions:
   issues: write
 env:
   T: .claude/skills/couple-reels/tools
+  POST_TIMES: "09:01 10:46 12:31 14:16 16:01 17:46 19:31"      # India time, reel 01 .. 07 (same as post.yml)
 jobs:
   list:
     runs-on: ubuntu-24.04
@@ -31,6 +32,7 @@ jobs:
       day: ${{ steps.d.outputs.day }}
       matrix: ${{ steps.d.outputs.matrix }}
       count: ${{ steps.d.outputs.count }}
+      pick: ${{ steps.d.outputs.pick }}
     steps:
       - uses: actions/checkout@v4
       - id: d
@@ -55,6 +57,7 @@ jobs:
           echo "$PICK" | grep -qx "$FIRST" && echo "first=yes" >> "$GITHUB_OUTPUT"
           echo "matrix=$(echo "$PICK" | python3 -c "import json,sys;print(json.dumps({'reel':[l.strip() for l in sys.stdin if l.strip()]}))")" >> "$GITHUB_OUTPUT"
           echo "count=$(echo "$PICK" | grep -c . || true)" >> "$GITHUB_OUTPUT"
+          echo "pick=$(echo "$PICK" | head -1)" >> "$GITHUB_OUTPUT"
           echo "rendering: $(echo $PICK)"
       - name: Script runway (the backup plan - tools/writer.py)
         if: steps.d.outputs.first == 'yes'                  # once a day, with the day's first reel
@@ -135,3 +138,18 @@ jobs:
           else
             gh release create "reels-$DAY" reels/$DAY/* --title "Reels $DAY" --notes-file notes.md
           fi
+  kick:                             # GitHub's own clock: a scheduled render wakes its reel's post at the slot time
+    needs: [list, publish]
+    if: github.event_name == 'schedule' && needs.list.outputs.count == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          DAY=${{ needs.list.outputs.day }}; R=${{ needs.list.outputs.pick }}; N=${R:0:2}
+          AT=$(echo $POST_TIMES | cut -d' ' -f$((10#$N)))
+          [ -n "$AT" ] || exit 0
+          WAIT=$(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - $(date +%s) ))
+          [ "$WAIT" -gt 0 ] && [ "$WAIT" -lt 19800 ] && { echo "post of $R at $AT IST"; sleep $WAIT; }
+          gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' | grep -qx "posted-$N.json" && { echo "already posted"; exit 0; }
+          gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true
