@@ -50,6 +50,9 @@ jobs:
               DAY=$(TZ=Asia/Kolkata date -d yesterday +%F)
             fi
           fi
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" = "2026-12-06" ]; then     # owner: 6 Dec only, posted by hand 15 min apart
+            echo "::notice::$DAY is posted by hand at 15-minute gaps - scheduled slots skip it"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
+          fi
           if [[ "$DAY" < "$POST_FROM" ]]; then
             echo "::notice::$DAY is before $POST_FROM - not posted (owner's choice)"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
           fi
