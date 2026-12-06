@@ -88,7 +88,7 @@ jobs:
           fi
       - name: Vocal reaction pack (first time only - one Gemini request, committed)
         if: steps.d.outputs.first == 'yes'
-        timeout-minutes: 5                # never hold up the day's reels (Gemini rate limit once hung it 22 min)
+        timeout-minutes: 3                # never hold up the day's reels (a Gemini rate limit once hung it 22 min)
         continue-on-error: true
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}
         run: |
