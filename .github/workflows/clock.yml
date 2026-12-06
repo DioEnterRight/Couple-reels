@@ -1,0 +1,29 @@
+# The overnight hand-off of GitHub's own clock (no one needs to be online; GitHub's cron can run hours late or not at all).
+# After the day's last post, post.yml starts this; it waits (in hops under GitHub's 6-hour job limit) until the next
+# morning's 06:01 India time and then starts that day's first render, whose "kick" starts the 09:01 post, whose "next"
+# starts the 10:46 post ... and the 19:31 post hands over to this again. The cron schedules stay as a backup.
+name: clock
+on:
+  workflow_dispatch:
+    inputs:
+      at: {description: "YYYY-MM-DD HH:MM India time to start the day's first render", required: true}
+permissions:
+  actions: write
+  contents: read
+jobs:
+  wait:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          AT="${{ inputs.at }}"
+          T=$(TZ=Asia/Kolkata date -d "$AT" +%s); NOW=$(date +%s)
+          if [ $((T - NOW)) -gt 19800 ]; then                     # more than 5.5 h away: hop
+            sleep 19800
+            gh workflow run clock.yml --repo ${{ github.repository }} -f at="$AT"; exit 0
+          fi
+          [ $((T - NOW)) -gt 0 ] && sleep $((T - NOW))
+          DAY=${AT%% *}
+          gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=01 -f chain=true
+          echo "started the $DAY renders"

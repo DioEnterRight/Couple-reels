@@ -244,6 +244,8 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
         assert 'POST_TIMES: "%s"' % " ".join(times) in w, f
     assert "-f chain=true" in wf and "not yet" in wf
     assert "-f chain=true" in open(os.path.join(root, "daily.yml")).read()
+    clock = open(os.path.join(root, "clock.yml")).read()                     # overnight hand-off, hops < 6 h jobs
+    assert "gh workflow run clock.yml" in wf and "-f reel=01 -f chain=true" in clock and "sleep 19800" in clock
     import content
     assert content.reels_on(datetime.date(2026, 12, 20)) == 7
     times = ["%02d:%02d" % divmod(t, 60) for t in sorted(posts)]

@@ -19,6 +19,7 @@ on:
     inputs:
       date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
       reel: {description: "01-07 = just that reel (blank = every reel of the day)", required: false, default: ""}
+      chain: {description: "GitHub's own clock: also start this reel's post at its slot time", type: boolean, default: false}
 permissions:
   contents: write
   issues: write
@@ -140,7 +141,7 @@ jobs:
           fi
   kick:                             # GitHub's own clock: a scheduled render wakes its reel's post at the slot time
     needs: [list, publish]
-    if: github.event_name == 'schedule' && needs.list.outputs.count == '1'
+    if: (github.event_name == 'schedule' || inputs.chain) && needs.list.outputs.count == '1'
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     steps:

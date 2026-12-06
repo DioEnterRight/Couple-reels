@@ -158,11 +158,21 @@ jobs:
         run: |
           DAY=${{ needs.post.outputs.day }}; SLOT=${{ needs.post.outputs.slot }}; COUNT=${{ needs.post.outputs.count }}
           N=$((10#$SLOT + 1))
-          [ "$N" -le "$COUNT" ] || { echo "reel $SLOT was the last of $DAY"; exit 0; }
           AT=$(echo $POST_TIMES | cut -d' ' -f$N)
-          [ -n "$AT" ] || exit 0
+          if [ "$N" -gt "$COUNT" ] || [ -z "$AT" ]; then              # the day is done: hand over to tomorrow 06:01
+            NEXT=$(TZ=Asia/Kolkata date -d "$DAY + 1 day" +%F)
+            [ "$NEXT" \< "$(TZ=Asia/Kolkata date +%F)" ] && NEXT=$(TZ=Asia/Kolkata date +%F)
+            gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 06:01"
+            echo "reel $SLOT was the last of $DAY - clock set for $NEXT 06:01"; exit 0
+          fi
+          NN=$(printf %02d $N)
           WAIT=$(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - $(date +%s) ))
           [ "$WAIT" -lt 900 ] && WAIT=900                  # running late: still keep 15 minutes between posts
-          echo "next post (reel $(printf %02d $N)) at $(TZ=Asia/Kolkata date -d "@$(( $(date +%s) + WAIT ))" +%H:%M) IST"
+          if [ "$WAIT" -gt 2700 ]; then                    # render the next reel 45 min ahead, so it posts on time
+            sleep $((WAIT - 2700)); WAIT=2700
+            gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' | grep -q "^${NN}_.*\.mp4$" \
+              || gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=$NN || true
+          fi
+          echo "next post (reel $NN) at $(TZ=Asia/Kolkata date -d "@$(( $(date +%s) + WAIT ))" +%H:%M) IST"
           sleep $WAIT
           gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true
