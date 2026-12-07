@@ -326,6 +326,8 @@ def gemini_audio_both_api_shapes():
     st = vg.direction(cfg, "abhishek", "teasing", "quick")
     assert "man" in st and "teasing" in st and "quick" in st and cfg["pace"] in st      # pace hint rides along
     assert cfg["voices"]["vidhi"] != cfg["voices"]["abhishek"]
+    # owner, 7 Dec 2026: Vidhi = Leda, Abhishek = Puck, final - change only when the owner asks
+    assert cfg["voices"]["vidhi"] == "Leda" and cfg["voices"]["abhishek"] == "Puck", cfg["voices"]
 
 
 @test
