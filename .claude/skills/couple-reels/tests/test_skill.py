@@ -274,7 +274,7 @@ def captions_carry_five_hashtags_at_most():
             continue
         for name, cap in json.load(open(path, encoding="utf-8")).items():
             tags = re.findall(r"#\w+", cap)
-            assert len(tags) == 5 and len(set(tags)) == 5 and not {"#FlatFrameDocs", "#AbhishekVidhi"} & set(tags), (path, name, tags)
+            assert len(tags) == 5 and len(set(tags)) == 5 and not {"#FlatFrameDocs", "#AbhishekVidhi", "#Hinglish"} & set(tags), (path, name, tags)
             seen += 1
     assert seen > 0
     # festival tags lead, a place reel gets its place tag, a thin topic is filled from the general tags
@@ -282,7 +282,7 @@ def captions_carry_five_hashtags_at_most():
         "#MerryChristmas", "#Christmas2026", "#ChristmasVibes", "#FestiveSeason", "#CoupleComedy"]
     assert content.pick_tags(brand, [], ["#BfGfGoals", "#DateNight"], ["#BeachVibes", "#BeachDay"])[:3] == [
         "#BfGfGoals", "#BeachVibes", "#DateNight"]
-    assert content.pick_tags(brand, [], [], []) == ["#CoupleComedy", "#DesiCouple", "#Hinglish", "#CoupleGoals", "#AnimatedReels"]
+    assert content.pick_tags(brand, [], [], []) == ["#CoupleComedy", "#DesiCouple", "#CoupleGoals", "#AnimatedReels", "#BfGf"]
     # the post step trims a hand-edited caption to 5 and leaves a good one alone
     many = "Hook\n\n#a #b #c #d #e #f #g"
     assert pi.cap_hashtags(many) == "Hook\n\n#a #b #c #d #e" and pi.cap_hashtags("Hook\n\n#a #b") == "Hook\n\n#a #b"
