@@ -20,6 +20,7 @@ on:
       date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
       reel: {description: "01-07 = just that reel (blank = every reel of the day)", required: false, default: ""}
       chain: {description: "GitHub's own clock: also start this reel's post at its slot time", type: boolean, default: false}
+      if_missing: {description: "post.yml asks for a reel only if it is not rendered or being rendered by another run", type: boolean, default: false}
 permissions:
   contents: write
   issues: write
@@ -46,13 +47,30 @@ jobs:
           echo "day=$DAY" >> "$GITHUB_OUTPUT"
           HAVE=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
           ALL=$(ls content/$DAY/*.hi.script.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.hi\.script\.json$//' | sort)
+          # reels another run of this workflow is rendering right now: a late cron and post.yml's own request can arrive
+          # together, and a second render of the same reel would only spend one more of Gemini's ~10 free requests a day
+          BUSY=""
+          for RID in $(gh api "repos/${{ github.repository }}/actions/workflows/daily.yml/runs?per_page=30" \
+                         --jq '.workflow_runs[] | select(.status != "completed") | .id' 2>/dev/null || true); do
+            [ "$RID" = "${{ github.run_id }}" ] && continue
+            BUSY="$BUSY $(gh api "repos/${{ github.repository }}/actions/runs/$RID/jobs" --jq '.jobs[].name' 2>/dev/null \
+                          | sed -n 's/^reel (\(.*\))$/\1/p')"
+          done
+          echo "busy in other runs:$BUSY"
           WANT="${{ inputs.reel }}"
           if [ -n "$WANT" ]; then                                   # one reel by number (or full name)
             PICK=$(echo "$ALL" | grep "^${WANT}" | head -1)
-          elif [ "${{ github.event_name }}" = "schedule" ]; then    # the day's next reel not rendered yet
+            if [ "${{ inputs.if_missing }}" = "true" ] && { echo "$HAVE" | grep -qx "$PICK.mp4" || echo "$BUSY" | grep -qw "$PICK"; }; then
+              echo "$PICK is rendered or being rendered already: nothing to do"; PICK=""
+            fi
+          elif [ "${{ github.event_name }}" = "schedule" ]; then    # the day's next reel not rendered (or being rendered) yet
             PICK=""
-            for R in $ALL; do echo "$HAVE" | grep -qx "$R.mp4" || { PICK=$R; break; }; done
-            [ -n "$PICK" ] || echo "every reel of $DAY is rendered already"
+            for R in $ALL; do
+              echo "$HAVE" | grep -qx "$R.mp4" && continue
+              echo "$BUSY" | grep -qw "$R" && continue
+              PICK=$R; break
+            done
+            [ -n "$PICK" ] || echo "every reel of $DAY is rendered (or being rendered) already"
           else
             PICK="$ALL"                                             # manual run: the whole day
           fi

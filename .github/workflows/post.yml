@@ -99,7 +99,7 @@ jobs:
           fi
           if [ -n "$REEL" ] && ! echo "$ASSETS" | grep -qx "$REEL.mp4"; then
             # not rendered yet (its render came late or was dropped): render it now and wait for the file (max 40 min)
-            gh workflow run daily.yml -f date=$DAY -f reel=$SLOT
+            gh workflow run daily.yml -f date=$DAY -f reel=$SLOT -f if_missing=true
             for TRY in $(seq 1 80); do
               sleep 30
               ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
@@ -168,7 +168,7 @@ jobs:
           if [ "$WAIT" -gt 2700 ]; then                    # render the next reel 45 min ahead, so it posts on time
             sleep $((WAIT - 2700)); WAIT=2700
             gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' | grep -q "^${NN}_.*\.mp4$" \
-              || gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=$NN || true
+              || gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=$NN -f if_missing=true || true
           fi
           echo "next post (reel $NN) at $(TZ=Asia/Kolkata date -d "@$(( $(date +%s) + WAIT ))" +%H:%M) IST"
           sleep $WAIT

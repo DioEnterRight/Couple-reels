@@ -237,6 +237,10 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
     assert sorted(renders)[0] == 6 * 60 + 1 and sorted(renders) == [t - 180 for t in sorted(posts)], renders
     wf = open(os.path.join(root, "post.yml")).read()
     assert "gh workflow run daily.yml -f date=$DAY -f reel=$SLOT" in wf       # a late render never loses a slot
+    # 7 Dec 2026: a late cron + post.yml's own request rendered reel 6 twice (a wasted Gemini request of ~10 a day)
+    assert wf.count("-f if_missing=true") == 2
+    dw = open(os.path.join(root, "daily.yml")).read()
+    assert "if_missing" in dw and 'BUSY=""' in dw and 'grep -qw "$R"' in dw and 'grep -qw "$PICK"' in dw
     assert "nothing is posted while people sleep" in wf                       # a late cron never posts in the night
     # GitHub keeps its own clock (no one online, cron can be hours late): the chain + the render kick use POST_TIMES
     times = ["%02d:%02d" % divmod(t, 60) for t in sorted(posts)]
