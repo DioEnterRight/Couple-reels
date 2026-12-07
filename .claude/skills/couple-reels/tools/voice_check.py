@@ -48,6 +48,11 @@ def main(argv):
         print("FAILED: %s" % e)
         return 1
     import soundfile as sf
+    try:
+        cuts = vg.split_turns(audio, sr, beats)
+        print("cut back into lines: OK - %s s each" % ", ".join("%.1f" % (len(c) / sr) for c in cuts))
+    except vg.SplitError as e:
+        print("cut back into lines: FAILED - %s" % e)
     os.makedirs(a.out, exist_ok=True)
     path = os.path.join(a.out, "sample_%s_%s.wav" % (cfg["voices"]["vidhi"], cfg["voices"]["abhishek"]))
     sf.write(path, audio, sr)

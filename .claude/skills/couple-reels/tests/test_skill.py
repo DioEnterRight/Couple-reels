@@ -542,7 +542,11 @@ def gemini_one_request_per_reel():
                 vg.REPO = orig
             assert rc == 0 and len(calls) == 1, (rc, len(calls))
             body = calls[0][1]
-            assert "Vidhi:" in body["input"] and "Abhishek:" in body["input"]
+            items = body["input"][0]["content"]                 # 3.8 TTS: one text item per turn, speaker + mood in speech_metadata
+            assert len(items) == len(s["beats"]) and {i["annotations"][0]["speaker"] for i in items} == {"Vidhi", "Abhishek"}
+            assert all(i["annotations"][0]["type"] == "speech_metadata" and i["annotations"][0]["style"] for i in items)
+            assert not any("Director" in i["text"] or "Vidhi:" in i["text"] or "Abhishek:" in i["text"] for i in items)   # read aloud otherwise
+            assert body["generation_config"]["speech_config"]["speakers"][0]["voice"]
             words = json.load(open(os.path.join(d, "words.json"), encoding="utf-8"))
             assert {w["beat"] for w in words} == set(range(len(s["beats"])))
     finally:

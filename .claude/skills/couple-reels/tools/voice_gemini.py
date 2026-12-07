@@ -197,6 +197,25 @@ def inline_tags(cfg, beats):
     return out
 
 
+def turn_items(cfg, beats):
+    """Gemini 3.8 TTS (Interactions API): the text is ONLY the words to say (a director's note in it would be read aloud).
+    Every turn is its own text item whose speech_metadata names the speaker and the mood of that turn; point-in-time sounds
+    (<laugh>, <short pause>) go in the text in angle brackets."""
+    items = []
+    for i, b in enumerate(beats):
+        who = b.get("speaker", "narrator")
+        expr = (b.get("expr") or {}).get(who, "smile")
+        mood = cfg["styles"].get(expr, cfg["styles"]["smile"])
+        if b.get("card") in ("cta", "pitch"):
+            mood += ", " + cfg.get("cta_style", "")
+        text = ((b["_vtag"] + " ") if b.get("_vtag") else "") + b["line"]
+        if i < len(beats) - 1:
+            text += " <short pause>"              # a clear gap between turns: the cut back into lines finds it
+        items.append({"type": "text", "text": text,
+                      "annotations": [{"type": "speech_metadata", "speaker": NAMES[who], "style": mood.strip(", ")}]})
+    return items
+
+
 def conversation(cfg, beats, cache_dir):
     """the whole scene in one request -> (audio float32 mono, sample rate)"""
     p = cfg["persona"]
@@ -215,26 +234,29 @@ def conversation(cfg, beats, cache_dir):
             mood += ", " + cfg.get("cta_style", "")
         notes.append("  turn %d (%s): %s" % (i + 1, NAMES[who], mood.strip(", ")))
         turns.append("%s: %s%s" % (NAMES[who], (b["_vtag"] + " ") if b.get("_vtag") else "", b["line"]))
-    text = "\n".join(notes) + "\n\nTRANSCRIPT:\n" + "\n".join(turns)
+    text = "\n".join(notes) + "\n\nTRANSCRIPT:\n" + "\n".join(turns)          # the older models (2.5 / 3.1) read directions from the text
     speakers = [{"speaker": "Vidhi", "voice": cfg["voices"]["vidhi"]}, {"speaker": "Abhishek", "voice": cfg["voices"]["abhishek"]}]
-    h = hashlib.sha1(json.dumps([cfg["model"], speakers, text], ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
+    items = turn_items(cfg, beats)
+    h = hashlib.sha1(json.dumps([cfg["model"], speakers, items, text], ensure_ascii=False).encode("utf-8")).hexdigest()[:20]
     path = os.path.join(cache_dir, "conv_" + h + ".wav")
     if os.path.exists(path):
         with wave.open(path) as w:
             return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0, w.getframerate()
     ans, api = None, cfg.get("api", "interactions")
     if api == "interactions":
-        for sc in (speakers, {"speakers": speakers}):           # two documented shapes of speech_config
+        err = None
+        for sc in ({"speakers": speakers}, speakers):           # documented shape first, then the list shape
             try:
-                ans = post(BASE + "/interactions", {"model": cfg["model"], "input": text,
+                ans = post(BASE + "/interactions", {"model": cfg["model"], "input": [{"type": "user_input", "content": items}],
                                                     "response_format": {"type": "audio"},
                                                     "generation_config": {"speech_config": sc}})
                 break
             except TTSError as e:
                 if not any(c in str(e) for c in ("HTTP 400", "HTTP 404")):
                     raise
+                err = e
         if ans is None:
-            print("    (interactions API refused - switching to generateContent)")
+            print("    (interactions API refused: %s - switching to generateContent)" % str(err)[:300])
             api = "generate_content"
     if api == "generate_content":
         msv = {"speakerVoiceConfigs": [{"speaker": s["speaker"], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": s["voice"]}}}
