@@ -1,5 +1,5 @@
 {
-  "_doc": "Voices. Reels are Hindi/Hinglish only. Order in reel.py --voice auto: Gemini Flash TTS (needs GEMINI_API_KEY) -> edge-tts (hi-IN Swara / Madhur) -> Kokoro offline. One engine per reel. A beat with speaker vidhi/abhishek uses that character's voice and gets lip-sync. The `en` block is legacy (English versions are retired).",
+  "_doc": "Voices. Pace and gaps: lead_in_s = quiet before each line, tail_s = quiet after it (retime.py), hi.rate = edge-tts speed, gemini.pace = pace hint sent with every Gemini turn. Reels are Hindi/Hinglish only. Order in reel.py --voice auto: Gemini Flash TTS (needs GEMINI_API_KEY) -> edge-tts (hi-IN Swara / Madhur) -> Kokoro offline. One engine per reel. A beat with speaker vidhi/abhishek uses that character's voice and gets lip-sync. The `en` block is legacy (English versions are retired).",
   "en": {
     "narrator": "en-IN-NeerjaNeural",
     "vidhi": "en-IN-NeerjaNeural",
@@ -10,9 +10,10 @@
     "narrator": "hi-IN-SwaraNeural",
     "vidhi": "hi-IN-SwaraNeural",
     "abhishek": "hi-IN-MadhurNeural",
-    "rate": "+8%"
+    "rate": "+12%"
   },
-  "lead_in_s": 0.15,
+  "lead_in_s": 0.12,
+  "tail_s": 0.22,
   "local": {
     "_doc": "tools/voice_local.py (Kokoro, offline)",
     "en": {
@@ -65,6 +66,7 @@
       "look_left": "warm and natural",
       "look_right": "warm and natural"
     },
+    "pace": "brisk, natural conversational pace, quick replies with no long pauses",
     "cta_style": "talking straight to the viewers, upbeat",
     "inline_tags": {
       "_doc": "Gemini performs these sounds at the start of the speaker's line (tools/voice_gemini.py inline_tags): expression -> tag (or per character). Gemini 3.8 Flash TTS tags: laugh laughter chuckle chuckles giggle snicker sigh sighs gasp groan tsk breath exhales phew whispers cheer...",

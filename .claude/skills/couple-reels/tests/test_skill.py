@@ -320,7 +320,7 @@ def gemini_audio_both_api_shapes():
         assert sr == 24000 and len(a) == 2400 and abs(float(a.max()) - 8000 / 32768) < 1e-3
     cfg = load("voices")["gemini"]
     st = vg.direction(cfg, "abhishek", "teasing", "quick")
-    assert "man" in st and "teasing" in st and st.endswith("quick")
+    assert "man" in st and "teasing" in st and "quick" in st and cfg["pace"] in st      # pace hint rides along
     assert cfg["voices"]["vidhi"] != cfg["voices"]["abhishek"]
 
 
@@ -443,7 +443,7 @@ def retime_button_and_reaction_cut():
     for i, b in enumerate(s2["beats"]):          # a breath after each line; react beats keep room for the listener
         st = sum(after[:i])
         gap = st + after[i] - w2[i]["end"]
-        assert gap >= 0.29 and (gap <= 1.1 or b.get("min_s") or b.get("react") or b.get("card") in ("cta", "pitch")), (i, gap)
+        assert gap >= retime.TAIL - 0.02 and (gap <= 1.1 or b.get("min_s") or b.get("react") or b.get("card") in ("cta", "pitch")), (i, gap)
     assert abs(len(a2) / sr - (sum(after) + make_plan.end_card_s(s2))) < 0.01
     p = make_plan.build(s2, w2, fixed=True)
     assert any(sh.get("react") for sh in p["shots"])

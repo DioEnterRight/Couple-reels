@@ -18,10 +18,11 @@ import numpy as np
 
 T = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, T)
-from common import read_json, write_json  # noqa: E402
+from common import load, read_json, write_json  # noqa: E402
 from make_plan import end_card_s  # noqa: E402
 
-TAIL, REACT, CTA_TAIL, BUTTON_TAIL, FLOOR = 0.30, 0.75, 0.60, 0.50, 1.0
+TAIL = float(load("voices").get("tail_s", 0.30))      # quiet after each line (data/voices.json: pace and gaps)
+REACT, CTA_TAIL, BUTTON_TAIL, FLOOR = 0.75, 0.60, 0.50, 1.0
 MIN_TOTAL = 25.3          # whole reel incl. the end card (validate wants 25-45 s)
 
 

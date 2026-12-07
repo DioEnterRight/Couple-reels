@@ -134,7 +134,7 @@ def decode(b64, mime):
 def direction(cfg, who, expr, extra=""):
     base = cfg["persona"].get(who, cfg["persona"]["narrator"])
     mood = cfg["styles"].get(expr, cfg["styles"]["smile"])
-    return ", ".join(x for x in (base, mood, extra) if x)
+    return ", ".join(x for x in (base, mood, extra, cfg.get("pace", "")) if x)
 
 
 def synth(cfg, text, voice, style, cache_dir):
@@ -208,6 +208,8 @@ def turn_items(cfg, beats):
         mood = cfg["styles"].get(expr, cfg["styles"]["smile"])
         if b.get("card") in ("cta", "pitch"):
             mood += ", " + cfg.get("cta_style", "")
+        if cfg.get("pace"):
+            mood += ", " + cfg["pace"]
         text = ((b["_vtag"] + " ") if b.get("_vtag") else "") + b["line"]
         if i < len(beats) - 1:
             text += " <short pause>"              # a clear gap between turns: the cut back into lines finds it
