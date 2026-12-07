@@ -40,6 +40,5 @@ jobs:
           ls out/voice_check/*.wav >/dev/null 2>&1 || exit 0
           gh release view voice-samples >/dev/null 2>&1 || gh release create voice-samples --title "voice samples" --notes "Gemini voice auditions (Actions -> voice check)"
           for f in out/voice_check/*.wav; do
-            ffmpeg -y -loglevel error -i "$f" -c:a aac -b:a 128k "${f%.wav}.m4a"
-            gh release upload voice-samples "${f%.wav}.m4a" --clobber
+            gh release upload voice-samples "$f" --clobber
           done
