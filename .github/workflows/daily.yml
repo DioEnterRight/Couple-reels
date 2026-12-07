@@ -1,26 +1,26 @@
-# One reel at a time through the day (owner, 6 Dec 2026): each scheduled run renders the day's NEXT reel not rendered
-# yet (content/<date>/, Hindi/Hinglish) into the GitHub Release "reels-<date>", about 3 hours before its post slot:
-#   reel 1 06:01 -> posts 09:01 | 2 07:46 -> 10:46 | 3 09:31 -> 12:31 | 4 11:16 -> 14:16 | 5 13:01 -> 16:01 |
-#   6 14:46 -> 17:46 | 7 16:31 -> 19:31   (India time; post.yml also renders its reel itself if a run came late)
+# Night render, day posting (owner, 7 Dec 2026: "what GitHub can handle best"): at 03:31 India time ONE run renders all
+# of the day's 7 reels in parallel (content/<date>/, Hindi/Hinglish) into the GitHub Release "reels-<date>"; its "kick"
+# then waits for the 09:01 post and starts the posting chain (09:01 10:46 12:31 14:16 16:01 17:46 19:31).
+# Why 03:31: every reel is ready 5.5 h before its slot (a failed render has hours to be redone), and Gemini's free
+# 10 requests/day reset at midnight Pacific (13:30 India time), so one night batch = 7 requests of one quota day.
+# GitHub's own clock starts it (post.yml -> clock.yml after the last post); the cron lines below are backups that
+# render only what is still missing (a reel already rendered or being rendered is never rendered twice).
 # Manual run: Actions -> daily reels -> Run workflow (date, and reel = 01-07 for one; blank = all of that day's reels).
 # Voices: add the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions) for Gemini Flash TTS.
 # Public repo = free runner minutes; a private repo would run out of its 2,000 free minutes a month in about 2 weeks.
 name: daily reels
 on:
-  schedule:
-    - cron: "31 0 * * *"            # 06:01 IST  reel 1
-    - cron: "16 2 * * *"            # 07:46 IST  reel 2
-    - cron: "1 4 * * *"             # 09:31 IST  reel 3
-    - cron: "46 5 * * *"            # 11:16 IST  reel 4
-    - cron: "31 7 * * *"            # 13:01 IST  reel 5
-    - cron: "16 9 * * *"            # 14:46 IST  reel 6
-    - cron: "1 11 * * *"            # 16:31 IST  reel 7
+  schedule:                         # backups only (the clock starts the night render): each renders what is missing
+    - cron: "1 22 * * *"            # 03:31 IST  the night render
+    - cron: "31 0 * * *"            # 06:01 IST
+    - cron: "1 4 * * *"             # 09:31 IST
+    - cron: "31 7 * * *"            # 13:01 IST  (still before Gemini's 13:30 IST quota reset)
   workflow_dispatch:
     inputs:
       date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
       reel: {description: "01-07 = just that reel (blank = every reel of the day)", required: false, default: ""}
       chain: {description: "GitHub's own clock: also start this reel's post at its slot time", type: boolean, default: false}
-      if_missing: {description: "post.yml asks for a reel only if it is not rendered or being rendered by another run", type: boolean, default: false}
+      if_missing: {description: "render only reels not rendered and not being rendered by another run", type: boolean, default: false}
 permissions:
   contents: write
   issues: write
@@ -53,7 +53,7 @@ jobs:
           for RID in $(gh api "repos/${{ github.repository }}/actions/workflows/daily.yml/runs?per_page=30" \
                          --jq '.workflow_runs[] | select(.status != "completed") | .id' 2>/dev/null || true); do
             [ "$RID" = "${{ github.run_id }}" ] && continue
-            BUSY="$BUSY $(gh api "repos/${{ github.repository }}/actions/runs/$RID/jobs" --jq '.jobs[].name' 2>/dev/null \
+            BUSY="$BUSY $(gh api "repos/${{ github.repository }}/actions/runs/$RID/jobs" --jq '.jobs[] | select(.status != "completed") | .name' 2>/dev/null \
                           | sed -n 's/^reel (\(.*\))$/\1/p')"
           done
           echo "busy in other runs:$BUSY"
@@ -63,13 +63,14 @@ jobs:
             if [ "${{ inputs.if_missing }}" = "true" ] && { echo "$HAVE" | grep -qx "$PICK.mp4" || echo "$BUSY" | grep -qw "$PICK"; }; then
               echo "$PICK is rendered or being rendered already: nothing to do"; PICK=""
             fi
-          elif [ "${{ github.event_name }}" = "schedule" ]; then    # the day's next reel not rendered (or being rendered) yet
+          elif [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.if_missing }}" = "true" ]; then   # all still missing
             PICK=""
             for R in $ALL; do
               echo "$HAVE" | grep -qx "$R.mp4" && continue
               echo "$BUSY" | grep -qw "$R" && continue
-              PICK=$R; break
+              PICK="$PICK $R"
             done
+            PICK=$(echo $PICK | tr ' ' '\n')
             [ -n "$PICK" ] || echo "every reel of $DAY is rendered (or being rendered) already"
           else
             PICK="$ALL"                                             # manual run: the whole day
@@ -168,18 +169,29 @@ jobs:
           else
             gh release create "reels-$DAY" reels/$DAY/* --title "Reels $DAY" --notes-file notes.md
           fi
-  kick:                             # GitHub's own clock: the day's first render wakes the 09:01 post (the posts chain on from there)
+  kick:                             # GitHub's own clock: after the night render, wake the day's first post (the posts chain on)
     needs: [list, publish]
-    if: always() && (inputs.chain || (github.event_name == 'schedule' && needs.list.outputs.first == 'yes')) && needs.list.outputs.count == '1'     # even if the render failed: the post renders it again itself
+    if: always() && needs.list.outputs.count != '0' && (inputs.chain || (github.event_name == 'schedule' && needs.list.outputs.first == 'yes'))
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     steps:
+      - uses: actions/checkout@v4
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          DAY=${{ needs.list.outputs.day }}; R=${{ needs.list.outputs.pick }}; N=${R:0:2}
+          DAY=${{ needs.list.outputs.day }}
+          ALL=$(ls content/$DAY/*.hi.script.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.hi\.script\.json$//' | sort)
+          [ -n "$ALL" ] || ALL=$(python3 $T/content.py calendar $DAY $DAY --no-docs >/dev/null; ls content/$DAY/*.hi.script.json | xargs -n1 basename | sed 's/\.hi\.script\.json$//' | sort)
+          ASSETS=$(gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' 2>/dev/null || true)
+          for R in $ALL; do                                   # a render that failed tonight: one more try right away
+            echo "$ASSETS" | grep -qx "$R.mp4" || { echo "re-rendering $R"; gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=${R:0:2} -f if_missing=true || true; }
+          done
+          N=""                                                # the first reel not posted yet decides the wake-up time
+          for R in $ALL; do echo "$ASSETS" | grep -qxE "(posted|broken)-${R:0:2}.json" || { N=${R:0:2}; break; }; done
+          [ -n "$N" ] || { echo "every reel of $DAY is posted"; exit 0; }
           AT=$(echo $POST_TIMES | cut -d' ' -f$((10#$N)))
           [ -n "$AT" ] || exit 0
           WAIT=$(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - $(date +%s) ))
-          [ "$WAIT" -gt 0 ] && [ "$WAIT" -lt 19800 ] && { echo "post of $R at $AT IST"; sleep $WAIT; }
+          [ "$WAIT" -gt 19800 ] && WAIT=19800                 # GitHub's job limit; the post cron backs up an early wake
+          [ "$WAIT" -gt 0 ] && { echo "post of reel $N at $AT IST"; sleep $WAIT; }
           gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' | grep -qx "posted-$N.json" && { echo "already posted"; exit 0; }
           gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true

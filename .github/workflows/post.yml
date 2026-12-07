@@ -1,7 +1,7 @@
 # Instagram auto-post for @FlatFrameDocs: 7 reels a day, India time 09:01 10:46 12:31 14:16 16:01 17:46 19:31.
 # Each run posts the day's NEXT reel not posted yet (01, 02 ... 07), so a late or skipped GitHub run never loses one.
 # Cover = the reel's designed cover card (NAME_cover.png -> JPEG on the release, --cover-url); if Instagram refuses it the
-# reel still posts with the 1 s frame. Takes the MP4 from the Release "reels-<date>" (daily.yml renders one reel at a time from 06:01, ~3 h before its
+# reel still posts with the 1 s frame. Takes the MP4 from the Release "reels-<date>" (daily.yml renders all 7 at 03:31 India time, hours before the first
 # slot; if that render has not happened yet, this run renders the reel itself first and then posts it), the caption from
 # content/<date>/captions.json, posts it with tools/post_instagram.py, and marks it posted (asset posted-NN.json on the
 # release) so nothing posts twice.
@@ -85,7 +85,7 @@ jobs:
               if [ "${{ inputs.chain }}" = "true" ]; then           # a chained run still hands the clock to tomorrow
                 NEXT=$(TZ=Asia/Kolkata date -d "$DAY + 1 day" +%F)
                 [ "$NEXT" \< "$(TZ=Asia/Kolkata date +%F)" ] && NEXT=$(TZ=Asia/Kolkata date +%F)
-                gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 06:01" || true
+                gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 03:31" || true
               fi
               exit 0
             fi
@@ -175,11 +175,11 @@ jobs:
               sleep 900
               gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true; exit 0
             fi
-            # the day is done: hand over to tomorrow 06:01
+            # the day is done: hand over to tomorrow's 03:31 night render
             NEXT=$(TZ=Asia/Kolkata date -d "$DAY + 1 day" +%F)
             [ "$NEXT" \< "$(TZ=Asia/Kolkata date +%F)" ] && NEXT=$(TZ=Asia/Kolkata date +%F)
-            gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 06:01"
-            echo "reel $SLOT was the last of $DAY - clock set for $NEXT 06:01"; exit 0
+            gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 03:31"
+            echo "reel $SLOT was the last of $DAY - clock set for $NEXT 03:31"; exit 0
           fi
           NN=$(printf %02d $N)
           WAIT=$(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - $(date +%s) ))

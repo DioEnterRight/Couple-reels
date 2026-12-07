@@ -222,7 +222,7 @@ def seven_a_day_without_gaps_or_repeats():
 
 
 @test
-def workflows_render_from_six_one_reel_3h_before_each_post():
+def workflows_render_at_night_post_by_day():
     import re
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", ".github", "workflows")
     def ist(path):
@@ -233,8 +233,9 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
         return out
     posts = ist("post.yml")
     assert len(posts) == 7 == len(set(posts)) and all(9 * 60 <= t <= 20 * 60 for t in posts), posts
-    renders = ist("daily.yml")                       # owner, 6 Dec 2026: one reel at a time from 06:01, 3 h before its slot
-    assert sorted(renders)[0] == 6 * 60 + 1 and sorted(renders) == [t - 180 for t in sorted(posts)], renders
+    renders = ist("daily.yml")       # owner, 7 Dec 2026: all 7 at night (03:31 IST), posts by day; crons = backups
+    # every render lands in ONE Gemini quota day (resets 13:30 IST): after the reset, before the next one
+    assert sorted(renders)[0] == 3 * 60 + 31 and all(t < 13 * 60 + 30 for t in renders) and max(renders) < min(posts) + 300, renders
     wf = open(os.path.join(root, "post.yml")).read()
     assert "gh workflow run daily.yml -f date=$DAY -f reel=$SLOT" in wf       # a late render never loses a slot
     # 7 Dec 2026: a late cron + post.yml's own request rendered reel 6 twice (a wasted Gemini request of ~10 a day)
@@ -249,8 +250,9 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
         assert 'POST_TIMES: "%s"' % " ".join(times) in w, f
     assert "-f chain=true" in wf and "not yet" in wf
     assert "-f chain=true" in open(os.path.join(root, "daily.yml")).read()
+    assert '-f at="$NEXT 03:31"' in wf and 'PICK="$PICK $R"' in dw and 'select(.status != "completed") | .name' in dw
     clock = open(os.path.join(root, "clock.yml")).read()                     # overnight hand-off, hops < 6 h jobs
-    assert "gh workflow run clock.yml" in wf and "-f reel=01 -f chain=true" in clock and "sleep 19800" in clock
+    assert "gh workflow run clock.yml" in wf and "-f date=$DAY -f chain=true -f if_missing=true" in clock and "sleep 19800" in clock
     for f in os.listdir(root):                    # 7 Dec 2026: the kick died on HTTP 403 without this permission
         w = open(os.path.join(root, f)).read()
         if "gh workflow run" in w:
@@ -1071,6 +1073,7 @@ def every_reel_gets_posted():
     assert 'date +%-H)" -lt 23' in wf and "sleep 900" in wf                    # the evening sweep
     assert wf.count('gh workflow run clock.yml') == 2                         # also when a chained run finds all posted
     assert "-f if_missing=true" in open(os.path.join(root, "clock.yml")).read()
+    assert wf.count('-f at="$NEXT 03:31"') == 2
 
 
 if __name__ == "__main__":

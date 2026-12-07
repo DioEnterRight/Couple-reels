@@ -44,7 +44,7 @@ series / place tags) + viral reach tags from `hashtags_viral`, a different run o
 ## Daily, automatic
 **Runs by itself** (no Claude, no laptop, nothing to click): GitHub renders, posts and keeps its own clock - each post
 starts the next slot's post at its time, the last post of the day hands over to the `clock` workflow, which starts the
-next morning's 06:01 render (the cron schedules are only a backup, GitHub can run them hours late). Scripts are in
+night's 03:31 render of all 7 reels (the cron schedules are only a backup, GitHub can run them hours late). Scripts are in
 `content/` through 14 Feb 2027 and the episode library covers new reels until mid-March 2027; after that the order
 remixes reruns, so a day is never missed. Voices: Gemini TTS, else edge-tts, else the offline Kokoro model.
 To stop everything: repo variable `IG_AUTOPOST = off`. To post several in a row: Actions -> post in a row.
