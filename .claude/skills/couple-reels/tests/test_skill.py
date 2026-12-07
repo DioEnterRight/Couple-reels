@@ -247,6 +247,10 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
     assert "-f chain=true" in open(os.path.join(root, "daily.yml")).read()
     clock = open(os.path.join(root, "clock.yml")).read()                     # overnight hand-off, hops < 6 h jobs
     assert "gh workflow run clock.yml" in wf and "-f reel=01 -f chain=true" in clock and "sleep 19800" in clock
+    for f in os.listdir(root):                    # 7 Dec 2026: the kick died on HTTP 403 without this permission
+        w = open(os.path.join(root, f)).read()
+        if "gh workflow run" in w:
+            assert re.search(r"^permissions:(\n  .*)*\n  actions: write", w, re.M), f + " starts workflows: needs actions: write"
     import content
     assert content.reels_on(datetime.date(2026, 12, 20)) == 7
     times = ["%02d:%02d" % divmod(t, 60) for t in sorted(posts)]

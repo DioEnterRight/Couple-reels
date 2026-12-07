@@ -23,6 +23,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write                    # the kick starts post.yml at the slot time (gh workflow run)
 env:
   T: .claude/skills/couple-reels/tools
   POST_TIMES: "09:01 10:46 12:31 14:16 16:01 17:46 19:31"      # India time, reel 01 .. 07 (same as post.yml)
