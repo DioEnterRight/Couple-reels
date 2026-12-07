@@ -17,6 +17,7 @@ page's end card (data/brand.json). Beat seconds come from the length of the spok
 import argparse
 import datetime as dt
 import hashlib
+import itertools
 import json
 import os
 import random
@@ -842,6 +843,17 @@ ORDER = _weave(ORDER, _world, max(0, day_start(WORLD_FROM)))
 ORDER_INDEX = {k: i for i, k in enumerate(ORDER)}
 
 
+def pick_tags(brand, *topical):
+    """at most brand["hashtag_max"] (5) hashtags - Instagram's own advice is a few that truly fit the reel, not a pile.
+    The page's own tags (hashtags_core) always stay; the other slots go to the reel's topic: the festival's tags first, then
+    the series / place tags taking turns, then the page's general ones if the topic has too few."""
+    top, core = brand["hashtag_max"], brand["hashtags_core"]
+    occ, rest = topical[0], [t for pair in itertools.zip_longest(*topical[1:]) for t in pair if t]
+    pool = list(dict.fromkeys(occ + rest + brand["hashtags"]))
+    pool = [t for t in pool if t not in core]
+    return pool[:max(0, top - len(core))] + core[:top]
+
+
 def post_caption(s):
     """the Instagram caption: hook, the question / CTA, the page line, hashtags"""
     brand = load("brand")
@@ -849,12 +861,11 @@ def post_caption(s):
     b0 = s["beats"][0]
     last = next((b.get("caption", "") for b in s["beats"] if b.get("card") == "cta"), s["beats"][-1].get("caption", ""))
     hook = b0.get("card_text") or s["title"]
-    tags = list(dict.fromkeys(brand["hashtags"][:9] + EXTRA_TAGS.get(kind, []) +
-                              PLACE_TAGS.get((b0.get("set") or "").split("/")[0], [])))
-    emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍", "valentine": "❤️😂", "festival": "✨"}.get(kind, "😂")
     occ = OCCASION.get(s["series"].split(":", 1)[1]) if ":" in s["series"] else None
+    tags = pick_tags(brand, occ["tags"] if occ else [], EXTRA_TAGS.get(kind, []),
+                     PLACE_TAGS.get((b0.get("set") or "").split("/")[0], []))
+    emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍", "valentine": "❤️😂", "festival": "✨"}.get(kind, "😂")
     if occ:
-        tags = list(dict.fromkeys(occ["tags"] + [t for t in tags if t not in ("#ShaadiSeason",)]))
         line = "Valentine's Week, roz ek nayi kahani" if kind == "valentine" else "roz ek nayi kahani"
         if occ["id"] == "good_friday":                                  # a quiet day: no laugh emoji
             emo = "🙏"
@@ -937,6 +948,10 @@ def main(argv):
     c.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "content"))
     c.add_argument("--no-docs", action="store_true", help="only the day folders (GitHub Actions makes a missing day on the fly)")
     c.add_argument("--docs-days", type=int, default=0, help="CALENDAR.md / SCRIPTS.md cover this many days from start (default: the range)")
+    k = sub.add_parser("captions", help="rewrite content/<date>/captions.json from the scripts already there (scripts untouched)")
+    k.add_argument("start")
+    k.add_argument("end")
+    k.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "content"))
     o = sub.add_parser("one")
     o.add_argument("episode")
     o.add_argument("date")
@@ -946,6 +961,19 @@ def main(argv):
         for k in ORDER:
             fn, title, kind, where, outfit = EPISODES[k]
             print("%-16s %-7s %-10s %s  %s" % (k, kind, where, outfit, title))
+        return 0
+    if a.cmd == "captions":
+        d, d1, n = dt.date.fromisoformat(a.start), dt.date.fromisoformat(a.end), 0
+        while d <= d1:
+            folder = os.path.join(os.path.abspath(a.out), d.isoformat())
+            if os.path.isdir(folder):
+                caps = {}
+                for name in sorted(x[:-15] for x in os.listdir(folder) if x.endswith(".hi.script.json")):
+                    caps[name] = post_caption(json.load(open(os.path.join(folder, name + ".hi.script.json"), encoding="utf-8")))
+                write_json(os.path.join(folder, "captions.json"), caps)
+                n += len(caps)
+            d += dt.timedelta(days=1)
+        print("captions: %d rewritten" % n)
         return 0
     if a.cmd == "one":
         print(json.dumps(build(a.episode, dt.date.fromisoformat(a.date)), ensure_ascii=False, indent=2))

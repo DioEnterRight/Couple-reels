@@ -80,6 +80,18 @@ def wait_ready(base, cid, token, timeout=900):
     raise PostError("the video was still processing after %d s" % timeout)
 
 
+MAX_HASHTAGS = 5          # owner, 7 Dec 2026: five hashtags a post, never more (data/brand.json hashtag_max)
+
+
+def cap_hashtags(caption, n=MAX_HASHTAGS):
+    """keep the first n hashtags of the caption's last line (a hand-edited caption can never carry a pile of tags)"""
+    lines = caption.rstrip().split("\n")
+    tags = lines[-1].split()
+    if tags and all(t.startswith("#") for t in tags) and len(tags) > n:
+        lines[-1] = " ".join(tags[:n])
+    return "\n".join(lines)
+
+
 def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False, cover_url=None):
     """cover_url = public JPEG (the designed cover card); if Meta cannot use it the reel goes out with the
     thumb_ms frame instead - a cover never blocks a post"""
@@ -154,7 +166,7 @@ def main(argv):
         print("IG_ACCESS_TOKEN and IG_USER_ID are not set (GitHub: Settings -> Secrets and variables -> Actions)")
         return 2
     try:
-        res = post(a.mp4, caption[:2200], token or "EA-dry", ig_user or "IG_USER_ID", a.video_url, a.thumb_ms, a.dry_run,
+        res = post(a.mp4, cap_hashtags(caption)[:2200], token or "EA-dry", ig_user or "IG_USER_ID", a.video_url, a.thumb_ms, a.dry_run,
                    a.cover_url)
     except PostError as e:
         print("instagram: %s" % e)

@@ -258,6 +258,38 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
 
 
 @test
+def captions_carry_five_hashtags_at_most():
+    """owner, 7 Dec 2026: 5 hashtags a post - the page's own two stay, the rest fit the reel; every planned caption obeys"""
+    import glob
+    import json
+    import re
+    import content
+    import post_instagram as pi
+    brand = content.load("brand")
+    assert brand["hashtag_max"] == 5 and len(brand["hashtags_core"]) == 2
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "content")
+    seen = 0
+    for path in glob.glob(os.path.join(root, "20*", "captions.json")):
+        if os.path.basename(os.path.dirname(path)) < "2026-12-08":      # days already posted keep what went out
+            continue
+        for name, cap in json.load(open(path, encoding="utf-8")).items():
+            tags = re.findall(r"#\w+", cap)
+            assert len(tags) == 5 and len(set(tags)) == 5 and "#FlatFrameDocs" in tags and "#AbhishekVidhi" in tags, (path, name, tags)
+            seen += 1
+    assert seen > 0
+    # festival tags lead, a place reel gets its place tag, every reel still ends with the page's two
+    assert content.pick_tags(brand, ["#MerryChristmas", "#Christmas2026", "#ChristmasVibes"], ["#FestiveSeason"], []) == [
+        "#MerryChristmas", "#Christmas2026", "#ChristmasVibes", "#FlatFrameDocs", "#AbhishekVidhi"]
+    assert content.pick_tags(brand, [], ["#BfGfGoals", "#DateNight"], ["#BeachVibes", "#BeachDay"])[:3] == [
+        "#BfGfGoals", "#BeachVibes", "#DateNight"]
+    assert content.pick_tags(brand, [], [], []) == ["#CoupleComedy", "#DesiCouple", "#Hinglish", "#FlatFrameDocs", "#AbhishekVidhi"]
+    # the post step trims a hand-edited caption to 5 and leaves a good one alone
+    many = "Hook\n\n#a #b #c #d #e #f #g"
+    assert pi.cap_hashtags(many) == "Hook\n\n#a #b #c #d #e" and pi.cap_hashtags("Hook\n\n#a #b") == "Hook\n\n#a #b"
+    assert pi.cap_hashtags("no tags here") == "no tags here"
+
+
+@test
 def gemini_audio_both_api_shapes():
     import base64 as b64
     import io
@@ -547,12 +579,12 @@ def festivals_seven_a_day_and_order_resumes():
         assert content.plan_day(d)[0] == k, (d, content.plan_day(d))       # the day opens with the greeting at 09:01
     s = content.build("val_rose_kickoff", D(2027, 2, 7), 1)
     cap = content.post_caption(s)
-    assert cap.startswith("Happy Rose Day!") and "#RoseDay" in cap and cap.count("#CoupleGoals") == 1
+    assert cap.startswith("Happy Rose Day!") and "#RoseDay" in cap and cap.count("#") == 5
     assert s["look"] in ("V1", "V2") and s["outfit"] == "E1"
     s = content.build("fest_republic_morning", D(2027, 1, 26), 1)
     assert s["look"] == "R1" and s.get("music_mood") == "patriotic" and script_rc(s)[0] == 0
     cap = content.post_caption(s)
-    assert "Republic Day" in cap.splitlines()[0] and cap.count("#") <= 30
+    assert "Republic Day" in cap.splitlines()[0] and cap.count("#") == 5
     cap = content.post_caption(content.build("fest_bday_creator_wish", D(2027, 1, 21), 1))
     assert cap.startswith("Happy Birthday Jinesh!") and "@outrichguy" in cap.splitlines()[0]
     assert "@dikshit_bagrecha" in content.post_caption(content.build("fest_bday_dikshit_party", D(2027, 1, 7), 6)).splitlines()[0]

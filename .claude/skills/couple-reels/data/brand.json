@@ -64,18 +64,7 @@
       }
     ]
   },
-  "hashtags": [
-    "#AbhishekVidhi",
-    "#FlatFrameDocs",
-    "#CoupleGoals",
-    "#BfGf",
-    "#CoupleComedy",
-    "#DesiCouple",
-    "#Hinglish",
-    "#Relatable",
-    "#ShaadiSeason",
-    "#AnimatedReels",
-    "#ReelsIndia",
-    "#FunnyReels"
-  ]
+  "hashtag_max": 5,
+  "hashtags_core": ["#FlatFrameDocs", "#AbhishekVidhi"],
+  "hashtags": ["#CoupleComedy", "#DesiCouple", "#Hinglish", "#CoupleGoals", "#AnimatedReels"]
 }
