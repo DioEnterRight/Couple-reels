@@ -65,6 +65,9 @@
     ]
   },
   "hashtag_max": 5,
+  "hashtag_topical": 2,
+  "hashtag_topical_festival": 3,
+  "hashtags_viral": ["#ReelsIndia", "#Viral", "#FunnyReels", "#Trending", "#CoupleGoals", "#ExplorePage", "#ReelItFeelIt", "#ViralReels", "#Reels"],
   "hashtags_core": [],
   "hashtags": ["#CoupleComedy", "#DesiCouple", "#CoupleGoals", "#AnimatedReels", "#BfGf"]
 }

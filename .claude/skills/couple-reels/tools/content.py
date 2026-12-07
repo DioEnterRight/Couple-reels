@@ -843,16 +843,25 @@ ORDER = _weave(ORDER, _world, max(0, day_start(WORLD_FROM)))
 ORDER_INDEX = {k: i for i, k in enumerate(ORDER)}
 
 
-def pick_tags(brand, *topical):
-    """at most brand["hashtag_max"] (5) hashtags - Instagram's own advice is a few that truly fit the reel, not a pile.
-    Slots go to the reel's topic: the festival's tags first, then the series / place tags taking turns, then the general ones
-    in brand["hashtags"] if the topic has too few. hashtags_core (empty since 7 Dec 2026: owner cancelled the fixed page tags)
-    would always stay if the owner lists any."""
+def pick_tags(brand, *topical, seed=0):
+    """exactly brand["hashtag_max"] (5) hashtags a post. The first slots (2; 3 on a festival) go to the reel's topic: the
+    festival's tags first, then the series / place tags taking turns, then the page's general ones if the topic has too few.
+    The rest are VIRAL reach tags (brand["hashtags_viral"], the most used Reels tags): a different run of the list for every
+    reel (seed), so the day's seven posts do not all carry the same tags. hashtags_core (empty: owner cancelled the fixed page
+    tags on 7 Dec 2026) would always stay if the owner lists any."""
     top, core = brand["hashtag_max"], brand["hashtags_core"]
     occ, rest = topical[0], [t for pair in itertools.zip_longest(*topical[1:]) for t in pair if t]
-    pool = list(dict.fromkeys(occ + rest + brand["hashtags"]))
-    pool = [t for t in pool if t not in core]
-    return pool[:max(0, top - len(core))] + core[:top]
+    slots = top - len(core)
+    pool = [t for t in dict.fromkeys(occ + rest + brand["hashtags"]) if t not in core]
+    topic = pool[:min(slots, brand["hashtag_topical_festival"] if occ else brand["hashtag_topical"])]
+    viral, v = [], brand["hashtags_viral"]
+    for k in range(len(v)):
+        t = v[(seed + k) % len(v)]
+        if t not in topic and t not in core:
+            viral.append(t)
+    out = topic + viral[:slots - len(topic)]
+    out += [t for t in pool if t not in out][:slots - len(out)]
+    return out + core
 
 
 def post_caption(s):
@@ -863,8 +872,9 @@ def post_caption(s):
     last = next((b.get("caption", "") for b in s["beats"] if b.get("card") == "cta"), s["beats"][-1].get("caption", ""))
     hook = b0.get("card_text") or s["title"]
     occ = OCCASION.get(s["series"].split(":", 1)[1]) if ":" in s["series"] else None
+    seed = int(hashlib.md5(("%s %s" % (s.get("post_date", ""), s["title"])).encode()).hexdigest(), 16)
     tags = pick_tags(brand, occ["tags"] if occ else [], EXTRA_TAGS.get(kind, []),
-                     PLACE_TAGS.get((b0.get("set") or "").split("/")[0], []))
+                     PLACE_TAGS.get((b0.get("set") or "").split("/")[0], []), seed=seed)
     emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍", "valentine": "❤️😂", "festival": "✨"}.get(kind, "😂")
     if occ:
         line = "Valentine's Week, roz ek nayi kahani" if kind == "valentine" else "roz ek nayi kahani"

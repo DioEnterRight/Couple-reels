@@ -21,7 +21,7 @@ reference for your job. Code enforces the rules; a model only writes `script.jso
    `caption` = the same line as a Roman-Hinglish subtitle (every spoken line). Title / card text: Roman Hinglish.
    Names: Abhishek / अभिषेक, Vidhi / विधि (code-checked, incl. the subtitle showing a name the voice says).
 6. **Branding from data:** end card, page handle and hashtags come from `data/brand.json`. **Exactly 5 hashtags a caption**
-   (`content.pick_tags`: all 5 fit the reel, no fixed page tags; `post_instagram.cap_hashtags` trims any caption to 5; a test checks every planned day). Every reel ends with the
+   (`content.pick_tags`: 2 that fit the reel (3 on a festival) + viral tags from `hashtags_viral`, rotating per reel; no fixed page tags; `post_instagram.cap_hashtags` trims any caption to 5; a test checks every planned day). Every reel ends with the
    spoken order pitch (`content.pitch`, card `pitch`, the LAST beat): one of them says a `brand.pitch` line to the
    viewer, pointing at the lens, while the order card (`end_card` + `end_card_style`, drawn low so faces stay free,
    no subtitle on it) is on screen; quiet / devotional reels get the soft line with folded hands. Story <= 45 s, the

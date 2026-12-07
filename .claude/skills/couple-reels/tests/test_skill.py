@@ -259,30 +259,39 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
 
 @test
 def captions_carry_five_hashtags_at_most():
-    """owner, 7 Dec 2026: 5 hashtags a post, all fitting the reel (no fixed page tags); every planned caption obeys"""
+    """owner, 7 Dec 2026: exactly 5 hashtags a post - 2 that fit the reel (3 on a festival) + viral reach tags, rotating;
+    no fixed page tags, no #Hinglish; every planned caption obeys"""
     import glob
     import json
     import re
     import content
     import post_instagram as pi
     brand = content.load("brand")
-    assert brand["hashtag_max"] == 5 and brand["hashtags_core"] == []
+    assert brand["hashtag_max"] == 5 and brand["hashtags_core"] == [] and len(brand["hashtags_viral"]) >= 6
+    banned = {"#FlatFrameDocs", "#AbhishekVidhi", "#Hinglish"}
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "content")
-    seen = 0
+    seen, sets = 0, {}
     for path in glob.glob(os.path.join(root, "20*", "captions.json")):
-        if os.path.basename(os.path.dirname(path)) < "2026-12-08":      # days already posted keep what went out
+        day = os.path.basename(os.path.dirname(path))
+        if day < "2026-12-08":                                           # days already posted keep what went out
             continue
         for name, cap in json.load(open(path, encoding="utf-8")).items():
             tags = re.findall(r"#\w+", cap)
-            assert len(tags) == 5 and len(set(tags)) == 5 and not {"#FlatFrameDocs", "#AbhishekVidhi", "#Hinglish"} & set(tags), (path, name, tags)
+            assert len(tags) == 5 and len(set(tags)) == 5 and not banned & set(tags), (path, name, tags)
+            assert len(set(tags) & set(brand["hashtags_viral"])) >= 2, (path, name, tags)
+            sets.setdefault(day, set()).add(tuple(tags))
             seen += 1
     assert seen > 0
-    # festival tags lead, a place reel gets its place tag, a thin topic is filled from the general tags
+    assert sum(len(v) > 1 for v in sets.values()) >= len(sets) * 0.9      # the day's reels do not all carry the same five
+    V = brand["hashtags_viral"]
+    # festival tags lead (3), the other 2 are viral; a place reel gets its place tag; a thin topic is filled from the general tags
     assert content.pick_tags(brand, ["#MerryChristmas", "#Christmas2026", "#ChristmasVibes"], ["#FestiveSeason"], []) == [
-        "#MerryChristmas", "#Christmas2026", "#ChristmasVibes", "#FestiveSeason", "#CoupleComedy"]
-    assert content.pick_tags(brand, [], ["#BfGfGoals", "#DateNight"], ["#BeachVibes", "#BeachDay"])[:3] == [
-        "#BfGfGoals", "#BeachVibes", "#DateNight"]
-    assert content.pick_tags(brand, [], [], []) == ["#CoupleComedy", "#DesiCouple", "#CoupleGoals", "#AnimatedReels", "#BfGf"]
+        "#MerryChristmas", "#Christmas2026", "#ChristmasVibes", V[0], V[1]]
+    assert content.pick_tags(brand, [], ["#BfGfGoals", "#DateNight"], ["#BeachVibes", "#BeachDay"]) == [
+        "#BfGfGoals", "#BeachVibes", V[0], V[1], V[2]]
+    assert content.pick_tags(brand, [], [], []) == ["#CoupleComedy", "#DesiCouple", V[0], V[1], V[2]]
+    assert content.pick_tags(brand, [], [], [], seed=1)[2:] == [V[1], V[2], V[3]]            # another run of the list
+    assert "#CoupleGoals" not in content.pick_tags(brand, [], ["#CoupleGoals", "#ValentinesDay"], [], seed=4)[2:]   # no repeats
     # the post step trims a hand-edited caption to 5 and leaves a good one alone
     many = "Hook\n\n#a #b #c #d #e #f #g"
     assert pi.cap_hashtags(many) == "Hook\n\n#a #b #c #d #e" and pi.cap_hashtags("Hook\n\n#a #b") == "Hook\n\n#a #b"
