@@ -142,6 +142,73 @@ def end_card_block(img, plan, lines, styles, cx, bottom, max_w):
         y += hh + gap
     return y
 
+CAP_STROKE, CAP_GAP, CAP_PAD = 6, 12, 34
+
+
+def caption_states(plan, o, W, H):
+    """Word-by-word subtitle (reel style): the same bottom-anchored panel as the plain caption, but the word being
+    spoken is gold and the rest white. o["times"] = [[start, end]] per on-screen word (make_plan.caption_times).
+    Returns ((x, y), [(RGBA crop, seconds)]): one crop per word state, every crop the same size, seconds add up to the
+    overlay's length. Layout (wrap, panel, bottom anchor) matches the plain caption, so nothing jumps between states."""
+    sz = load("render")["safe_zone"]
+    x0, x1, y1 = sz["x"][0] * W, sz["x"][1] * W, sz["y"][1] * H
+    cx = W / 2
+    fnt = font(plan, 54, False)
+    probe = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
+    rows = []
+    for ln in wrap(probe, o["text"], fnt, (x1 - x0) - 80 - 60):
+        rows.append((ln.split(), probe.textbbox((0, 0), ln, font=fnt, stroke_width=CAP_STROKE)))
+    h = sum(b[3] - b[1] for _, b in rows) + CAP_GAP * (len(rows) - 1)
+    w = max(b[2] - b[0] for _, b in rows)
+    top = y1 - 70 - h
+    ox, oy = int(cx - w / 2 - CAP_PAD) - 4, int(top - CAP_PAD) - 4
+    cw, ch = int(w + 2 * CAP_PAD) + 9, int(h + 2 * CAP_PAD) + 9
+    n_words = sum(len(r[0]) for r in rows)
+    times = o["times"]
+    if len(times) != n_words:
+        raise ValueError("caption %r: %d word times for %d words" % (o["text"], len(times), n_words))
+
+    def draw(active):
+        img = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle([cx - w / 2 - CAP_PAD - ox, top - CAP_PAD - oy, cx + w / 2 + CAP_PAD - ox, top + h + CAP_PAD - oy],
+                            36, fill=(12, 8, 14, 120))
+        y, idx = top, 0
+        for words, box in rows:
+            rw, rh = box[2] - box[0], box[3] - box[1]
+            xl = cx - rw / 2 - box[0] - ox
+            for j, wd in enumerate(words):
+                off = probe.textlength(" ".join(words[:j]) + (" " if j else ""), font=fnt)
+                d.text((xl + off, y - box[1] - oy), wd, font=fnt,
+                       fill=COLORS["gold"] if idx == active else COLORS["white"], stroke_width=CAP_STROKE, stroke_fill=INK)
+                idx += 1
+            y += rh + CAP_GAP
+        return img
+
+    starts = [(0, o["start"])]                              # the first word is lit from the first frame
+    for k in range(1, n_words):
+        t = min(max(times[k][0], starts[-1][1]), o["end"])
+        if t - starts[-1][1] >= 1.0 / 30:                   # a word shorter than one frame is skipped, not flickered
+            starts.append((k, t))
+    ends = [t for _, t in starts[1:]] + [max(o["end"], starts[-1][1] + 0.05)]
+    return (ox, oy), [(draw(k), e - t) for (k, t), e in zip(starts, ends)]
+
+
+def caption_track(plan, o, W, H, tmp, i):
+    """writes the word states as PNGs + an ffconcat list; returns (list path, x, y)"""
+    (ox, oy), states = caption_states(plan, o, W, H)
+    lines = ["ffconcat version 1.0"]
+    png = None
+    for j, (im, sec) in enumerate(states):
+        png = os.path.join(tmp, "cap_%02d_%03d.png" % (i, j))
+        im.save(png)
+        lines += ["file '%s'" % png, "duration %.4f" % sec]
+    lines.append("file '%s'" % png)                          # concat ignores the last duration unless the file repeats
+    lst = os.path.join(tmp, "cap_%02d.txt" % i)
+    with open(lst, "w") as f:
+        f.write("\n".join(lines) + "\n")
+    return lst, ox, oy
+
 
 def draw_overlay(plan, o, W, H):
     sz = load("render")["safe_zone"]
@@ -263,14 +330,21 @@ def main():
     last = "v0"
     n_in = 1
     for i, o in enumerate(plan["overlays"]):
-        png = os.path.join(tmp, "ov_%02d.png" % i)
-        draw_overlay(plan, o, W, H).save(png)
         dur = max(0.3, o["end"] - o["start"])
-        cmd += ["-loop", "1", "-t", "%.3f" % dur, "-framerate", str(fps), "-i", png]
+        track = caption_track(plan, o, W, H, tmp, i) if o["kind"] == "caption" and o.get("times") else None
+        if track:                                           # word-by-word subtitle: one small ffconcat input
+            cmd += ["-f", "concat", "-safe", "0", "-i", track[0]]
+            pre, pos = "fps=%d," % fps, "%d:%d" % (track[1], track[2])
+        else:
+            png = os.path.join(tmp, "ov_%02d.png" % i)
+            draw_overlay(plan, o, W, H).save(png)
+            cmd += ["-loop", "1", "-t", "%.3f" % dur, "-framerate", str(fps), "-i", png]
+            pre, pos = "", "0:0"
         fd = min(0.25, dur / 3)
-        filt.append("[%d:v]format=rgba,fade=in:st=0:d=%.2f:alpha=1,fade=out:st=%.3f:d=%.2f:alpha=1,setpts=PTS+%.3f/TB[o%d]"
-                    % (n_in, fd, dur - fd, fd, o["start"], i))
-        filt.append("[%s][o%d]overlay=0:0:enable='between(t,%.3f,%.3f)':eof_action=pass[v%d]" % (last, i, o["start"], o["end"], i + 1))
+        filt.append("[%d:v]%sformat=rgba,fade=in:st=0:d=%.2f:alpha=1,fade=out:st=%.3f:d=%.2f:alpha=1,setpts=PTS+%.3f/TB[o%d]"
+                    % (n_in, pre, fd, dur - fd, fd, o["start"], i))
+        filt.append("[%s][o%d]overlay=%s:enable='between(t,%.3f,%.3f)':eof_action=pass[v%d]"
+                    % (last, i, pos, o["start"], o["end"], i + 1))
         last = "v%d" % (i + 1)
         n_in += 1
     filt.append("[%s]format=yuv420p[vout]" % last)

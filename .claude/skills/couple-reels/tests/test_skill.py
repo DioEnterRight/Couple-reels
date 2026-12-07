@@ -1002,6 +1002,29 @@ def script_backup_plan():
     assert s1["beats"][0]["set"] != s2["beats"][0]["set"]                     # the rerun plays somewhere else
 
 
+@test
+def caption_lights_the_spoken_word():
+    """owner, 7 Dec 2026: word-by-word subtitle - the plan carries one [start, end] per on-screen word and finish.py
+    draws one crop per word state (gold word, white rest), same size, adding up to the caption's length"""
+    import finish
+    words = [{"word": w, "start": round(0.15 + 0.4 * i, 3), "end": round(0.5 + 0.4 * i, 3), "beat": 0}
+             for i, w in enumerate(["ek", "do", "teen", "char"])]
+    assert make_plan.caption_times("Ek do teen char", words) == [[w["start"], w["end"]] for w in words]
+    ct = make_plan.caption_times("Ek do teen char paanch", words)                 # different word count: proportional
+    assert len(ct) == 5 and ct[0][0] == words[0]["start"] and abs(ct[-1][1] - words[-1]["end"]) < 0.01
+    assert all(a[1] <= b[0] + 0.002 for a, b in zip(ct, ct[1:]))
+    assert make_plan.caption_times("Ek do", []) is None
+    plan = {"lang": "hi", "screen_script": "roman"}
+    o = {"kind": "caption", "start": 0.0, "end": 1.9, "text": "Ek do teen char", "times": [[w["start"], w["end"]] for w in words]}
+    (ox, oy), states = finish.caption_states(plan, o, 1080, 1920)
+    assert len(states) == 4 and len({im.size for im, _ in states}) == 1
+    assert abs(sum(s for _, s in states) - 1.9) < 0.01
+    gold = [sum(1 for px in im.getdata() if px[3] and px[0] > 240 and 200 < px[1] < 230 and px[2] < 90) for im, _ in states]
+    assert all(g > 200 for g in gold), gold                                     # a gold word in every state
+    assert states[0][0].tobytes() != states[1][0].tobytes()
+    assert 0 <= ox < 1080 and 0 <= oy < 1920
+
+
 if __name__ == "__main__":
     print("%d failed" % len(FAILS) if FAILS else "all passed")
     sys.exit(1 if FAILS else 0)

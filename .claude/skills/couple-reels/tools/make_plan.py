@@ -77,6 +77,25 @@ def gesture_beats(ws, s0):
     return out[:16]
 
 
+def caption_times(text, ws):
+    """[[start, end]] per on-screen word of a Roman subtitle, from the spoken words' timings (words.json, one beat).
+    Same word count -> one to one (the Roman line is the spoken line in Latin letters); otherwise each on-screen word
+    takes a slice of the spoken span in proportion to its letters. None when the beat has no timings."""
+    toks = text.split()
+    if not toks or not ws:
+        return None
+    if len(toks) == len(ws):
+        return [[round(w["start"], 3), round(w["end"], 3)] for w in ws]
+    t0, t1 = ws[0]["start"], ws[-1]["end"]
+    tot = float(sum(len(t) + 1 for t in toks))
+    out, acc = [], 0.0
+    for t in toks:
+        a = t0 + (t1 - t0) * acc / tot
+        acc += len(t) + 1
+        out.append([round(a, 3), round(t0 + (t1 - t0) * acc / tot, 3)])
+    return out
+
+
 def beat_times(script, words, fixed=False):
     """[(start, end)] per beat. Default: real word timings win over the model's estimates. fixed=True keeps every beat
     at its script `seconds` (the voice is placed inside its beat) so the English and Hindi versions share ONE picture:
@@ -331,8 +350,11 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         elif k not in (None, "none", "pitch"):
             raise PlanError("beat %d card %r: cards are hook / question / reveal / cta / pitch" % (i + 1, k))
         if captions and b.get("caption") and k != "pitch":          # the pitch: the end card shows it, no subtitle
-            overlays.append({"kind": "caption", "start": round(times[i][0], 3), "end": round(times[i][1], 3),
-                             "text": b["caption"]})
+            cap = {"kind": "caption", "start": round(times[i][0], 3), "end": round(times[i][1], 3), "text": b["caption"]}
+            ct = caption_times(b["caption"], [w for w in (words or []) if w.get("beat") == i])
+            if ct:
+                cap["times"] = ct                      # finish.py lights the word being spoken (word-by-word subtitle)
+            overlays.append(cap)
     pi = next((i for i, b in enumerate(script["beats"]) if b.get("card") == "pitch"), None)
     bi = next((i for i, b in enumerate(script["beats"]) if b.get("button")), None)
     start = (times[pi][0] + 0.15) if pi is not None else (times[bi][0] + 0.3) if bi is not None else (times[-1][1] + 0.2)
