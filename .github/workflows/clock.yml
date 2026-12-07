@@ -25,5 +25,5 @@ jobs:
           fi
           [ $((T - NOW)) -gt 0 ] && sleep $((T - NOW))
           DAY=${AT%% *}
-          gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=01 -f chain=true
+          gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=01 -f chain=true -f if_missing=true
           echo "started the $DAY renders"

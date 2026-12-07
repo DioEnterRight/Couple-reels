@@ -83,6 +83,9 @@ def wait_ready(base, cid, token, timeout=900):
 MAX_HASHTAGS = 5          # owner, 7 Dec 2026: five hashtags a post, never more (data/brand.json hashtag_max)
 
 
+UPLOAD_PAUSES = [90, 240]           # waits before the 2nd and 3rd try of the upload (never of the publish)
+
+
 def cap_hashtags(caption, n=MAX_HASHTAGS):
     """keep the first n hashtags of the caption's last line (a hand-edited caption can never carry a pile of tags)"""
     lines = caption.rstrip().split("\n")
@@ -127,16 +130,25 @@ def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False,
         wait_ready(base, cid, token)
         return cid
 
-    cover_used = False
-    if cover_url:
+    def ready_container():
+        if cover_url:
+            try:
+                return container(dict(fields, cover_url=cover_url)), True
+            except PostError as e:
+                print("  cover not accepted (%s) - posting with the %d ms frame instead" % (e, thumb_ms))
+        return container(fields), False
+
+    # nothing is public before media_publish, so a failed upload / processing is simply tried again with a fresh
+    # container (7 Dec 2026: Meta answered ProcessingFailedError for reel 2 once, and the reel missed its slot)
+    for attempt, pause in enumerate(UPLOAD_PAUSES + [None]):
         try:
-            cid = container(dict(fields, cover_url=cover_url))
-            cover_used = True
+            cid, cover_used = ready_container()
+            break
         except PostError as e:
-            print("  cover not accepted (%s) - posting with the %d ms frame instead" % (e, thumb_ms))
-            cid = container(fields)
-    else:
-        cid = container(fields)
+            if pause is None:
+                raise
+            print("  attempt %d failed (%s) - trying again in %d s" % (attempt + 1, str(e)[:160], pause))
+            time.sleep(pause)
     pub = call("POST", "%s/%s/%s/media_publish" % (base, VERSION, ig_user), token, params={"creation_id": cid})
     mid = pub["id"]
     link = ""

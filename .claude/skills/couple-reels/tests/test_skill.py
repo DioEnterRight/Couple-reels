@@ -1031,6 +1031,48 @@ def caption_lights_the_spoken_word():
     assert 0 <= ox < 1080 and 0 <= oy < 1920
 
 
+@test
+def every_reel_gets_posted():
+    """owner, 7 Dec 2026: late or early, all 7 reels go out every day. A failed upload is tried again in the same run
+    (the publish never twice); a failed post is tried again at the next slot, then every 15 min until 23:00; a reel that
+    cannot render twice is skipped so it never blocks the rest; the clock always hands over to tomorrow"""
+    import post_instagram as pi
+    mp4 = os.path.join(EX, "shaadi.hi.script.json")
+    calls = []
+
+    def fake(method, url, token, params=None, **k):
+        calls.append(url.rsplit("/", 1)[-1])
+        if url.endswith("/media"):
+            if calls.count("media") < 3:
+                raise pi.PostError("HTTP 400 ProcessingFailedError")
+            return {"id": "c1"}
+        if url.endswith("/media_publish"):
+            return {"id": "m1"}
+        return {"permalink": "https://instagram.com/reel/x"}
+    old = (pi.call, pi.wait_ready, pi.time.sleep)
+    pi.call, pi.wait_ready, pi.time.sleep = fake, (lambda *a, **k: None), (lambda s: None)
+    try:
+        res = pi.post(mp4, "x", "IGQtoken", "1", video_url="https://x/y.mp4")
+        assert res["media_id"] == "m1" and calls.count("media") == 3 and calls.count("media_publish") == 1
+        calls.clear()
+        pi.UPLOAD_PAUSES, keep = [], pi.UPLOAD_PAUSES
+        try:
+            pi.post(mp4, "x", "IGQtoken", "1", video_url="https://x/y.mp4")
+            raise AssertionError("no retries left: must fail")
+        except pi.PostError:
+            assert "media_publish" not in calls
+        finally:
+            pi.UPLOAD_PAUSES = keep
+    finally:
+        pi.call, pi.wait_ready, pi.time.sleep = old
+    root = os.path.join(REPO, ".github", "workflows")
+    wf = open(os.path.join(root, "post.yml")).read()
+    assert '(posted|broken)-$N.json' in wf and "renderfail-$SLOT.json" in wf and "M=broken" in wf
+    assert 'date +%-H)" -lt 23' in wf and "sleep 900" in wf                    # the evening sweep
+    assert wf.count('gh workflow run clock.yml') == 2                         # also when a chained run finds all posted
+    assert "-f if_missing=true" in open(os.path.join(root, "clock.yml")).read()
+
+
 if __name__ == "__main__":
     print("%d failed" % len(FAILS) if FAILS else "all passed")
     sys.exit(1 if FAILS else 0)

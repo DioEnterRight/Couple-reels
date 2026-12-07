@@ -76,12 +76,18 @@ jobs:
           fi
           SLOT="${{ inputs.slot }}"
           if [ -z "$SLOT" ]; then                       # the day's first reel not posted yet
-            for R in $ALL; do
+            for R in $ALL; do                           # broken-NN = a reel that failed to render twice: never blocks the rest
               N=${R:0:2}
-              echo "$ASSETS" | grep -qx "posted-$N.json" || { SLOT=$N; break; }
+              echo "$ASSETS" | grep -qxE "(posted|broken)-$N.json" || { SLOT=$N; break; }
             done
             if [ -z "$SLOT" ]; then
-              echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "every reel of $DAY is posted"; exit 0
+              echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "every reel of $DAY is posted"
+              if [ "${{ inputs.chain }}" = "true" ]; then           # a chained run still hands the clock to tomorrow
+                NEXT=$(TZ=Asia/Kolkata date -d "$DAY + 1 day" +%F)
+                [ "$NEXT" \< "$(TZ=Asia/Kolkata date +%F)" ] && NEXT=$(TZ=Asia/Kolkata date +%F)
+                gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 06:01" || true
+              fi
+              exit 0
             fi
           fi
           echo "count=$(echo "$ALL" | grep -c .)" >> "$GITHUB_OUTPUT"
@@ -105,7 +111,11 @@ jobs:
               ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
               echo "$ASSETS" | grep -qx "$REEL.mp4" && break
             done
-            echo "$ASSETS" | grep -qx "$REEL.mp4" || { echo "::error::$REEL could not be rendered - see Actions -> daily reels"; exit 1; }
+            if ! echo "$ASSETS" | grep -qx "$REEL.mp4"; then        # 1st failure: tried again at the next slot; 2nd: skipped
+              M=renderfail; echo "$ASSETS" | grep -qx "renderfail-$SLOT.json" && M=broken
+              echo "{\"reel\": \"$REEL\"}" > $M-$SLOT.json; gh release upload "reels-$DAY" $M-$SLOT.json --clobber || true
+              echo "::error::$REEL could not be rendered ($M) - see Actions -> daily reels"; exit 1
+            fi
           fi
       - name: Get reel ${{ steps.pick.outputs.slot }} of ${{ steps.pick.outputs.day }}
         if: steps.pick.outputs.skip != 'yes'
@@ -156,7 +166,16 @@ jobs:
           DAY=${{ needs.post.outputs.day }}; SLOT=${{ needs.post.outputs.slot }}; COUNT=${{ needs.post.outputs.count }}
           N=$((10#$SLOT + 1))
           AT=$(echo $POST_TIMES | cut -d' ' -f$N)
-          if [ "$N" -gt "$COUNT" ] || [ -z "$AT" ]; then              # the day is done: hand over to tomorrow 06:01
+          if [ "$N" -gt "$COUNT" ] || [ -z "$AT" ]; then              # past the last slot
+            # sweep: a reel that failed earlier is tried again every 15 min until 23:00 India time, so the day gets all 7
+            ASSETS=$(gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' 2>/dev/null || true)
+            DONE=$(echo "$ASSETS" | grep -cE '^(posted|broken)-[0-9]+\.json$' || true)
+            if [ "$DONE" -lt "$COUNT" ] && [ "$(TZ=Asia/Kolkata date +%-H)" -lt 23 ]; then
+              echo "$DONE of $COUNT reels of $DAY done - the next one not posted yet goes in 15 min"
+              sleep 900
+              gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true; exit 0
+            fi
+            # the day is done: hand over to tomorrow 06:01
             NEXT=$(TZ=Asia/Kolkata date -d "$DAY + 1 day" +%F)
             [ "$NEXT" \< "$(TZ=Asia/Kolkata date +%F)" ] && NEXT=$(TZ=Asia/Kolkata date +%F)
             gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 06:01"
