@@ -259,14 +259,14 @@ def workflows_render_from_six_one_reel_3h_before_each_post():
 
 @test
 def captions_carry_five_hashtags_at_most():
-    """owner, 7 Dec 2026: 5 hashtags a post - the page's own two stay, the rest fit the reel; every planned caption obeys"""
+    """owner, 7 Dec 2026: 5 hashtags a post, all fitting the reel (no fixed page tags); every planned caption obeys"""
     import glob
     import json
     import re
     import content
     import post_instagram as pi
     brand = content.load("brand")
-    assert brand["hashtag_max"] == 5 and len(brand["hashtags_core"]) == 2
+    assert brand["hashtag_max"] == 5 and brand["hashtags_core"] == []
     root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "content")
     seen = 0
     for path in glob.glob(os.path.join(root, "20*", "captions.json")):
@@ -274,15 +274,15 @@ def captions_carry_five_hashtags_at_most():
             continue
         for name, cap in json.load(open(path, encoding="utf-8")).items():
             tags = re.findall(r"#\w+", cap)
-            assert len(tags) == 5 and len(set(tags)) == 5 and "#FlatFrameDocs" in tags and "#AbhishekVidhi" in tags, (path, name, tags)
+            assert len(tags) == 5 and len(set(tags)) == 5 and not {"#FlatFrameDocs", "#AbhishekVidhi"} & set(tags), (path, name, tags)
             seen += 1
     assert seen > 0
-    # festival tags lead, a place reel gets its place tag, every reel still ends with the page's two
+    # festival tags lead, a place reel gets its place tag, a thin topic is filled from the general tags
     assert content.pick_tags(brand, ["#MerryChristmas", "#Christmas2026", "#ChristmasVibes"], ["#FestiveSeason"], []) == [
-        "#MerryChristmas", "#Christmas2026", "#ChristmasVibes", "#FlatFrameDocs", "#AbhishekVidhi"]
+        "#MerryChristmas", "#Christmas2026", "#ChristmasVibes", "#FestiveSeason", "#CoupleComedy"]
     assert content.pick_tags(brand, [], ["#BfGfGoals", "#DateNight"], ["#BeachVibes", "#BeachDay"])[:3] == [
         "#BfGfGoals", "#BeachVibes", "#DateNight"]
-    assert content.pick_tags(brand, [], [], []) == ["#CoupleComedy", "#DesiCouple", "#Hinglish", "#FlatFrameDocs", "#AbhishekVidhi"]
+    assert content.pick_tags(brand, [], [], []) == ["#CoupleComedy", "#DesiCouple", "#Hinglish", "#CoupleGoals", "#AnimatedReels"]
     # the post step trims a hand-edited caption to 5 and leaves a good one alone
     many = "Hook\n\n#a #b #c #d #e #f #g"
     assert pi.cap_hashtags(many) == "Hook\n\n#a #b #c #d #e" and pi.cap_hashtags("Hook\n\n#a #b") == "Hook\n\n#a #b"

@@ -37,9 +37,8 @@ order from 7 Dec 2026 - one after every two planned reels): gully cricket, footb
 the beach, a cruise deck, the bus stop, a road trip (car, sports bike, dhaba), trekking in the snow mountains, a glacier,
 the kitchen, his room, the home mandir with Ganpati ji, the office, a game-night lounge (play chips only) and the hall.
 The daily job makes a missing day's scripts by itself, so the posting never runs out (after the
-last episode the order starts again). The page and hashtags in `data/brand.json`. **Five hashtags a post, no more** (`hashtag_max`): the page's own two
-(`#FlatFrameDocs #AbhishekVidhi`, `hashtags_core`) always stay, the other three fit that reel (the festival's tags, the series
-or place tags, else the general ones in `hashtags`). `content.py captions START END` rewrites the caption files only.
+last episode the order starts again). The page and hashtags in `data/brand.json`. **Five hashtags a post, no more** (`hashtag_max`), all fitting that reel (the festival's tags, the series
+or place tags, else the general ones in `hashtags`; no fixed page tags - `hashtags_core` is empty). `content.py captions START END` rewrites the caption files only.
 
 ## Daily, automatic
 **Runs by itself** (no Claude, no laptop, nothing to click): GitHub renders, posts and keeps its own clock - each post

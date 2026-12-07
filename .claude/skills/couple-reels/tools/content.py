@@ -509,7 +509,7 @@ EXTRA_TAGS = {"shaadi": ["#ShaadiGossip", "#IndianWedding", "#WeddingSeason"], "
 
 
 # the wide-world places get their own tags (generic only - no league, team, brand or real place)
-PLACE_TAGS = {"cricket_ground": ["#Cricket", "#GullyCricket"], "football_ground": ["#Football", "#Sunday"],
+PLACE_TAGS = {"cricket_ground": ["#Cricket", "#GullyCricket"], "football_ground": ["#Football", "#FootballFever"],
               "stadium_stands": ["#MatchDay", "#CricketFever"], "beach": ["#BeachVibes", "#BeachDay"],
               "cruise_deck": ["#CruiseLife", "#SeaView"], "bus_stop": ["#BusStop", "#DailyLife"],
               "road_trip": ["#RoadTrip", "#BikeRide"], "mountain_trail": ["#Trekking", "#Mountains"],
@@ -845,8 +845,9 @@ ORDER_INDEX = {k: i for i, k in enumerate(ORDER)}
 
 def pick_tags(brand, *topical):
     """at most brand["hashtag_max"] (5) hashtags - Instagram's own advice is a few that truly fit the reel, not a pile.
-    The page's own tags (hashtags_core) always stay; the other slots go to the reel's topic: the festival's tags first, then
-    the series / place tags taking turns, then the page's general ones if the topic has too few."""
+    Slots go to the reel's topic: the festival's tags first, then the series / place tags taking turns, then the general ones
+    in brand["hashtags"] if the topic has too few. hashtags_core (empty since 7 Dec 2026: owner cancelled the fixed page tags)
+    would always stay if the owner lists any."""
     top, core = brand["hashtag_max"], brand["hashtags_core"]
     occ, rest = topical[0], [t for pair in itertools.zip_longest(*topical[1:]) for t in pair if t]
     pool = list(dict.fromkeys(occ + rest + brand["hashtags"]))
