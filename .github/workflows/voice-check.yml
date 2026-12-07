@@ -11,7 +11,7 @@ on:
         description: "Abhishek's Gemini voice (empty = the one in data/voices.json)"
         default: ""
 permissions:
-  contents: read
+  contents: write                    # the sample is also put on the release "voice-samples" (listen on a phone)
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -32,3 +32,14 @@ jobs:
           name: voice-sample
           path: out/voice_check/*.wav
           if-no-files-found: ignore
+      - name: put the sample on the release "voice-samples"
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls out/voice_check/*.wav >/dev/null 2>&1 || exit 0
+          gh release view voice-samples >/dev/null 2>&1 || gh release create voice-samples --title "voice samples" --notes "Gemini voice auditions (Actions -> voice check)"
+          for f in out/voice_check/*.wav; do
+            ffmpeg -y -loglevel error -i "$f" -c:a aac -b:a 128k "${f%.wav}.m4a"
+            gh release upload voice-samples "${f%.wav}.m4a" --clobber
+          done
