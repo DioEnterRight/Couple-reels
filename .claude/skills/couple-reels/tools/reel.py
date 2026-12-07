@@ -23,13 +23,20 @@ sys.path.insert(0, T)
 from common import REPO, load, read_json, write_json  # noqa: E402
 
 
+def why(text, n=360):
+    """one line saying why a step failed: the first line that names an error, else the last line (JSON error bodies end in '}')"""
+    lines = [l.strip() for l in text.strip().splitlines() if l.strip()]
+    key = [l for l in lines if any(k in l for k in ("HTTP", "gemini", "Error", "error", "network", "beat "))]
+    return " ".join((key or lines or ["failed"])[0].split())[:n]
+
+
 def run(cmd, quiet=False, silent_fail=False):
     r = subprocess.run([sys.executable] + cmd, cwd=REPO, capture_output=True, text=True)
     if r.returncode != 0 or "FAIL" in r.stdout:
         if not silent_fail:
             sys.stdout.write(r.stdout + r.stderr)
         else:
-            print("    (%s: %s)" % (os.path.basename(cmd[0]), ((r.stderr or r.stdout).strip().splitlines() or ["failed"])[-1][:120]))
+            print("    (%s: %s)" % (os.path.basename(cmd[0]), why(r.stdout + "\n" + r.stderr)))
         raise SystemExit("step failed: %s" % " ".join(os.path.basename(c) for c in cmd[:2]))
     if not quiet:
         lines = r.stdout.strip().splitlines()

@@ -1,0 +1,34 @@
+name: voice check
+# Does Gemini voice answer? Prints why not (status + Google's message) and saves a 2-person sample to listen to.
+# Actions -> "voice check" -> Run workflow. Optional: other Gemini voice names (Leda Puck Kore Aoede Sulafat Achird Zephyr ...).
+on:
+  workflow_dispatch:
+    inputs:
+      vidhi:
+        description: "Vidhi's Gemini voice (empty = the one in data/voices.json)"
+        default: ""
+      abhishek:
+        description: "Abhishek's Gemini voice (empty = the one in data/voices.json)"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy scipy soundfile
+      - name: ask Gemini once
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 .claude/skills/couple-reels/tools/voice_check.py --vidhi "${{ inputs.vidhi }}" --abhishek "${{ inputs.abhishek }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-sample
+          path: out/voice_check/*.wav
+          if-no-files-found: ignore

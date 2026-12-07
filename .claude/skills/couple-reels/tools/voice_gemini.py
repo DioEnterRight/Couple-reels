@@ -60,8 +60,12 @@ def key():
     return k
 
 
+RETRY_BUDGET_S = 100        # all waiting for one request, so a busy or out-of-quota Gemini costs a reel ~2 minutes, not 15
+
+
 def post(url, body, tries=5):
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
+    waited = 0.0
     for n in range(tries):
         req = urllib.request.Request(url, data=data, method="POST",
                                      headers={"Content-Type": "application/json", "x-goog-api-key": key()})
@@ -69,16 +73,19 @@ def post(url, body, tries=5):
             with urllib.request.urlopen(req, timeout=120) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            msg = e.read().decode("utf-8", "replace")[:400]
-            if e.code in (429, 500, 502, 503, 504) and n < tries - 1:          # rate limit / busy: wait and retry
-                wait = min(60, float(e.headers.get("Retry-After") or 0) or 4 * 2 ** n)      # never trust a huge Retry-After
+            msg = " ".join(e.read().decode("utf-8", "replace").split())[:500]
+            spent = e.code == 429 and any(k in msg for k in ("PerDay", "per day", "limit: 0", "billing"))      # a spent daily quota: waiting will not help
+            wait = min(60, float(e.headers.get("Retry-After") or 0) or 4 * 2 ** n)      # never trust a huge Retry-After
+            if e.code in (429, 500, 502, 503, 504) and n < tries - 1 and not spent and waited + wait <= RETRY_BUDGET_S:
                 print("    gemini %d, retry in %.0f s" % (e.code, wait))
                 time.sleep(wait)
+                waited += wait
                 continue
-            raise TTSError("HTTP %d: %s" % (e.code, msg))
+            raise TTSError("HTTP %d%s: %s" % (e.code, " (daily quota spent)" if spent else "", msg))
         except (urllib.error.URLError, TimeoutError) as e:
-            if n < tries - 1:
+            if n < tries - 1 and waited < RETRY_BUDGET_S:
                 time.sleep(3 * (n + 1))
+                waited += 3 * (n + 1)
                 continue
             raise TTSError("network: %s" % e)
     raise TTSError("no answer")
