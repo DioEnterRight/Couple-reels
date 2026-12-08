@@ -1,0 +1,23 @@
+# Renames a day's Release (its tag) so the bot sees that day as new. Used once on 8 Dec 2026: the 7 reels rendered for
+# 9 Dec were posted that evening, so "reels-2026-12-09" became "early-2026-12-09" and 9 Dec got its own 10 new reels.
+# Actions -> move a release -> Run workflow (from, to).
+name: move a release
+on:
+  workflow_dispatch:
+    inputs:
+      from: {description: "tag now, e.g. reels-2026-12-09", required: true}
+      to: {description: "new tag, e.g. early-2026-12-09", required: true}
+permissions:
+  contents: write
+jobs:
+  move:
+    runs-on: ubuntu-24.04
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          R=${{ github.repository }}
+          gh release view "${{ inputs.from }}" --repo $R --json tagName,assets -q '.tagName + ": " + (.assets | length | tostring) + " files"'
+          gh release edit "${{ inputs.from }}" --repo $R --tag "${{ inputs.to }}" --title "${{ inputs.to }}"
+          gh api -X DELETE "repos/$R/git/refs/tags/${{ inputs.from }}" || echo "old tag already gone"
+          gh release view "${{ inputs.to }}" --repo $R --json tagName,assets -q '.tagName + ": " + (.assets | length | tostring) + " files"'
+          gh release view "${{ inputs.from }}" --repo $R >/dev/null 2>&1 && { echo "still there?"; exit 1; } || echo "moved"
