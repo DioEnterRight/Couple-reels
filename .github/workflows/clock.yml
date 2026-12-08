@@ -1,7 +1,7 @@
-# The slot timer: wakes post.yml (the tick) on the dot at each post time (09:01 10:46 12:31 14:16 16:01 17:46 19:31
-# India time), so posts are not left to GitHub's cron, which can run late. It sleeps in hops under GitHub's 6-hour job
-# limit and starts itself again; the tick restarts it if it ever stops, and a second copy steps aside. Without it the
-# reels still post - only up to ~10-20 min after their time.
+# The bot's own heartbeat (GitHub's cron can run late or not at all - 8 Dec 2026 it did not start for 30+ minutes).
+# One run lives ~5.4 h: it starts post.yml (the tick) on the dot at each post time (09:01 10:46 12:31 14:16 16:01 17:46
+# 19:31 India time) and every 15 minutes in between, then starts the next clock run. The tick restarts it if it ever
+# stops, and a second copy steps aside, so there is always exactly one. The 10-minute cron in post.yml is the backup.
 name: clock
 on:
   workflow_dispatch:
@@ -21,25 +21,24 @@ jobs:
         run: |
           R=${{ github.repository }}
           sleep 60                                          # the run that started this one finishes first
-          for ST in queued in_progress waiting pending requested; do   # one timer only: the oldest one stays
+          for ST in queued in_progress waiting pending requested; do   # one clock only: the oldest one stays
             OLDER=$(gh api "repos/$R/actions/workflows/clock.yml/runs?status=$ST&per_page=20" \
                       --jq "[.workflow_runs[] | select(.id < ${{ github.run_id }})] | length" || echo 0)
-            [ "$OLDER" != "0" ] && { echo "another timer is running - this one stops"; exit 0; }
+            [ "$OLDER" != "0" ] && { echo "another clock is running - this one stops"; exit 0; }
           done
-          NOW=$(date +%s); WAKE=""
-          for D in $(TZ=Asia/Kolkata date +%F) $(TZ=Asia/Kolkata date -d tomorrow +%F); do
-            for AT in $POST_TIMES; do
-              T=$(TZ=Asia/Kolkata date -d "$D $AT" +%s)
-              [ $T -gt $((NOW + 30)) ] && { WAKE=$T; break 2; }
+          END=$(( $(date +%s) + 19200 ))                   # ~5.3 h, under GitHub's 6 h job limit
+          while true; do
+            NOW=$(date +%s)
+            NEXT=$(( (NOW / 900 + 1) * 900 + 240 ))        # every quarter hour (+4 min: off GitHub's busy :00)
+            for D in $(TZ=Asia/Kolkata date +%F) $(TZ=Asia/Kolkata date -d tomorrow +%F); do
+              for AT in $POST_TIMES; do                    # a post time comes first if it is sooner
+                T=$(TZ=Asia/Kolkata date -d "$D $AT" +%s)
+                [ $T -gt $((NOW + 20)) ] && [ $T -lt $NEXT ] && NEXT=$T
+              done
             done
-          done
-          WAIT=$((WAKE - NOW))
-          if [ $WAIT -gt 19800 ]; then                      # more than 5.5 h away: hop
-            echo "next slot $(TZ=Asia/Kolkata date -d @$WAKE '+%F %H:%M') IST - hop"
-            sleep 19800
-          else
-            echo "next slot $(TZ=Asia/Kolkata date -d @$WAKE '+%F %H:%M') IST"
-            sleep $WAIT
+            [ $NEXT -gt $END ] && break
+            sleep $((NEXT - NOW))
+            echo "tick at $(TZ=Asia/Kolkata date +%H:%M) IST"
             gh api -X POST repos/$R/actions/workflows/post.yml/dispatches -f ref=main || true
-          fi
+          done
           gh api -X POST repos/$R/actions/workflows/clock.yml/dispatches -f ref=main

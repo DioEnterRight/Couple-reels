@@ -237,7 +237,8 @@ def workflows_tick_posts_and_renders():
     assert "force:" in dw and "_voice_$E.json" in dw and "set -o pipefail" in dw and "timeout-minutes: 75" in dw
     assert '"(posted|broken)-${R:0:2}' in dw                                     # never re-renders a done reel
     clock = open(os.path.join(root, "clock.yml")).read()
-    assert "sleep 19800" in clock and "post.yml/dispatches" in clock and "clock.yml/dispatches" in clock and "select(.id <" in clock
+    assert "/ 900 + 1) * 900" in clock and "post.yml/dispatches" in clock and "clock.yml/dispatches" in clock and "select(.id <" in clock
+    assert "END=$(( $(date +%s) + 19200 ))" in clock                         # every 15 min + each slot, hops < 6 h
     times = "09:01 10:46 12:31 14:16 16:01 17:46 19:31"
     for f in ("post.yml", "clock.yml"):
         assert 'POST_TIMES: "%s"' % times in open(os.path.join(root, f)).read(), f
