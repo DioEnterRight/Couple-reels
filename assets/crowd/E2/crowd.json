@@ -2,7 +2,7 @@
   "people": [
     {
       "file": "crowd_01.png",
-      "height_m": 1.672,
+      "height_m": 1.682,
       "tags": [
         "adult",
         "woman"
@@ -11,7 +11,7 @@
     },
     {
       "file": "crowd_02.png",
-      "height_m": 1.876,
+      "height_m": 1.789,
       "tags": [
         "adult",
         "man"
@@ -20,7 +20,7 @@
     },
     {
       "file": "crowd_03.png",
-      "height_m": 1.656,
+      "height_m": 1.554,
       "tags": [
         "adult",
         "woman"
@@ -29,7 +29,7 @@
     },
     {
       "file": "crowd_04.png",
-      "height_m": 1.755,
+      "height_m": 1.778,
       "tags": [
         "adult",
         "man"
@@ -38,7 +38,7 @@
     },
     {
       "file": "crowd_05.png",
-      "height_m": 1.624,
+      "height_m": 1.575,
       "tags": [
         "adult",
         "woman"
@@ -47,7 +47,7 @@
     },
     {
       "file": "crowd_06.png",
-      "height_m": 1.802,
+      "height_m": 1.69,
       "tags": [
         "adult",
         "man"
@@ -56,7 +56,7 @@
     },
     {
       "file": "crowd_07.png",
-      "height_m": 1.634,
+      "height_m": 1.571,
       "tags": [
         "adult",
         "woman",
@@ -66,7 +66,7 @@
     },
     {
       "file": "crowd_08.png",
-      "height_m": 1.703,
+      "height_m": 1.783,
       "tags": [
         "adult",
         "man",
@@ -76,7 +76,7 @@
     },
     {
       "file": "crowd_09.png",
-      "height_m": 1.682,
+      "height_m": 1.58,
       "tags": [
         "adult",
         "woman"
@@ -85,7 +85,7 @@
     },
     {
       "file": "crowd_10.png",
-      "height_m": 1.834,
+      "height_m": 1.754,
       "tags": [
         "adult",
         "man"
@@ -94,7 +94,7 @@
     },
     {
       "file": "crowd_11.png",
-      "height_m": 1.661,
+      "height_m": 1.581,
       "tags": [
         "adult",
         "woman"
@@ -103,7 +103,7 @@
     },
     {
       "file": "crowd_12.png",
-      "height_m": 1.802,
+      "height_m": 1.699,
       "tags": [
         "adult",
         "man"
@@ -112,5 +112,5 @@
     }
   ],
   "no_animals_checked": true,
-  "_doc": "made by art/chibi/crowd.py; every card looked at: people only, no animals, no animal prints"
+  "_doc": "made by art/toon/crowd.py; every card looked at: people only, no animals, no animal prints"
 }

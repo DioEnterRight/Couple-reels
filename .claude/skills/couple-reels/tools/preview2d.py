@@ -29,6 +29,8 @@ def fore_scale(pose, bone):
     """forearm length on screen (1 = side-on, ~0.45 = pointing at the camera): pose keys fs_l / fs_r"""
     if bone in ("forearm_l", "forearm_r"):
         return max(0.35, min(1.0, pose.get("fs_" + bone[-1], 1.0)))
+    if bone in ("upper_arm_l", "upper_arm_r"):        # us_l / us_r: the elbow comes forward (a hand up to the own face)
+        return max(0.45, min(1.0, pose.get("us_" + bone[-1], 1.0)))
     return 1.0
 
 

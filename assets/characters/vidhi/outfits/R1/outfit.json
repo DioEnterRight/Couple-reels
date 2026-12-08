@@ -1,7 +1,4 @@
 {
   "outfit": "R1",
-  "hide": [
-    "thigh_l",
-    "thigh_r"
-  ]
+  "hide": []
 }

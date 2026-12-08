@@ -15,8 +15,8 @@ import os
 
 BONES = ["hips", "torso", "head", "upper_arm_l", "forearm_l", "hand_l", "upper_arm_r", "forearm_r", "hand_r",
          "thigh_l", "shin_l", "foot_l", "thigh_r", "shin_r", "foot_r", "skirt", "dupatta"]
-KEYS = BONES + ["root_dx", "root_dz", "root_rot", "flip", "fs_l", "fs_r", "hs_l", "hs_r"]
-DEFAULTS = {"flip": 1.0, "fs_l": 1.0, "fs_r": 1.0, "hs_l": 1.0, "hs_r": 1.0}
+KEYS = BONES + ["root_dx", "root_dz", "root_rot", "flip", "fs_l", "fs_r", "hs_l", "hs_r", "us_l", "us_r"]
+DEFAULTS = {"flip": 1.0, "fs_l": 1.0, "fs_r": 1.0, "hs_l": 1.0, "hs_r": 1.0, "us_l": 1.0, "us_r": 1.0}
 S, C, PI = math.sin, math.cos, math.pi
 
 
@@ -77,6 +77,68 @@ def arm(p, side, upper, fore):
 
 def leg(p, side, thigh, shin):
     p["abs"]["leg_" + side] = [thigh, shin]
+    return p
+
+
+# NEW LOOK (Dec 2026, ~7-heads-tall bodies): spots on the face and body in units of the character's height, from the
+# neck joint: x = outward toward the reaching arm's side, z = up. Both characters share them (their proportions differ
+# by a few %), so reach() lands the hand on the lips / chin / brow on either rig - the chibi-era angles no longer did.
+BODY = {"shoulder": (0.0875, -0.017), "upper": 0.158, "fore": 0.138, "hand": 0.038}
+SPOTS = {"mouth": (0.0, 0.038), "chin": (0.0, 0.025), "nose": (0.0, 0.05), "cheek": (0.028, 0.052), "eyes": (0.0, 0.068),
+         "brow": (0.012, 0.09), "forehead": (0.0, 0.115), "ear": (0.042, 0.07), "heart": (-0.025, -0.075), "chest": (0.0, -0.065)}
+
+
+FACE_SPOTS = ("mouth", "chin", "nose", "cheek", "eyes", "brow", "forehead", "ear")
+
+
+def reach(spot, elbow="down", dx=0.0, dz=0.0, us=1.0, fs=1.0):
+    """(upper, fore) absolute arm directions that put the hand's centre on a body spot (2-bone IK on BODY).
+    elbow = down (the lower of the two elbow positions) | up (raised out to the side: a phone at the ear, a salute,
+    shading the eyes). us / fs = the upper arm / forearm foreshortened (coming toward the camera). The forearm always
+    comes up INWARD (via -180), never out through 0."""
+    tx, tz = SPOTS[spot]
+    tx, tz = tx + dx, tz + dz
+    sx, sz = BODY["shoulder"]
+    a, b = BODY["upper"] * us, BODY["fore"] * fs + BODY["hand"]
+    vx, vz = tx - sx, tz - sz
+    L = max(abs(a - b) + 1e-4, min(a + b - 1e-4, math.hypot(vx, vz)))
+    phi = math.degrees(math.atan2(vz, vx))
+    alpha = math.degrees(math.acos(max(-1.0, min(1.0, (a * a + L * L - b * b) / (2 * a * L)))))
+    c1, c2 = phi + alpha, phi - alpha
+    z1, z2 = math.sin(math.radians(c1)), math.sin(math.radians(c2))
+    up = (c1 if z1 <= z2 else c2) if elbow == "down" else (c2 if z1 <= z2 else c1)
+    while up > 90:                                     # continuous with the rest pose (-84): never wrapped past straight up
+        up -= 360
+    ex, ez = sx + a * math.cos(math.radians(up)), sz + a * math.sin(math.radians(up))
+    k = L / max(1e-6, math.hypot(vx, vz))              # an out-of-reach target: aim at it
+    fo = math.degrees(math.atan2(sz + vz * k - ez, sx + vx * k - ex))
+    if fo > 0:
+        fo -= 360
+    return up, fo
+
+
+def to_spot(p, side, spot, k, elbow="down", dx=0.0, dz=0.0, start=(-84.0, -88.0), us=None, fs=None):
+    """blend one arm from rest (k = 0) to the hand on a body spot (k = 1). A hand to the own FACE with the elbow down
+    brings the elbow forward (both arm bones foreshortened) - in a flat front view that is what keeps the elbow at the
+    side instead of swinging across the chest. Elsewhere the forearm straightens out of its rest foreshortening."""
+    face = spot in FACE_SPOTS and elbow == "down"
+    us = (0.62 if face else 1.0) if us is None else us
+    fs = (0.74 if face else 1.0) if fs is None else fs
+    up, fo = reach(spot, elbow, dx, dz, us, fs)
+    arm(p, side, start[0] + (up - start[0]) * k, start[1] + (fo - start[1]) * k)
+    fs0 = p.get("fs_" + side, 1.0)
+    fore(p, side, fs0 + (fs - fs0) * k, 1.0 + 0.08 * k * (1.0 - fs))
+    p["us_" + side] = 1.0 + (us - 1.0) * k
+    return p
+
+
+def _palms_together(p, k):
+    """namaste / prayer: both palms pressed together at the heart, fingers up - never crossed"""
+    for s_ in "lr":
+        to_spot(p, s_, "chest", k, dx=-0.014, dz=-0.035)
+        if k > 0.5:
+            p["abs"]["hand_" + s_] = [95.0 - 360.0]      # fingers straight up (the forearm came up inward, via -180)
+            shape(p, s_, "namaste")
     return p
 
 
@@ -156,8 +218,8 @@ def m_sway(t, bpm, seed):
     p["hips"] = 4 * S(ph)
     p["torso"] -= 3 * S(ph)
     p["head"] += 3 * S(ph - 0.6)
-    arm(p, "l", -80 + 7 * S(ph), -84 + 9 * S(ph))
-    arm(p, "r", -80 - 7 * S(ph), -84 - 9 * S(ph))
+    arm(p, "l", -86 + 3 * S(ph), -92 + 4 * S(ph))           # the long new-look arms swing less: hands stay by the hips
+    arm(p, "r", -86 - 3 * S(ph), -92 - 4 * S(ph))
     return p
 
 
@@ -172,9 +234,12 @@ def m_couple_sway(t, bpm, seed):
 def m_clap(t, bpm, seed):
     k = 0.5 + 0.5 * C(t / (60.0 / bpm) * 2 * PI)          # 1 = hands together on the beat
     p = base(t, seed)
-    for s in "lr":                                    # palms meet at the chest on the beat (angles solved on the rigs)
-        arm(p, s, -40 - 22 * k, -200 + 2 * k)
-        fore(p, s, 0.9)
+    for s in "lr":                                    # palms meet at the chest on the beat, open a hand's width between
+        up, fo = reach("chest", dx=0.014 + 0.055 * (1 - k), dz=0.0)
+        arm(p, s, up, fo)
+        fore(p, s, 1.0, 1.0)
+        p["abs"]["hand_" + s] = [-255.0]              # fingers up, palm to palm
+        shape(p, s, "namaste")
     p["root_dz"] -= 0.012 * k
     p["head"] += 2 * k
     return p
@@ -190,9 +255,7 @@ def m_wave(t, bpm, seed):
 def m_namaste(t, bpm, seed):
     k = ease(min(1.0, t / 0.6))
     p = base(t, seed)
-    for s in "lr":                                    # palms meet at the heart (solved on the rigs, not crossed)
-        arm(p, s, -84 + 28 * k, -88 - 108 * k)
-        fore(p, s, 1.0 - 0.1 * k)
+    _palms_together(p, k)
     p["head"] = -6 * k
     p["root_dz"] -= 0.01 * k
     return p
@@ -288,9 +351,10 @@ def m_challenge_point(t, bpm, seed):
 def m_hand_heart(t, bpm, seed):
     k = ease(min(1.0, t / 0.5))
     p = base(t, seed)
-    for s in "lr":                                    # fingers meet in a heart at the upper chest, never crossed
-        arm(p, s, -84 + 26 * k, -88 - 118 * k)
-        fore(p, s, 1.0 - 0.1 * k)
+    for s in "lr":                                    # fingertips meet in a heart at the upper chest, never crossed
+        to_spot(p, s, "chest", k, dx=0.03, dz=0.035)
+        if k > 0.5:
+            p["abs"]["hand_" + s] = [p["abs"]["arm_" + s][1] - 35]
     p["head"] = 6 * S(t * 2.4)
     return p
 
@@ -355,7 +419,7 @@ def m_varmala_raise(t, bpm, seed):
 def m_shy_smile(t, bpm, seed):
     k = ease(min(1.0, t / 0.5))
     p = base(t, seed)
-    arm(p, "r", -84 - 28 * k, -88 - 140 * k)
+    to_spot(p, "r", "cheek", k, dx=0.03, dz=-0.03)
     p["head"] = -8 * k + 2 * S(t * 2)
     p["torso"] = -3 * k
     return p
@@ -366,7 +430,8 @@ def m_bow(t, bpm, seed):
     p = base(t, seed)
     p["head"] = -14 * k
     p["root_dz"] = -0.03 * k
-    arm(p, "l", -84 - 26 * k, -88 - 95 * k)
+    to_spot(p, "l", "chest", k, dx=0.025, dz=0.0)         # a hand on the heart
+    shape(p, "l", "palm" if k > 0.5 else "relax")
     return p
 
 
@@ -453,8 +518,8 @@ def m_hug_prop(t, bpm, seed):
     """hugs it to the chest with both arms (the giant teddy)"""
     k = ease(min(1.0, t / 0.45))
     p = base(t, seed)
-    for s_ in "lr":
-        arm(p, s_, -84 + 4 * k, -88 - 80 * k)
+    to_spot(p, "l", "chest", k, dx=-0.02, dz=-0.02)       # both arms wrapped round it, one above the other
+    to_spot(p, "r", "chest", k, dx=-0.02, dz=-0.06)
     p["head"] = 4 * S(t * 1.8 + seed) * k
     p["root_rot"] = 2.5 * S(t * 1.8 + seed) * k
     return p
@@ -464,18 +529,19 @@ def m_smell(t, bpm, seed):
     """brings the rose up under the chin, a happy sniff - aww"""
     k = ease(min(1.0, t / 0.6))
     p = base(t, seed)
-    arm(p, "l", -84 - 14 * k, -88 - 122 * k)
+    to_spot(p, "l", "chin", k, dz=-0.07)
+    shape(p, "l", "fist")
     p["head"] = -6 * k
     return p
 
 
 def m_cheeks(t, bpm, seed):
-    """both hands on the heart: 'aww' / 'oh my god'"""
+    """both hands up to the cheeks: 'aww' / 'oh my god'"""
     k = ease(min(1.0, t / 0.35))
     p = base(t, seed)
-    for s_ in "lr":                                   # both palms on the heart, at the chest centre - not an X
-        arm(p, s_, -84 + 26 * k, -88 - 110 * k)
-        fore(p, s_, 1.0 - 0.05 * k)
+    for s_ in "lr":
+        to_spot(p, s_, "cheek", k, dx=0.03, dz=-0.03)
+        shape(p, s_, "palm" if k > 0.5 else "relax")
     p["head"] = 4 * S(t * 3) * k
     p["root_dz"] = 0.01 * k
     return p
@@ -484,13 +550,15 @@ def m_cheeks(t, bpm, seed):
 def m_blow_kiss(t, bpm, seed):
     """hand to the lips, then the kiss flies to the partner"""
     p = base(t, seed)
+    up, fo = reach("mouth", dz=-0.032)
     if t < 0.55:
         k = ease(t / 0.55)
-        arm(p, "l", -84 - 24 * k, -88 - 150 * k)
+        to_spot(p, "l", "mouth", k, dz=-0.032)
         p["head"] = -3 * k
     else:
         k = ease(min(1.0, (t - 0.55) / 0.35))
-        arm(p, "l", -108 + 88 * k, -238 + 250 * k)
+        arm(p, "l", up + (-20 - up) * k, fo + (12 - fo) * k)
+        shape(p, "l", "palm" if k > 0.5 else "relax")
         p["head"] = -3 + 6 * k
     return p
 
@@ -499,7 +567,9 @@ def m_phone(t, bpm, seed):
     """looks down at the phone held in front of the chest, thumb scrolling"""
     k = ease(min(1.0, t / 0.4))
     p = base(t, seed)
-    arm(p, "l", -84 + 4 * k, -88 - 105 * k + 2 * S(t * 4))
+    to_spot(p, "l", "chest", k, dx=0.035, dz=-0.03 + 0.003 * S(t * 4))
+    fore(p, "l", 1.0 - 0.2 * k, 1.0)
+    shape(p, "l", "fist")
     p["head"] = -7 * k
     return p
 
@@ -518,8 +588,9 @@ def m_drum(t, bpm, seed):
     ph = t / (60.0 / bpm) * 2 * PI
     k = ease(min(1.0, t / 0.35))
     p = base(t, seed)
-    arm(p, "l", -84 + k * (68 + 4 * S(ph)), -88 - k * (24 + 16 * S(ph)))        # elbows out, a hand on each end
-    arm(p, "r", -84 + k * (68 + 4 * S(ph + PI)), -88 - k * (24 + 16 * S(ph + PI)))
+    for s_, off in (("l", 0.0), ("r", PI)):                 # elbows out, forearms toward the drum (foreshortened), a hand on each end
+        arm(p, s_, -84 + k * (24 + 3 * S(ph + off)), -88 - k * (80 + 10 * S(ph + off)))
+        fore(p, s_, 1.0 - 0.45 * k)
     p["head"] = 4 * S(ph) * k
     p["root_dz"] = -0.01 * abs(S(ph)) * k
     return p
@@ -529,7 +600,8 @@ def m_salute(t, bpm, seed):
     """Republic Day salute: the right hand rises IN FRONT of the body to the brow, chin up"""
     k = ease(min(1.0, t / 0.5))
     p = base(t, seed)
-    arm(p, "r", -84 + 38 * k, -88 - 148 * k)
+    to_spot(p, "r", "brow", k, "up", dx=0.03, dz=0.004)
+    shape(p, "r", "namaste" if k > 0.5 else "relax")
     p["head"] = 3 * k
     p["torso"] = 1.5 * k
     return p
@@ -621,7 +693,8 @@ def m_facepalm(t, bpm, seed):
     """hand up to the forehead, head down a little - comic despair"""
     k = ease(min(1.0, t / 0.45))
     p = base(t, seed)
-    arm(p, "r", -84 + 40 * k, -88 - 150 * k)                     # forearm sweeps up IN FRONT (not out) to the forehead
+    to_spot(p, "r", "brow", k, dx=-0.012, dz=-0.008)                  # forearm sweeps up IN FRONT (not out) to the forehead
+    shape(p, "r", "palm" if k > 0.5 else "relax")
     p["head"] = -9 * k + 1.5 * S(t * 2)
     p["torso"] = -2 * k
     return p
@@ -631,7 +704,8 @@ def m_think(t, bpm, seed):
     """hand to the chin, head tilted, eyes up"""
     k = ease(min(1.0, t / 0.5))
     p = base(t, seed)
-    arm(p, "l", -84 - 10 * k, -88 - 185 * k)                     # hand rises in front of the chest to the chin
+    to_spot(p, "l", "chin", k, dz=-0.035)                        # hand rises in front of the chest to the chin
+    shape(p, "l", "fist" if k > 0.5 else "relax")
     arm(p, "r", -84 - 25 * k, -88 - 85 * k)
     p["head"] = 7 * k + 2 * S(t * 1.3)
     return p
@@ -641,7 +715,8 @@ def m_whisper(t, bpm, seed):
     """hand at the side of the mouth, leaning in (the plan turns them toward the partner)"""
     k = ease(min(1.0, t / 0.4))
     p = base(t, seed)
-    arm(p, "r", -84 + 30 * k, -88 - 160 * k)                     # up in front of the body to the mouth
+    to_spot(p, "r", "mouth", k, dx=0.02, dz=-0.022)                # up in front of the body to the side of the mouth
+    shape(p, "r", "namaste" if k > 0.5 else "relax")
     p["head"] = 6 * k
     p["torso"] = 4 * k
     return p
@@ -655,7 +730,8 @@ def m_eat_popcorn(t, bpm, seed):
     p = base(t, seed)
     arm(p, "l", -84 + 30, -88 - 72)                                    # the tub, held low in front
     fore(p, "l", 0.85)
-    arm(p, "r", -84 + 30 + 86 * k, -150 - 30 * k)                      # tub -> lips (elbow up: short chibi arms)
+    up, fo = reach("mouth", dz=-0.034)
+    arm(p, "r", -54 + (up + 54) * k, -150 + (fo + 150) * k)            # tub -> lips
     p["head"] = -3 + 2 * k
     return p
 
@@ -762,7 +838,7 @@ def m_taste(t, bpm, seed):
     p = base(t, seed)
     arm(p, "l", -84 + 10 * k, -88 - 56 * k)
     fore(p, "l", 1.0 - 0.3 * k)
-    arm(p, "r", -84 + 104 * k, -88 - 112 * k)                # chibi arms are short: the elbow lifts to reach the lips
+    to_spot(p, "r", "mouth", k, dz=-0.034)
     p["head"] = -6 * k + 3 * nod
     p["root_dz"] = 0.006 * k
     return p
@@ -773,10 +849,11 @@ def m_aarti(t, bpm, seed):
     k = ease(min(1.0, t / 0.8))
     a = t * 2 * PI / 2.6 + seed
     p = base(t, seed)
-    arm(p, "l", -84 + k * (18 + 10 * C(a)), -88 - k * (104 + 14 * S(a)))
-    fore(p, "l", 1.0 - 0.3 * k)
-    arm(p, "r", -84 + 2 * k, -88 - 112 * k)                  # the other hand rests at the heart
-    fore(p, "r", 1.0 - 0.3 * k)
+    to_spot(p, "l", "chest", k, dx=0.03 + 0.03 * C(a), dz=-0.035 + 0.025 * S(a))
+    fore(p, "l", 1.0 - 0.25 * k, 1.0)
+    shape(p, "l", "fist")
+    to_spot(p, "r", "chest", k, dx=0.03, dz=0.0)             # the other hand rests at the heart
+    shape(p, "r", "palm" if k > 0.5 else "relax")
     p["head"] = -5 * k
     p["torso"] = -1 * k
     return p
@@ -786,9 +863,7 @@ def m_pray(t, bpm, seed):
     """hands folded at the heart, head bowed, very still - the eyes close (expression), no sway"""
     k = ease(min(1.0, t / 0.8))
     p = base(t, seed)
-    for s_ in "lr":
-        arm(p, s_, -84 + 28 * k, -88 - 108 * k)
-        fore(p, s_, 1.0 - 0.1 * k)
+    _palms_together(p, k)
     p["head"] = -9 * k
     p["torso"] = -1.5 * k
     p["root_dz"] = 0.0
@@ -810,8 +885,8 @@ def m_phone_call(t, bpm, seed):
     """phone at the ear (inner hand), head tilted into it, the free hand talks a little"""
     k = ease(min(1.0, t / 0.45))
     p = base(t, seed)
-    arm(p, "l", -84 + 98 * k, -88 - 154 * k)
-    fore(p, "l", 1.0 - 0.15 * k)
+    to_spot(p, "l", "ear", k, "up", dx=0.03, dz=-0.012)
+    shape(p, "l", "fist")
     p["abs"]["arm_r"] = [-84 + 6 * k, -88 - 28 * k + 6 * S(t * 3 + seed)]
     p["head"] = -5 * k
     return p
@@ -927,7 +1002,10 @@ def m_wipe_sweat(t, bpm, seed):
     k = ease(min(1.0, t / 0.45))
     sweep = ease(max(0.0, min(1.0, (t - 0.45) / 0.5)))
     p = base(t, seed)
-    arm(p, "r", -84 + 142 * k - 20 * sweep, -88 - k * (140 + 24 * sweep))
+    up0, fo0 = reach("forehead", "up", dx=0.045)
+    up1, fo1 = reach("forehead", "up", dx=-0.03)
+    arm(p, "r", -84 + (up0 - -84 + (up1 - up0) * sweep) * k, -88 + (fo0 - -88 + (fo1 - fo0) * sweep) * k)
+    fore(p, "r", 1.0, 1.0)
     p["head"] = -6 * k + 4 * sweep
     p["root_dz"] = -0.008 * sweep
     return p
@@ -948,7 +1026,8 @@ def m_shield_eyes(t, bpm, seed):
     """sun in the eyes: a flat hand over the brow, looking far"""
     k = ease(min(1.0, t / 0.45))
     p = base(t, seed)
-    arm(p, "r", -84 + 142 * k, -88 - 140 * k)
+    to_spot(p, "r", "brow", k, "up", dx=0.02, dz=0.012)
+    shape(p, "r", "namaste" if k > 0.5 else "relax")
     p["head"] = 4 * k + 2 * S(t * 0.9)
     return p
 
@@ -958,8 +1037,8 @@ def m_rub_hands(t, bpm, seed):
     k = ease(min(1.0, t / 0.4))
     r_ = S(t * 2 * PI * 3.5)
     p = base(t, seed)
-    arm(p, "l", -84 - 2 * k, -88 - k * (152 + 6 * r_))
-    arm(p, "r", -84 - 4 * k, -88 - k * (148 - 6 * r_))
+    to_spot(p, "l", "chin", k, dx=-0.01, dz=-0.045 + 0.006 * r_)
+    to_spot(p, "r", "chin", k, dx=-0.01, dz=-0.045 - 0.006 * r_)
     p["head"] = -3 * k
     p["root_dz"] = -0.01 * k
     return p
@@ -970,8 +1049,9 @@ def m_sip(t, bpm, seed):
     ph = _cyc(t, 2.6, seed)
     k = ease(min(1.0, ph / 0.25)) - ease(max(0.0, (ph - 0.55) / 0.25))
     p = base(t, seed)
-    arm(p, "l", -82 + 32 * k, -114 - 102 * k)
-    fore(p, "l", 1.0 - 0.12 * (1 - k))
+    up, fo = reach("mouth", dz=-0.05)
+    arm(p, "l", -82 + (up + 82) * k, -114 + (fo + 114) * k)
+    fore(p, "l", 1.0 - 0.12 * (1 - k), 1.0)
     p["head"] = 4 * k
     return p
 
@@ -983,7 +1063,8 @@ def m_eat_bite(t, bpm, seed):
     p = base(t, seed)
     arm(p, "l", -84 + 4, -88 - 30)
     fore(p, "l", 0.86, 1.0)
-    arm(p, "r", -82 + 102 * k, -150 - 50 * k)
+    up, fo = reach("mouth", dz=-0.034)
+    arm(p, "r", -82 + (up + 82) * k, -150 + (fo + 150) * k)
     p["head"] = -4 - 3 * k
     return p
 
@@ -1132,7 +1213,7 @@ def mirror_pose(p):
         q[k] = -p.get(k, 0.0)
     for a, b in (("hand_l", "hand_r"), ("foot_l", "foot_r")):
         q[a], q[b] = -p.get(b, 0.0), -p.get(a, 0.0)
-    for a, b in (("fs_l", "fs_r"), ("hs_l", "hs_r")):
+    for a, b in (("fs_l", "fs_r"), ("hs_l", "hs_r"), ("us_l", "us_r")):
         q[a], q[b] = p.get(b, 1.0), p.get(a, 1.0)
     sh = p.get("shape") or {}
     q["shape"] = {"l": sh.get("r", "relax"), "r": sh.get("l", "relax")}

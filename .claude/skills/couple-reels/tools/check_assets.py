@@ -59,9 +59,9 @@ def main():
     for look in sets["looks"]:
         for who in ("vidhi", "abhishek"):
             if not os.path.isdir(outfit_dir(who, look)):
-                missing.append("casual look %s for %s (python3 art/chibi/%s.py %s)" % (look, who, who, look))
+                missing.append("casual look %s for %s (python3 art/toon/%s.py %s)" % (look, who, who, look))
     if len(glob.glob(os.path.join(ASSETS, "crowd", "C", "*.png"))) < 8:
-        missing.append("casual crowd assets/crowd/C (python3 art/chibi/crowd.py C)")
+        missing.append("casual crowd assets/crowd/C (python3 art/toon/crowd.py C)")
     for f in ("Poppins-ExtraBold.ttf", "Poppins-Bold.ttf", "Hind-Bold.ttf", "Hind-SemiBold.ttf"):
         if not os.path.exists(os.path.join(ASSETS, "fonts", f)):
             missing.append("font assets/fonts/%s" % f)

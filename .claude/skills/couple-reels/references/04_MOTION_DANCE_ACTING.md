@@ -43,3 +43,21 @@ mouth closes in pauses). With the narrator speaking, mouths keep the expression.
 - Pick motions that fit the line: "practising for weeks" → shoulder_shimmy; "he says he's ready" → challenge_point;
   date/venue lines → couple_sway / clap / twirl; ending → hand_heart / namaste.
 - Never cover a face with a hand for more than a beat (shy_smile is short by design).
+
+
+## New look (8 Dec 2026): how hands find the face and each other
+The bodies are ~7 heads tall now, so the chibi-era arm angles no longer land. `tools/motions.py` has:
+- `SPOTS` (mouth, chin, nose, cheek, eyes, brow, forehead, ear, heart, chest) in units of the body height, and
+  `reach(spot, elbow, dx, dz, us, fs)` - 2-bone IK that returns the arm directions putting the hand on a spot.
+- `to_spot(p, side, spot, k)` - blends an arm from rest onto a spot. A hand to the own FACE brings the elbow forward
+  (pose keys `us_l` / `us_r` foreshorten the upper arm, `fs_*` the forearm) so the elbow stays at the side instead of
+  swinging across the chest.
+- `_palms_together()` - namaste / prayer: palms pressed at the heart, fingers up (hand shape `namaste`), never crossed.
+Every hand-to-face or two-hand move uses these (think, sip, eat, taste, blow_kiss, whisper, facepalm, shy_smile, smell,
+cheeks, salute, shield_eyes, phone, phone_call, wipe_sweat, rub_hands, clap, namaste, pray, hand_heart, hug_prop, aarti,
+bow, drum). Check a move on both rigs before using new numbers: `python3 tools/preview2d.py motions vidhi C1 out/m.png`.
+
+## Expressions (data/expressions.json, rewritten 8 Dec 2026)
+17 expressions, each different at a glance on both faces. Open-eye variants: `soft` (happy, proud), `down` (shy),
+`sparkle` (love, excited), `teary` (emotional); brows `frown` (pout) and `soft`; mouths `small` (shy), `wavy` (emotional).
+Eyes are closed only in `laugh` (^^) and `wink`.

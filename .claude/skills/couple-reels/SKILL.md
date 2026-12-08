@@ -1,6 +1,6 @@
 ---
 name: couple-reels
-description: Makes the 9:16 Hinglish couple reels of Abhishek and Vidhi (fictional couple) for the Instagram page @FlatFrameDocs - their own chibi character cards (locked faces, one locked outfit per look) acting and dancing in 3D drawn sets (restaurant, cinema, boutique for bf/gf date stories; a storybook wedding palace with guests for shaadi-gossip episodes), Hinglish voice + Roman-Hinglish subtitles, 25-45 s, 1080x1920 @ 30 fps, auto-posted to Instagram. Use for ANY work on these reels - new episodes or dialogue, captions and hashtags, dances or expressions, rendering, covers, posting, character art, sets, props, guests - even if the request only says "make today's post", "new couple talk", "shaadi gossip reel" or "more episodes".
+description: Makes the 9:16 Hinglish couple reels of Abhishek and Vidhi (fictional couple) for the Instagram page @FlatFrameDocs - their own Indian 2D cartoon characters (natural ~7-heads bodies, cut-out rigs) (locked faces, one locked outfit per look) acting and dancing in 3D drawn sets (restaurant, cinema, boutique for bf/gf date stories; a storybook wedding palace with guests for shaadi-gossip episodes), Hinglish voice + Roman-Hinglish subtitles, 25-45 s, 1080x1920 @ 30 fps, auto-posted to Instagram. Use for ANY work on these reels - new episodes or dialogue, captions and hashtags, dances or expressions, rendering, covers, posting, character art, sets, props, guests - even if the request only says "make today's post", "new couple talk", "shaadi gossip reel" or "more episodes".
 ---
 
 # Abhishek & Vidhi couple reels — head skill
@@ -10,7 +10,7 @@ reference for your job. Code enforces the rules; a model only writes `script.jso
 
 ## Locks (never broken, all code-checked)
 1. **Identity:** Abhishek's and Vidhi's face and body come from `assets/characters/<who>/base/` + `joints.json`, drawn
-   once (`art/chibi/`). Hairstyle is per look, locked with the outfit. Nothing redraws a face per video. Motions mirror
+   once (`art/toon/`). Hairstyle is per look, locked with the outfit. Nothing redraws a face per video. Motions mirror
    the *movement*, never the art. Fictional people: no real names, dates or venues anywhere.
 2. **Wardrobe:** a script names `outfit` (E1 game day, E2 mehendi, E3 sangeet, E4 day wedding, E5 dream wedding -
    `data/looks.json`) and, for the casual sets, `look` (C1 / C2 - `data/sets.json`). The outfit always follows the set
@@ -46,7 +46,7 @@ python3 $T/finish.py out/X/plan.json out/X/fx out/X.mp4               # cards, H
 # python3 $T/music.py onto old.mp4 out/X/plan.json new.mp4 --script out/X/script.json   # add music to a finished reel
 python3 $T/post_instagram.py out/X.mp4 --caption-file c.txt            # IG_ACCESS_TOKEN + IG_USER_ID
 ```
-Art: `python3 art/chibi/build_all.py` (characters, looks, guests) and `python3 art/sets/build_sets.py` (sets).
+Art: `python3 art/toon/build_all.py` (characters, looks, guests) and `python3 art/sets/build_sets.py` (sets).
 Tests: `python3 .claude/skills/couple-reels/tests/test_skill.py`. Daily: `.github/workflows/daily.yml` + `post.yml`.
 
 ## Episodes (director mode)
@@ -87,7 +87,7 @@ foreshortened, `fore()`), palm up (the explaining hand), in front of the torso, 
 words (word onsets from the voice, `motions.strokes`); one hand leads per line (right / left / both, never twinned);
 resting hands are relaxed (curled fingers - `hand_*_relax`), a held prop is gripped (`_fist`), a hand pointing at the
 viewer comes at the lens (`_aim`). Never a forearm laid flat across the belly, never a hand flung out sideways.
-Hand shapes: `art/chibi/kit.py` (relax, palm, point, fist, aim + the open hand); the motion says which (`shape()`).
+Hand shapes: `art/toon/kit.py` (relax, palm, point, fist, aim + the open hand); the motion says which (`shape()`).
 
 **Sound (Dec 2026):** `tools/sfx.py` (all synthesised, `data/sfx.json`), vocal reactions from the Gemini pack
 (`tools/reactions.py`, one request, `assets/audio/reactions/`) or synthesised; Gemini also performs inline `<laugh>`
@@ -106,7 +106,7 @@ camera, map, laptop, mug, file, ladle, thali, aarti thali, modak plate, pillow, 
 turn with the hand, `rotate`); 28 person moments (`motions.py`: bat_swing, bowl, kick_ball, fan_cheer, type_laptop,
 stir_cook, taste, aarti, pray, yawn_stretch, phone_call, selfie, shiver, throw_snowball, hike, steer, ride_bike,
 shuffle_cards, check_watch, wipe_sweat, point_far, shield_eyes, rub_hands, sip, eat_bite, sleepy_nod, pillow_fight,
-cheer_jump - arm angles solved on the rigs: chibi arms are short, so a hand reaches the lips with the elbow up);
+cheer_jump - hands land on the lips / chin / brow / ear through motions.reach(), the 2-bone IK on the new ~7-heads body);
 74 episodes (`data/episodes/n*.txt`, `world_*`) woven into the order from `content.WORLD_FROM`. Rules: generic only (no
 league, team, brand, ship line or real place - "pahaad", "barf wale pahaad"), the mandir is always respectful (the
 humour is about the couple, never the murti, puja or prasad; `content.devotional()` keeps the mandir reels gentle -

@@ -33,7 +33,7 @@ The render itself needs no negative prompt: it draws only your layers, so faces 
 - M09 Crowd too sharp on wide lenses, read as extra cast → crowd 3-9 m back, f/0.8-1.1 (make_plan.py SHOTS).
 - M10 Blender 4.4+ ignored batch keyframes (unbound action slot) → bake() binds the slot.
 - M11 English and Hindi timed differently, two full renders → shared beat seconds (`--fixed-timing`), render once.
-- M12 Stick-figure / pipe-hand characters looked cheap → chibi kit with real hands, tapered limbs (art/chibi/kit.py).
+- M12 Stick-figure / pipe-hand characters looked cheap → chibi kit with real hands, tapered limbs (art/toon/kit.py).
 - M13 cairosvg merged clip-path children with opposite winding → unshaded discs at joints; limb() winds clockwise.
 - M14 Floor decals (petal runner, rangoli, light pools) drawn UNDER the floor → decal `order` must be below the floor's.
 - M15 Seated close-ups shot through the mocktail glasses → table props sit at the table ends; seated framings.

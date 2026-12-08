@@ -10,36 +10,36 @@
       "display_en": "Vidhi",
       "display_hi": "विधि",
       "gender": "female",
-      "height_m": 1.63,
+      "height_m": 1.62,
       "identity": {
         "fictional": true,
-        "height_m": 1.63,
+        "height_m": 1.62,
         "skin_hex": "#EDBD9C",
         "skin_shadow_hex": "#D09D7E",
         "hair_hex": "#2A1B16",
         "eye_hex": "#6A4426",
         "lip_hex": "#cf6f7c",
-        "hairstyle": "glossy chin-length bob with bangs (base, C1 pink clip, C2, E1 lilac headband, E2 flower clip); E3 retro bouffant, E4 low bun, E5 bridal bun",
+        "hairstyle": "glossy chin-length bob with side-swept bangs (base and most looks, with a clip / bow / headband / flower / hat per look); C2 soft bun, E3 retro bouffant, E4 low bun with gajra, E5 bridal bun",
         "face_notes": "round face, big light-brown eyes with lashes, small nose, rosy cheeks, small gold hoops; no marks",
-        "body_notes": "chibi doll style: ~3.8 heads tall, slim (art/chibi/vidhi.py)"
+        "body_notes": "new look (approved 8 Dec 2026): Indian 2D cartoon, ~7 heads tall, slim, natural proportions (art/toon/vidhi.py)"
       }
     },
     "abhishek": {
       "display_en": "Abhishek",
       "display_hi": "अभिषेक",
       "gender": "male",
-      "height_m": 1.69,
+      "height_m": 1.78,
       "identity": {
         "fictional": true,
-        "height_m": 1.69,
+        "height_m": 1.78,
         "skin_hex": "#C99070",
         "skin_shadow_hex": "#AA7457",
         "hair_hex": "#16110F",
         "eye_hex": "#3B2618",
         "lip_hex": "#a8665f",
-        "hairstyle": "short textured quiff (base, E1, E2, C1, C2); E3 pompadour, E4 safa, E5 neat side part",
+        "hairstyle": "short textured quiff (base and most looks); V1 + E5 neat side part, E3 pompadour, E4 powder-blue safa, X1 Santa hat, W1 beanie",
         "face_notes": "round face, clean-shaven, rounded rectangular dark glasses, easy closed smile, fabric-strap watch on the left wrist",
-        "body_notes": "chibi doll style: ~3.8 heads tall, broader shoulders and thicker limbs than Vidhi (art/chibi/abhishek.py)"
+        "body_notes": "new look (approved 8 Dec 2026): Indian 2D cartoon, ~7 heads tall, natural proportions, broader shoulders than Vidhi (art/toon/abhishek.py)"
       }
     }
   },
@@ -61,14 +61,20 @@
         "wide",
         "look_l",
         "look_r",
-        "wink"
+        "wink",
+        "soft",
+        "down",
+        "sparkle",
+        "teary"
       ],
       "brows": [
         "neutral",
         "up",
         "sad",
         "angry",
-        "playful"
+        "playful",
+        "frown",
+        "soft"
       ],
       "mouth": [
         "X",
@@ -85,7 +91,9 @@
         "laugh",
         "o",
         "pout",
-        "smirk"
+        "smirk",
+        "small",
+        "wavy"
       ]
     },
     "base_optional": [

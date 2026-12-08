@@ -1,7 +1,7 @@
 # Abhishek & Vidhi — couple reels for @FlatFrameDocs
 
 9:16 (1080x1920, 30 fps, 25-45 s) animated Hinglish reels about a fictional couple, **Abhishek & Vidhi**: bf/gf banter
-on dates and gossip at the weddings they go to as guests. Their own chibi character cards (same face and body in
+on dates and gossip at the weddings they go to as guests. Their own Indian 2D cartoon characters (natural ~7-heads bodies, cut-out rigs) (same face and body in
 every reel, one locked outfit per look) act and dance in 3D drawn sets — a restaurant, a cinema and a boutique for
 date life, a storybook wedding palace with well-dressed guests for the shaadi episodes. Voice = Hinglish (Gemini Flash
 TTS), every spoken line subtitled in Roman Hinglish, page end card. Original background music made in code per reel
@@ -17,7 +17,7 @@ license, no copyright claims. Turn it off: `data/music.json` `"enabled": false`.
 | `content/` | **the posting plan**: day folders to 31 Dec (7 a day from 6 Dec), `CALENDAR.md`, `SCRIPTS.md` (all dialogue), captions |
 | `scripts/` | two example scripts (`shaadi.hi.script.json`, `bfgf.hi.script.json`) |
 | `assets/` | art: Abhishek + Vidhi (7 looks each), guests, 3D sets + props, motions, fonts |
-| `art/` | the code that draws it all: `art/chibi/` (people), `art/sets/` (sets and props) |
+| `art/` | the code that draws it all: `art/toon/` (people), `art/sets/` (sets and props) |
 
 ## The show
 Every day 7 reels, taking turns: **shaadi gossip** episodes (the aunty's question, "khana kab khulega?", the same-lehenga
@@ -80,7 +80,7 @@ python3 $T/episodes.py check                                      # every librar
 python3 $T/writer.py runway                                       # days of new episodes left
 python3 $T/writer.py write --count 14                             # Gemini writes 14 more, checked (GEMINI_API_KEY)
 python3 $T/sfx.py demo out/sfx_demo/                              # every sound effect / reaction / room bed as WAVs
-python3 art/chibi/build_all.py && python3 art/sets/build_sets.py  # redraw people and sets (needs cairosvg)
+python3 art/toon/build_all.py && python3 art/sets/build_sets.py  # redraw people and sets (needs cairosvg)
 python3 .claude/skills/couple-reels/tests/test_skill.py
 ```
 Director vocabulary per beat: `set`, `shot` (10 framings), `move` (17 camera moves), `trans` (whip/flash/zoom/spin/

@@ -502,7 +502,9 @@ def _fake_dialogue(beats, sr=24000, seed=3):
 
 @test
 def gemini_one_request_per_reel():
-    """conversation mode: ONE request for the whole scene, cut back into lines at the right pauses (pitch-checked)"""
+    """conversation mode: ONE request for every line that starts with a change of speaker, cut back into lines at the
+    pauses (each cut pitch-checked); a line that follows the SAME speaker is its own request (owner, 8 Dec 2026:
+    "subtitles don't match with voice" - such a cut could only be guessed, and a wrong guess swapped lines)"""
     import base64 as b64
     import io
     import wave
@@ -517,15 +519,29 @@ def gemini_one_request_per_reel():
     for i in range(len(ends) - 1):
         assert ends[i] - 0.05 <= bo[i + 1] <= ends[i] + 0.6, (i, ends[i], bo[i + 1])
     calls = []
-    buf = io.BytesIO()
-    with wave.open(buf, "wb") as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(24000)
-        w.writeframes((audio * 32767).astype("<i2").tobytes())
-    ans = {"steps": [{"type": "model_output", "content": [{"type": "audio", "data": b64.b64encode(buf.getvalue()).decode()}]}]}
+    B = s["beats"]
+    conv = [i for i, b in enumerate(B) if i == 0 or b["speaker"] != B[i - 1]["speaker"]]
+    solo = [i for i in range(len(B)) if i not in conv]
+    assert solo, "the test script needs two lines in a row by one speaker"
+
+    def ans_for(a):
+        buf = io.BytesIO()
+        with wave.open(buf, "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(24000)
+            w.writeframes((a * 32767).astype("<i2").tobytes())
+        return {"steps": [{"type": "model_output", "content": [{"type": "audio", "data": b64.b64encode(buf.getvalue()).decode()}]}]}
+
+    def fake_post(url, body, tries=5):
+        calls.append((url, body))
+        txt = json.dumps(body, ensure_ascii=False)
+        if "speakers" in txt:
+            return ans_for(_fake_dialogue([B[i] for i in conv])[0])
+        i = next(i for i in solo if B[i]["line"] in txt)
+        return ans_for(_fake_dialogue([B[i]], seed=20 + i)[0])
     real_post, real_key = vg.post, os.environ.get("GEMINI_API_KEY")
-    vg.post = lambda url, body, tries=5: (calls.append((url, body)), ans)[1]
+    vg.post = fake_post
     os.environ["GEMINI_API_KEY"] = "test"
     try:
         with tempfile.TemporaryDirectory() as d:
@@ -538,15 +554,22 @@ def gemini_one_request_per_reel():
                 rc = vg.main([sp, d])
             finally:
                 vg.REPO = orig
-            assert rc == 0 and len(calls) == 1, (rc, len(calls))
+            assert rc == 0 and len(calls) == 1 + len(solo), (rc, len(calls), solo)
             body = calls[0][1]
             items = body["input"][0]["content"]                 # 3.8 TTS: one text item per turn, speaker + mood in speech_metadata
-            assert len(items) == len(s["beats"]) and {i["annotations"][0]["speaker"] for i in items} == {"Vidhi", "Abhishek"}
+            assert len(items) == len(conv) and {i["annotations"][0]["speaker"] for i in items} == {"Vidhi", "Abhishek"}
             assert all(i["annotations"][0]["type"] == "speech_metadata" and i["annotations"][0]["style"] for i in items)
             assert not any("Director" in i["text"] or "Vidhi:" in i["text"] or "Abhishek:" in i["text"] for i in items)   # read aloud otherwise
             assert body["generation_config"]["speech_config"]["speakers"][0]["voice"]
             words = json.load(open(os.path.join(d, "words.json"), encoding="utf-8"))
             assert {w["beat"] for w in words} == set(range(len(s["beats"])))
+            # every word is timed inside real speech of the finished voice track - never inside a silence
+            import soundfile as sf
+            from voice_local import speech_runs
+            va, vsr = sf.read(os.path.join(d, "voice.wav"))
+            runs = speech_runs(va, vsr)
+            for w in words:
+                assert any(x - 0.06 <= w["start"] <= y + 0.02 for x, y in runs), (w, runs[:4])
     finally:
         vg.post = real_post
         if real_key is None:
@@ -747,7 +770,7 @@ CONVERSATION_MOVES = ("idle", "talk", "hold", "hold_talk", "think", "whisper", "
 def hands_stay_in_front_of_the_body():
     """Dec 2026 (user): "the boy's hand goes left, it should go right" - the talk gesture pointed the forearm straight
     out sideways, so in every spoken line a hand flew off the body (and out of close-ups). Conversation moves must keep
-    both hands inside the body's outline: shoulders + 10 cm below the neck, the (wide chibi) head + 6 cm above it."""
+    both hands inside the body's outline: shoulders + 10 cm below the neck, the head + 6 cm above it."""
     import content
     import motions
     import preview2d
@@ -757,7 +780,7 @@ def hands_stay_in_front_of_the_body():
         rest = motions.rest_angles(rig)
         parts = {p["name"]: p for p in rig["parts"]}
         head = parts["head"]
-        sh, neck = abs(rig["joints"]["shoulder_l"][0]), rig["joints"]["neck"][1]
+        sh, neck = abs(rig["joints"]["shoulder_l"][0]), rig["joints"]["neck"][1] + rig["pelvis_height_m"]   # world z is from the floor
         for name in CONVERSATION_MOVES:
             for k in range(45):
                 pose = motions.resolve(motions.motion_pose(name, k * 0.1, 110, 0.4), rest)
@@ -770,6 +793,47 @@ def hands_stay_in_front_of_the_body():
                     assert x * sign <= lim, "%s %s: %s's %s hand %.2f m out at %.1f s (limit %.2f)" % (
                         who, look, name, side, x * sign, k * 0.1, lim)
 
+
+
+@test
+def subtitles_follow_the_voice():
+    """owner, 8 Dec 2026: "subtitles don't match with voice". Word times come from the take's own speech: a pause in
+    the line (after a comma / danda / ?) is found in the audio and no word is timed inside it; a laugh before the
+    words is skipped; the Roman subtitle's words follow the spoken phrases even when the word counts differ."""
+    import numpy as np
+    import make_plan
+    from voice_local import align_words, speech_runs
+    sr = 24000
+
+    def say(n, f=200.0):
+        t = np.arange(int(0.16 * sr)) / sr
+        syl = np.concatenate([(np.sin(2 * np.pi * f * t) * np.hanning(len(t)) * 0.4), np.zeros(int(0.02 * sr))])
+        return np.tile(syl, n).astype(np.float32)
+
+    def sil(d):
+        return np.zeros(int(d * sr), np.float32)
+    line = "अभिषेक, सनस्क्रीन लगाया? धूप बहुत तेज़ है।"
+    a = np.concatenate([sil(0.1), say(3), sil(0.25), say(6), sil(0.5), say(5), sil(0.15)])
+    runs = speech_runs(a, sr)
+    assert len(runs) == 3, runs
+    ws = align_words(line, a, sr)
+    assert [w["word"] for w in ws] == line.split()
+    assert abs(ws[0]["start"] - runs[0][0]) < 0.03 and abs(ws[0]["end"] - runs[0][1]) < 0.03, ws[0]
+    assert abs(ws[1]["start"] - runs[1][0]) < 0.03 and abs(ws[2]["end"] - runs[1][1]) < 0.03, ws[1:3]
+    assert abs(ws[3]["start"] - runs[2][0]) < 0.03 and abs(ws[-1]["end"] - runs[2][1]) < 0.03, ws[3:]
+    for w in ws:                                             # nothing starts in a silence
+        assert any(x - 0.02 <= w["start"] < y for x, y in runs), w
+    laugh = np.concatenate([sil(0.05), say(2, 320.0), sil(0.3), a])
+    wl = align_words(line, laugh, sr, lead_sound=1.0)
+    assert wl[0]["start"] > 0.6, wl[0]                       # the first word waits for the laugh to end
+    # the Roman subtitle has other word counts ("lagaya?" is two words here): still phrase by phrase
+    times = make_plan.caption_times("Abhishek, sunscreen laga liya? Dhoop bahut tez hai.", [dict(w) for w in ws])
+    assert len(times) == 8
+    assert times[0] == [ws[0]["start"], ws[0]["end"]]
+    assert times[1][0] >= runs[1][0] - 0.01 and times[3][1] <= runs[1][1] + 0.01, times[1:4]
+    assert times[4][0] >= runs[2][0] - 0.01, times[4]
+    for a_, b_ in zip(times, times[1:]):
+        assert a_[0] <= b_[0]
 
 
 HAND_LOOKS = (("abhishek", "C1"), ("vidhi", "C2"), ("abhishek", "F1"), ("vidhi", "E3"))

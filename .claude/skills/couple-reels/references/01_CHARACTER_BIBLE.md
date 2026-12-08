@@ -1,6 +1,6 @@
 # Character bible — Abhishek & Vidhi (identity lock)
 
-Abhishek and Vidhi are a FICTIONAL couple (girlfriend/boyfriend) drawn as chibi character cards for @FlatFrameDocs.
+Abhishek and Vidhi are a FICTIONAL couple (girlfriend/boyfriend) drawn as Indian 2D cartoon characters (natural ~7-heads bodies, cut-out rigs) for @FlatFrameDocs.
 They are not based on any real person.
 
 ## The lock
@@ -18,12 +18,13 @@ They are not based on any real person.
 |---|---|---|
 | look | glossy chin-length bob with bangs, big light-brown eyes, rosy cheeks, small gold hoops | short textured quiff, rounded rectangular glasses, clean-shaven, fabric-strap watch |
 | skin / hair | #EDBD9C (shadow #D09D7E) / #2A1B16 | #C99070 (shadow #AA7457) / #16110F |
-| hair per look | bob (base, C1 pink clip, C2, E1 lilac headband, E2 flower clip); E3 retro bouffant; E4 low bun; E5 bridal bun | quiff (base, C1, C2, E1, E2); E3 pompadour; E4 safa; E5 neat side part |
+| hair per look | bob (base and most looks, with that look's clip / bow / headband / flower / hat); C2 soft bun; E3 retro bouffant; E4 low bun with gajra; E5 bridal bun | quiff (base and most looks); V1 + E5 neat side part; E3 pompadour; E4 safa; X1 Santa hat; W1 beanie |
 | personality | sharp, teasing, the planner, wins every argument | chill, goofy, always hungry, secretly romantic |
-| body | chibi ~3.8 heads, slim, real hands | chibi ~3.8 heads, broader shoulders, bigger hands |
+| body | ~7 heads, 1.62 m, slim, natural proportions | ~7 heads, 1.78 m, broader shoulders, bigger hands |
 
 ## Proportions that work for these cards
-Current style (Dec 2026): chibi doll, ~3.8 heads tall, drawn by `art/chibi/` - raised arms are angled out so hands never cover the big faces.
+Current style (approved by the owner 8 Dec 2026): Indian 2D cartoon, natural ~7-heads bodies, drawn by `art/toon/` (kit.py, heads.py,
+wear.py, abhishek.py, vidhi.py, crowd.py). The old chibi art stays in `art/chibi/` for reference only (crowd.py reuses its guest lists).
 
 Stylised but human: 6-6.5 heads tall, eyes at mid-head, hands ~0.75 face height. Keep both characters in the SAME
 style and line weight. Draw the A-pose (arms ~30° below horizontal, feet hip-width) - every motion is measured from it.

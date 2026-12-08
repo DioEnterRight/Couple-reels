@@ -40,7 +40,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import REPO, load, read_json, write_json  # noqa: E402
-from voice_local import SR_OUT, TAIL, est_words, resample, trim  # noqa: E402
+from voice_local import SR_OUT, TAIL, align_words, est_words, resample, trim  # noqa: E402
 
 BASE = os.environ.get("GEMINI_API_BASE", "https://generativelanguage.googleapis.com/v1beta")
 MAX_STRETCH = 1.3
@@ -517,23 +517,35 @@ def voice_reel(argv, voices, cfg):
     mix = np.zeros(int((total + 1) * SR_OUT), dtype=np.float32)
     t, words = 0.0, []
     takes, repair = None, set()
+    vtags = [""] * len(beats)
     per_line_ok = bool(cfg.get("per_line_fallback"))
     if cfg.get("mode", "conversation") == "conversation":
         quiet = script.get("music_mood") in ("reflective",)
         tagged = [dict(b, _quiet=quiet) for b in beats]
         for b, tg in zip(tagged, inline_tags(cfg, tagged)):
             b["_vtag"] = tg
+        vtags = [b["_vtag"] for b in tagged]
+        # owner, 8 Dec 2026 ("subtitles don't match with voice"): a cut between two lines of the SAME speaker can only be
+        # guessed from pause lengths, and a wrong guess puts one line's words under the other line's subtitle. So the
+        # shared take holds only lines that start with a change of speaker (every cut is then checked by the voice's
+        # pitch); a line that follows the same speaker is voiced on its own - its audio is that line, nothing else.
+        conv = [i for i, b in enumerate(tagged) if i == 0 or not per_line_ok
+                or b.get("speaker") != tagged[i - 1].get("speaker")]
         try:
-            a, sr = conversation(cfg, tagged, cache)
+            if len(conv) < 2:
+                raise SplitError("one speaker only")
+            a, sr = conversation(cfg, [tagged[i] for i in conv], cache)
             issues = [] if per_line_ok else None
-            takes = [resample(trim(s), sr) for s in split_turns(a, sr, tagged, issues=issues)]
-            repair = set(issues or [])
+            cut = [resample(trim(s), sr) for s in split_turns(a, sr, [tagged[i] for i in conv], issues=issues)]
+            takes = {i: cut[k] for k, i in enumerate(conv)}
+            repair = set(conv[k] for k in (issues or []))
             if len(repair) > MAX_REPAIR:
                 print("  gemini: 1 request, %d suspect lines - every line on its own" % len(repair))
                 takes, repair = None, set()
             else:
-                print("  gemini: 1 request, %d lines%s" % (len(takes), (", re-voicing lines %s on their own" %
-                                                                         [i + 1 for i in sorted(repair)]) if repair else ""))
+                solo = [i + 1 for i in range(len(tagged)) if i not in takes]
+                print("  gemini: 1 request, %d lines%s%s" % (len(takes), (", same-speaker lines %s on their own" % solo) if solo else "",
+                                                            (", re-voicing lines %s on their own" % [i + 1 for i in sorted(repair)]) if repair else ""))
         except SplitError as e:
             print("gemini conversation: %s" % e)
             if not per_line_ok:
@@ -547,7 +559,7 @@ def voice_reel(argv, voices, cfg):
         extra = cfg.get("cta_style", "") if b.get("card") in ("cta", "pitch") else ""
         room = sec - lead - TAIL
         style = direction(cfg, who, expr, extra)
-        own = takes is None or i in repair
+        own = takes is None or i in repair or i not in takes
         if not own:
             a = takes[i]
             if len(a) / SR_OUT > room * MAX_STRETCH and per_line_ok:      # too long even sped up: this line alone, quick
@@ -556,6 +568,13 @@ def voice_reel(argv, voices, cfg):
         if own:
             a, sr = synth(cfg, b["line"], voice, style, cache)
             a = resample(trim(a), sr)
+            want = 0.14 * _weight(b["line"])                   # ~ seconds this line takes at a normal pace
+            if not 0.4 * want <= len(a) / SR_OUT <= 2.4 * want + 0.6:      # far too long / short: not just this line - once more
+                print("  beat %d: own take %.2f s for a ~%.2f s line - asking again" % (i + 1, len(a) / SR_OUT, want))
+                a2, sr2 = synth(cfg, b["line"], voice, style + ", say only these words", cache)
+                a2 = resample(trim(a2), sr2)
+                if abs(len(a2) / SR_OUT - want) < abs(len(a) / SR_OUT - want):
+                    a = a2
             if len(a) / SR_OUT > room * 1.12:                 # a slow take: ask once for a quicker one
                 a2, sr2 = synth(cfg, b["line"], voice, direction(cfg, who, expr, "quick, snappy pace"), cache)
                 a2 = resample(trim(a2), sr2)
@@ -574,7 +593,7 @@ def voice_reel(argv, voices, cfg):
         a = a / peak * 0.9                                                 # every take at the same level
         s0 = int((t + lead) * SR_OUT)
         mix[s0:s0 + len(a)] += a
-        for w in est_words(b["line"], t + lead, dur):
+        for w in align_words(b["line"], a, SR_OUT, t + lead, lead_sound=1.0 if (vtags[i] and not own) else 0.0):
             w["beat"] = i
             words.append(w)
         print("  beat %d  %.2f/%.2f s  x%.2f  %s [%s]%s  %s" % (i + 1, dur, sec, speed, voice, expr, " (own take)" if own and takes is not None else "", b["line"]))

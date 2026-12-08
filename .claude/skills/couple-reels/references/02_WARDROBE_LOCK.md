@@ -35,5 +35,5 @@ safas (E4), black-tie grandeur (E5). Casual guests in the date sets: `assets/cro
 | C2 | coral sweetheart-neck top, white wide-leg trousers, nude vegan flats, sleek bob | rust-maroon half-sleeve casual shirt (untucked), dark denim, tan vegan-suede loafers |
 A script sets `"look": "C1"` or `"C2"` at the top level; the look is worn ONLY in the casual sets (restaurant,
 cinema, cinema_screen, boutique). The moment a beat moves to a palace set, the script's `outfit` comes back
-(the outfit follows the set; make_plan.py + validate.py check every shot). Drawn by `art/chibi/vidhi.py C1 C2` and
-`art/chibi/abhishek.py C1 C2`. No leather (canvas, vegan suede).
+(the outfit follows the set; make_plan.py + validate.py check every shot). Drawn by `art/toon/vidhi.py C1 C2` and
+`art/toon/abhishek.py C1 C2`. No leather (canvas, vegan suede).

@@ -1,5 +1,5 @@
 # couple-reels
-Hinglish couple reels of Abhishek & Vidhi (fictional) for @FlatFrameDocs: chibi character cards in 3D drawn sets (date
+Hinglish couple reels of Abhishek & Vidhi (fictional) for @FlatFrameDocs: Indian 2D cartoon characters (natural ~7-heads bodies, cut-out rigs) in 3D drawn sets (date
 spots + a storybook wedding palace where they are guests). The head skill is `.claude/skills/couple-reels/SKILL.md`;
 read `references/06_CHECKS_AND_NEGATIVES.md` first.
 - Never change identity layers (`assets/characters/*/base/`, `joints.json`) unless the owner asks; never mix outfits.

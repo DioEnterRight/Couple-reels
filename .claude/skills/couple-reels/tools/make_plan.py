@@ -77,23 +77,62 @@ def gesture_beats(ws, s0):
     return out[:16]
 
 
+_PAUSE = "\u0964,?!;:\u2026."
+
+
+def _phrases(tokens):
+    out, cur = [], []
+    for t in tokens:
+        cur.append(t)
+        if t.rstrip("\"')")[-1:] in _PAUSE:
+            out.append(cur)
+            cur = []
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _spread(toks, ws):
+    """on-screen words over the spoken words' own time (the silences between spoken words are skipped)"""
+    if len(toks) == len(ws):
+        return [[round(w["start"], 3), round(w["end"], 3)] for w in ws]
+    segs = [(w["start"], max(w["end"], w["start"] + 0.01)) for w in ws]
+    sp = sum(y - x for x, y in segs)
+
+    def at(frac):
+        need = frac * sp
+        for x, y in segs:
+            if need <= y - x + 1e-9:
+                return x + need
+            need -= y - x
+        return segs[-1][1]
+    tot = float(sum(len(t) + 1 for t in toks))
+    out, acc = [], 0.0
+    for t in toks:
+        a = at(acc / tot)
+        acc += len(t) + 1
+        out.append([round(a, 3), round(max(at(acc / tot), a + 0.01), 3)])
+    return out
+
+
 def caption_times(text, ws):
     """[[start, end]] per on-screen word of a Roman subtitle, from the spoken words' timings (words.json, one beat).
-    Same word count -> one to one (the Roman line is the spoken line in Latin letters); otherwise each on-screen word
-    takes a slice of the spoken span in proportion to its letters. None when the beat has no timings."""
+    Same word count -> one to one (the Roman line is the spoken line in Latin letters). Otherwise phrase by phrase
+    (cut at the punctuation both lines share), and inside a phrase each on-screen word takes its share of the SPOKEN
+    time - never of a pause. None when the beat has no timings."""
     toks = text.split()
     if not toks or not ws:
         return None
     if len(toks) == len(ws):
-        return [[round(w["start"], 3), round(w["end"], 3)] for w in ws]
-    t0, t1 = ws[0]["start"], ws[-1]["end"]
-    tot = float(sum(len(t) + 1 for t in toks))
-    out, acc = [], 0.0
-    for t in toks:
-        a = t0 + (t1 - t0) * acc / tot
-        acc += len(t) + 1
-        out.append([round(a, 3), round(t0 + (t1 - t0) * acc / tot, 3)])
-    return out
+        return _spread(toks, ws)
+    pa, pb = _phrases(toks), _phrases([w["word"] for w in ws])
+    if len(pa) == len(pb) and len(pa) > 1:
+        out, k = [], 0
+        for a, b in zip(pa, pb):
+            out += _spread(a, ws[k:k + len(b)])
+            k += len(b)
+        return out
+    return _spread(toks, ws)
 
 
 def beat_times(script, words, fixed=False):

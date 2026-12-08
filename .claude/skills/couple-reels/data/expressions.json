@@ -1,5 +1,5 @@
 {
-  "_doc": "Expression = eyes + brows + mouth layer names (base/ face slots). Eyes stay OPEN in almost every expression: the renderer adds natural blinks (every 2.2-5 s, half-closed / closed / half-closed) and glances (the listener looks at whoever is talking, the talker glances at the partner now and then). Happy ^^ eyes only while laughing. Lip-sync replaces only the mouth while a character speaks. Eyes stay OPEN in every expression (user feedback: closed/half eyes read as asleep); only `laugh` uses ^^ and `wink` one eye. Blinks and glances are added per frame by animatic.py.",
+  "_doc": "Expression = eyes + brows + mouth layer names (base/ face slots) [+ blush]. Rewritten 8 Dec 2026 for the new look: every expression reads differently at a glance (checked on a sheet of both faces). Eyes stay OPEN in every expression except `laugh` (^^) and `wink` - closed / half eyes read as asleep. Open-eye variants: soft (smiling lower lid), down (shy glance down), sparkle (love, excitement), teary (moved). The renderer adds blinks (every 2.2-5 s) and glances (the listener looks at whoever is talking). Lip-sync replaces only the mouth while a character speaks; the eyes and brows keep the expression.",
   "expressions": {
     "neutral": {
       "eyes": "open",
@@ -12,7 +12,7 @@
       "mouth": "smile"
     },
     "happy": {
-      "eyes": "open",
+      "eyes": "soft",
       "brows": "up",
       "mouth": "grin"
     },
@@ -22,14 +22,14 @@
       "mouth": "laugh"
     },
     "shy": {
-      "eyes": "open",
-      "brows": "sad",
-      "mouth": "smile",
+      "eyes": "down",
+      "brows": "soft",
+      "mouth": "small",
       "blush": true
     },
     "love": {
-      "eyes": "open",
-      "brows": "up",
+      "eyes": "sparkle",
+      "brows": "soft",
       "mouth": "smile",
       "blush": true
     },
@@ -55,18 +55,18 @@
     },
     "pout": {
       "eyes": "open",
-      "brows": "sad",
+      "brows": "frown",
       "mouth": "pout"
     },
     "proud": {
-      "eyes": "open",
+      "eyes": "soft",
       "brows": "up",
-      "mouth": "smile"
+      "mouth": "smirk"
     },
     "emotional": {
-      "eyes": "open",
+      "eyes": "teary",
       "brows": "sad",
-      "mouth": "smile",
+      "mouth": "wavy",
       "blush": true
     },
     "look_left": {
@@ -80,9 +80,9 @@
       "mouth": "smile"
     },
     "excited": {
-      "eyes": "wide",
+      "eyes": "sparkle",
       "brows": "up",
-      "mouth": "grin"
+      "mouth": "laugh"
     },
     "teasing": {
       "eyes": "open",
