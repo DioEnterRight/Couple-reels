@@ -21,7 +21,7 @@ jobs:
           DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
           N=${{ inputs.count }}; GAP=${{ inputs.gap }}
           for i in $(seq 1 $N); do
-            gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY
+            gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f now=true
             echo "post $i/$N of $DAY started at $(TZ=Asia/Kolkata date +%H:%M) IST"
             [ "$i" -lt "$N" ] && sleep $(( GAP * 60 ))
           done
