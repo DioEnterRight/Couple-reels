@@ -612,12 +612,15 @@ def gemini_repairs_suspect_lines_and_survives_a_retired_model():
         return {"steps": [{"type": "model_output", "content": [{"type": "audio", "data": b64.b64encode(buf.getvalue()).decode()}]}]}
     line, _ = _fake_dialogue([beats[swap]], seed=5)
     calls = []
+    # the shared take holds only the lines that start with a change of speaker (the others are voiced on their own)
+    conv = [i for i, b in enumerate(beats) if i == 0 or b["speaker"] != beats[i - 1]["speaker"]]
+    conv_audio, _ = _fake_dialogue([fake[i] for i in conv])
 
     def fake_post(url, body, tries=5):
         calls.append(body.get("model") or url)
         if body.get("model") == "retired-tts" or "retired-tts" in url:
             raise vg.TTSError("HTTP 404: models/retired-tts is not found")
-        return wav_b64(audio if "speakers" in json.dumps(body) else line[int(0.2 * 24000):])
+        return wav_b64(conv_audio if "speakers" in json.dumps(body) else line[int(0.2 * 24000):])
     real_post, real_key, real_load = vg.post, os.environ.get("GEMINI_API_KEY"), vg.load
     vg.post = fake_post
     os.environ["GEMINI_API_KEY"] = "test"
