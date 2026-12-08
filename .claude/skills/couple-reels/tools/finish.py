@@ -210,6 +210,11 @@ def caption_track(plan, o, W, H, tmp, i):
     return lst, ox, oy
 
 
+# owner, 8 Dec 2026 ("Remove", circling "Naam dhoondo challenge"): no big title text at the top of the video - it
+# covered the faces. The hook / question / title still give the opening "ding" (sfx.py) and the cover's title (cover.py).
+HIDDEN = ("hook", "question", "title")
+
+
 def draw_overlay(plan, o, W, H):
     sz = load("render")["safe_zone"]
     x0, x1 = sz["x"][0] * W, sz["x"][1] * W
@@ -330,6 +335,8 @@ def main():
     last = "v0"
     n_in = 1
     for i, o in enumerate(plan["overlays"]):
+        if o["kind"] in HIDDEN:                             # kept in the plan for the sounds and the cover, never drawn
+            continue
         dur = max(0.3, o["end"] - o["start"])
         track = caption_track(plan, o, W, H, tmp, i) if o["kind"] == "caption" and o.get("times") else None
         if track:                                           # word-by-word subtitle: one small ffconcat input
