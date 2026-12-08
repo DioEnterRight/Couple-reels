@@ -13,6 +13,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import load, read_json, write_json  # noqa: E402
@@ -34,6 +35,23 @@ async def speak(text, voice, rate, mp3):
     return words
 
 
+def say(text, voice, rate, mp3, tries=6):
+    """edge-tts drops a connection now and then (8 Dec 2026: "closed the connection before sending any audio" sent a
+    reel to the robotic offline voice): try again with a growing pause before giving up"""
+    for n in range(tries):
+        try:
+            ws = asyncio.run(speak(text, voice, rate, mp3))
+            if os.path.getsize(mp3) > 0:
+                return ws
+            raise RuntimeError("no audio")
+        except Exception as e:                       # edge_tts raises its own classes; any failure is retried
+            if n == tries - 1:
+                raise
+            wait = 3 * 2 ** n
+            print("  edge-tts: %s - retry in %d s" % (str(e)[:100], wait), file=sys.stderr)
+            time.sleep(wait)
+
+
 def main(argv):
     script, out = read_json(argv[0]), argv[1]
     os.makedirs(out, exist_ok=True)
@@ -44,7 +62,7 @@ def main(argv):
     for i, b in enumerate(script["beats"]):
         voice = vc.get(b.get("speaker", "narrator"), vc["narrator"])
         mp3 = os.path.join(tmp, "b%02d.mp3" % i)
-        ws = asyncio.run(speak(b["line"], voice, vc.get("rate", "+0%"), mp3))
+        ws = say(b["line"], voice, vc.get("rate", "+0%"), mp3)
         start = t + cfg.get("lead_in_s", 0.15)
         for w in ws:
             words.append({"word": w["word"], "start": round(start + w["start"], 3), "end": round(start + w["end"], 3), "beat": i})

@@ -31,6 +31,10 @@ class PostError(Exception):
     pass
 
 
+class AuthError(PostError):
+    """the token is expired / revoked: no reel is to blame (exit 3, the bot opens an issue for the owner)"""
+
+
 def call(method, url, token, params=None, data=None, headers=None, auth="Bearer", tries=4):
     h = {"Authorization": "%s %s" % (auth, token)}
     h.update(headers or {})
@@ -57,7 +61,11 @@ def call(method, url, token, params=None, data=None, headers=None, auth="Bearer"
                 print("  meta %d (%s), retry in %d s" % (e.code, err.get("message", "")[:80], wait))
                 time.sleep(wait)
                 continue
-            raise PostError("HTTP %d %s: %s" % (e.code, url.split("?")[0], err.get("error_user_msg") or err.get("message") or txt[:300]))
+            msg = "HTTP %d %s: %s" % (e.code, url.split("?")[0], err.get("error_user_msg") or err.get("message") or txt[:300])
+            if err.get("code") in (190, 102) or (err.get("type") == "OAuthException" and e.code in (400, 401) and
+                                                 "token" in str(err.get("message", "")).lower()):
+                raise AuthError(msg)
+            raise PostError(msg)
         except (urllib.error.URLError, TimeoutError) as e:
             if n < tries - 1:
                 time.sleep(10 * (n + 1))
@@ -93,6 +101,64 @@ def cap_hashtags(caption, n=MAX_HASHTAGS):
     if tags and all(t.startswith("#") for t in tags) and len(tags) > n:
         lines[-1] = " ".join(tags[:n])
     return "\n".join(lines)
+
+
+def already_posted(caption, token, ig_user, hours=36):
+    """the reel is on Instagram already (a publish whose answer got lost): never post it twice"""
+    base = GRAPH_IG if token.startswith("IG") else GRAPH_FB
+    key = " ".join(caption.split())[:90]
+    try:
+        media = call("GET", "%s/%s/%s/media" % (base, VERSION, ig_user), token,
+                     params={"fields": "id,caption,timestamp,permalink", "limit": "12"}, tries=2).get("data", [])
+    except AuthError:
+        raise
+    except PostError as e:
+        print("  (could not read recent posts: %s)" % e)
+        return None
+    now = time.time()
+    for m in media:
+        cap = " ".join((m.get("caption") or "").split())[:90]
+        try:
+            ts = time.mktime(time.strptime(m.get("timestamp", "")[:19], "%Y-%m-%dT%H:%M:%S")) - time.timezone
+        except ValueError:
+            ts = now
+        if cap and cap == key and now - ts < hours * 3600:
+            return m
+    return None
+
+
+def check_token(token, ig_user):
+    """-> (ok, days_left or None, text). Facebook-Login tokens report their expiry; Instagram-Login ones are refreshed
+    (Meta keeps the same token alive for another 60 days when it is refreshed before it runs out)"""
+    try:
+        if token.startswith("IG"):
+            call("GET", "%s/%s/me" % (GRAPH_IG, VERSION), token, params={"fields": "user_id,username"}, tries=2)
+            try:
+                r = call("GET", "%s/refresh_access_token" % GRAPH_IG, token, params={"grant_type": "ig_refresh_token"}, tries=2)
+                days = int(r.get("expires_in", 0)) // 86400
+                same = r.get("access_token") == token
+                return True, days if same else None, ("refreshed, valid %d more days" % days if same else
+                                                      "valid (refresh gave a new token - renew the secret within 60 days)")
+            except PostError as e:
+                return True, None, "valid (refresh refused: %s)" % e
+        d = call("GET", "%s/%s/debug_token" % (GRAPH_FB, VERSION), token, params={"input_token": token}, tries=2).get("data", {})
+        if not d.get("is_valid", True):
+            return False, 0, "token invalid: %s" % d.get("error", {}).get("message", "")
+        exp = int(d.get("expires_at") or 0)
+        if exp == 0:
+            return True, None, "valid, never expires"
+        days = int((exp - time.time()) // 86400)
+        return days > 0, days, "valid, expires in %d days" % days
+    except AuthError as e:
+        return False, 0, str(e)
+    except PostError as e:
+        try:
+            call("GET", "%s/%s/%s" % (GRAPH_FB, VERSION, ig_user), token, params={"fields": "username"}, tries=2)
+            return True, None, "valid (expiry unknown: %s)" % str(e)[:120]
+        except AuthError as e2:
+            return False, 0, str(e2)
+        except PostError as e2:
+            return True, None, "could not check (%s)" % str(e2)[:120]
 
 
 def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False, cover_url=None):
@@ -145,7 +211,7 @@ def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False,
             cid, cover_used = ready_container()
             break
         except PostError as e:
-            if pause is None:
+            if pause is None or isinstance(e, AuthError):
                 raise
             print("  attempt %d failed (%s) - trying again in %d s" % (attempt + 1, str(e)[:160], pause))
             time.sleep(pause)
@@ -162,6 +228,10 @@ def post(mp4, caption, token, ig_user, video_url=None, thumb_ms=1000, dry=False,
 
 def main(argv):
     ap = argparse.ArgumentParser()
+    if argv[:1] == ["--check-token"]:
+        ok, days, text = check_token(os.environ.get("IG_ACCESS_TOKEN", ""), os.environ.get("IG_USER_ID", ""))
+        print(json.dumps({"ok": ok, "days_left": days, "text": text}))
+        return 0
     ap.add_argument("mp4")
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--caption")
@@ -171,15 +241,25 @@ def main(argv):
     ap.add_argument("--cover-url", help="public JPEG to use as the cover (the designed cover card); wins over --thumb-ms")
     ap.add_argument("--out", help="write the result JSON here")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--dedupe", action="store_true", help="first check Instagram: the same caption in the last 36 h = done")
     a = ap.parse_args(argv)
     caption = a.caption if a.caption is not None else open(a.caption_file, encoding="utf-8").read().strip()
     token, ig_user = os.environ.get("IG_ACCESS_TOKEN", ""), os.environ.get("IG_USER_ID", "")
     if not a.dry_run and not (token and ig_user):
         print("IG_ACCESS_TOKEN and IG_USER_ID are not set (GitHub: Settings -> Secrets and variables -> Actions)")
         return 2
+    caption = cap_hashtags(caption)[:2200]
     try:
-        res = post(a.mp4, cap_hashtags(caption)[:2200], token or "EA-dry", ig_user or "IG_USER_ID", a.video_url, a.thumb_ms, a.dry_run,
-                   a.cover_url)
+        old = already_posted(caption, token, ig_user) if a.dedupe and not a.dry_run else None
+        if old:
+            print("already on Instagram: %s %s - marked posted, not posted again" % (old.get("id"), old.get("permalink", "")))
+            res = {"media_id": old.get("id"), "permalink": old.get("permalink", ""), "file": os.path.basename(a.mp4),
+                   "time": int(time.time()), "dedupe": True}
+        else:
+            res = post(a.mp4, caption, token or "EA-dry", ig_user or "IG_USER_ID", a.video_url, a.thumb_ms, a.dry_run, a.cover_url)
+    except AuthError as e:
+        print("instagram token: %s" % e)
+        return 3
     except PostError as e:
         print("instagram: %s" % e)
         return 2

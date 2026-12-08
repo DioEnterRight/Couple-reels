@@ -1,6 +1,6 @@
 # Instagram auto-post — one-time setup (about 20 minutes)
 
-How it runs: `daily reels` renders all of the day's 7 reels at night (03:31 India time, 5.5 h before the first post) → `post to instagram` posts one at
+How it runs: `daily reels` renders the next day's 7 reels from 14:05 India time (~19 h before the first post) → `post to instagram` (every 10 min + on the dot via `clock`) posts one at
 **09:01, 10:46, 12:31, 14:16, 16:01, 17:46 and 19:31** (each run the next reel not posted yet) on @FlatFrameDocs, each with its Hinglish caption from
 `content/<date>/captions.json`. Each posted reel is marked on its GitHub Release (`posted-NN.json`), so nothing posts twice.
 Music is baked in (original, made in code - `tools/music.py`). Instagram's own music library can't be added through the

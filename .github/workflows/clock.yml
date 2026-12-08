@@ -1,15 +1,17 @@
-# The overnight hand-off of GitHub's own clock (no one needs to be online; GitHub's cron can run hours late or not at all).
-# After the day's last post, post.yml starts this; it waits (in hops under GitHub's 6-hour job limit) until the next
-# night's 03:31 India time and then starts that day's render of all 7 reels, whose "kick" starts the 09:01 post, whose "next"
-# starts the 10:46 post ... and the 19:31 post hands over to this again. The cron schedules stay as a backup.
+# The slot timer: wakes post.yml (the tick) on the dot at each post time (09:01 10:46 12:31 14:16 16:01 17:46 19:31
+# India time), so posts are not left to GitHub's cron, which can run late. It sleeps in hops under GitHub's 6-hour job
+# limit and starts itself again; the tick restarts it if it ever stops, and a second copy steps aside. Without it the
+# reels still post - only up to ~10-20 min after their time.
 name: clock
 on:
   workflow_dispatch:
     inputs:
-      at: {description: "YYYY-MM-DD HH:MM India time to start the day's first render", required: true}
+      at: {description: "(old clock input, ignored)", required: false, default: ""}
 permissions:
   actions: write
   contents: read
+env:
+  POST_TIMES: "09:01 10:46 12:31 14:16 16:01 17:46 19:31"
 jobs:
   wait:
     runs-on: ubuntu-24.04
@@ -17,13 +19,27 @@ jobs:
     steps:
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          AT="${{ inputs.at }}"
-          T=$(TZ=Asia/Kolkata date -d "$AT" +%s); NOW=$(date +%s)
-          if [ $((T - NOW)) -gt 19800 ]; then                     # more than 5.5 h away: hop
+          R=${{ github.repository }}
+          sleep 60                                          # the run that started this one finishes first
+          for ST in queued in_progress waiting pending requested; do   # one timer only: the oldest one stays
+            OLDER=$(gh api "repos/$R/actions/workflows/clock.yml/runs?status=$ST&per_page=20" \
+                      --jq "[.workflow_runs[] | select(.id < ${{ github.run_id }})] | length" || echo 0)
+            [ "$OLDER" != "0" ] && { echo "another timer is running - this one stops"; exit 0; }
+          done
+          NOW=$(date +%s); WAKE=""
+          for D in $(TZ=Asia/Kolkata date +%F) $(TZ=Asia/Kolkata date -d tomorrow +%F); do
+            for AT in $POST_TIMES; do
+              T=$(TZ=Asia/Kolkata date -d "$D $AT" +%s)
+              [ $T -gt $((NOW + 30)) ] && { WAKE=$T; break 2; }
+            done
+          done
+          WAIT=$((WAKE - NOW))
+          if [ $WAIT -gt 19800 ]; then                      # more than 5.5 h away: hop
+            echo "next slot $(TZ=Asia/Kolkata date -d @$WAKE '+%F %H:%M') IST - hop"
             sleep 19800
-            gh workflow run clock.yml --repo ${{ github.repository }} -f at="$AT"; exit 0
+          else
+            echo "next slot $(TZ=Asia/Kolkata date -d @$WAKE '+%F %H:%M') IST"
+            sleep $WAIT
+            gh api -X POST repos/$R/actions/workflows/post.yml/dispatches -f ref=main || true
           fi
-          [ $((T - NOW)) -gt 0 ] && sleep $((T - NOW))
-          DAY=${AT%% *}
-          gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true -f if_missing=true
-          echo "started the $DAY night render (all reels)"
+          gh api -X POST repos/$R/actions/workflows/clock.yml/dispatches -f ref=main

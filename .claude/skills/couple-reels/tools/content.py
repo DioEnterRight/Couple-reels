@@ -1013,7 +1013,7 @@ def main(argv):
             d += dt.timedelta(days=1)
     with open(os.path.join(out, "CALENDAR.md"), "w", encoding="utf-8") as f:
         f.write("# Posting calendar - %d reels for %s (Hinglish)\n\n" % (len(rows), load("brand")["page"]))
-        f.write("Rendered by .github/workflows/daily.yml all 7 at 03:31 India time (night render), posted by post.yml (%s India time, the next reel not "
+        f.write("Rendered by .github/workflows/daily.yml the day before from 14:05 India time, posted by post.yml (%s India time, the next reel not "
                 "posted yet each time). Captions to paste: content/<date>/captions.json. Dialogue of every reel: "
                 "SCRIPTS.md.\n\n" % POST_TIMES)
         f.write("| date | # | episode | title | hook |\n|---|---|---|---|---|\n")

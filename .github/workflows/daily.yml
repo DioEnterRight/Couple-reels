@@ -1,30 +1,26 @@
-# Night render, day posting (owner, 7 Dec 2026: "what GitHub can handle best"): at 03:31 India time ONE run renders all
-# of the day's 7 reels in parallel (content/<date>/, Hindi/Hinglish) into the GitHub Release "reels-<date>"; its "kick"
-# then waits for the 09:01 post and starts the posting chain (09:01 10:46 12:31 14:16 16:01 17:46 19:31).
-# Why 03:31: every reel is ready 5.5 h before its slot (a failed render has hours to be redone), and Gemini's free
-# 10 requests/day reset at midnight Pacific (13:30 India time), so one night batch = 7 requests of one quota day.
-# GitHub's own clock starts it (post.yml -> clock.yml after the last post); the cron lines below are backups that
-# render only what is still missing (a reel already rendered or being rendered is never rendered twice).
+# Renders reels (content/<date>/, Hindi/Hinglish) into the GitHub Release "reels-<date>". Started by the bot
+# (post.yml -> tools/tick.py): tomorrow's 7 from 14:05 India time (right after Gemini's day starts, ~19 h before the
+# first post, so a failure has hours to be redone), any of today's that are missing at once, and a single reel again
+# with force (a re-voice with Gemini, or a reel Instagram refused twice). Each reel leaves <reel>_voice_<engine>.json
+# so the bot knows which voice it got. Reels already rendered, posted, skipped (broken-NN) or being rendered in another
+# run are never rendered twice.
 # Manual run: Actions -> daily reels -> Run workflow (date, and reel = 01-07 for one; blank = all of that day's reels).
-# Voices: add the repo secret GEMINI_API_KEY (Settings -> Secrets and variables -> Actions) for Gemini Flash TTS.
+# Voices: repo secret GEMINI_API_KEY (Gemini Flash TTS, Leda + Puck); without it edge-tts, then offline Kokoro.
 # Public repo = free runner minutes; a private repo would run out of its 2,000 free minutes a month in about 2 weeks.
 name: daily reels
+run-name: "daily reels ${{ inputs.date || 'today' }} ${{ inputs.reel || 'all' }}${{ inputs.force && ' force' || '' }}"
 on:
-  schedule:                         # backups only (the clock starts the night render): each renders what is missing
-    - cron: "1 22 * * *"            # 03:31 IST  the night render
-    - cron: "31 0 * * *"            # 06:01 IST
-    - cron: "1 4 * * *"             # 09:31 IST
-    - cron: "31 7 * * *"            # 13:01 IST  (still before Gemini's 13:30 IST quota reset)
   workflow_dispatch:
     inputs:
       date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
       reel: {description: "01-07 = just that reel (blank = every reel of the day)", required: false, default: ""}
-      chain: {description: "GitHub's own clock: also start this reel's post at its slot time", type: boolean, default: false}
       if_missing: {description: "render only reels not rendered and not being rendered by another run", type: boolean, default: false}
+      force: {description: "render the given reel even if it is there (re-voice / a reel Instagram refused)", type: boolean, default: false}
+      chain: {description: "(old clock input, ignored)", type: boolean, default: false}
 permissions:
   contents: write
   issues: write
-  actions: write                    # the kick starts post.yml at the slot time (gh workflow run)
+  actions: read
 env:
   T: .claude/skills/couple-reels/tools
   POST_TIMES: "09:01 10:46 12:31 14:16 16:01 17:46 19:31"      # India time, reel 01 .. 07 (same as post.yml)
@@ -60,13 +56,18 @@ jobs:
           WANT="${{ inputs.reel }}"
           if [ -n "$WANT" ]; then                                   # one reel by number (or full name)
             PICK=$(echo "$ALL" | grep "^${WANT}" | head -1)
-            if [ "${{ inputs.if_missing }}" = "true" ] && { echo "$HAVE" | grep -qx "$PICK.mp4" || echo "$BUSY" | grep -qw "$PICK"; }; then
+            if [ "${{ inputs.force }}" != "true" ] && [ "${{ inputs.if_missing }}" = "true" ] && \
+               { echo "$HAVE" | grep -qx "$PICK.mp4" || echo "$BUSY" | grep -qw "$PICK"; }; then
               echo "$PICK is rendered or being rendered already: nothing to do"; PICK=""
             fi
-          elif [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.if_missing }}" = "true" ]; then   # all still missing
+            if [ -n "$PICK" ] && echo "$HAVE" | grep -qxE "posted-${PICK:0:2}\.json"; then
+              echo "$PICK is posted already: nothing to do"; PICK=""
+            fi
+          elif [ "${{ inputs.if_missing }}" = "true" ]; then         # all still missing
             PICK=""
             for R in $ALL; do
               echo "$HAVE" | grep -qx "$R.mp4" && continue
+              echo "$HAVE" | grep -qxE "(posted|broken)-${R:0:2}\.json" && continue
               echo "$BUSY" | grep -qw "$R" && continue
               PICK="$PICK $R"
             done
@@ -122,6 +123,7 @@ jobs:
     needs: list
     if: needs.list.outputs.count != '0'
     runs-on: ubuntu-24.04
+    timeout-minutes: 75
     strategy:
       fail-fast: false
       matrix: ${{ fromJson(needs.list.outputs.matrix) }}
@@ -129,7 +131,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 && pip install pillow numpy scipy edge-tts kokoro-onnx soundfile
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg libraqm0 && pip install pillow==13.0.0 numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0 kokoro-onnx==0.6.1 onnxruntime==1.32.0 "edge-tts>=7.4.2"   # pinned = a new release can never break a render (edge-tts stays current: Microsoft changes its service)
       - uses: actions/cache@v4
         with: {path: ~/.cache/kokoro, key: kokoro-v1.0}
       - name: Offline voice model (fallback when edge-tts is unreachable)
@@ -145,9 +147,13 @@ jobs:
       - name: Render ${{ matrix.reel }}
         env: {GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}"}     # Gemini Flash TTS voices; without it: edge-tts / Kokoro
         run: |
-          sleep $(( ${{ strategy.job-index }} * 20 ))    # Gemini free tier takes a few requests a minute: don't all ask at once
+          sleep $(( ${{ strategy.job-index }} * 20 ))    # Gemini takes a few requests a minute: don't all ask at once
+          set -o pipefail
           D=${{ needs.list.outputs.day }}; [ -d content/$D ] || python3 $T/content.py calendar $D $D --no-docs
-          python3 $T/reel.py content/${{ needs.list.outputs.day }}/${{ matrix.reel }} --out out/reels --jobs 4
+          python3 -u $T/reel.py content/${{ needs.list.outputs.day }}/${{ matrix.reel }} --out out/reels --jobs 4 | tee render.log
+          E=$(sed -n 's/^ *voice: //p' render.log | tail -1)
+          case "$E" in Gemini*) E=gemini;; edge*) E=edge;; *) E=local;; esac
+          echo "{\"voice\": \"$E\"}" > out/reels/${{ needs.list.outputs.day }}/${{ matrix.reel }}_voice_$E.json
           python3 $T/cover.py --auto out/work/${{ needs.list.outputs.day }}/${{ matrix.reel }}/hi/plan.json out/reels/${{ needs.list.outputs.day }}/${{ matrix.reel }}_cover.png || true
       - uses: actions/upload-artifact@v4
         with: {name: "reel-${{ matrix.reel }}", path: "out/reels/*/*"}
@@ -169,29 +175,3 @@ jobs:
           else
             gh release create "reels-$DAY" reels/$DAY/* --title "Reels $DAY" --notes-file notes.md
           fi
-  kick:                             # GitHub's own clock: after the night render, wake the day's first post (the posts chain on)
-    needs: [list, publish]
-    if: always() && needs.list.outputs.count != '0' && (inputs.chain || (github.event_name == 'schedule' && needs.list.outputs.first == 'yes'))
-    runs-on: ubuntu-24.04
-    timeout-minutes: 340
-    steps:
-      - uses: actions/checkout@v4
-      - env: {GH_TOKEN: "${{ github.token }}"}
-        run: |
-          DAY=${{ needs.list.outputs.day }}
-          ALL=$(ls content/$DAY/*.hi.script.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.hi\.script\.json$//' | sort)
-          [ -n "$ALL" ] || ALL=$(python3 $T/content.py calendar $DAY $DAY --no-docs >/dev/null; ls content/$DAY/*.hi.script.json | xargs -n1 basename | sed 's/\.hi\.script\.json$//' | sort)
-          ASSETS=$(gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' 2>/dev/null || true)
-          for R in $ALL; do                                   # a render that failed tonight: one more try right away
-            echo "$ASSETS" | grep -qx "$R.mp4" || { echo "re-rendering $R"; gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=${R:0:2} -f if_missing=true || true; }
-          done
-          N=""                                                # the first reel not posted yet decides the wake-up time
-          for R in $ALL; do echo "$ASSETS" | grep -qxE "(posted|broken)-${R:0:2}.json" || { N=${R:0:2}; break; }; done
-          [ -n "$N" ] || { echo "every reel of $DAY is posted"; exit 0; }
-          AT=$(echo $POST_TIMES | cut -d' ' -f$((10#$N)))
-          [ -n "$AT" ] || exit 0
-          WAIT=$(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - $(date +%s) ))
-          [ "$WAIT" -gt 19800 ] && WAIT=19800                 # GitHub's job limit; the post cron backs up an early wake
-          [ "$WAIT" -gt 0 ] && { echo "post of reel $N at $AT IST"; sleep $WAIT; }
-          gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' | grep -qx "posted-$N.json" && { echo "already posted"; exit 0; }
-          gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true

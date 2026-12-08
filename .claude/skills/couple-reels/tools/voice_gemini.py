@@ -8,8 +8,10 @@ ONE request per reel (mode "conversation", the default): the whole scene goes to
 expression: "teasing and playful", "shy, a little embarrassed"...). That fits the free tier (about 10 requests a day)
 and the two of them sound like they are talking to each other. The answer is cut back into lines at the pauses: a
 dynamic-programming fit of the pauses to where each line should end, checked by length and by voice pitch (Vidhi's
-turns must sound higher than Abhishek's). A cut that does not check out = exit 2 (reel.py moves the WHOLE reel to the
-next voice) unless "per_line_fallback" is on (one request per line: needs a paid key).
+turns must sound higher than Abhishek's). A suspect line (length or pitch off) is re-voiced on its own (same voice, same
+direction); a take that cannot be cut, or more than 5 suspect lines, = every line on its own ("per_line_fallback",
+paid key: the price is per second of audio, so this costs about the same). Only then exit 2 (reel.py moves the WHOLE
+reel to the next voice). A retired model: data/voices.json gemini.model_fallbacks are tried in turn.
 Mode "per_line": each beat is one request (the old way). Either way the code then trims the silence, places it inside its
 beat (same timing contract as voice.py / voice_local.py: lead-in 0.15 s, 0.25 s quiet at the end) and, if a take runs
 long, asks once more for a quicker take, then time-stretches up to 1.3x (pitch kept). Still too long = exit 2, and
@@ -332,8 +334,10 @@ def pitch_track(a, sr, fr):
     return np.where(voiced, sr / k, 0.0)
 
 
-def split_turns(a, sr, beats, bounds_out=None):
-    """one dialogue take -> one clip per beat, cut at the pauses that best match where each line should end"""
+def split_turns(a, sr, beats, bounds_out=None, issues=None):
+    """one dialogue take -> one clip per beat, cut at the pauses that best match where each line should end.
+    issues = a list: suspect lines (length / voice pitch off) are added to it (0-based) instead of failing the take,
+    so main() re-voices just those lines on their own (owner, 8 Dec 2026: never throw good Gemini audio away)."""
     N = len(beats)
     if N == 1:
         return [a]
@@ -436,11 +440,14 @@ def split_turns(a, sr, beats, bounds_out=None):
     if DEBUG:
         print("split: thr %.0f Hz two=%s pauses=%d" % (thr, two, len(cands)))
     # checks: length vs the expected share, and pitch: Vidhi's turns above Abhishek's
+    ratio = [(bounds[i + 1] - bounds[i]) / exp_len[i] for i in range(N)]
     for i in range(N):
         ln = bounds[i + 1] - bounds[i]
-        r = ln / exp_len[i]
-        if not 0.4 <= r <= 2.6 and abs(ln - exp_len[i]) > 70:
-            raise SplitError("line %d is %.1fx its expected length" % (i + 1, r))
+        if not 0.4 <= ratio[i] <= 2.6 and abs(ln - exp_len[i]) > 70:
+            if issues is None:
+                raise SplitError("line %d is %.1fx its expected length" % (i + 1, ratio[i]))
+            # a cut in the wrong pause shortens one line and lengthens its neighbour: re-voice both
+            issues += [j for j in (i - 1, i, i + 1) if 0 <= j < N and (j == i or not 0.6 <= ratio[j] <= 1.7)]
     if two:
         bad = []
         for i in range(N):
@@ -448,9 +455,13 @@ def split_turns(a, sr, beats, bounds_out=None):
             if nv > 8 and abs(fh - gender[beats[i].get("speaker", "narrator")]) > 0.5:
                 bad.append(i + 1)
         if bad:
-            raise SplitError("lines %s do not sound like their speaker" % bad)
+            if issues is None:
+                raise SplitError("lines %s do not sound like their speaker" % bad)
+            issues += [b - 1 for b in bad]
     elif any(b.get("speaker") == "vidhi" for b in beats) and any(b.get("speaker") == "abhishek" for b in beats):
         raise SplitError("cannot tell the two voices apart")
+    if issues is not None:
+        issues[:] = sorted(set(issues))
     return segs
 
 
@@ -468,19 +479,45 @@ def stretch(a, factor):
             return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
 
 
+MAX_REPAIR = 5             # more suspect lines than this: the whole reel line by line (still Leda + Puck)
+
+
+def model_gone(e):
+    t = str(e)
+    return "HTTP 404" in t or ("HTTP 400" in t and any(k in t.lower() for k in ("not found", "deprecated", "no longer", "not supported")))
+
+
 def main(argv):
+    """tries the configured model, then data/voices.json gemini.model_fallbacks (a retired preview model never
+    silences the reels)"""
+    voices = load("voices")
+    cfg = dict(voices["gemini"])
+    models = [cfg["model"]] + [m for m in cfg.get("model_fallbacks", []) if m != cfg["model"]]
+    for n, m in enumerate(models):
+        c = dict(cfg, model=m, api=cfg.get("api", "interactions") if n == 0 else "interactions")
+        try:
+            return voice_reel(argv, voices, c)
+        except TTSError as e:
+            if n < len(models) - 1 and model_gone(e):
+                print("gemini model %s refused (%s) - trying %s" % (m, str(e)[:120], models[n + 1]))
+                continue
+            print("gemini: %s" % e)
+            return 2
+    return 2
+
+
+def voice_reel(argv, voices, cfg):
     import soundfile as sf
     script, out = read_json(argv[0]), argv[1]
     os.makedirs(out, exist_ok=True)
-    voices = load("voices")
-    cfg = dict(voices["gemini"])
     lead = voices.get("lead_in_s", 0.15)
     cache = os.path.join(REPO, "out", "cache", "gemini")
     beats = script["beats"]
     total = sum(float(b.get("seconds", 3.0)) for b in beats)
     mix = np.zeros(int((total + 1) * SR_OUT), dtype=np.float32)
     t, words = 0.0, []
-    takes = None
+    takes, repair = None, set()
+    per_line_ok = bool(cfg.get("per_line_fallback"))
     if cfg.get("mode", "conversation") == "conversation":
         quiet = script.get("music_mood") in ("reflective",)
         tagged = [dict(b, _quiet=quiet) for b in beats]
@@ -488,52 +525,60 @@ def main(argv):
             b["_vtag"] = tg
         try:
             a, sr = conversation(cfg, tagged, cache)
-            takes = [resample(trim(s), sr) for s in split_turns(a, sr, tagged)]
-            print("  gemini: 1 request, %d lines" % len(takes))
-        except (TTSError, SplitError) as e:
-            print("gemini conversation: %s" % e)
-            if not cfg.get("per_line_fallback"):
-                return 2
-    try:
-        for i, b in enumerate(beats):
-            sec = float(b.get("seconds", 3.0))
-            who = b.get("speaker", "narrator")
-            voice = cfg["voices"].get(who, cfg["voices"]["narrator"])
-            expr = (b.get("expr") or {}).get(who, "smile")
-            extra = cfg.get("cta_style", "") if b.get("card") in ("cta", "pitch") else ""
-            room = sec - lead - TAIL
-            style = direction(cfg, who, expr, extra)
-            if takes is not None:
-                a = takes[i]
+            issues = [] if per_line_ok else None
+            takes = [resample(trim(s), sr) for s in split_turns(a, sr, tagged, issues=issues)]
+            repair = set(issues or [])
+            if len(repair) > MAX_REPAIR:
+                print("  gemini: 1 request, %d suspect lines - every line on its own" % len(repair))
+                takes, repair = None, set()
             else:
-                a, sr = synth(cfg, b["line"], voice, style, cache)
-                a = resample(trim(a), sr)
-            if takes is None and len(a) / SR_OUT > room * 1.12:                 # a slow take: ask once for a quicker one
+                print("  gemini: 1 request, %d lines%s" % (len(takes), (", re-voicing lines %s on their own" %
+                                                                         [i + 1 for i in sorted(repair)]) if repair else ""))
+        except SplitError as e:
+            print("gemini conversation: %s" % e)
+            if not per_line_ok:
+                return 2
+            print("  every line on its own")
+    for i, b in enumerate(beats):
+        sec = float(b.get("seconds", 3.0))
+        who = b.get("speaker", "narrator")
+        voice = cfg["voices"].get(who, cfg["voices"]["narrator"])
+        expr = (b.get("expr") or {}).get(who, "smile")
+        extra = cfg.get("cta_style", "") if b.get("card") in ("cta", "pitch") else ""
+        room = sec - lead - TAIL
+        style = direction(cfg, who, expr, extra)
+        own = takes is None or i in repair
+        if not own:
+            a = takes[i]
+            if len(a) / SR_OUT > room * MAX_STRETCH and per_line_ok:      # too long even sped up: this line alone, quick
+                print("  beat %d: conversation take %.2f s for %.2f s - re-voiced on its own" % (i + 1, len(a) / SR_OUT, room))
+                own = True
+        if own:
+            a, sr = synth(cfg, b["line"], voice, style, cache)
+            a = resample(trim(a), sr)
+            if len(a) / SR_OUT > room * 1.12:                 # a slow take: ask once for a quicker one
                 a2, sr2 = synth(cfg, b["line"], voice, direction(cfg, who, expr, "quick, snappy pace"), cache)
                 a2 = resample(trim(a2), sr2)
                 if len(a2) < len(a):
                     a = a2
+        dur = len(a) / SR_OUT
+        speed = 1.0
+        if dur > room:
+            speed = dur / room + 0.01
+            if speed > MAX_STRETCH:
+                print("beat %d: Gemini take %.2f s, beat has %.2f s - shorten the line or lengthen the beat" % (i + 1, dur, room))
+                return 2
+            a = stretch(a, speed)
             dur = len(a) / SR_OUT
-            speed = 1.0
-            if dur > room:
-                speed = dur / room + 0.01
-                if speed > MAX_STRETCH:
-                    print("beat %d: Gemini take %.2f s, beat has %.2f s - shorten the line or lengthen the beat" % (i + 1, dur, room))
-                    return 2
-                a = stretch(a, speed)
-                dur = len(a) / SR_OUT
-            peak = float(np.max(np.abs(a))) or 1.0
-            a = a / peak * 0.9                                                 # every take at the same level
-            s0 = int((t + lead) * SR_OUT)
-            mix[s0:s0 + len(a)] += a
-            for w in est_words(b["line"], t + lead, dur):
-                w["beat"] = i
-                words.append(w)
-            print("  beat %d  %.2f/%.2f s  x%.2f  %s [%s]  %s" % (i + 1, dur, sec, speed, voice, expr, b["line"]))
-            t += sec
-    except TTSError as e:
-        print("gemini: %s" % e)
-        return 2
+        peak = float(np.max(np.abs(a))) or 1.0
+        a = a / peak * 0.9                                                 # every take at the same level
+        s0 = int((t + lead) * SR_OUT)
+        mix[s0:s0 + len(a)] += a
+        for w in est_words(b["line"], t + lead, dur):
+            w["beat"] = i
+            words.append(w)
+        print("  beat %d  %.2f/%.2f s  x%.2f  %s [%s]%s  %s" % (i + 1, dur, sec, speed, voice, expr, " (own take)" if own and takes is not None else "", b["line"]))
+        t += sec
     peak = float(np.max(np.abs(mix))) or 1.0
     mix = mix / peak * 0.89
     wav = os.path.join(out, "voice.wav")

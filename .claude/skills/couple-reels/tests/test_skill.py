@@ -6,6 +6,7 @@ import re
 import os
 import sys
 import tempfile
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "tools"))
@@ -222,45 +223,33 @@ def seven_a_day_without_gaps_or_repeats():
 
 
 @test
-def workflows_render_at_night_post_by_day():
+def workflows_tick_posts_and_renders():
+    """owner, 8 Dec 2026 ("final fix", full freedom): post.yml is a stateless tick every 10 min + clock.yml wakes it on
+    the dot at each slot; daily.yml only renders when asked (no crons, no chain to break)"""
     import re
-    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", ".github", "workflows")
-    def ist(path):
-        out = []
-        for m, h in re.findall(r'cron: "(\d+) (\d+) \* \* \*"', open(os.path.join(root, path)).read()):
-            t = (int(h) * 60 + int(m) + 330) % 1440
-            out.append(t)
-        return out
-    posts = ist("post.yml")
-    assert len(posts) == 7 == len(set(posts)) and all(9 * 60 <= t <= 20 * 60 for t in posts), posts
-    renders = ist("daily.yml")       # owner, 7 Dec 2026: all 7 at night (03:31 IST), posts by day; crons = backups
-    # every render lands in ONE Gemini quota day (resets 13:30 IST): after the reset, before the next one
-    assert sorted(renders)[0] == 3 * 60 + 31 and all(t < 13 * 60 + 30 for t in renders) and max(renders) < min(posts) + 300, renders
+    root = os.path.join(REPO, ".github", "workflows")
     wf = open(os.path.join(root, "post.yml")).read()
-    assert "gh workflow run daily.yml -f date=$DAY -f reel=$SLOT" in wf       # a late render never loses a slot
-    # 7 Dec 2026: a late cron + post.yml's own request rendered reel 6 twice (a wasted Gemini request of ~10 a day)
-    assert wf.count("-f if_missing=true") == 2
+    assert '- cron: "*/10 * * * *"' in wf and "python3 $T/tick.py" in wf and "--dedupe" in wf
+    assert 'concurrency: {group: "instagram-tick", cancel-in-progress: false}' in wf and "issues: write" in wf
+    assert "postfail-$SLOT-" in wf and "RC -eq 3" in wf                           # counted failures; token = issue
     dw = open(os.path.join(root, "daily.yml")).read()
-    assert "if_missing" in dw and 'BUSY=""' in dw and 'grep -qw "$R"' in dw and 'grep -qw "$PICK"' in dw
-    assert "nothing is posted while people sleep" in wf                       # a late cron never posts in the night
-    # GitHub keeps its own clock (no one online, cron can be hours late): the chain + the render kick use POST_TIMES
-    times = ["%02d:%02d" % divmod(t, 60) for t in sorted(posts)]
-    for f in ("post.yml", "daily.yml"):
-        w = open(os.path.join(root, f)).read()
-        assert 'POST_TIMES: "%s"' % " ".join(times) in w, f
-    assert "-f chain=true" in wf and "not yet" in wf
-    assert "-f chain=true" in open(os.path.join(root, "daily.yml")).read()
-    assert '-f at="$NEXT 03:31"' in wf and 'PICK="$PICK $R"' in dw and 'select(.status != "completed") | .name' in dw
-    clock = open(os.path.join(root, "clock.yml")).read()                     # overnight hand-off, hops < 6 h jobs
-    assert "gh workflow run clock.yml" in wf and "-f date=$DAY -f chain=true -f if_missing=true" in clock and "sleep 19800" in clock
+    assert "schedule:" not in dw and "kick:" not in dw and "run-name:" in dw and "inputs.date" in dw.split("run-name:")[1].split("\n")[0]
+    assert "force:" in dw and "_voice_$E.json" in dw and "set -o pipefail" in dw and "timeout-minutes: 75" in dw
+    assert '"(posted|broken)-${R:0:2}' in dw                                     # never re-renders a done reel
+    clock = open(os.path.join(root, "clock.yml")).read()
+    assert "sleep 19800" in clock and "post.yml/dispatches" in clock and "clock.yml/dispatches" in clock and "select(.id <" in clock
+    times = "09:01 10:46 12:31 14:16 16:01 17:46 19:31"
+    for f in ("post.yml", "clock.yml"):
+        assert 'POST_TIMES: "%s"' % times in open(os.path.join(root, f)).read(), f
+    import tick
+    assert " ".join(tick.POST_TIMES) == times
     for f in os.listdir(root):                    # 7 Dec 2026: the kick died on HTTP 403 without this permission
         w = open(os.path.join(root, f)).read()
-        if "gh workflow run" in w:
+        if "workflow run" in w or "/dispatches" in w:
             assert re.search(r"^permissions:(\n  .*)*\n  actions: write", w, re.M), f + " starts workflows: needs actions: write"
     import content
     assert content.reels_on(datetime.date(2026, 12, 20)) == 7
-    times = ["%02d:%02d" % divmod(t, 60) for t in sorted(posts)]
-    assert all(x in content.POST_TIMES for x in times), times
+    assert all(x in content.POST_TIMES for x in times.split()), times
 
 
 @test
@@ -559,6 +548,77 @@ def gemini_one_request_per_reel():
             assert {w["beat"] for w in words} == set(range(len(s["beats"])))
     finally:
         vg.post = real_post
+        if real_key is None:
+            os.environ.pop("GEMINI_API_KEY", None)
+        else:
+            os.environ["GEMINI_API_KEY"] = real_key
+
+
+@test
+def gemini_repairs_suspect_lines_and_survives_a_retired_model():
+    """owner, 8 Dec 2026: good Gemini audio is never thrown away - a line that sounds like the wrong speaker is re-voiced
+    on its own (one more request), the rest of the take stays; a retired model moves on to the next one"""
+    import base64 as b64
+    import io
+    import wave
+    import numpy as np
+    import content
+    import voice_gemini as vg
+    s = content.build("sorry", datetime.date(2026, 12, 10), 2)
+    beats = [dict(b) for b in s["beats"]]
+    swap = next(i for i, b in enumerate(beats) if b["speaker"] == "vidhi" and i > 0)
+    fake = [dict(b, speaker=("abhishek" if i == swap else b["speaker"])) for i, b in enumerate(beats)]
+    audio, _ = _fake_dialogue(fake)                         # Vidhi's line comes out in Abhishek's pitch
+    issues = []
+    vg.split_turns(audio, 24000, beats, issues=issues)
+    assert swap in issues, (swap, issues)
+    try:
+        vg.split_turns(audio, 24000, beats)
+        raise AssertionError("strict mode must still refuse the take")
+    except vg.SplitError:
+        pass
+
+    def wav_b64(a):
+        buf = io.BytesIO()
+        with wave.open(buf, "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(24000)
+            w.writeframes((a * 32767).astype("<i2").tobytes())
+        return {"steps": [{"type": "model_output", "content": [{"type": "audio", "data": b64.b64encode(buf.getvalue()).decode()}]}]}
+    line, _ = _fake_dialogue([beats[swap]], seed=5)
+    calls = []
+
+    def fake_post(url, body, tries=5):
+        calls.append(body.get("model") or url)
+        if body.get("model") == "retired-tts" or "retired-tts" in url:
+            raise vg.TTSError("HTTP 404: models/retired-tts is not found")
+        return wav_b64(audio if "speakers" in json.dumps(body) else line[int(0.2 * 24000):])
+    real_post, real_key, real_load = vg.post, os.environ.get("GEMINI_API_KEY"), vg.load
+    vg.post = fake_post
+    os.environ["GEMINI_API_KEY"] = "test"
+    try:
+        for model, want in (("gemini-3.8-flash-tts", 2), ("retired-tts", 3)):
+            def load(name, model=model):
+                v = real_load(name)
+                if name == "voices":
+                    v = json.loads(json.dumps(v))
+                    v["gemini"].update(model=model, per_line_fallback=True, model_fallbacks=["gemini-3.8-flash-tts"])
+                return v
+            vg.load = load
+            calls.clear()
+            with tempfile.TemporaryDirectory() as d:
+                sp = os.path.join(d, "s.json")
+                json.dump(s, open(sp, "w", encoding="utf-8"), ensure_ascii=False)
+                orig = vg.REPO
+                vg.REPO = d
+                try:
+                    rc = vg.main([sp, d])
+                finally:
+                    vg.REPO = orig
+            assert rc == 0 and calls[-2:] == ["gemini-3.8-flash-tts"] * 2, (model, rc, calls)   # 1 take + 1 line on the live model
+    finally:
+        vg.post, vg.load = real_post, real_load
         if real_key is None:
             os.environ.pop("GEMINI_API_KEY", None)
         else:
@@ -1067,13 +1127,138 @@ def every_reel_gets_posted():
             pi.UPLOAD_PAUSES = keep
     finally:
         pi.call, pi.wait_ready, pi.time.sleep = old
-    root = os.path.join(REPO, ".github", "workflows")
-    wf = open(os.path.join(root, "post.yml")).read()
-    assert '(posted|broken)-$N.json' in wf and "renderfail-$SLOT.json" in wf and "M=broken" in wf
-    assert 'date +%-H)" -lt 23' in wf and "sleep 900" in wf                    # the evening sweep
-    assert wf.count('gh workflow run clock.yml') == 2                         # also when a chained run finds all posted
-    assert "-f if_missing=true" in open(os.path.join(root, "clock.yml")).read()
-    assert wf.count('-f at="$NEXT 03:31"') == 2
+    assert pi.AuthError.__mro__[1] is pi.PostError                              # a dead token never counts against a reel
+
+
+@test
+def tick_brain_scenarios():
+    """tools/tick.py decides from facts only: post when due, catch up, never twice, render missing, skip the broken"""
+    import tick
+    D, IST = datetime.date(2026, 12, 9), tick.IST
+    reels = ["%02d_r%d" % (i, i) for i in range(1, 8)]
+
+    def at(h, m):
+        return datetime.datetime(2026, 12, 9, h, m, tzinfo=IST)
+
+    def z(h, m):                                                            # an asset time (UTC) from India time
+        return at(h, m).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    def day(names, date=D, busy=False):
+        return tick.Day(date, reels, {n: {"id": i, "updated_at": t} for i, (n, t) in enumerate(names)}, busy)
+    allmp4 = [(r + ".mp4", z(2, 0)) for r in reels]
+    tmr = day(allmp4, D + datetime.timedelta(days=1))
+    # 1. on time: reel 1 at 09:01, not at 08:58
+    assert tick.decide(at(8, 58), day(allmp4), tmr)["post"] is None
+    assert tick.decide(at(9, 1), day(allmp4), tmr)["post"]["reel"] == "01_r1"
+    # 2. never twice, next one waits for its slot
+    one = allmp4 + [("posted-01.json", z(9, 2))]
+    assert tick.decide(at(9, 30), day(one), tmr)["post"] is None
+    assert tick.decide(at(10, 46), day(one), tmr)["post"]["reel"] == "02_r2"
+    # 3. a late start catches up one by one, 14 min apart
+    assert tick.decide(at(12, 40), day(one), tmr)["post"]["reel"] == "02_r2"
+    two = one + [("posted-02.json", z(12, 41))]
+    assert tick.decide(at(12, 50), day(two), tmr)["post"] is None
+    assert tick.decide(at(12, 56), day(two), tmr)["post"]["reel"] == "03_r3"
+    # 4. never in the night, never after 23:45
+    assert tick.decide(at(23, 50), day(allmp4), tmr)["post"] is None and tick.decide(at(7, 0), day(allmp4), tmr)["post"] is None
+    # 5. missing reels: one render request for all of them, counted; a running render = wait; 3 tries = skipped
+    act = tick.decide(at(9, 0), day([]), tmr)
+    assert len(act["renders"]) == 1 and act["renders"][0]["reel"] == "" and len(act["marks"]) == 7
+    assert tick.decide(at(9, 0), day([], busy=True), tmr)["renders"] == []
+    assert tick.decide(at(9, 0), day([("rendertry-01-1.json", z(8, 57))]), tmr)["renders"] == []      # just asked
+    tried = allmp4[1:] + [("rendertry-01-%d.json" % k, z(3, 0)) for k in (1, 2, 3)]
+    act = tick.decide(at(9, 5), day(tried), tmr)
+    assert any(m[1] == "broken-01.json" for m in act["marks"]) and act["renders"] == []
+    assert tick.decide(at(10, 46), day(tried + [("broken-01.json", z(9, 5))]), tmr)["post"]["reel"] == "02_r2"
+    # 6. tomorrow's batch only from 14:05 (Gemini's new day)
+    empty_tmr = day([], D + datetime.timedelta(days=1))
+    assert tick.decide(at(13, 0), day(allmp4), empty_tmr)["renders"] == []
+    r = tick.decide(at(14, 5), day(allmp4), empty_tmr)["renders"]
+    assert len(r) == 1 and r[0]["day"] == D + datetime.timedelta(days=1)
+    # 7. failed posts: 2 = render again (file deleted), 4 = skipped
+    f2 = allmp4 + [("postfail-01-%d.json" % k, z(9, k)) for k in (1, 2)]
+    act = tick.decide(at(9, 20), day(f2), tmr)
+    assert act["post"] is None and act["deletes"] == [(D, "01_r1.mp4")]
+    f4 = f2 + [("rerender-01.json", z(9, 21))] + [("postfail-01-%d.json" % k, z(10, k)) for k in (3, 4)]
+    act = tick.decide(at(10, 46), day(f4), tmr)
+    assert any(m[1] == "broken-01.json" for m in act["marks"]) and act["post"]["reel"] == "02_r2"
+    # 8. a backup-voice reel is re-voiced once with Gemini, only with time to spare
+    ev = allmp4 + [("07_r7_voice_local.json", z(2, 0)), ("06_r6_voice_edge.json", z(2, 0))]
+    act = tick.decide(at(15, 0), day(ev), tmr)
+    assert [x["reel"] for x in act["renders"]] == ["06"] and act["renders"][0]["force"]
+    act = tick.decide(at(17, 0), day(ev + [("revoice-06.json", z(15, 0))]), tmr)
+    assert [x["reel"] for x in act["renders"]] == ["07"]
+    assert tick.decide(at(18, 30), day(ev + [("revoice-06.json", z(15, 0))]), tmr)["renders"] == []   # 19:31 too close
+    assert tick.decide(at(15, 0), day(ev + [("07_r7_voice_gemini.json", z(16, 0)), ("revoice-06.json", z(15, 0))]), tmr)["renders"] == []
+
+
+@test
+def tick_runs_end_to_end_with_a_fake_github():
+    """tools/tick.py main(): real content folders, a fake `gh` (REST answers + a log of what it was asked to do)"""
+    import subprocess
+    import tick
+    with tempfile.TemporaryDirectory() as d:
+        log = os.path.join(d, "gh.log")
+        fake = os.path.join(d, "gh")
+        with open(fake, "w") as f:
+            f.write("""#!/usr/bin/env python3
+import json, sys
+a = sys.argv[1:]
+open(%r, "a").write(json.dumps(a) + "\\n")
+if a[:1] == ["api"] and len(a) > 1 and "releases/tags/reels-2026-12-09" in a[1]:
+    names = ["%%02d.mp4" %% 0]
+    print(json.dumps({"assets": []}))
+elif a[:1] == ["api"] and len(a) > 1 and "releases/tags/" in a[1]:
+    sys.exit(1)
+elif a[:1] == ["api"] and len(a) > 1 and "/runs?status=" in a[1]:
+    print(json.dumps({"workflow_runs": []}))
+elif a[:2] == ["issue", "list"]:
+    print("")
+""" % log)
+        os.chmod(fake, 0o755)
+        env = dict(os.environ, PATH=d + os.pathsep + os.environ["PATH"], GITHUB_REPOSITORY="o/r", GH_TOKEN="x",
+                   GITHUB_OUTPUT=os.path.join(d, "out"), IG_ACCESS_TOKEN="")
+        r = subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "tick.py"), "--now", "2026-12-09T09:30:00+05:30"],
+                           cwd=REPO, env=env, capture_output=True, text=True)
+        assert r.returncode == 0, r.stdout + r.stderr
+        calls = [json.loads(l) for l in open(log)]
+        disp = [c for c in calls if c[:3] == ["api", "-X", "POST"] and "daily.yml/dispatches" in c[3]]
+        assert len(disp) == 1 and "inputs[date]=2026-12-09" in disp[0] and "inputs[if_missing]=true" in disp[0], disp
+        assert any(c[:2] == ["release", "upload"] and "rendertry-01-1.json" in c[3] for c in calls)
+        assert any("clock.yml/dispatches" in " ".join(c) for c in calls)            # no timer running: started
+        assert any("enable" in " ".join(c) for c in calls)
+        assert "skip=yes" in open(os.path.join(d, "out")).read()                     # nothing rendered: nothing to post
+        assert "tick 2026-12-09 09:30 IST" in r.stdout
+
+
+@test
+def instagram_never_twice_and_token_errors():
+    import post_instagram as pi
+    cap = "Same reel caption\n#a #b"
+    real = pi.call
+    try:
+        pi.call = lambda *a, **k: {"data": [{"id": "9", "caption": "Same reel  caption #a #b", "permalink": "p",
+                                            "timestamp": time.strftime("%Y-%m-%dT%H:%M:%S+0000", time.gmtime())}]}
+        assert pi.already_posted(cap, "EAA", "1")["id"] == "9"
+        pi.call = lambda *a, **k: {"data": [{"id": "9", "caption": "another", "timestamp": "2026-01-01T00:00:00+0000"}]}
+        assert pi.already_posted(cap, "EAA", "1") is None
+
+        def dead(*a, **k):
+            raise pi.AuthError("HTTP 400: Error validating access token: Session has expired")
+        pi.call = dead
+        with tempfile.TemporaryDirectory() as d:
+            mp4, cf = os.path.join(d, "r.mp4"), os.path.join(d, "c.txt")
+            open(mp4, "wb").write(b"x")
+            open(cf, "w").write(cap)
+            os.environ.update(IG_ACCESS_TOKEN="EAAx", IG_USER_ID="1")
+            try:
+                assert pi.main([mp4, "--caption-file", cf, "--dedupe"]) == 3
+                assert pi.check_token("EAAx", "1")[0] is False
+            finally:
+                os.environ.pop("IG_ACCESS_TOKEN", None)
+                os.environ.pop("IG_USER_ID", None)
+    finally:
+        pi.call = real
 
 
 if __name__ == "__main__":

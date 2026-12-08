@@ -1,134 +1,66 @@
-# Instagram auto-post for @FlatFrameDocs: 7 reels a day, India time 09:01 10:46 12:31 14:16 16:01 17:46 19:31.
-# Each run posts the day's NEXT reel not posted yet (01, 02 ... 07), so a late or skipped GitHub run never loses one.
-# Cover = the reel's designed cover card (NAME_cover.png -> JPEG on the release, --cover-url); if Instagram refuses it the
-# reel still posts with the 1 s frame. Takes the MP4 from the Release "reels-<date>" (daily.yml renders all 7 at 03:31 India time, hours before the first
-# slot; if that render has not happened yet, this run renders the reel itself first and then posts it), the caption from
-# content/<date>/captions.json, posts it with tools/post_instagram.py, and marks it posted (asset posted-NN.json on the
-# release) so nothing posts twice.
-# Needs repo secrets IG_ACCESS_TOKEN + IG_USER_ID (INSTAGRAM_SETUP.md). Turn off: repo variable IG_AUTOPOST = off.
-# Manual: Actions -> post to instagram -> Run workflow (date + slot, or "dry run" to test without posting).
-# Its own clock (no one needs to be online, and GitHub's cron can run hours late): after a scheduled or chained post,
-# the "next" job sleeps until the next slot and starts that post itself; a scheduled / chained run never posts a reel
-# before its slot time, so a late cron is only a backup. daily.yml wakes each reel's post the same way.
+# The bot (owner, 8 Dec 2026: "daily 7 reels, final fix"). Every 10 minutes, and on the dot at each slot (clock.yml),
+# tools/tick.py looks at the facts and does what is due: renders today's missing reels and tomorrow's 7 (from 14:05
+# India time), re-voices a backup-voice reel with Gemini, posts the next reel once its time has come
+# (09:01 10:46 12:31 14:16 16:01 17:46 19:31 India time; late ones catch up 14 min apart until 23:45), keeps the slot
+# timer and the workflows alive, and opens a GitHub issue (an e-mail to the owner) when the Instagram token or the
+# Gemini credit needs a human. No run remembers anything: a late, missed, doubled or failed run only means the next one
+# (10 minutes later) does the job. Marks live on the Release "reels-<date>" (posted-NN.json = done, never twice).
+# Cover = the reel's designed cover card (JPEG on the release); the caption from content/<date>/captions.json.
+# Needs repo secrets IG_ACCESS_TOKEN + IG_USER_ID (INSTAGRAM_SETUP.md), GEMINI_API_KEY. Turn off: repo variable IG_AUTOPOST = off.
+# Manual: Actions -> post to instagram -> Run workflow ("now" = post the next reel right away; "dry run" = no post).
 name: post to instagram
 on:
   schedule:
-    - cron: "31 3 * * *"            # 09:01 IST
-    - cron: "16 5 * * *"            # 10:46 IST
-    - cron: "1 7 * * *"             # 12:31 IST
-    - cron: "46 8 * * *"            # 14:16 IST
-    - cron: "31 10 * * *"           # 16:01 IST
-    - cron: "16 12 * * *"           # 17:46 IST
-    - cron: "1 14 * * *"            # 19:31 IST
+    - cron: "*/10 * * * *"          # the tick (GitHub may run it late or skip one: the next one catches up)
   workflow_dispatch:
     inputs:
-      date: {description: "YYYY-MM-DD (blank = today in India)", required: false, default: ""}
-      slot: {description: "01-07 (blank = the next one not posted yet)", required: false, default: ""}
+      date: {description: "YYYY-MM-DD (with 'now'; blank = today in India)", required: false, default: ""}
+      slot: {description: "01-07 (with 'now'; blank = the next one not posted yet)", required: false, default: ""}
+      now: {description: "post the next reel right away (ignores the slot times)", type: boolean, default: false}
       dry: {description: "dry run (no post)", type: boolean, default: false}
-      chain: {description: "keep the day's clock (start the next slot's post at its time)", type: boolean, default: false}
+      chain: {description: "(old clock, ignored: every run is a tick now)", type: boolean, default: false}
 permissions:
   contents: write
-  actions: write                    # a missing day render is started from here (gh workflow run daily.yml)
+  actions: write                    # starts renders (daily.yml) and the slot timer (clock.yml)
+  issues: write                     # the owner's alarm: token / Gemini credit
+concurrency: {group: "instagram-tick", cancel-in-progress: false}
 env:
   T: .claude/skills/couple-reels/tools
   POST_TIMES: "09:01 10:46 12:31 14:16 16:01 17:46 19:31"      # India time, reel 01 .. 07
-  POST_FROM: "2026-12-06"           # owner, 6 Dec 2026: forget 5 Dec - nothing from before this day is ever posted
+  POST_FROM: "2026-12-06"
 jobs:
-  post:
+  tick:
     if: vars.IG_AUTOPOST != 'off'
     runs-on: ubuntu-24.04
-    concurrency: {group: "instagram-post-${{ inputs.dry && 'dry' || 'live' }}", cancel-in-progress: false}
-    outputs:
-      day: ${{ steps.pick.outputs.day }}
-      slot: ${{ steps.pick.outputs.slot }}
-      count: ${{ steps.pick.outputs.count }}
-      skip: ${{ steps.pick.outputs.skip }}
-      posted: ${{ steps.ig.outputs.posted }}
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - id: pick
-        env: {GH_TOKEN: "${{ github.token }}", HAS_IG: "${{ secrets.IG_ACCESS_TOKEN != '' && secrets.IG_USER_ID != '' }}"}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
-          if [ "$HAS_IG" != "true" ] && [ "${{ inputs.dry }}" != "true" ]; then
-            echo "::notice::IG_ACCESS_TOKEN / IG_USER_ID not set yet - skipping the post (INSTAGRAM_SETUP.md)"
-            echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
+          if [ -z "$IG_ACCESS_TOKEN" ] && [ "${{ inputs.dry }}" != "true" ]; then
+            echo "::notice::IG_ACCESS_TOKEN / IG_USER_ID not set - rendering only (INSTAGRAM_SETUP.md)"
           fi
-          DAY="${{ inputs.date }}"
-          if [ -z "$DAY" ]; then
-            DAY=$(TZ=Asia/Kolkata date +%F)
-            # GitHub can start a scheduled run hours late: one that lands after midnight belongs to the evening before
-            if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Asia/Kolkata date +%-H)" -lt 7 ]; then
-              echo "::notice::a late scheduled run in the night - nothing is posted while people sleep"
-              echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
-            fi
+          if [ "${{ inputs.now }}" = "true" ] || [ -n "${{ inputs.slot }}" ]; then
+            python3 $T/tick.py --post-now "${{ inputs.date }}" "${{ inputs.slot }}"
+          else
+            python3 $T/tick.py
           fi
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" = "2026-12-06" ]; then     # owner: 6 Dec only, posted by hand 15 min apart
-            echo "::notice::$DAY is posted by hand at 15-minute gaps - scheduled slots skip it"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
-          fi
-          if [[ "$DAY" < "$POST_FROM" ]]; then
-            echo "::notice::$DAY is before $POST_FROM - not posted (owner's choice)"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
-          fi
-          [ -d content/$DAY ] || python3 $T/content.py calendar $DAY $DAY --no-docs
-          ALL=$(ls content/$DAY/*.hi.script.json 2>/dev/null | xargs -n1 basename 2>/dev/null | sed 's/\.hi\.script\.json$//' | sort)
-          ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
-          if [ -z "$ASSETS" ] && [ "${{ github.event_name }}" = "schedule" ] && [ "$DAY" != "$(TZ=Asia/Kolkata date +%F)" ]; then
-            echo "::notice::nothing left from $DAY"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
-          fi
-          SLOT="${{ inputs.slot }}"
-          if [ -z "$SLOT" ]; then                       # the day's first reel not posted yet
-            for R in $ALL; do                           # broken-NN = a reel that failed to render twice: never blocks the rest
-              N=${R:0:2}
-              echo "$ASSETS" | grep -qxE "(posted|broken)-$N.json" || { SLOT=$N; break; }
-            done
-            if [ -z "$SLOT" ]; then
-              echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "every reel of $DAY is posted"
-              if [ "${{ inputs.chain }}" = "true" ]; then           # a chained run still hands the clock to tomorrow
-                NEXT=$(TZ=Asia/Kolkata date -d "$DAY + 1 day" +%F)
-                [ "$NEXT" \< "$(TZ=Asia/Kolkata date +%F)" ] && NEXT=$(TZ=Asia/Kolkata date +%F)
-                gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 03:31" || true
-              fi
-              exit 0
-            fi
-          fi
-          echo "count=$(echo "$ALL" | grep -c .)" >> "$GITHUB_OUTPUT"
-          if { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.chain }}" = "true" ]; } && [ -z "${{ inputs.slot }}" ] \
-             && [ "$DAY" = "$(TZ=Asia/Kolkata date +%F)" ]; then                 # never before its slot time
-            AT=$(echo $POST_TIMES | cut -d' ' -f$((10#$SLOT)))
-            if [ -n "$AT" ] && [ $(date +%s) -lt $(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - 180 )) ]; then
-              echo "::notice::reel $SLOT of $DAY is due at $AT IST - not yet"; echo "skip=yes" >> "$GITHUB_OUTPUT"; exit 0
-            fi
-          fi
-          echo "day=$DAY" >> "$GITHUB_OUTPUT"; echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
-          REEL=$(echo "$ALL" | grep "^$SLOT" | head -1)
-          if echo "$ASSETS" | grep -qx "posted-$SLOT.json"; then
-            echo "skip=yes" >> "$GITHUB_OUTPUT"; echo "reel $SLOT of $DAY is already posted"; exit 0
-          fi
-          if [ -n "$REEL" ] && ! echo "$ASSETS" | grep -qx "$REEL.mp4"; then
-            # not rendered yet (its render came late or was dropped): render it now and wait for the file (max 40 min)
-            gh workflow run daily.yml -f date=$DAY -f reel=$SLOT -f if_missing=true
-            for TRY in $(seq 1 80); do
-              sleep 30
-              ASSETS=$(gh release view "reels-$DAY" --json assets -q '.assets[].name' 2>/dev/null || true)
-              echo "$ASSETS" | grep -qx "$REEL.mp4" && break
-            done
-            if ! echo "$ASSETS" | grep -qx "$REEL.mp4"; then        # 1st failure: tried again at the next slot; 2nd: skipped
-              M=renderfail; echo "$ASSETS" | grep -qx "renderfail-$SLOT.json" && M=broken
-              echo "{\"reel\": \"$REEL\"}" > $M-$SLOT.json; gh release upload "reels-$DAY" $M-$SLOT.json --clobber || true
-              echo "::error::$REEL could not be rendered ($M) - see Actions -> daily reels"; exit 1
-            fi
-          fi
-      - name: Get reel ${{ steps.pick.outputs.slot }} of ${{ steps.pick.outputs.day }}
-        if: steps.pick.outputs.skip != 'yes'
+          [ -n "$IG_ACCESS_TOKEN" ] || [ "${{ inputs.dry }}" = "true" ] || echo "skip=yes" >> "$GITHUB_OUTPUT"
+      - name: Get reel ${{ steps.pick.outputs.reel }}
+        if: steps.pick.outputs.skip != 'yes' && steps.pick.outputs.reel != ''
         id: get
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          DAY=${{ steps.pick.outputs.day }}; SLOT=${{ steps.pick.outputs.slot }}
-          [ -d content/$DAY ] || python3 $T/content.py calendar $DAY $DAY --no-docs    # captions for a day made on the fly
+          DAY=${{ steps.pick.outputs.day }}; NAME=${{ steps.pick.outputs.reel }}
+          [ -d content/$DAY ] || python3 $T/content.py calendar $DAY $DAY --no-docs
           mkdir -p reel
-          gh release download "reels-$DAY" --pattern "${SLOT}_*.mp4" -D reel || { echo "::error::reel $SLOT of $DAY is not rendered yet (daily reels job)"; exit 1; }
-          F=$(ls reel/*.mp4 | head -1); NAME=$(basename "$F" .mp4)
+          gh release download "reels-$DAY" --pattern "$NAME.mp4" -D reel
           python3 -c "import json,sys; print(json.load(open('content/$DAY/captions.json', encoding='utf-8'))['$NAME'])" > caption.txt
-          echo "file=$F" >> "$GITHUB_OUTPUT"; echo "name=$NAME" >> "$GITHUB_OUTPUT"
+          echo "file=reel/$NAME.mp4" >> "$GITHUB_OUTPUT"
           echo "url=https://github.com/${{ github.repository }}/releases/download/reels-$DAY/$NAME.mp4" >> "$GITHUB_OUTPUT"
           # the designed cover card -> a public JPEG on the release (Instagram takes JPEG covers only)
           if gh release download "reels-$DAY" --pattern "${NAME}_cover.png" -D reel 2>/dev/null; then
@@ -139,56 +71,28 @@ jobs:
             fi
           fi
       - name: Post to Instagram
-        if: steps.pick.outputs.skip != 'yes'
-        id: ig
+        if: steps.pick.outputs.skip != 'yes' && steps.pick.outputs.reel != ''
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           GH_TOKEN: ${{ github.token }}
         run: |
           DAY=${{ steps.pick.outputs.day }}; SLOT=${{ steps.pick.outputs.slot }}
-          ARGS="${{ steps.get.outputs.file }} --caption-file caption.txt --out posted-$SLOT.json"
+          ARGS="${{ steps.get.outputs.file }} --caption-file caption.txt --out posted-$SLOT.json --dedupe"
           case "$IG_ACCESS_TOKEN" in IG*) ARGS="$ARGS --video-url ${{ steps.get.outputs.url }}";; esac
           [ -n "${{ steps.get.outputs.cover }}" ] && ARGS="$ARGS --cover-url ${{ steps.get.outputs.cover }}"
           if [ "${{ inputs.dry }}" = "true" ]; then python3 $T/post_instagram.py $ARGS --dry-run; exit 0; fi
-          python3 $T/post_instagram.py $ARGS
-          gh release upload "reels-$DAY" "posted-$SLOT.json" --clobber
-          echo "posted=yes" >> "$GITHUB_OUTPUT"
-  next:                             # the day's own clock: start the next slot's post at its time (GitHub cron = backup)
-    needs: post
-    # also after a FAILED post (the reel is tried again at the next slot; the clock never stops on one bad run)
-    if: always() && needs.post.outputs.slot != '' && needs.post.outputs.skip != 'yes' && !inputs.dry && (github.event_name == 'schedule' || inputs.chain)
-    runs-on: ubuntu-24.04
-    timeout-minutes: 340
-    steps:
-      - env: {GH_TOKEN: "${{ github.token }}"}
-        run: |
-          DAY=${{ needs.post.outputs.day }}; SLOT=${{ needs.post.outputs.slot }}; COUNT=${{ needs.post.outputs.count }}
-          N=$((10#$SLOT + 1))
-          AT=$(echo $POST_TIMES | cut -d' ' -f$N)
-          if [ "$N" -gt "$COUNT" ] || [ -z "$AT" ]; then              # past the last slot
-            # sweep: a reel that failed earlier is tried again every 15 min until 23:00 India time, so the day gets all 7
-            ASSETS=$(gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' 2>/dev/null || true)
-            DONE=$(echo "$ASSETS" | grep -cE '^(posted|broken)-[0-9]+\.json$' || true)
-            if [ "$DONE" -lt "$COUNT" ] && [ "$(TZ=Asia/Kolkata date +%-H)" -lt 23 ]; then
-              echo "$DONE of $COUNT reels of $DAY done - the next one not posted yet goes in 15 min"
-              sleep 900
-              gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true; exit 0
-            fi
-            # the day is done: hand over to tomorrow's 03:31 night render
-            NEXT=$(TZ=Asia/Kolkata date -d "$DAY + 1 day" +%F)
-            [ "$NEXT" \< "$(TZ=Asia/Kolkata date +%F)" ] && NEXT=$(TZ=Asia/Kolkata date +%F)
-            gh workflow run clock.yml --repo ${{ github.repository }} -f at="$NEXT 03:31"
-            echo "reel $SLOT was the last of $DAY - clock set for $NEXT 03:31"; exit 0
+          set +e; python3 $T/post_instagram.py $ARGS; RC=$?; set -e
+          if [ $RC -eq 0 ]; then
+            gh release upload "reels-$DAY" "posted-$SLOT.json" --clobber
+            echo "posted reel $SLOT of $DAY at $(TZ=Asia/Kolkata date +%H:%M) IST"
+          elif [ $RC -eq 3 ]; then                         # the token, not the reel: tell the owner, keep the reel
+            echo "::error::Instagram refused the token - see the issue"
+            gh issue list --state open --search 'in:title "Instagram token"' --json number -q '.[].number' | grep -q . || \
+              gh issue create --title "Instagram token: renew it (posting is stopped)" --body "Instagram refused IG_ACCESS_TOKEN. Make a new long-lived token (INSTAGRAM_SETUP.md, best a Page token, which never expires) and paste it into the repo secret IG_ACCESS_TOKEN. The bot posts the day's reels by itself as soon as it works again." || true
+            exit 1
+          else                                             # counted: 2 failures = render it again, 4 = skipped
+            echo "{\"reel\": \"${{ steps.pick.outputs.reel }}\", \"run\": \"${{ github.run_id }}\"}" > postfail-$SLOT-${{ github.run_id }}.json
+            gh release upload "reels-$DAY" "postfail-$SLOT-${{ github.run_id }}.json" --clobber || true
+            exit 1
           fi
-          NN=$(printf %02d $N)
-          WAIT=$(( $(TZ=Asia/Kolkata date -d "$DAY $AT" +%s) - $(date +%s) ))
-          [ "$WAIT" -lt 900 ] && WAIT=900                  # running late: still keep 15 minutes between posts
-          if [ "$WAIT" -gt 2700 ]; then                    # render the next reel 45 min ahead, so it posts on time
-            sleep $((WAIT - 2700)); WAIT=2700
-            gh api repos/${{ github.repository }}/releases/tags/reels-$DAY --jq '.assets[].name' | grep -q "^${NN}_.*\.mp4$" \
-              || gh workflow run daily.yml --repo ${{ github.repository }} -f date=$DAY -f reel=$NN -f if_missing=true || true
-          fi
-          echo "next post (reel $NN) at $(TZ=Asia/Kolkata date -d "@$(( $(date +%s) + WAIT ))" +%H:%M) IST"
-          sleep $WAIT
-          gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f chain=true

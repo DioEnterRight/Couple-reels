@@ -24,10 +24,13 @@ from common import REPO, load, read_json, write_json  # noqa: E402
 
 
 def why(text, n=360):
-    """one line saying why a step failed: the first line that names an error, else the last line (JSON error bodies end in '}')"""
+    """one line saying why a step failed: the last line that names an error (progress lines like "gemini: 1 request"
+    are skipped), else the last line"""
     lines = [l.strip() for l in text.strip().splitlines() if l.strip()]
-    key = [l for l in lines if any(k in l for k in ("HTTP", "gemini", "Error", "error", "network", "beat "))]
-    return " ".join((key or lines or ["failed"])[0].split())[:n]
+    key = [l for l in lines if any(k in l for k in ("HTTP", "gemini", "Error", "error", "network", "beat "))
+           and not l.startswith(("gemini: 1 request", "beat ", "  "))] or \
+          [l for l in lines if any(k in l for k in ("HTTP", "Error", "error", "network", "beat "))]
+    return " ".join((key or lines or ["failed"])[-1].split())[:n]      # the last error is the one that stopped it
 
 
 def run(cmd, quiet=False, silent_fail=False):

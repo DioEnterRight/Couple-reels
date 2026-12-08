@@ -42,14 +42,19 @@ series / place tags) + viral reach tags from `hashtags_viral`, a different run o
 (`hashtags_core` is empty). `content.py captions START END` rewrites the caption files only.
 
 ## Daily, automatic
-**Runs by itself** (no Claude, no laptop, nothing to click): GitHub renders, posts and keeps its own clock - each post
-starts the next slot's post at its time, the last post of the day hands over to the `clock` workflow, which starts the
-night's 03:31 render of all 7 reels (the cron schedules are only a backup, GitHub can run them hours late). Scripts are in
-`content/` through 14 Feb 2027 and the episode library covers new reels until mid-March 2027; after that the order
-remixes reruns, so a day is never missed. Voices: Gemini TTS, else edge-tts, else the offline Kokoro model.
+**Runs by itself** (no Claude, no laptop, nothing to click). Every 10 minutes, and on the dot at each post time (`clock`),
+`post to instagram` runs `tools/tick.py`, which looks at the facts and does what is due: renders tomorrow's 7 reels from
+14:05 India time (right after Gemini's day starts), any of today's that are missing, re-voices a backup-voice reel with
+Gemini, posts the next reel when its time has come (late ones catch up 14 min apart until 23:45), skips a reel that fails
+3 renders or 4 posts so the rest still go out, checks Instagram before posting so nothing goes out twice, and opens a
+GitHub issue (an e-mail to you) only when a human is needed: the Instagram token or the Gemini credit. No run remembers
+anything, so a late, missed or failed GitHub run is simply caught up by the next one. Scripts are in
+`content/` through 14 Feb 2027 and the episode library covers new reels until mid-March 2027; Gemini writes more when the
+runway runs low, after that the order remixes reruns, so a day is never missed. Voices: Gemini TTS (Leda + Puck; a
+suspect line is re-voiced on its own, a retired model moves to the next), else edge-tts (retried), else offline Kokoro.
 To stop everything: repo variable `IG_AUTOPOST = off`. To post several in a row: Actions -> post in a row.
 
-**Actions -> daily reels** renders the day's reels + covers one at a time from 6:01 AM India time, about 3 hours before each post (Releases -> reels-<date>) and
+**Actions -> daily reels** renders reels + covers when the bot asks (tomorrow's 7 from 14:05 India time; Releases -> reels-<date>) and
 **Actions -> post to instagram** posts 7 a day between 9 AM and 8 PM (09:01, 10:46, 12:31, 14:16, 16:01,
 17:46, 19:31; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).
 Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`). Pause posting: repo variable

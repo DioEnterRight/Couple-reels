@@ -32,11 +32,12 @@
     }
   },
   "gemini": {
-    "_doc": "tools/voice_gemini.py. FINAL (owner, 7 Dec 2026): Vidhi = Leda, Abhishek = Puck - change only when the owner asks. Voices: 30 prebuilt (Zephyr Bright, Puck Upbeat, Charon Informative, Kore Firm, Fenrir Excitable, Leda Youthful, Orus Firm, Aoede Breezy, Callirrhoe Easy-going, Autonoe Bright, Enceladus Breathy, Iapetus Clear, Umbriel Easy-going, Algieba Smooth, Despina Smooth, Erinome Clear, Algenib Gravelly, Rasalgethi Informative, Laomedeia Upbeat, Achernar Soft, Alnilam Firm, Schedar Even, Gacrux Mature, Pulcherrima Forward, Achird Friendly, Zubenelgenubi Casual, Vindemiatrix Gentle, Sadachbia Lively, Sadaltager Knowledgeable, Sulafat Warm). Try others in aistudio.google.com (Generate speech) and change the names here. Older models: set model gemini-2.5-flash-preview-tts and api generate_content. mode: \"conversation\" = ONE request per reel (whole scene, two speakers; fits the free tier ~10 requests/day), cut back into lines; \"per_line\" = one request per line (paid key). per_line_fallback: if a conversation cut does not check out, retry line by line (costs ~12 requests).",
+    "_doc": "tools/voice_gemini.py. FINAL (owner, 7 Dec 2026): Vidhi = Leda, Abhishek = Puck - change only when the owner asks. Voices: 30 prebuilt (Zephyr Bright, Puck Upbeat, Charon Informative, Kore Firm, Fenrir Excitable, Leda Youthful, Orus Firm, Aoede Breezy, Callirrhoe Easy-going, Autonoe Bright, Enceladus Breathy, Iapetus Clear, Umbriel Easy-going, Algieba Smooth, Despina Smooth, Erinome Clear, Algenib Gravelly, Rasalgethi Informative, Laomedeia Upbeat, Achernar Soft, Alnilam Firm, Schedar Even, Gacrux Mature, Pulcherrima Forward, Achird Friendly, Zubenelgenubi Casual, Vindemiatrix Gentle, Sadachbia Lively, Sadaltager Knowledgeable, Sulafat Warm). Try others in aistudio.google.com (Generate speech) and change the names here. Older models: set model gemini-2.5-flash-preview-tts and api generate_content. mode: \"conversation\" = ONE request per reel (whole scene, two speakers; fits the free tier ~10 requests/day), cut back into lines; \"per_line\" = one request per line (paid key). per_line_fallback (on since 8 Dec 2026, paid key): a suspect line is re-voiced on its own, an uncuttable take line by line (billing is per second of audio, so about the same price). model_fallbacks: tried in turn when Google retires the model.",
     "model": "gemini-3.8-flash-tts",
     "api": "interactions",
     "mode": "conversation",
-    "per_line_fallback": false,
+    "per_line_fallback": true,
+    "model_fallbacks": ["gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"],
     "voices": {
       "vidhi": "Leda",
       "abhishek": "Puck",
