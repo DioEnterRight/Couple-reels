@@ -71,7 +71,7 @@ episode tags `h=rose` (speaker holds it), `oh=teddy` (listener), `give` / `give=
 
 **Festivals (24 Dec 2026 - 19 Apr 2027):** `data/episodes/f01_christmas.txt` ... `f09_april.txt` (keys `fest_*`, 51).
 `data/festivals.json` is the one place for every special day (Valentine's Week too): date, the episodes, their posting
-slots (1 = 09:01 ... 10 = 22:31; the regular order fills the other slots, so a day always posts 10 and nothing is
+slots (1 = 06:01 ... 10 = 18:01; the regular order fills the other slots, so a day always posts 10 and nothing is
 skipped), greeting + icon for the caption's first line, hashtags, music mood. Sets (variant F): `home`,
 `christmas_home`, `kite_terrace`, `holi_gali`, `party_terrace`, `eid_lane` (`art/sets/festive.py`); looks X1
 Christmas, N1 party, F1 marigold festive, R1 Republic Day white, H1 Holi colours, D1 Eid mint. Two real names are on

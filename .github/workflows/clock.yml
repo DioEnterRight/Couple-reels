@@ -1,6 +1,6 @@
 # The bot's own heartbeat (GitHub's cron can run late or not at all - 8 Dec 2026 it did not start for 30+ minutes).
-# One run lives ~5.4 h: it starts post.yml (the tick) on the dot at each post time (09:01 ... 22:31 India time, every
-# 90 min) and every 15 minutes in between, then starts the next clock run. The tick restarts it if it ever
+# One run lives ~5.4 h: it starts post.yml (the tick) on the dot at each post time (06:01 ... 18:01 India time, every
+# 80 min) and every 15 minutes in between, then starts the next clock run. The tick restarts it if it ever
 # stops, and a second copy steps aside, so there is always exactly one. The 10-minute cron in post.yml is the backup.
 name: clock
 on:
@@ -11,7 +11,7 @@ permissions:
   actions: write
   contents: read
 env:
-  POST_TIMES: "09:01 10:31 12:01 13:31 15:01 16:31 18:01 19:31 21:01 22:31"
+  POST_TIMES: "06:01 07:21 08:41 10:01 11:21 12:41 14:01 15:21 16:41 18:01"
 jobs:
   wait:
     runs-on: ubuntu-24.04

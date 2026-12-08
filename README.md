@@ -55,8 +55,8 @@ suspect line is re-voiced on its own, a retired model moves to the next), else e
 To stop everything: repo variable `IG_AUTOPOST = off`. To post several in a row: Actions -> post in a row.
 
 **Actions -> daily reels** renders reels + covers when the bot asks (tomorrow's 10 from 14:05 India time; Releases -> reels-<date>) and
-**Actions -> post to instagram** posts 10 a day between 9 AM and 10:30 PM, every 90 min (09:01, 10:31, 12:01, 13:31,
-15:01, 16:31, 18:01, 19:31, 21:01, 22:31; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).
+**Actions -> post to instagram** posts 10 a day between 6 AM and 6 PM, every 80 min (06:01, 07:21, 08:41, 10:01,
+11:21, 12:41, 14:01, 15:21, 16:41, 18:01; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).
 Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`). Pause posting: repo variable
 `IG_AUTOPOST=off`. Run either workflow by hand for any date.
 

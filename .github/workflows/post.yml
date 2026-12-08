@@ -1,7 +1,7 @@
 # The bot (owner, 8 Dec 2026: "daily 7 reels, final fix"). Every 10 minutes, and on the dot at each slot (clock.yml),
 # tools/tick.py looks at the facts and does what is due: renders today's missing reels and tomorrow's 7 (from 14:05
 # India time), re-voices a backup-voice reel with Gemini, posts the next reel once its time has come
-# (09:01 10:31 12:01 13:31 15:01 16:31 18:01 19:31 21:01 22:31 India time; late ones catch up 14 min apart until 23:45), keeps the slot
+# (06:01 07:21 08:41 10:01 11:21 12:41 14:01 15:21 16:41 18:01 India time; late ones catch up 14 min apart until 19:00), keeps the slot
 # timer and the workflows alive, and opens a GitHub issue (an e-mail to the owner) when the Instagram token or the
 # Gemini credit needs a human. No run remembers anything: a late, missed, doubled or failed run only means the next one
 # (10 minutes later) does the job. Marks live on the Release "reels-<date>" (posted-NN.json = done, never twice).
@@ -26,7 +26,7 @@ permissions:
 concurrency: {group: "instagram-tick", cancel-in-progress: false}
 env:
   T: .claude/skills/couple-reels/tools
-  POST_TIMES: "09:01 10:31 12:01 13:31 15:01 16:31 18:01 19:31 21:01 22:31"      # India time, reel 01 .. 10
+  POST_TIMES: "06:01 07:21 08:41 10:01 11:21 12:41 14:01 15:21 16:41 18:01"      # India time, reel 01 .. 10
   POST_FROM: "2026-12-06"
 jobs:
   tick:

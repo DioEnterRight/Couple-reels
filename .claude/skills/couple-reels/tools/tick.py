@@ -17,7 +17,7 @@ What it does, in this order:
                at a time (a render run still going = wait).
   2. re-voices a reel that came out with a backup voice (edge-tts / Kokoro) once with Gemini, if it is >= 75 min
                before its slot (the old file stays and posts if the new one is not ready).
-  3. posts     the day's first reel not posted yet once its slot time has come (08:45-23:45 India time, 14 min between
+  3. posts     the day's first reel not posted yet once its slot time has come (05:45-19:00 India time, 14 min between
                posts at least; late reels catch up one after the other). 2 failed posts = the reel is rendered again,
                4 = broken-NN. Before posting, post_instagram.py checks Instagram itself so a reel never goes out twice.
   4. keeps     the slot timer (clock.yml) alive and the workflows switched on.
@@ -34,8 +34,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-POST_TIMES = os.environ.get("POST_TIMES", "09:01 10:31 12:01 13:31 15:01 16:31 18:01 19:31 21:01 22:31").split()
-WINDOW = ("08:45", "23:45")          # never posts in the night; a day's leftovers after 23:45 are dropped (10 a day, not 11)
+POST_TIMES = os.environ.get("POST_TIMES", "06:01 07:21 08:41 10:01 11:21 12:41 14:01 15:21 16:41 18:01").split()
+WINDOW = ("05:45", "19:00")          # owner, 8 Dec 2026: 6 AM - 6 PM; late ones catch up until 19:00, then they are dropped
 GAP_MIN = 14                         # minutes between two posts at least
 TOMORROW_FROM = "14:05"              # tomorrow's batch: after Gemini's daily reset (00:00 Pacific = 13:30 / 12:30 IST)
 UPGRADE_LEAD_MIN = 75                # a re-voice needs ~20 min; never start one too close to the slot
