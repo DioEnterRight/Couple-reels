@@ -1,0 +1,199 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_room_pillow_fight",
+  "post_date": "2026-12-14",
+  "video_id": "2026-12-14-world_room_pillow_fight-E1",
+  "title": "Takiye ki ladai",
+  "beats": [
+    {
+      "line": "विधि, तकिये की लड़ाई! तैयार हो जाओ!",
+      "caption": "Vidhi, takiye ki ladai! Taiyaar ho jao!",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "pillow_fight",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Pillow fight",
+      "set": "bedroom",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "pillow"
+      }
+    },
+    {
+      "line": "अभिषेक! मेरे बाल ख़राब हो गए!",
+      "caption": "Abhishek! Mere baal kharab ho gaye!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "एक ज़ीरो। चैंपियन यहाँ है।",
+      "caption": "Ek zero. Champion yahan hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "चैंपियन को दिखाती हूँ!",
+      "caption": "Champion ko dikhati hoon!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "pillow_fight",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true,
+      "hold": {
+        "vidhi": "pillow"
+      }
+    },
+    {
+      "line": "रुको, रुको! तकिया फट गया! रुई हर जगह!",
+      "caption": "Ruko, ruko! Takiya phat gaya! Rui har jagah!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "अब दोनों साफ़ करेंगे। चैंपियन भी।",
+      "caption": "Ab dono saaf karenge. Champion bhi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "बचपन में पिलो फ़ाइट किसके साथ करते थे? कमेंट करो!",
+      "caption": "Bachpan mein pillow fight kiske saath karte the? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Pillow fight kiske saath?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "साफ़ कर दिया। बस एक तकिया कम हो गया।",
+      "caption": "Saaf kar diya. Bas ek takiya kam ho gaya.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "शादी की वीडियो, आपके नाम के साथ? डीएम करो, ऑर्डर!",
+      "caption": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

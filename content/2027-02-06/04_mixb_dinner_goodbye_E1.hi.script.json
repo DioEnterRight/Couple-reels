@@ -1,0 +1,193 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:mixb_dinner_goodbye",
+  "post_date": "2027-02-06",
+  "video_id": "2027-02-06-mixb_dinner_goodbye-E1",
+  "title": "Ghar chhodna",
+  "beats": [
+    {
+      "line": "विधि, घर छोड़ देता हूँ।",
+      "caption": "Vidhi, ghar chhod deta hoon.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ghar tak",
+      "set": "park",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "ढाई मिनट का रास्ता है।",
+      "caption": "Dhai minute ka raasta hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "तो ढाई मिनट और साथ।",
+      "caption": "Toh dhai minute aur saath.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तुम ढाई मिनट भी गिन रहे हो?",
+      "caption": "Tum dhai minute bhi gin rahe ho?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हर मिनट गिनता हूँ। तुम्हारे साथ वाला।",
+      "caption": "Har minute ginta hoon. Tumhare saath wala.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो धीरे चलते हैं। पाँच मिनट।",
+      "caption": "Toh dheere chalte hain. Paanch minute.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "डेट के बाद घर छोड़ने कौन जाता है? कमेंट करो!",
+      "caption": "Date ke baad ghar chhodne kaun jaata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Ghar kaun chhodta?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पाँच मिनट। गेट पे और दस।",
+      "caption": "Paanch minute. Gate pe aur das.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "शादी की वीडियो, आपके नाम के साथ? डीएम करो, ऑर्डर!",
+      "caption": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

@@ -1,0 +1,195 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:game2_prize_distribution",
+  "post_date": "2027-01-26",
+  "video_id": "2027-01-26-game2_prize_distribution-E1",
+  "title": "Inaam vitaran",
+  "beats": [
+    {
+      "line": "अभिषेक, इनाम में हमें एक प्रेशर कुकर मिला!",
+      "caption": "Abhishek, inaam mein humein ek pressure cooker mila!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Pressure cooker inaam",
+      "set": "palace_lawn",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "गेम डे में कुकर?",
+      "caption": "Game day mein cooker?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.9,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाँ। सबको किचन का सामान मिला।",
+      "caption": "Haan. Sabko kitchen ka saman mila.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "अब हमारे पास मिक्सर और कुकर दोनों हैं।",
+      "caption": "Ab humare paas mixer aur cooker dono hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "शादी का सामान पहले से आ रहा है।",
+      "caption": "Shaadi ka saman pehle se aa raha hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "यूनिवर्स भी बोल रहा है। जल्दी करो।",
+      "caption": "Universe bhi bol raha hai. Jaldi karo.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "किसी गेम में तुमने अजीब इनाम जीता? कमेंट करो!",
+      "caption": "Kisi game mein tumne ajeeb inaam jeeta? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Ajeeb inaam?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "पहली सीटी तुम्हारी चाय के लिए।",
+      "caption": "Pehli seeti tumhari chai ke liye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true,
+      "hold": {
+        "vidhi": "chai_cup"
+      }
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो चाहिए? आपके नाम के साथ! डीएम करो, ऑर्डर।",
+      "caption": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

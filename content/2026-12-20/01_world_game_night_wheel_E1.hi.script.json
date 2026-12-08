@@ -1,0 +1,199 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_game_night_wheel",
+  "post_date": "2026-12-20",
+  "video_id": "2026-12-20-world_game_night_wheel-E1",
+  "title": "Laal ya kaala",
+  "beats": [
+    {
+      "line": "विधि, वो घूमता पहिया देखो! लाल या काला?",
+      "caption": "Vidhi, wo ghoomta pahiya dekho! Laal ya kaala?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_far",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Laal ya kaala?",
+      "set": "casino_lounge",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "लाल। तुम्हारी पसंद नहीं, मेरी।",
+      "caption": "Laal. Tumhari pasand nahi, meri.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "ठीक है। लाल पे सारे खेल के चिप्स!",
+      "caption": "Theek hai. Laal pe saare khel ke chips!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true,
+      "hold": {
+        "abhishek": "chips_stack"
+      }
+    },
+    {
+      "line": "सारे? नक़ली चिप्स भी सँभाल के!",
+      "caption": "Saare? Nakli chips bhi sambhaal ke!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "लाल आया! लाल आया!",
+      "caption": "Laal aaya! Laal aaya!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "fan_cheer",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "देखा? मेरी पसंद हमेशा सही।",
+      "caption": "Dekha? Meri pasand hamesha sahi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "cheer_jump",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारी जोड़ी में लकी कौन है? कमेंट करो!",
+      "caption": "Tumhari jodi mein lucky kaun hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Lucky kaun?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
+    },
+    {
+      "line": "सही। इसलिए तो तुम्हें चुना।",
+      "caption": "Sahi. Isliye toh tumhe chuna.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "N1"
+}

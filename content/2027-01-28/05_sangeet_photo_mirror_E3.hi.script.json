@@ -1,0 +1,214 @@
+{
+  "outfit": "E3",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:sangeet_photo_mirror",
+  "post_date": "2027-01-28",
+  "video_id": "2027-01-28-sangeet_photo_mirror-E3",
+  "title": "Mirror selfie",
+  "beats": [
+    {
+      "line": "अभिषेक, कॉरिडोर के मिरर में सेल्फ़ी लेते हैं।",
+      "caption": "Abhishek, corridor ke mirror mein selfie lete hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Mirror selfie",
+      "set": "corridor",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": "phone"
+      }
+    },
+    {
+      "line": "लाइट कहाँ से आ रही है?",
+      "caption": "Light kahan se aa rahi hai?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "ऊपर से। परफेक्ट है।",
+      "caption": "Upar se. Perfect hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मेरा चेहरा क्यों नहीं दिख रहा?",
+      "caption": "Mera chehra kyun nahi dikh raha?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "क्योंकि तुम फ़ोन के पीछे हो।",
+      "caption": "Kyunki tum phone ke peeche ho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "मतलब मैं सिर्फ़ हाथ हूँ इस फ़ोटो में?",
+      "caption": "Matlab main sirf haath hoon is photo mein?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हाँ। मेरा फ़ेवरेट हाथ।",
+      "caption": "Haan. Mera favourite haath.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "मिरर सेल्फ़ी में तुम दिखते हो या सिर्फ़ फ़ोन? कमेंट करो!",
+      "caption": "Mirror selfie mein tum dikhte ho ya sirf phone? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Mirror selfie problem",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
+    },
+    {
+      "line": "दूसरी सेल्फ़ी। अब मेरा सर भी है। आधा।",
+      "caption": "Doosri selfie. Ab mera sar bhi hai. Aadha.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

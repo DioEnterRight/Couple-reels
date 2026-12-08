@@ -1,0 +1,193 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_hall_guests",
+  "post_date": "2026-12-15",
+  "video_id": "2026-12-15-world_hall_guests-E1",
+  "title": "Mehmaan aa rahe hain",
+  "beats": [
+    {
+      "line": "अभिषेक, मेहमान आ रहे हैं! हॉल साफ़ करो, जल्दी!",
+      "caption": "Abhishek, mehmaan aa rahe hain! Hall saaf karo, jaldi!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Mehmaan aa rahe hain",
+      "set": "home",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "अभी? पाँच मिनट में?",
+      "caption": "Abhi? Paanch minute mein?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "सोफ़ा पे तुम्हारे कपड़े, टेबल पे तुम्हारे चिप्स।",
+      "caption": "Sofa pe tumhare kapde, table pe tumhare chips.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "सब अलमारी में डाल दिया। डन।",
+      "caption": "Sab almari mein daal diya. Done.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "wipe_sweat",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अलमारी खुलेगी तो?",
+      "caption": "Almari khulegi toh?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तो मेहमानों को बोलेंगे, ये मॉडर्न आर्ट है।",
+      "caption": "Toh mehmaanon ko bolenge, ye modern art hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "मेहमान आने से पहले घर कैसे साफ़ करते हो? कमेंट करो!",
+      "caption": "Mehmaan aane se pehle ghar kaise saaf karte ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Paanch minute safai?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "आंटी ने अलमारी खोल दी। मॉडर्न आर्ट गिर गया।",
+      "caption": "Aunty ne almari khol di. Modern art gir gaya.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "आपके नाम के साथ ऐसी वीडियो चाहिए? हमें डीएम करो, ऑर्डर!",
+      "caption": "Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C2"
+}

@@ -1,0 +1,208 @@
+{
+  "outfit": "E4",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:din_tilak_stuck",
+  "post_date": "2027-02-01",
+  "video_id": "2027-02-01-din_tilak_stuck-E4",
+  "title": "Tilak abhi bhi",
+  "beats": [
+    {
+      "line": "अभिषेक, तुम्हारे माथे पे अभी भी तिलक है।",
+      "caption": "Abhishek, tumhare maathe pe abhi bhi tilak hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Tilak wala hero",
+      "set": "palace_gate",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "हाँ। गेट पे लगाया था।",
+      "caption": "Haan. Gate pe lagaya tha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "और अब चावल भी चिपके हैं।",
+      "caption": "Aur ab chawal bhi chipke hain.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "अच्छा है। मुझे आशीर्वाद याद रहेगा।",
+      "caption": "Achha hai. Mujhe aashirwad yaad rahega.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "ऑफ़िस में भी ऐसे जाओगे?",
+      "caption": "Office mein bhi aise jaoge?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हाँ। बॉस को लगेगा मैं बहुत धार्मिक हूँ।",
+      "caption": "Haan. Boss ko lagega main bahut dharmik hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "wink",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम धार्मिक नहीं, बस सुंदर हो।",
+      "caption": "Tum dharmik nahi, bas sundar ho.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी के बाद कौन-सी चीज़ सबसे देर तक साथ रहती है? कमेंट करो!",
+      "caption": "Shaadi ke baad kaunsi cheez sabse der tak saath rehti hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Shaadi ki yaad?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "एक चावल गिर गया। आशीर्वाद आधा हो गया।",
+      "caption": "Ek chawal gir gaya. Aashirwad aadha ho gaya.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "आपके नाम के साथ ऐसी वीडियो चाहिए? हमें डीएम करो, ऑर्डर!",
+      "caption": "Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

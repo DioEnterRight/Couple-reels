@@ -1,0 +1,230 @@
+{
+  "outfit": "E2",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:mehendi_cone",
+  "post_date": "2027-01-23",
+  "video_id": "2027-01-23-mehendi_cone-E2",
+  "title": "Mehendi ka cone",
+  "beats": [
+    {
+      "line": "विधि, मेहंदी वाले भैया का कोन ले आया।",
+      "caption": "Vidhi, mehendi wale bhaiya ka cone le aaya.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Mehendi artist Abhishek",
+      "set": "palace_lawn",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "mehendi_cone"
+      }
+    },
+    {
+      "line": "तुम मेहंदी लगाओगे?",
+      "caption": "Tum mehendi lagaoge?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाँ। कितना मुश्किल होगा?",
+      "caption": "Haan. Kitna mushkil hoga?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "ठीक है। एक फूल बनाओ।",
+      "caption": "Theek hai. Ek phool banao.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "बन गया।",
+      "caption": "Ban gaya.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "determined",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "think",
+        "vidhi": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "ये फूल है या जलेबी?",
+      "caption": "Ye phool hai ya jalebi?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "जलेबी वाला फूल। मेरा स्टाइल है।",
+      "caption": "Jalebi wala phool. Mera style hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अच्छा है। ये वाला मैं नहीं धोऊँगी।",
+      "caption": "Accha hai. Ye wala main nahi dhoungi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "किसी ने तुम्हें मेहंदी लगाई है कभी? कमेंट करो!",
+      "caption": "Kisi ne tumhe mehendi lagayi hai kabhi? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Mehendi artist kaun?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
+    },
+    {
+      "line": "भैया ने पूछा, नया आर्टिस्ट कहाँ से लाए।",
+      "caption": "Bhaiya ne pucha, naya artist kahan se laaye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो चाहिए? आपके नाम के साथ! डीएम करो, ऑर्डर।",
+      "caption": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

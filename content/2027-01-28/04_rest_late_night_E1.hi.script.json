@@ -1,0 +1,215 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:rest_late_night",
+  "post_date": "2027-01-28",
+  "video_id": "2027-01-28-rest_late_night-E1",
+  "title": "Raat ka khana",
+  "beats": [
+    {
+      "line": "अभिषेक, रेस्टोरेंट बंद होने वाला है।",
+      "caption": "Abhishek, restaurant band hone wala hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Last order",
+      "set": "restaurant",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "बस एक और चाय।",
+      "caption": "Bas ek aur chai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in",
+      "hold": {
+        "abhishek": "chai_cup"
+      }
+    },
+    {
+      "line": "वेटर ने दो बार देखा।",
+      "caption": "Waiter ne do baar dekha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तीसरी बार देखेगा तो चलेंगे।",
+      "caption": "Teesri baar dekhega toh chalenge.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "उन्होंने लाइट बंद कर दी।",
+      "caption": "Unhone light band kar di.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अँधेरे में भी तुम चमक रही हो।",
+      "caption": "Andhere mein bhi tum chamak rahi ho.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.9,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "चलो। वेटर का भी घर है।",
+      "caption": "Chalo. Waiter ka bhi ghar hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "facepalm",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "डेट पे सबसे लेट तक कहाँ बैठे हो? कमेंट करो!",
+      "caption": "Date pe sabse late tak kahan baithe ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Last order tak?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "वेटर ने चाय पैक कर दी। घर के लिए।",
+      "caption": "Waiter ne chai pack kar di. Ghar ke liye.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C2"
+}

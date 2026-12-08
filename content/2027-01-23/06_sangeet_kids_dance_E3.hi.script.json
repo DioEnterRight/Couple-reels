@@ -1,0 +1,230 @@
+{
+  "outfit": "E3",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:sangeet_kids_dance",
+  "post_date": "2027-01-23",
+  "video_id": "2027-01-23-sangeet_kids_dance-E3",
+  "title": "Bacchon ka dance",
+  "beats": [
+    {
+      "line": "अभिषेक, बच्चे हमसे अच्छा नाच रहे हैं।",
+      "caption": "Abhishek, bacche humse accha naach rahe hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Bacche vs Abhishek",
+      "set": "banquet_hall",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "उनकी बॉडी में बैटरी है।",
+      "caption": "Unki body mein battery hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "और तुम्हारी में?",
+      "caption": "Aur tumhari mein?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मेरी बैटरी दो गुलाब जामुन पे चलती है।",
+      "caption": "Meri battery do gulab jamun pe chalti hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "pout",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld",
+      "hold": {
+        "abhishek": "gulab_jamun_bowl"
+      }
+    },
+    {
+      "line": "तो कितने खा लिए?",
+      "caption": "Toh kitne kha liye?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "अभी तक सिर्फ़ चार।",
+      "caption": "Abhi tak sirf char.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "proud"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "फिर भी स्लो हो।",
+      "caption": "Phir bhi slow ho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "facepalm",
+        "abhishek": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "क्योंकि तुम्हें देख के रुक जाता हूँ।",
+      "caption": "Kyunki tumhe dekh ke ruk jaata hoon.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी में बच्चे ज़्यादा नाचते हैं या बड़े? कमेंट करो!",
+      "caption": "Shaadi mein bacche zyada naachte hain ya bade? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Bacche ya bade?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0,
+      "hold": {
+        "abhishek": null
+      }
+    },
+    {
+      "line": "पाँचवाँ गुलाब जामुन। फुल चार्ज।",
+      "caption": "Paanchwa gulab jamun. Full charge.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shoulder_shimmy",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "आपके नाम के साथ ऐसी वीडियो चाहिए? हमें डीएम करो, ऑर्डर!",
+      "caption": "Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

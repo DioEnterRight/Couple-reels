@@ -1,0 +1,215 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:cin_hand_hold",
+  "post_date": "2027-01-27",
+  "video_id": "2027-01-27-cin_hand_hold-E1",
+  "title": "Haath pakadna",
+  "beats": [
+    {
+      "line": "विधि, मूवी में तुम्हारा हाथ पकड़ूँ?",
+      "caption": "Vidhi, movie mein tumhara haath pakdu?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Haath pakdu?",
+      "set": "cinema",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "पूछ क्यों रहे हो?",
+      "caption": "Pooch kyun rahe ho?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "क्योंकि तुम्हारे हाथ में पॉपकॉर्न है।",
+      "caption": "Kyunki tumhare haath mein popcorn hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "hold": {
+        "abhishek": "popcorn_tub"
+      }
+    },
+    {
+      "line": "तो?",
+      "caption": "Toh?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो पहले पॉपकॉर्न ख़त्म करना पड़ेगा।",
+      "caption": "Toh pehle popcorn khatam karna padega.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "या पॉपकॉर्न तुम पकड़ो, हाथ मैं।",
+      "caption": "Ya popcorn tum pakdo, haath main.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "दोनों पकड़ लेता हूँ।",
+      "caption": "Dono pakad leta hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "मूवी में हाथ पकड़ते हो? कमेंट करो!",
+      "caption": "Movie mein haath pakadte ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Haath pakadte ho?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अब पॉपकॉर्न भी मेरा, हाथ भी।",
+      "caption": "Ab popcorn bhi mera, haath bhi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो चाहिए? आपके नाम के साथ! डीएम करो, ऑर्डर।",
+      "caption": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C1"
+}

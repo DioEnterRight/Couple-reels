@@ -1,0 +1,212 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:cin_exit_rush",
+  "post_date": "2027-01-29",
+  "video_id": "2027-01-29-cin_exit_rush-E1",
+  "title": "Bahar nikalne ki jaldi",
+  "beats": [
+    {
+      "line": "अभिषेक, क्रेडिट्स शुरू होते ही सब भाग रहे हैं।",
+      "caption": "Abhishek, credits shuru hote hi sab bhaag rahe hain.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Credits pe bhagdad",
+      "set": "cinema",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "हम भी चलें?",
+      "caption": "Hum bhi chalein?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "रुको। क्रेडिट्स के बाद सीन होता है।",
+      "caption": "Ruko. Credits ke baad scene hota hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "सच में?",
+      "caption": "Sach mein?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "हाँ। असली फ़ैन वही देखते हैं।",
+      "caption": "Haan. Asli fan wahi dekhte hain.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "दस मिनट हो गए। सीन कहाँ है?",
+      "caption": "Das minute ho gaye. Scene kahan hai?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "शायद इस मूवी में नहीं था। पर तुम्हारे साथ दस मिनट और मिल गए।",
+      "caption": "Shayad is movie mein nahi tha. Par tumhare saath das minute aur mil gaye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 6.0,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम क्रेडिट्स के बाद तक रुकते हो? कमेंट करो!",
+      "caption": "Tum credits ke baad tak rukte ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Credits tak?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "सफ़ाई वाले भैया ने हमें बाहर भेजा।",
+      "caption": "Safai wale bhaiya ne humein bahar bheja.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "आपके नाम के साथ ऐसी वीडियो चाहिए? हमें डीएम करो, ऑर्डर!",
+      "caption": "Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C1"
+}

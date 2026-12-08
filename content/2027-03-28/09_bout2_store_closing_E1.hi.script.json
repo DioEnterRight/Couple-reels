@@ -1,0 +1,212 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:bout2_store_closing",
+  "post_date": "2027-03-28",
+  "video_id": "2027-03-28-bout2_store_closing-E1",
+  "title": "Dukaan band",
+  "beats": [
+    {
+      "line": "अभिषेक, दुकान बंद हो रही है! पाँच मिनट!",
+      "caption": "Abhishek, dukaan band ho rahi hai! Paanch minute!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Paanch minute bache",
+      "set": "boutique",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "तो जल्दी चुनो।",
+      "caption": "Toh jaldi chuno.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैं कन्फ़्यूज़ हूँ।",
+      "caption": "Main confuse hoon.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मैं टाइम कीपर हूँ। चार मिनट।",
+      "caption": "Main time keeper hoon. Chaar minute.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम प्रेशर दे रहे हो!",
+      "caption": "Tum pressure de rahe ho!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तीन मिनट। दोनों ले लो। मैं पे करता हूँ।",
+      "caption": "Teen minute. Dono le lo. Main pay karta hoon.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "अब प्रेशर अच्छा लग रहा है।",
+      "caption": "Ab pressure achha lag raha hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "दुकान बंद होने से पहले क्या ख़रीदा? कमेंट करो!",
+      "caption": "Dukaan band hone se pehle kya kharida? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Last minute shopping?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "एक मिनट बचा। भैया ने चाय भी दी।",
+      "caption": "Ek minute bacha. Bhaiya ne chai bhi di.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true,
+      "hold": {
+        "abhishek": "chai_cup"
+      }
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो चाहिए? आपके नाम के साथ! डीएम करो, ऑर्डर।",
+      "caption": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

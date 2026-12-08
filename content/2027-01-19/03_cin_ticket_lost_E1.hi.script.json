@@ -1,0 +1,215 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:cin_ticket_lost",
+  "post_date": "2027-01-19",
+  "video_id": "2027-01-19-cin_ticket_lost-E1",
+  "title": "Ticket kahan hai?",
+  "beats": [
+    {
+      "line": "विधि, टिकट कहाँ है?",
+      "caption": "Vidhi, ticket kahan hai?",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Ticket gaayab",
+      "set": "cinema",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "movie_tickets"
+      }
+    },
+    {
+      "line": "तुम्हारे फ़ोन में।",
+      "caption": "Tumhare phone mein.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "फ़ोन की बैटरी ख़त्म।",
+      "caption": "Phone ki battery khatam.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "अभिषेक!",
+      "caption": "Abhishek!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "मुझे पता है। मैं चार्ज करना भूल गया।",
+      "caption": "Mujhe pata hai. Main charge karna bhool gaya.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "स्क्रीनशॉट मेरे फ़ोन में है।",
+      "caption": "Screenshot mere phone mein hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "इसीलिए तो तुम मेरी बैकअप हो। हमेशा।",
+      "caption": "Isiliye toh tum meri backup ho. Hamesha.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारी जोड़ी में बैकअप कौन है? कमेंट करो!",
+      "caption": "Tumhari jodi mein backup kaun hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "sway"
+      },
+      "card": "cta",
+      "card_text": "Backup kaun?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "बैकअप को पॉपकॉर्न भी चाहिए। बड़ा वाला।",
+      "caption": "Backup ko popcorn bhi chahiye. Bada wala.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "wink",
+        "abhishek": "proud"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "शादी की वीडियो, आपके नाम के साथ? डीएम करो, ऑर्डर!",
+      "caption": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "sway",
+    "abhishek": "couple_sway"
+  },
+  "look": "C2"
+}

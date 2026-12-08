@@ -1,0 +1,209 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:mixb_mall_escalator",
+  "post_date": "2027-01-18",
+  "video_id": "2027-01-18-mixb_mall_escalator-E1",
+  "title": "Escalator",
+  "beats": [
+    {
+      "line": "अभिषेक, एस्केलेटर पे मैं सीधे खड़ी रहती हूँ।",
+      "caption": "Abhishek, escalator pe main seedhe khadi rehti hoon.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Escalator style",
+      "set": "boutique",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "मैं चढ़ के जाता हूँ।",
+      "caption": "Main chadh ke jaata hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.9,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "क्यों?",
+      "caption": "Kyun?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "जल्दी पहुँचने के लिए।",
+      "caption": "Jaldi pahuchne ke liye.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "और ऊपर जाके?",
+      "caption": "Aur upar jaake?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम्हारा इंतज़ार करता हूँ।",
+      "caption": "Tumhara intezaar karta hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "तो साथ खड़े रहो। जल्दी क्या है?",
+      "caption": "Toh saath khade raho. Jaldi kya hai?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "एस्केलेटर पे तुम चढ़ते हो या खड़े रहते हो? कमेंट करो!",
+      "caption": "Escalator pe tum chadhte ho ya khade rehte ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Escalator pe?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "साथ खड़े। नीचे वापस चले गए। ग़लत साइड।",
+      "caption": "Saath khade. Neeche wapas chale gaye. Galat side.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

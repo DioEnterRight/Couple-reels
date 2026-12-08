@@ -1,0 +1,224 @@
+{
+  "outfit": "E3",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:sangeet_tired_feet",
+  "post_date": "2027-01-19",
+  "video_id": "2027-01-19-sangeet_tired_feet-E3",
+  "title": "Pair thak gaye",
+  "beats": [
+    {
+      "line": "अभिषेक, मेरे पैर अब बिल्कुल नहीं चल रहे।",
+      "caption": "Abhishek, mere pair ab bilkul nahi chal rahe.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Pair ne strike kar di",
+      "set": "banquet_hall",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "मैं मसाज कर दूँ?",
+      "caption": "Main massage kar doon?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.9,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "यहाँ? सब देख रहे हैं।",
+      "caption": "Yahan? Sab dekh rahe hain.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.4,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तो घर पे।",
+      "caption": "Toh ghar pe.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "घर दूर है।",
+      "caption": "Ghar door hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो मैं तुम्हें घर तक उठाके ले जाता हूँ।",
+      "caption": "Toh main tumhe ghar tak uthake le jaata hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम? तुम्हारे पैर भी थके हैं।",
+      "caption": "Tum? Tumhare pair bhi thake hain.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "पर तुम्हारे लिए मेरे पैर के पास एक्स्ट्रा एनर्जी है।",
+      "caption": "Par tumhare liye mere pair ke paas extra energy hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.0,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी के बाद पैर की हालत क्या होती है? कमेंट करो!",
+      "caption": "Shaadi ke baad pair ki halat kya hoti hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Pair ki halat?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "दो क़दम चला। अब मुझे उठा लो।",
+      "caption": "Do kadam chala. Ab mujhe utha lo.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

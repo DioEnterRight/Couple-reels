@@ -1,0 +1,196 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_trek_view",
+  "post_date": "2026-12-13",
+  "video_id": "2026-12-13-world_trek_view-E1",
+  "title": "Badalon se upar",
+  "beats": [
+    {
+      "line": "अभिषेक, देखो। बदल हमसे नीचे हैं!",
+      "caption": "Abhishek, dekho. Badal humse neeche hain!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "vidhi": "excited",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_far",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Badalon se upar",
+      "set": "mountain_trail",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "वाह। इतना सुंदर नज़ारा पहले कभी नहीं देखा।",
+      "caption": "Wah. Itna sundar nazara pehle kabhi nahi dekha.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.3,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "love"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "कहा था ना? मेहनत का फल।",
+      "caption": "Kaha tha na? Mehnat ka phal.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "फल कहाँ है? भूख लगी है।",
+      "caption": "Phal kahan hai? Bhookh lagi hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "बैग में नूडल्स हैं। पानी गरम करो।",
+      "caption": "Bag mein noodles hain. Paani garam karo.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true,
+      "hold": {
+        "vidhi": "backpack"
+      }
+    },
+    {
+      "line": "बदल, पहाड़, नूडल्स और तुम। बस और क्या चाहिए।",
+      "caption": "Badal, pahaad, noodles aur tum. Bas aur kya chahiye.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारा सबसे सुंदर पहाड़ वाला नज़ारा कौन-सा था? कमेंट करो!",
+      "caption": "Tumhara sabse sundar pahaad wala nazara kaunsa tha? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Pahaad ka nazara?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "एक चीज़। स्टोव नीचे भूल आए।",
+      "caption": "Ek cheez. Stove neeche bhool aaye.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "आपके नाम के साथ ऐसी वीडियो चाहिए? हमें डीएम करो, ऑर्डर!",
+      "caption": "Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "W1"
+}

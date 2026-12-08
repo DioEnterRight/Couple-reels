@@ -1,0 +1,224 @@
+{
+  "outfit": "E2",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:mehendi_lehenga_heavy",
+  "post_date": "2027-01-21",
+  "video_id": "2027-01-21-mehendi_lehenga_heavy-E2",
+  "title": "Lehenga kitna bhaari?",
+  "beats": [
+    {
+      "line": "अभिषेक, ये लहंगा बहुत भारी है।",
+      "caption": "Abhishek, ye lehenga bahut bhaari hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "playful",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Lehenga ka weight",
+      "set": "palace_gate",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "कितना?",
+      "caption": "Kitna?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "पता नहीं। पर चलना मुश्किल है।",
+      "caption": "Pata nahi. Par chalna mushkil hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मैं उठा लूँ?",
+      "caption": "Main utha loon?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 1.8,
+      "expr": {
+        "abhishek": "teasing",
+        "vidhi": "pout"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "मुझे?",
+      "caption": "Mujhe?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "नहीं। लहंगा। तुम तो हल्की हो।",
+      "caption": "Nahi. Lehenga. Tum toh halki ho.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो मुझे कौन उठाएगा?",
+      "caption": "Toh mujhe kaun uthayega?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.3,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "facepalm",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "मैं। ज़िंदगी भर। लहंगा के साथ।",
+      "caption": "Main. Zindagi bhar. Lehenga ke saath.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "शादी का सबसे भारी आउटफ़िट कौन-सा पहना है? कमेंट करो!",
+      "caption": "Shaadi ka sabse bhaari outfit kaunsa pehna hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Sabse bhaari outfit?",
+      "move": "pull_out",
+      "fx": [
+        "confetti"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "जिम जाना पड़ेगा अब।",
+      "caption": "Gym jaana padega ab.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "शादी की वीडियो, आपके नाम के साथ? डीएम करो, ऑर्डर!",
+      "caption": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "confetti"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

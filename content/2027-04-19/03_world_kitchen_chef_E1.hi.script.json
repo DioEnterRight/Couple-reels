@@ -1,0 +1,196 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_kitchen_chef",
+  "post_date": "2027-04-19",
+  "video_id": "2027-04-19-world_kitchen_chef-E1",
+  "title": "Chef Abhishek",
+  "beats": [
+    {
+      "line": "विधि, आज खाना मैं बनाऊँगा। दाल चावल।",
+      "caption": "Vidhi, aaj khana main banaunga. Dal chawal.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "stir_cook",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Chef Abhishek",
+      "set": "kitchen",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "ladle"
+      }
+    },
+    {
+      "line": "तुम? किचन में? गैस जलाना आता है?",
+      "caption": "Tum? Kitchen mein? Gas jalana aata hai?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "वीडियो देख के सीखा है। बस नमक कितना, ये नहीं पता।",
+      "caption": "Video dekh ke seekha hai. Bas namak kitna, ye nahi pata.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.8,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तो चख के देखो।",
+      "caption": "Toh chakh ke dekho.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "म्म्म। थोड़ा ज़्यादा। बहुत ज़्यादा।",
+      "caption": "Mmm. Thoda zyada. Bahut zyada.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "taste",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "पानी डालो। दाल बच जाएगी। तुम भी।",
+      "caption": "Paani daalo. Dal bach jaayegi. Tum bhi.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारे घर में खाना कौन बनाता है? कमेंट करो!",
+      "caption": "Tumhare ghar mein khana kaun banata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Khana kaun banata?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "दाल बच गई। अब सूप है। नया डिश।",
+      "caption": "Dal bach gayi. Ab soup hai. Naya dish.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "शादी की वीडियो, आपके नाम के साथ? डीएम करो, ऑर्डर!",
+      "caption": "Shaadi ki video, aapke naam ke saath? DM karo, ORDER!",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 5.1,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C1"
+}

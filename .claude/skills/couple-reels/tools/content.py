@@ -31,8 +31,11 @@ import hinglish  # noqa: E402
 START = dt.date(2026, 12, 4)
 # reels a day, from a date on. A change never skips or repeats an episode: the posting order runs on from where the
 # day before stopped. Post times (India): .github/workflows/post.yml.
-PER_DAY = [(START, 2), (dt.date(2026, 12, 6), 7)]
-POST_TIMES = "09:01, 10:46, 12:31, 14:16, 16:01, 17:46 and 19:31"
+PER_DAY = [(START, 2), (dt.date(2026, 12, 6), 7), (dt.date(2026, 12, 9), 10)]      # owner, 8 Dec 2026: 10 a day
+POST_TIMES = "09:01, 10:31, 12:01, 13:31, 15:01, 16:31, 18:01, 19:31, 21:01 and 22:31"
+# reels of the order posted on top of a day's plan (owner, 8 Dec 2026: the 7 rendered for 9 Dec went out that evening,
+# 5 min apart - their release is now "early-2026-12-09"). The order goes on after them: nothing repeats, nothing is skipped.
+EARLY = {dt.date(2026, 12, 8): 7}
 
 AK = re.compile(r"[अ-औक-हक़-य़]")
 PAUSE = re.compile(r"[,।?!…:]")
@@ -807,7 +810,13 @@ def day_start(day):
         d1 = min(PER_DAY[j + 1][0] if j + 1 < len(PER_DAY) else day, day)
         if d1 > d0:
             i += (d1 - d0).days * k - sum(k - regular_used(d) for d in SPECIAL if d0 <= d < d1)
-    return i
+    return i + sum(n for d, n in EARLY.items() if d < day)
+
+
+def early_keys(day):
+    """the order's episodes posted early on that day (EARLY), after its own plan"""
+    i = day_start(day) + regular_used(day)
+    return [ORDER[(i + n) % len(ORDER)] for n in range(EARLY.get(day, 0))]
 
 
 def plan_day(day, per_day=None):
@@ -911,7 +920,7 @@ def write_library_book(root):
     by_key = {e["key"]: e for e in episodes.load_all()}
     days, d = [], START                              # the posting day of each regular episode
     while len(days) < len(ORDER):
-        days += [d] * regular_used(d)
+        days += [d] * (regular_used(d) + EARLY.get(d, 0))
         d += dt.timedelta(days=1)
     d0, n = PER_DAY[-1]
     with open(os.path.join(root, "LIBRARY.md"), "w", encoding="utf-8") as f:

@@ -1,0 +1,224 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:game_dumb_charades",
+  "post_date": "2026-12-28",
+  "video_id": "2026-12-28-game_dumb_charades-E1",
+  "title": "Dumb charades",
+  "beats": [
+    {
+      "line": "विधि, डम्ब शरेड्स में मुझे ये मूवी समझाओ।",
+      "caption": "Vidhi, dumb charades mein mujhe ye movie samjhao.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 4.1,
+      "expr": {
+        "abhishek": "playful",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Dumb charades",
+      "set": "palace_courtyard",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "तीन वर्ड्स। पहला वर्ड।",
+      "caption": "Teen words. Pehla word.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.9,
+      "expr": {
+        "vidhi": "determined",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "think",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाथ घुमा रही हो? गाड़ी?",
+      "caption": "Haath ghuma rahi ho? Gaadi?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "smile",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "नहीं! ये प्यार है।",
+      "caption": "Nahi! Ye pyaar hai.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.1,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "handheld"
+    },
+    {
+      "line": "प्यार के लिए स्टीयरिंग घुमाते हैं?",
+      "caption": "Pyaar ke liye steering ghumaate hain?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "drift"
+    },
+    {
+      "line": "ये दिल है, स्टीयरिंग नहीं।",
+      "caption": "Ye dil hai, steering nahi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "pout"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तुम्हारा दिल गोल है क्या?",
+      "caption": "Tumhara dil gol hai kya?",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "shrug",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "हाँ। और उसमें तुम घूमते रहते हो।",
+      "caption": "Haan. Aur usme tum ghoomte rehte ho.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "डम्ब शरेड्स में सबसे मुश्किल मूवी कौन-सी थी? कमेंट करो!",
+      "caption": "Dumb charades mein sabse mushkil movie kaunsi thi? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Mushkil movie?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "टाइम ख़त्म। मूवी का नाम अभी भी नहीं पता।",
+      "caption": "Time khatam. Movie ka naam abhi bhi nahi pata.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो चाहिए? आपके नाम के साथ! डीएम करो, ऑर्डर।",
+      "caption": "Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 6.5,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "point_cam",
+        "abhishek": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

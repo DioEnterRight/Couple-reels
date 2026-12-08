@@ -1,0 +1,192 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_mandir_wish",
+  "post_date": "2026-12-19",
+  "video_id": "2026-12-19-world_mandir_wish-E1",
+  "title": "Kya maanga",
+  "beats": [
+    {
+      "line": "अभिषेक, तुमने बप्पा से क्या माँगा?",
+      "caption": "Abhishek, tumne Bappa se kya maanga?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "surprised",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "pray",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Kya maanga?",
+      "set": "prayer_room",
+      "move": "slow_push",
+      "min_s": 2.6
+    },
+    {
+      "line": "बताने से पूरा नहीं होता।",
+      "caption": "Batane se poora nahi hota.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "थोड़ा सा बता दो। एक शब्द।",
+      "caption": "Thoda sa bata do. Ek shabd.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.8,
+      "expr": {
+        "vidhi": "pout",
+        "abhishek": "teasing"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "एक शब्द? तुम।",
+      "caption": "Ek shabd? Tum.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.1,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "react": true
+    },
+    {
+      "line": "और क्या माँगा?",
+      "caption": "Aur kya maanga?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 1.8,
+      "expr": {
+        "vidhi": "shy",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "react": true
+    },
+    {
+      "line": "की तुम हमेशा ऐसे ही मुस्कुराती रहो।",
+      "caption": "Ki tum hamesha aise hi muskurati raho.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "namaste",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "भगवान से तुम सबसे पहले क्या माँगते हो? कमेंट करो!",
+      "caption": "Bhagwan se tum sabse pehle kya maangte ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.9,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "card": "cta",
+      "card_text": "Sabse pehle kya maanga?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0,
+      "motion": {
+        "vidhi": "namaste",
+        "abhishek": "namaste"
+      }
+    },
+    {
+      "line": "मैंने भी वही माँगा। तुम्हारे लिए।",
+      "caption": "Maine bhi wahi maanga. Tumhare liye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "pray",
+        "abhishek": "namaste"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी कहानी भी ऐसी वीडियो में, आपके नाम के साथ। डीएम करो।",
+      "caption": "Apni kahani bhi aisi video mein, aapke naam ke saath. DM karo.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 5.4,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "namaste",
+        "abhishek": "namaste"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "namaste",
+    "abhishek": "namaste"
+  },
+  "look": "F1",
+  "music_mood": "devotional"
+}

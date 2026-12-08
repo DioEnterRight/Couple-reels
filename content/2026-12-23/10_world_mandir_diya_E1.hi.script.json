@@ -1,0 +1,178 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_mandir_diya",
+  "post_date": "2026-12-23",
+  "video_id": "2026-12-23-world_mandir_diya-E1",
+  "title": "Diya jalao",
+  "beats": [
+    {
+      "line": "विधि, आज दिया मैं जलाऊँगा। मेरी बारी।",
+      "caption": "Vidhi, aaj diya main jalaunga. Meri baari.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "card": "hook",
+      "card_text": "Diya jalao",
+      "set": "prayer_room",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "abhishek": "diya"
+      }
+    },
+    {
+      "line": "ध्यान से। हवा तेज़ है, खिड़की बंद करो।",
+      "caption": "Dhyaan se. Hawa tez hai, khidki band karo.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "smile",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हो गया। देखो, कितनी प्यारी रोशनी है।",
+      "caption": "Ho gaya. Dekho, kitni pyaari roshni hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "react": true
+    },
+    {
+      "line": "घर में दिया जलता है तो मन भी शांत हो जाता है।",
+      "caption": "Ghar mein diya jalta hai toh mann bhi shaant ho jaata hai.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "और तुम साथ हो तो दिल भी।",
+      "caption": "Aur tum saath ho toh dil bhi.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.6,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "तुम्हारे घर में रोज़ दिया कौन जलाता है? कमेंट करो!",
+      "caption": "Tumhare ghar mein roz diya kaun jalata hai? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.6,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "card": "cta",
+      "card_text": "Roz diya kaun?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0,
+      "motion": {
+        "vidhi": "namaste",
+        "abhishek": "namaste"
+      }
+    },
+    {
+      "line": "रोज़ शाम को। हम दोनों। पक्का?",
+      "caption": "Roz shaam ko. Hum dono. Pakka?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "namaste",
+        "abhishek": "namaste"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "आपके प्यार की कहानी, आपके नाम के साथ। डीएम करो।",
+      "caption": "Aapke pyaar ki kahani, aapke naam ke saath. DM karo.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "namaste",
+        "vidhi": "namaste"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "namaste",
+    "abhishek": "namaste"
+  },
+  "look": "C2",
+  "music_mood": "devotional"
+}

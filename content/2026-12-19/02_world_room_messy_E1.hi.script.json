@@ -1,0 +1,199 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_room_messy",
+  "post_date": "2026-12-19",
+  "video_id": "2026-12-19-world_room_messy-E1",
+  "title": "Kamra dekho",
+  "beats": [
+    {
+      "line": "अभिषेक, ये तुम्हारा कमरा है या कबाड़ी की दुकान?",
+      "caption": "Abhishek, ye tumhara kamra hai ya kabaadi ki dukaan?",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.4,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Kamra dekho",
+      "set": "bedroom",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "ये ऑर्गनाइज़्ड मेस है। मुझे सब पता है कहाँ है।",
+      "caption": "Ye organised mess hai. Mujhe sab pata hai kahan hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.4,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "surprised"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "अच्छा? तो मेरा गिफ़्ट कहाँ है? जो पिछले महीने दिया था।",
+      "caption": "Achha? Toh mera gift kahan hai? Jo pichhle mahine diya tha.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true,
+      "hold": {
+        "vidhi": "gift_box"
+      }
+    },
+    {
+      "line": "वो… सँभाल के रखा है। कहीं।",
+      "caption": "Wo... sambhaal ke rakha hai. Kahin.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "shy"
+      },
+      "motion": {
+        "abhishek": "facepalm",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "तकिये के नीचे है। मैंने देख लिया।",
+      "caption": "Takiye ke neeche hai. Maine dekh liya.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.1,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "love"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "देखा? सबसे सेफ़ जगह। सपनों के पास।",
+      "caption": "Dekha? Sabse safe jagah. Sapnon ke paas.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "hearts"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम्हारा कमरा ऑर्गनाइज़्ड है या ऑर्गनाइज़्ड मेस? कमेंट करो!",
+      "caption": "Tumhara kamra organised hai ya organised mess? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 6.0,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Kamra kaisa hai?",
+      "move": "pull_out",
+      "fx": [
+        "hearts"
+      ],
+      "min_s": 3.0,
+      "hold": {
+        "vidhi": null
+      }
+    },
+    {
+      "line": "लाइन से कमरा साफ़ नहीं होगा। झाड़ू उठाओ।",
+      "caption": "Line se kamra saaf nahi hoga. Jhaadu uthao.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.9,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "hearts"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  },
+  "look": "C2"
+}

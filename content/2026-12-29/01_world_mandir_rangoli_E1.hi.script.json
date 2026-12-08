@@ -1,0 +1,192 @@
+{
+  "outfit": "E1",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "bfgf:world_mandir_rangoli",
+  "post_date": "2026-12-29",
+  "video_id": "2026-12-29-world_mandir_rangoli-E1",
+  "title": "Phoolon ki rangoli",
+  "beats": [
+    {
+      "line": "अभिषेक, मंदिर के सामने रंगोली बनाते हैं। फूलों वाली।",
+      "caption": "Abhishek, mandir ke saamne rangoli banate hain. Phoolon wali.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Phoolon ki rangoli",
+      "set": "prayer_room",
+      "move": "slow_push",
+      "min_s": 2.6
+    },
+    {
+      "line": "मैं गेंदे के फूल लाता हूँ।",
+      "caption": "Main gende ke phool laata hoon.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.3,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "मैं डिज़ाइन बनाती हूँ। तुम रंग भरो।",
+      "caption": "Main design banati hoon. Tum rang bharo.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 3.4,
+      "expr": {
+        "vidhi": "proud",
+        "abhishek": "smile"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push"
+    },
+    {
+      "line": "मेरा रंग लाइन के बाहर चला गया।",
+      "caption": "Mera rang line ke bahar chala gaya.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "shy",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "react": true
+    },
+    {
+      "line": "कोई बात नहीं। बप्पा को प्यार दिखता है, लाइन नहीं।",
+      "caption": "Koi baat nahi. Bappa ko pyaar dikhta hai, line nahi.",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 4.8,
+      "expr": {
+        "vidhi": "love",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "move": "slow_push",
+      "react": true
+    },
+    {
+      "line": "तो ये रंगोली सबसे प्यारी है।",
+      "caption": "Toh ye rangoli sabse pyaari hai.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "love",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "namaste",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "soft",
+      "min_s": 2.6
+    },
+    {
+      "line": "तुम रंगोली में डिज़ाइन बनाते हो या रंग भरते हो? कमेंट करो!",
+      "caption": "Tum rangoli mein design banate ho ya rang bharte ho? Comment karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 5.3,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "card": "cta",
+      "card_text": "Rangoli mein kya karte ho?",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0,
+      "motion": {
+        "vidhi": "namaste",
+        "abhishek": "namaste"
+      }
+    },
+    {
+      "line": "अगली बार लाइन के अंदर। प्रॉमिस।",
+      "caption": "Agli baar line ke andar. Promise.",
+      "speaker": "abhishek",
+      "shot": "two_shot",
+      "seconds": 3.6,
+      "expr": {
+        "abhishek": "proud",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "slow_push",
+      "button": true
+    },
+    {
+      "line": "आपके प्यार की कहानी, आपके नाम के साथ। डीएम करो।",
+      "caption": "Aapke pyaar ki kahani, aapke naam ke saath. DM karo.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 4.9,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "namaste",
+        "vidhi": "namaste"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "namaste",
+    "abhishek": "namaste"
+  },
+  "look": "F1",
+  "music_mood": "devotional"
+}

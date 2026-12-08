@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""The bot's brain: 7 reels posted every day, whatever GitHub does (owner, 8 Dec 2026: "daily 7 reels, final fix").
+"""The bot's brain: 10 reels posted every day, whatever GitHub does (owner, 8 Dec 2026: "daily 7 reels, final fix";
+the same evening: "daily 10 reels now").
 
 post.yml runs this every 10 minutes (GitHub cron) and clock.yml runs it again at each slot time (on the dot). Every run
 looks at the facts (the Release "reels-<date>" of today and tomorrow, the render runs still going) and does whatever
@@ -10,7 +11,7 @@ next one (10 minutes later) simply sees the same facts and finishes the job.
   python3 tools/tick.py --dry         # decide only
 
 What it does, in this order:
-  1. renders   today's reels that are missing (any hour), and TOMORROW's 7 from 14:05 India time (right after
+  1. renders   today's reels that are missing (any hour), and TOMORROW's 10 from 14:05 India time (right after
                Gemini's day starts at midnight Pacific, so the batch never shares a quota day; ~19 h to redo a failure).
                A reel that fails to render 3 times is marked broken-NN (never blocks the rest); one dispatch per day
                at a time (a render run still going = wait).
@@ -33,8 +34,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-POST_TIMES = os.environ.get("POST_TIMES", "09:01 10:46 12:31 14:16 16:01 17:46 19:31").split()
-WINDOW = ("08:45", "23:45")          # never posts in the night; a day's leftovers after 23:45 are dropped (7 a day, not 8)
+POST_TIMES = os.environ.get("POST_TIMES", "09:01 10:31 12:01 13:31 15:01 16:31 18:01 19:31 21:01 22:31").split()
+WINDOW = ("08:45", "23:45")          # never posts in the night; a day's leftovers after 23:45 are dropped (10 a day, not 11)
 GAP_MIN = 14                         # minutes between two posts at least
 TOMORROW_FROM = "14:05"              # tomorrow's batch: after Gemini's daily reset (00:00 Pacific = 13:30 / 12:30 IST)
 UPGRADE_LEAD_MIN = 75                # a re-voice needs ~20 min; never start one too close to the slot

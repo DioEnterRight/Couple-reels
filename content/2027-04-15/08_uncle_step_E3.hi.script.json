@@ -1,0 +1,173 @@
+{
+  "outfit": "E3",
+  "lang": "hi",
+  "screen_script": "roman",
+  "series": "shaadi:uncle_step",
+  "post_date": "2027-04-15",
+  "video_id": "2027-04-15-uncle_step-E3",
+  "title": "Har sangeet mein woh uncle",
+  "beats": [
+    {
+      "line": "देखो, वो अंकल फिर डांस फ्लोर पे आ गए।",
+      "caption": "Dekho, woh uncle phir dance floor pe aa gaye.",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.8,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "surprised"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "idle"
+      },
+      "card": "hook",
+      "card_text": "Har sangeet mein woh uncle…",
+      "set": "banquet_hall",
+      "move": "crash_zoom",
+      "fx": [
+        "speed_lines"
+      ],
+      "min_s": 2.6
+    },
+    {
+      "line": "हर शादी में एक ही स्टेप करते हैं।",
+      "caption": "Har shaadi mein ek hi step karte hain.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 3.3,
+      "expr": {
+        "abhishek": "laugh",
+        "vidhi": "laugh"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "push_in"
+    },
+    {
+      "line": "हाँ, यही वाला।",
+      "caption": "Haan, yahi wala.",
+      "speaker": "vidhi",
+      "shot": "medium",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "laugh",
+        "abhishek": "laugh"
+      },
+      "motion": {
+        "vidhi": "retro_twist",
+        "abhishek": "laugh_bounce"
+      },
+      "move": "slow_push",
+      "min_s": 2.6
+    },
+    {
+      "line": "रुको… ये तो मेरा भी स्टेप है।",
+      "caption": "Ruko… ye toh mera bhi step hai.",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 2.8,
+      "expr": {
+        "abhishek": "surprised",
+        "vidhi": "teasing"
+      },
+      "motion": {
+        "abhishek": "talk",
+        "vidhi": "idle"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "मतलब तुम भी अंकल हो?",
+      "caption": "Matlab tum bhi uncle ho?",
+      "speaker": "vidhi",
+      "shot": "close_vidhi",
+      "seconds": 2.6,
+      "expr": {
+        "vidhi": "teasing",
+        "abhishek": "shy"
+      },
+      "motion": {
+        "vidhi": "talk",
+        "abhishek": "facepalm"
+      },
+      "move": "crash_zoom",
+      "trans": "whip",
+      "react": true
+    },
+    {
+      "line": "चलो, दोनों अंकल-आंटी डांस करते हैं!",
+      "caption": "Chalo, dono uncle-aunty dance karte hain!",
+      "speaker": "abhishek",
+      "shot": "wide",
+      "seconds": 3.4,
+      "expr": {
+        "abhishek": "excited",
+        "vidhi": "laugh"
+      },
+      "duet": "twist",
+      "move": "orbit",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "crowd_focus": "sharp",
+      "min_s": 3.4
+    },
+    {
+      "line": "उस अंकल को टैग करो!",
+      "caption": "Us uncle ko tag karo!",
+      "speaker": "vidhi",
+      "shot": "two_shot",
+      "seconds": 3.0,
+      "expr": {
+        "vidhi": "happy",
+        "abhishek": "love"
+      },
+      "duet": "heart",
+      "card": "cta",
+      "card_text": "Uss uncle ko tag karo",
+      "move": "pull_out",
+      "fx": [
+        "sparkle_burst"
+      ],
+      "min_s": 3.0
+    },
+    {
+      "line": "अपनी शादी की ऐसी वीडियो बनवानी है? डीएम करो, ऑर्डर!",
+      "caption": "Apni shaadi ki aisi video banwani hai? DM karo, ORDER!",
+      "speaker": "abhishek",
+      "shot": "close_abhishek",
+      "seconds": 5.3,
+      "expr": {
+        "abhishek": "happy",
+        "vidhi": "smile"
+      },
+      "motion": {
+        "abhishek": "point_cam",
+        "vidhi": "idle"
+      },
+      "card": "pitch",
+      "move": "slow_push",
+      "min_s": 2.6,
+      "hold": {
+        "vidhi": null,
+        "abhishek": null
+      }
+    }
+  ],
+  "crowd": {
+    "count": 12,
+    "focus": "natural"
+  },
+  "end_fx": [
+    "sparkle_burst"
+  ],
+  "end_motion": {
+    "vidhi": "duet_heart@vidhi",
+    "abhishek": "duet_heart@abhishek"
+  }
+}

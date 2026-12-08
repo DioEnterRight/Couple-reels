@@ -11,7 +11,7 @@
 
 ## Content
 - ✅ 525 Hinglish episodes (25 in `tools/content.py` + 500 in `data/episodes/`): 250 wedding gossip / dream, 275 date
-  life; posting order to 19 Apr 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 7 a day,
+  life; posting order to 19 Apr 2027 in `content/CALENDAR.md`, every dialogue in `content/LIBRARY.md`; 10 a day,
   all validated; dialogue book `content/SCRIPTS.md`; captions + hashtags `content/<date>/captions.json`
 - ✅ Valentine's Week 7-14 Feb 2027: 56 episodes (55 posted - 9 Feb opens with Ramzan Mubarak - 1 spare; one story, each night teases tomorrow), 4 new sets
   (rose garden, rooftop, gift shop, Valentine cafe), looks V1 red + V2 matching pink, 14 props held in hand (rose, bouquet,
@@ -21,7 +21,7 @@
   Christmas Eve + Christmas, New Year's Eve + New Year, birthdays (Dikshit @dikshit_bagrecha 7 Jan, creator Jinesh @outrichguy 21 Jan),
   Lohri, Uttarayan, Makar Sankranti + Pongal, Republic Day, Ramzan, an iftar, Maha Shivratri, Women's Day, Chand Raat,
   Eid, Holika Dahan, Holi, Good Friday, Easter, Gudi Padwa + Ugadi, Baisakhi, Ram Navami, Mahavir Jayanti. Dates and
-  posting slots in `data/festivals.json` (the regular order fills the other slots, 7 a day always); 6 sets (home,
+  posting slots in `data/festivals.json` (the regular order fills the other slots, 10 a day always); 6 sets (home,
   christmas_home, kite_terrace, holi_gali, party_terrace, eid_lane), 6 looks (X1 Christmas, N1 party, F1 marigold
   festive, R1 tiranga white, H1 Holi colours, D1 Eid mint), 25 festive props, salute / kite / drum moves, snow / kites
   / gulal / tiranga effects, 6 festival music moods; captions open with the day's greeting
@@ -55,7 +55,7 @@
 - ⏳ Answer the DMs that say ORDER (price list, delivery time, samples) - say if you want an auto-reply or an order tool
 
 ## Posting
-- ✅ `tools/post_instagram.py` + `.github/workflows/post.yml`: 7 posts a day, 09:01-19:31 IST (each run the next
+- ✅ `tools/post_instagram.py` + `.github/workflows/post.yml`: 10 posts a day, 09:01-22:31 IST (each run the next
   reel not posted yet), never twice;
   tested against a mock of Meta's API
 - ⏳ Push the repo, add secrets `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`), dry run, post

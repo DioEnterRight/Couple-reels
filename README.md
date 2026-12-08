@@ -14,13 +14,13 @@ license, no copyright claims. Turn it off: `data/music.json` `"enabled": false`.
 | `INSTAGRAM_SETUP.md` | Gemini + Meta keys for auto-posting (one time, ~20 min) |
 | `ASSET_GUIDE.md` | how the characters, expressions, dances, crowd and sets are made |
 | `.claude/skills/couple-reels/` | the skill: rules, data, tools, prompts, tests |
-| `content/` | **the posting plan**: day folders to 31 Dec (7 a day from 6 Dec), `CALENDAR.md`, `SCRIPTS.md` (all dialogue), captions |
+| `content/` | **the posting plan**: day folders to 31 Dec (10 a day from 9 Dec), `CALENDAR.md`, `SCRIPTS.md` (all dialogue), captions |
 | `scripts/` | two example scripts (`shaadi.hi.script.json`, `bfgf.hi.script.json`) |
 | `assets/` | art: Abhishek + Vidhi (7 looks each), guests, 3D sets + props, motions, fonts |
 | `art/` | the code that draws it all: `art/toon/` (people), `art/sets/` (sets and props) |
 
 ## The show
-Every day 7 reels, taking turns: **shaadi gossip** episodes (the aunty's question, "khana kab khulega?", the same-lehenga
+Every day 10 reels, taking turns: **shaadi gossip** episodes (the aunty's question, "khana kab khulega?", the same-lehenga
 emergency, the uncle's one dance step, the late dulha, the photographer...) and **bf/gf** episodes (first message,
 late replies, "ek bite doge?", who says sorry, rapid fire, pahaad ya beach...). Every reel: a hook card in 2 s, a
 punchline, a sweet beat or a dance/reveal, a question for the comments, and then the **order pitch**: Vidhi or
@@ -43,7 +43,7 @@ series / place tags) + viral reach tags from `hashtags_viral`, a different run o
 
 ## Daily, automatic
 **Runs by itself** (no Claude, no laptop, nothing to click). Every 10 minutes, and on the dot at each post time (`clock`),
-`post to instagram` runs `tools/tick.py`, which looks at the facts and does what is due: renders tomorrow's 7 reels from
+`post to instagram` runs `tools/tick.py`, which looks at the facts and does what is due: renders tomorrow's 10 reels from
 14:05 India time (right after Gemini's day starts), any of today's that are missing, re-voices a backup-voice reel with
 Gemini, posts the next reel when its time has come (late ones catch up 14 min apart until 23:45), skips a reel that fails
 3 renders or 4 posts so the rest still go out, checks Instagram before posting so nothing goes out twice, and opens a
@@ -54,9 +54,9 @@ runway runs low, after that the order remixes reruns, so a day is never missed. 
 suspect line is re-voiced on its own, a retired model moves to the next), else edge-tts (retried), else offline Kokoro.
 To stop everything: repo variable `IG_AUTOPOST = off`. To post several in a row: Actions -> post in a row.
 
-**Actions -> daily reels** renders reels + covers when the bot asks (tomorrow's 7 from 14:05 India time; Releases -> reels-<date>) and
-**Actions -> post to instagram** posts 7 a day between 9 AM and 8 PM (09:01, 10:46, 12:31, 14:16, 16:01,
-17:46, 19:31; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).
+**Actions -> daily reels** renders reels + covers when the bot asks (tomorrow's 10 from 14:05 India time; Releases -> reels-<date>) and
+**Actions -> post to instagram** posts 10 a day between 9 AM and 10:30 PM, every 90 min (09:01, 10:31, 12:01, 13:31,
+15:01, 16:31, 18:01, 19:31, 21:01, 22:31; each run the next reel not posted yet) with their captions (`content/<date>/captions.json`).
 Secrets: `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`). Pause posting: repo variable
 `IG_AUTOPOST=off`. Run either workflow by hand for any date.
 
