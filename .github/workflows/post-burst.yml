@@ -18,7 +18,7 @@ jobs:
     steps:
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date +%F)
+          DAY="${{ inputs.date }}"; [ -z "$DAY" ] && DAY=$(TZ=Asia/Kolkata date -d '-12 hours' +%F)   # a posting day runs noon to noon
           N=${{ inputs.count }}; GAP=${{ inputs.gap }}
           for i in $(seq 1 $N); do
             gh workflow run post.yml --repo ${{ github.repository }} -f date=$DAY -f now=true

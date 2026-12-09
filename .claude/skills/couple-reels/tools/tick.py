@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The bot's brain: 10 reels posted every day, whatever GitHub does (owner, 8 Dec 2026: "daily 7 reels, final fix";
-the same evening: "daily 10 reels now").
+the same evening: "daily 10 reels now"; 9 Dec: "posting at night time 9:30pm to 1am").
 
 post.yml runs this every 10 minutes (GitHub cron) and clock.yml runs it again at each slot time (on the dot). Every run
 looks at the facts (the Release "reels-<date>" of today and tomorrow, the render runs still going) and does whatever
@@ -17,7 +17,7 @@ What it does, in this order:
                at a time (a render run still going = wait).
   2. re-voices a reel that came out with a backup voice (edge-tts / Kokoro) once with Gemini, if it is >= 75 min
                before its slot (the old file stays and posts if the new one is not ready).
-  3. posts     the day's first reel not posted yet once its slot time has come (05:45-19:00 India time, 14 min between
+  3. posts     the day's first reel not posted yet once its slot time has come (21:15-01:30 India time, 14 min between
                posts at least; late reels catch up one after the other). 2 failed posts = the reel is rendered again,
                4 = broken-NN. Before posting, post_instagram.py checks Instagram itself so a reel never goes out twice.
   4. keeps     the slot timer (clock.yml) alive and the workflows switched on.
@@ -34,8 +34,10 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-POST_TIMES = os.environ.get("POST_TIMES", "06:01 07:21 08:41 10:01 11:21 12:41 14:01 15:21 16:41 18:01").split()
-WINDOW = ("05:45", "19:00")          # owner, 8 Dec 2026: 6 AM - 6 PM; late ones catch up until 19:00, then they are dropped
+POST_TIMES = os.environ.get("POST_TIMES", "21:30 21:53 22:16 22:40 23:03 23:26 23:50 00:13 00:36 01:00").split()
+WINDOW = ("21:15", "01:30")          # owner, 9 Dec 2026: night, 9:30 PM - 1 AM; late ones catch up until 01:30, then dropped
+DAY_TURN = "12:00"                   # a posting day D runs from D 12:00 to D+1 12:00: the slots after midnight (00:13 ..
+                                     # 01:00) are the end of the evening before, posted from D's release
 GAP_MIN = 14                         # minutes between two posts at least
 TOMORROW_FROM = "14:05"              # tomorrow's batch: after Gemini's daily reset (00:00 Pacific = 13:30 / 12:30 IST)
 UPGRADE_LEAD_MIN = 75                # a re-voice needs ~20 min; never start one too close to the slot
@@ -50,13 +52,24 @@ def hm(day, s):
     return dt.datetime(day.year, day.month, day.day, int(h), int(m), tzinfo=IST)
 
 
+def at_slot(day, s):
+    """the moment of slot time s on posting day `day` (a time before DAY_TURN is after midnight: the next date)"""
+    t = hm(day, s)
+    return t + dt.timedelta(days=1) if s < DAY_TURN else t
+
+
+def post_day(now):
+    """the posting day a moment belongs to (noon to noon, India time)"""
+    return (now.astimezone(IST) - dt.timedelta(hours=int(DAY_TURN[:2]), minutes=int(DAY_TURN[3:]))).date()
+
+
 def slot_of(reel):
     return int(reel[:2])
 
 
 def due_at(day, reel):
     n = slot_of(reel)
-    return hm(day, POST_TIMES[min(n, len(POST_TIMES)) - 1])
+    return at_slot(day, POST_TIMES[min(n, len(POST_TIMES)) - 1])
 
 
 def parse_time(s):
@@ -137,7 +150,7 @@ def decide(now, today, tomorrow):
     # posting: today only, inside the window
     if today.date.isoformat() < POST_FROM:
         return act
-    if not (hm(today.date, WINDOW[0]) <= now <= hm(today.date, WINDOW[1])):
+    if not (at_slot(today.date, WINDOW[0]) <= now <= at_slot(today.date, WINDOW[1])):
         act["notes"].append("outside the posting window %s-%s IST" % WINDOW)
         return act
     for r in today.reels:
@@ -264,7 +277,7 @@ def issue(title, body):
 
 def health(today, tomorrow, now):
     """once a day: the Instagram token and the voices. Problems become a GitHub issue that says what to do."""
-    if today.has("health.json") or now < hm(today.date, "09:00"):
+    if today.has("health.json") or now < hm(today.date, "20:00"):      # once a day, before the night's first post
         return
     notes = []
     if os.environ.get("IG_ACCESS_TOKEN"):
@@ -311,7 +324,7 @@ def main(argv):
     now = dt.datetime.now(IST)
     if "--post-now" in argv:                                 # manual run: post the next reel right away
         i = argv.index("--post-now")
-        date = dt.date.fromisoformat(argv[i + 1]) if len(argv) > i + 1 and argv[i + 1] else now.date()
+        date = dt.date.fromisoformat(argv[i + 1]) if len(argv) > i + 1 and argv[i + 1] else post_day(now)
         slot = argv[i + 2] if len(argv) > i + 2 else ""
         post = post_now(date, slot)
         print("post now: %s" % (post or "nothing to post (posted already or not rendered)"))
@@ -322,7 +335,7 @@ def main(argv):
         return 0
     if "--now" in argv:
         now = dt.datetime.fromisoformat(argv[argv.index("--now") + 1]).astimezone(IST)
-    d0 = now.date()
+    d0 = post_day(now)                                       # after midnight it is still the evening before
     d1 = d0 + dt.timedelta(days=1)
     busy = busy_days()
     today = Day(d0, day_reels(d0), release_assets(d0) or {}, d0.isoformat() in busy or "unknown" in busy)

@@ -55,7 +55,7 @@
 - ⏳ Answer the DMs that say ORDER (price list, delivery time, samples) - say if you want an auto-reply or an order tool
 
 ## Posting
-- ✅ `tools/post_instagram.py` + `.github/workflows/post.yml`: 10 posts a day, 06:01-18:01 IST (each run the next
+- ✅ `tools/post_instagram.py` + `.github/workflows/post.yml`: 10 posts a night, 21:30-01:00 IST (each run the next
   reel not posted yet), never twice;
   tested against a mock of Meta's API
 - ⏳ Push the repo, add secrets `GEMINI_API_KEY`, `IG_ACCESS_TOKEN`, `IG_USER_ID` (`INSTAGRAM_SETUP.md`), dry run, post

@@ -1,4 +1,4 @@
-# Episode library - 599 episodes, posting order (10 a day from 2026-12-09; posted 06:01, 07:21, 08:41, 10:01, 11:21, 12:41, 14:01, 15:21, 16:41 and 18:01 India time)
+# Episode library - 599 episodes, posting order (10 a day from 2026-12-09; posted 21:30, 21:53, 22:16, 22:40, 23:03, 23:26, 23:50, 00:13, 00:36 and 01:00 India time)
 
 Edit an episode in .claude/skills/couple-reels/data/episodes/*.txt (Roman Hinglish; the voice gets Devanagari from data/hinglish.txt). The first 25 are in tools/content.py.
 

@@ -243,7 +243,7 @@ def workflows_tick_posts_and_renders():
     clock = open(os.path.join(root, "clock.yml")).read()
     assert "/ 900 + 1) * 900" in clock and "post.yml/dispatches" in clock and "clock.yml/dispatches" in clock and "select(.id <" in clock
     assert "END=$(( $(date +%s) + 19200 ))" in clock                         # every 15 min + each slot, hops < 6 h
-    times = "06:01 07:21 08:41 10:01 11:21 12:41 14:01 15:21 16:41 18:01"      # owner, 8 Dec 2026: 10 a day, 6 AM - 6 PM
+    times = "21:30 21:53 22:16 22:40 23:03 23:26 23:50 00:13 00:36 01:00"      # owner, 9 Dec 2026: 10 a night, 9:30 PM - 1 AM
     for f in ("post.yml", "clock.yml"):
         assert 'POST_TIMES: "%s"' % times in open(os.path.join(root, f)).read(), f
     import tick
@@ -688,7 +688,7 @@ def festivals_seven_a_day_and_order_resumes():
             D(2027, 1, 26): "fest_republic_morning", D(2027, 3, 10): "fest_eid_mubarak", D(2027, 3, 22): "fest_holi_morning",
             D(2027, 3, 26): "fest_good_friday"}
     for d, k in want.items():
-        assert content.plan_day(d)[0] == k, (d, content.plan_day(d))       # the day opens with the greeting at 06:01
+        assert content.plan_day(d)[0] == k, (d, content.plan_day(d))       # the day opens with the greeting at 21:30
     s = content.build("val_rose_kickoff", D(2027, 2, 7), 1)
     cap = content.post_caption(s)
     assert cap.startswith("Happy Rose Day!") and "#RoseDay" in cap and cap.count("#") == 5
@@ -1209,63 +1209,69 @@ def tick_brain_scenarios():
     D, IST = datetime.date(2026, 12, 9), tick.IST
     reels = ["%02d_r%d" % (i, i) for i in range(1, 11)]          # 10 a day (owner, 8 Dec 2026)
 
-    def at(h, m):
-        return datetime.datetime(2026, 12, 9, h, m, tzinfo=IST)
+    def at(h, m):                                                           # a moment of the 9 Dec posting day: before noon = after midnight
+        return datetime.datetime(2026, 12, 9, h, m, tzinfo=IST) + datetime.timedelta(days=1 if h < 12 else 0)
 
     def z(h, m):                                                            # an asset time (UTC) from India time
         return at(h, m).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     def day(names, date=D, busy=False):
         return tick.Day(date, reels, {n: {"id": i, "updated_at": t} for i, (n, t) in enumerate(names)}, busy)
-    allmp4 = [(r + ".mp4", z(2, 0)) for r in reels]
+    allmp4 = [(r + ".mp4", z(15, 0)) for r in reels]
     tmr = day(allmp4, D + datetime.timedelta(days=1))
-    # 1. on time: reel 1 at 06:01, not at 05:58
-    assert tick.decide(at(5, 58), day(allmp4), tmr)["post"] is None
-    assert tick.decide(at(6, 1), day(allmp4), tmr)["post"]["reel"] == "01_r1"
+    # 0. a posting day runs noon to noon (owner, 9 Dec 2026: night posting 9:30 PM - 1 AM)
+    assert tick.post_day(at(0, 30)) == D and tick.post_day(at(23, 0)) == D and tick.post_day(at(12, 0)) == D
+    assert tick.post_day(at(11, 59)) == D and tick.post_day(at(12, 0) + datetime.timedelta(days=1)) == D + datetime.timedelta(days=1)
+    assert tick.due_at(D, "08_r8") == at(0, 13) and tick.due_at(D, "01_r1") == at(21, 30)
+    # 1. on time: reel 1 at 21:30, not at 21:28
+    assert tick.decide(at(21, 28), day(allmp4), tmr)["post"] is None
+    assert tick.decide(at(21, 30), day(allmp4), tmr)["post"]["reel"] == "01_r1"
     # 2. never twice, next one waits for its slot
-    one = allmp4 + [("posted-01.json", z(6, 2))]
-    assert tick.decide(at(7, 0), day(one), tmr)["post"] is None
-    assert tick.decide(at(7, 21), day(one), tmr)["post"]["reel"] == "02_r2"
+    one = allmp4 + [("posted-01.json", z(21, 31))]
+    assert tick.decide(at(21, 45), day(one), tmr)["post"] is None
+    assert tick.decide(at(21, 53), day(one), tmr)["post"]["reel"] == "02_r2"
     # 3. a late start catches up one by one, 14 min apart
-    assert tick.decide(at(8, 30), day(one), tmr)["post"]["reel"] == "02_r2"
-    two = one + [("posted-02.json", z(8, 31))]
-    assert tick.decide(at(8, 42), day(two), tmr)["post"] is None
-    assert tick.decide(at(8, 46), day(two), tmr)["post"]["reel"] == "03_r3"
-    # 4. only 05:45 - 19:00 (owner: 6 AM - 6 PM; a late one may catch up until 19:00)
-    assert tick.decide(at(19, 10), day(allmp4), tmr)["post"] is None and tick.decide(at(5, 30), day(allmp4), tmr)["post"] is None
+    assert tick.decide(at(22, 30), day(one), tmr)["post"]["reel"] == "02_r2"
+    two = one + [("posted-02.json", z(22, 31))]
+    assert tick.decide(at(22, 40), day(two), tmr)["post"] is None
+    assert tick.decide(at(22, 46), day(two), tmr)["post"]["reel"] == "03_r3"
+    # 4. only 21:15 - 01:30
+    assert tick.decide(at(1, 40), day(allmp4), tmr)["post"] is None and tick.decide(at(21, 0), day(allmp4), tmr)["post"] is None
     # 5. missing reels: one render request for all of them, counted; a running render = wait; 3 tries = skipped
-    act = tick.decide(at(9, 0), day([]), tmr)
+    act = tick.decide(at(20, 0), day([]), tmr)
     assert len(act["renders"]) == 1 and act["renders"][0]["reel"] == "" and len(act["marks"]) == 10
-    assert tick.decide(at(9, 0), day([], busy=True), tmr)["renders"] == []
-    assert tick.decide(at(9, 0), day([("rendertry-01-1.json", z(8, 57))]), tmr)["renders"] == []      # just asked
-    tried = allmp4[1:] + [("rendertry-01-%d.json" % k, z(3, 0)) for k in (1, 2, 3)]
-    act = tick.decide(at(9, 5), day(tried), tmr)
+    assert tick.decide(at(20, 0), day([], busy=True), tmr)["renders"] == []
+    assert tick.decide(at(20, 0), day([("rendertry-01-1.json", z(19, 57))]), tmr)["renders"] == []      # just asked
+    tried = allmp4[1:] + [("rendertry-01-%d.json" % k, z(15, 0)) for k in (1, 2, 3)]
+    act = tick.decide(at(20, 5), day(tried), tmr)
     assert any(m[1] == "broken-01.json" for m in act["marks"]) and act["renders"] == []
-    assert tick.decide(at(10, 46), day(tried + [("broken-01.json", z(9, 5))]), tmr)["post"]["reel"] == "02_r2"
+    assert tick.decide(at(21, 53), day(tried + [("broken-01.json", z(20, 5))]), tmr)["post"]["reel"] == "02_r2"
     # 6. tomorrow's batch only from 14:05 (Gemini's new day)
     empty_tmr = day([], D + datetime.timedelta(days=1))
     assert tick.decide(at(13, 0), day(allmp4), empty_tmr)["renders"] == []
     r = tick.decide(at(14, 5), day(allmp4), empty_tmr)["renders"]
     assert len(r) == 1 and r[0]["day"] == D + datetime.timedelta(days=1)
     # 7. failed posts: 2 = render again (file deleted), 4 = skipped
-    f2 = allmp4 + [("postfail-01-%d.json" % k, z(9, k)) for k in (1, 2)]
-    act = tick.decide(at(9, 20), day(f2), tmr)
+    f2 = allmp4 + [("postfail-01-%d.json" % k, z(21, 30 + k)) for k in (1, 2)]
+    act = tick.decide(at(21, 40), day(f2), tmr)
     assert act["post"] is None and act["deletes"] == [(D, "01_r1.mp4")]
-    f4 = f2 + [("rerender-01.json", z(9, 21))] + [("postfail-01-%d.json" % k, z(10, k)) for k in (3, 4)]
-    act = tick.decide(at(10, 46), day(f4), tmr)
+    f4 = f2 + [("rerender-01.json", z(21, 41))] + [("postfail-01-%d.json" % k, z(21, 42 + k)) for k in (3, 4)]
+    act = tick.decide(at(21, 53), day(f4), tmr)
     assert any(m[1] == "broken-01.json" for m in act["marks"]) and act["post"]["reel"] == "02_r2"
     # 8. a backup-voice reel is re-voiced once with Gemini, only with time to spare
-    ev = allmp4 + [("07_r7_voice_local.json", z(2, 0)), ("06_r6_voice_edge.json", z(2, 0))]
-    act = tick.decide(at(10, 0), day(ev), tmr)
+    ev = allmp4 + [("07_r7_voice_local.json", z(15, 0)), ("06_r6_voice_edge.json", z(15, 0))]
+    act = tick.decide(at(20, 0), day(ev), tmr)
     assert [x["reel"] for x in act["renders"]] == ["06"] and act["renders"][0]["force"]
-    act = tick.decide(at(12, 40), day(ev + [("revoice-06.json", z(10, 0))]), tmr)
+    act = tick.decide(at(22, 30), day(ev + [("revoice-06.json", z(20, 0))]), tmr)
     assert [x["reel"] for x in act["renders"]] == ["07"]
-    assert tick.decide(at(13, 0), day(ev + [("revoice-06.json", z(10, 0))]), tmr)["renders"] == []   # 14:01 too close
-    # 9. the last slot of the day: reel 10 at 18:01
-    nine = allmp4 + [("posted-%02d.json" % k, z(6 + k, 0)) for k in range(1, 10)]
-    assert tick.decide(at(17, 55), day(nine), tmr)["post"] is None
-    assert tick.decide(at(18, 1), day(nine), tmr)["post"]["reel"] == "10_r10"
-    assert tick.decide(at(10, 0), day(ev + [("07_r7_voice_gemini.json", z(9, 0)), ("revoice-06.json", z(9, 30))]), tmr)["renders"] == []
+    assert tick.decide(at(22, 40), day(ev + [("revoice-06.json", z(20, 0))]), tmr)["renders"] == []   # 23:50 too close
+    assert tick.decide(at(20, 0), day(ev + [("07_r7_voice_gemini.json", z(16, 0)), ("revoice-06.json", z(17, 0))]), tmr)["renders"] == []
+    # 9. after midnight it is still the same night: reel 8 at 00:13, the last one (10) at 01:00
+    seven = allmp4 + [("posted-%02d.json" % k, z(21, 30 + 3 * k)) for k in range(1, 8)]
+    assert tick.decide(at(0, 13), day(seven), tmr)["post"]["reel"] == "08_r8"
+    nine = allmp4 + [("posted-%02d.json" % k, z(21, 30 + 3 * k)) for k in range(1, 10)]
+    assert tick.decide(at(0, 55), day(nine), tmr)["post"] is None
+    assert tick.decide(at(1, 0), day(nine), tmr)["post"]["reel"] == "10_r10"
 
 
 @test
@@ -1294,7 +1300,7 @@ elif a[:2] == ["issue", "list"]:
         os.chmod(fake, 0o755)
         env = dict(os.environ, PATH=d + os.pathsep + os.environ["PATH"], GITHUB_REPOSITORY="o/r", GH_TOKEN="x",
                    GITHUB_OUTPUT=os.path.join(d, "out"), IG_ACCESS_TOKEN="")
-        r = subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "tick.py"), "--now", "2026-12-09T09:30:00+05:30"],
+        r = subprocess.run([sys.executable, os.path.join(HERE, "..", "tools", "tick.py"), "--now", "2026-12-09T13:30:00+05:30"],
                            cwd=REPO, env=env, capture_output=True, text=True)
         assert r.returncode == 0, r.stdout + r.stderr
         calls = [json.loads(l) for l in open(log)]
@@ -1304,7 +1310,7 @@ elif a[:2] == ["issue", "list"]:
         assert any("clock.yml/dispatches" in " ".join(c) for c in calls)            # no timer running: started
         assert any("enable" in " ".join(c) for c in calls)
         assert "skip=yes" in open(os.path.join(d, "out")).read()                     # nothing rendered: nothing to post
-        assert "tick 2026-12-09 09:30 IST" in r.stdout
+        assert "tick 2026-12-09 13:30 IST" in r.stdout
 
 
 @test

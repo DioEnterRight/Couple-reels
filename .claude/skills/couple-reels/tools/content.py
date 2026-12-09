@@ -32,7 +32,7 @@ START = dt.date(2026, 12, 4)
 # reels a day, from a date on. A change never skips or repeats an episode: the posting order runs on from where the
 # day before stopped. Post times (India): .github/workflows/post.yml.
 PER_DAY = [(START, 2), (dt.date(2026, 12, 6), 7), (dt.date(2026, 12, 9), 10)]      # owner, 8 Dec 2026: 10 a day
-POST_TIMES = "06:01, 07:21, 08:41, 10:01, 11:21, 12:41, 14:01, 15:21, 16:41 and 18:01"      # owner, 8 Dec 2026: 6 AM - 6 PM
+POST_TIMES = "21:30, 21:53, 22:16, 22:40, 23:03, 23:26, 23:50, 00:13, 00:36 and 01:00"      # owner, 9 Dec 2026: night
 # reels of the order posted on top of a day's plan (owner, 8 Dec 2026: the 7 rendered for 9 Dec went out that evening,
 # 5 min apart - their release is now "early-2026-12-09"). The order goes on after them: nothing repeats, nothing is skipped.
 EARLY = {dt.date(2026, 12, 8): 7}
