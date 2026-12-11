@@ -339,7 +339,13 @@ def instagram_post_guards():
     import content
     s = content.build("aunty_sawaal", datetime.date(2026, 12, 4), 1)
     cap = content.post_caption(s)
-    assert cap.startswith("Har shaadi mein woh ek aunty") and "@FlatFrameDocs" in cap and len(cap) < 2200
+    # owner, 11 Dec 2026 ("captions are so dead"): the reel's own opening exchange, its question, a share / tag line,
+    # the page; different on every reel
+    lines = cap.split("\n")
+    assert lines[0].startswith(("Him: \"", "Her: \"")) and lines[1].startswith(("Him: \"", "Her: \"")), cap
+    assert lines[0][:3] != lines[1][:3] and "Comment karo" not in cap and "👇" in cap, cap
+    assert any(x in cap for x in content.SHARE_LINES) and "@FlatFrameDocs" in cap and len(cap) < 2200, cap
+    assert content.post_caption(content.build("aunty_sawaal", datetime.date(2026, 12, 5), 1)) != cap
 
 
 @test

@@ -873,30 +873,67 @@ def pick_tags(brand, *topical, seed=0):
     return out + core
 
 
+SHARE_LINES = ["Apne partner ko bhejo 😂", "Tag karo apni jodi ko 👀", "Partner ko send karo, reaction batana 😏",
+               "Uss dost ko bhejo jo bilkul aisa hai 😂", "Tag karo jisko ye dikhana zaroori hai 👀", "Send karo, dekhte hain kya bolte hain 😌"]
+CLOSE_LINES = ["Aisi video aapke naam se? DM \"ORDER\" {page} 💌", "Roz naya scene. Follow {page} 🎬",
+               "Apni shaadi ki aisi video? DM \"ORDER\" {page} 💌", "Follow {page} for daily Abhishek & Vidhi 🎬"]
+
+
+def _short(t, n=58):
+    """a dialogue line for the caption: its first sentence when the whole line is long"""
+    t = t.strip()
+    if len(t) <= n:
+        return t
+    m = re.match(r"(.+?[.?!])\s", t + " ")
+    return m.group(1) if m and len(m.group(1)) <= n + 12 else t[:n].rsplit(" ", 1)[0] + "..."
+
+
+def _question(t):
+    """the reel's own question to the viewer, without 'Comment karo'"""
+    t = re.sub(r"\s*Comment karo[,!.]*\s*$", "", t.strip(), flags=re.I)
+    t = re.sub(r"^Comment karo,?\s*", "", t, flags=re.I).strip()
+    return (t[:1].upper() + t[1:]) if t else ""
+
+
 def post_caption(s):
-    """the Instagram caption: hook, the question / CTA, the page line, hashtags"""
+    """the Instagram caption (owner, 11 Dec 2026: "captions are so dead"). Crisp and different on every reel:
+      Him: "<his line>"            <- the reel's own opening exchange: the first two lines read in the feed preview
+      Her: "<her line>" <emoji>
+      <the reel's question> 👇     <- one easy question to answer in the comments
+      <a share / tag line>          <- sends and tags are what push a reel to new people (rotates)
+      <order or follow line>        <- rotates
+      <5 hashtags>
+    Festival reels open with the day's greeting."""
     brand = load("brand")
     kind = s["series"].split(":")[0]
     b0 = s["beats"][0]
     last = next((b.get("caption", "") for b in s["beats"] if b.get("card") == "cta"), s["beats"][-1].get("caption", ""))
-    hook = b0.get("card_text") or s["title"]
     occ = OCCASION.get(s["series"].split(":", 1)[1]) if ":" in s["series"] else None
     seed = int(hashlib.md5(("%s %s" % (s.get("post_date", ""), s["title"])).encode()).hexdigest(), 16)
     tags = pick_tags(brand, occ["tags"] if occ else [], EXTRA_TAGS.get(kind, []),
                      PLACE_TAGS.get((b0.get("set") or "").split("/")[0], []), seed=seed)
-    emo = {"shaadi": "💍😂", "bfgf": "💕😂", "dream": "✨💍", "valentine": "❤️😂", "festival": "✨"}.get(kind, "😂")
+    emo = {"shaadi": "💍😂", "bfgf": "😂", "dream": "✨", "valentine": "❤️😂", "festival": "✨"}.get(kind, "😂")
+    if occ and occ["id"] == "good_friday":                               # a quiet day: no laugh emoji
+        emo = "🙏"
+    talk = [b for b in s["beats"] if b.get("speaker") in ("abhishek", "vidhi") and b.get("caption") and b.get("card") != "cta"
+            and not b.get("pitch")]
+    scene = []
+    for b in talk[:2]:
+        who = "Him" if b["speaker"] == "abhishek" else "Her"
+        scene.append('%s: "%s"' % (who, _short(b["caption"])))
+    if len(scene) == 2 and talk[0]["speaker"] != talk[1]["speaker"]:
+        head = "%s\n%s %s" % (scene[0], scene[1], emo)
+    else:                                                                # a monologue / narrated reel: its title
+        head = "%s %s" % (b0.get("card_text") or s["title"], emo)
     if occ:
-        line = "Valentine's Week, roz ek nayi kahani" if kind == "valentine" else "roz ek nayi kahani"
-        if occ["id"] == "good_friday":                                  # a quiet day: no laugh emoji
-            emo = "🙏"
-        norm = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
-        if norm(hook) in norm(occ["greeting"]):                         # hook card = the greeting: say the title instead
-            hook = s["title"] if norm(s["title"]) not in norm(occ["greeting"]) else ""
-        head = "%s %s%s\n\n" % (occ["greeting"], occ["icon"], " " + occ["mention"] if occ.get("mention") else "")   # tags them
-        head += "%s %s\n\n" % (hook, emo) if hook else ""
-        return "%s%s 👇\n\nAbhishek & Vidhi - %s. Follow %s 🎬\n\n%s" % (head, last, line, brand["page"], " ".join(tags))
-    return "%s %s\n\n%s 👇\n\nAbhishek & Vidhi - roz ek nayi kahani. Follow %s for more 🎬\n\n%s" % (
-        hook, emo, last, brand["page"], " ".join(tags))
+        head = "%s %s%s\n\n%s" % (occ["greeting"], occ["icon"], " " + occ["mention"] if occ.get("mention") else "", head)
+    q = _question(last)
+    share = SHARE_LINES[seed % len(SHARE_LINES)]
+    if "tag karo" in q.lower():                                         # the question already asks for a tag: ask for a send
+        share = [x for x in SHARE_LINES if "tag" not in x.lower()][seed % 4]
+    close = CLOSE_LINES[(seed // 7) % len(CLOSE_LINES)].format(page=brand["page"])
+    body = "%s 👇\n%s" % (q, share) if q else share
+    return "%s\n\n%s\n\n%s\n\n%s" % (head, body, close, " ".join(tags))
 
 
 def write_script_book(root):
