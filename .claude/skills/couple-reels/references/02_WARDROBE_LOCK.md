@@ -33,7 +33,13 @@ safas (E4), black-tie grandeur (E5). Casual guests in the date sets: `assets/cro
 |---|---|---|
 | C1 | white crop top, high-waist blue jeans, white canvas sneakers, bob with a pink clip, gold hoops | sky-blue oxford shirt (sleeves to the elbow), beige chinos, white canvas sneakers |
 | C2 | coral sweetheart-neck top, white wide-leg trousers, nude vegan flats, sleek bob | rust-maroon half-sleeve casual shirt (untucked), dark denim, tan vegan-suede loafers |
-A script sets `"look": "C1"` or `"C2"` at the top level; the look is worn ONLY in the casual sets (restaurant,
+| C3 | mustard tee, blue denim midi skirt, white sneakers, high ponytail | denim shirt (sleeves rolled), black jeans, white sneakers |
+| C4 | terracotta floral kurti, ivory wide-leg pants, gold juttis, jhumkas | olive cotton kurta over blue jeans, tan juttis |
+| C5 | emerald sweetheart top, black wide-leg trousers, black block heels, gold chain | black full-sleeve shirt, grey trousers, black loafers |
+| C6 | cream knit sweater, maroon pleated midi skirt, white sneakers, maroon headband | grey knit sweater, dark jeans, white sneakers |
+| C7 | lilac floral midi dress, white sneakers, lilac bow | mint-green tee, off-white trousers, white sneakers |
+C3-C7 were added on 12 Dec 2026 (owner: "add new outfits"); from 14 Dec the date-life reels rotate all seven
+(content.CASUAL_LOOKS). A script sets `"look": "C1"` ... `"C7"` at the top level; the look is worn ONLY in the casual sets (restaurant,
 cinema, cinema_screen, boutique). The moment a beat moves to a palace set, the script's `outfit` comes back
-(the outfit follows the set; make_plan.py + validate.py check every shot). Drawn by `art/toon/vidhi.py C1 C2` and
-`art/toon/abhishek.py C1 C2`. No leather (canvas, vegan suede).
+(the outfit follows the set; make_plan.py + validate.py check every shot). Drawn by `art/toon/vidhi.py C1 ... C7` and
+`art/toon/abhishek.py C1 ... C7`. No leather (canvas, vegan suede).

@@ -25,7 +25,7 @@ Code: `art/sets/setkit.py` (style kit, metres), `palace.py` (palace surfaces), `
 | varmala_stage | E4 day | floral wall, flower pillars, stage floor with petals |
 | mandap | E5 night | four flower pillars, white drapes, havan kund (fire glow), rangoli, diyas, the lit palace |
 
-## Casual sets (casual looks C1 / C2 only) — `casual_sets`
+## Casual sets (casual looks C1-C7 only) — `casual_sets`
 | set | what is in it | the couple |
 |---|---|---|
 | restaurant | brick + city-night windows, booths, candle tables, pendant lamps, "date night" neon, chalkboard menu | seated in a booth behind their table (legs hidden) |
@@ -84,12 +84,12 @@ menu_card, mic, movie_tickets, book, ice_cream, puchka_plate - handed out by the
 | beach | day | sand, the sea, palms, an umbrella and deck chairs, a coconut shack | B1 |
 | beach_sunset | sunset | the same beach at golden hour: the sun half in the sea, a gold path on the water, pink clouds | B1 |
 | cruise_deck | day | a ship's deck at sea: railing, a pool, deck chairs, lifebuoys, the funnel | B1 |
-| bus_stop | day | city street: bus shelter, a city bus, shop fronts | C1 / C2 |
-| road_trip | day | mountain highway: the car, a sports bike, milestone, dhaba board, pines | C1 / C2 |
+| bus_stop | day | city street: bus shelter, a city bus, shop fronts | C1-C7 |
+| road_trip | day | mountain highway: the car, a sports bike, milestone, dhaba board, pines | C1-C7 |
 | mountain_trail | day | pine trail, snow peaks, prayer flags, rest rock, signpost | W1 |
 | glacier | day | a snowfield under ice peaks: a tent, ice blocks, a snowman | W1 |
-| kitchen | day | stove with a pressure cooker and kettle, sink, cabinets, fridge, spice rack, small dining table | C1 / C2 |
-| bedroom | early morning / evening | bed, bedside lamps, wardrobe, fairy lights, dark window (his room at the family home - a visit, never a shared night) | C1 / C2 |
+| kitchen | day | stove with a pressure cooker and kettle, sink, cabinets, fridge, spice rack, small dining table | C1-C7 |
+| bedroom | early morning / evening | bed, bedside lamps, wardrobe, fairy lights, dark window (his room at the family home - a visit, never a shared night) | C1-C7 |
 | prayer_room | day | the home mandir with Ganpati ji's murti, diyas, incense, marigold toran, rangoli | F1 / C2 |
 | office | day | desks with monitors, plants, a whiteboard, a coffee machine, a city window | O1 |
 | casino_lounge | night | game lounge on a cruise: card table, roulette table, light columns, neon (no brand, play chips only) | N1 |
@@ -103,7 +103,7 @@ laptop, thali, aarti, modak, takiya...) and only where they belong. Captions get
 ## Festival sets (24 Dec - Apr; casual sets, variant F) - `art/sets/festive.py`
 | set | time | what is in it | look |
 |---|---|---|---|
-| home | day | living room: sofa, window, plants, photo frames, side table with flowers | C1 / C2, F1 (Pongal, Gudi Padwa, Ram Navami...) |
+| home | day | living room: sofa, window, plants, photo frames, side table with flowers | C1-C7, F1 (Pongal, Gudi Padwa, Ram Navami...) |
 | christmas_home | night | the same room for Christmas: lit tree with a star, presents, fireplace with stockings, snow at the window, light garlands | X1 |
 | kite_terrace | day | Indian rooftop: kites all over the sky, water tanks, terraces around, snacks table, kite stack | F1, R1 |
 | holi_gali | day | a lane of old houses splashed with colour, gulal plates, a water drum with pichkaris | H1 |

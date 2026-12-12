@@ -236,7 +236,7 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         cur = b.get("set") or cur
         key, path, kind = resolve_set(cur, eid)
         if kind == "casual" and not look:
-            raise PlanError("set %r is a casual set: the script needs a casual look (\"look\": \"C1\" or \"C2\")" % cur)
+            raise PlanError("set %r is a casual set: the script needs a casual look (C1-C7, data/sets.json)" % cur)
         beat_sets.append((key, kind))
         plan_sets[key] = {"json": path, "kind": kind}
     location = {"sets": sorted(plan_sets), "time_of_day": tod}

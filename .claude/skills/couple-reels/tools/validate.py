@@ -144,7 +144,7 @@ def check_script(path):
         if cur not in allowed_sets:
             r.err("beat %d set %r is not a %s set %s or a casual set %s" % (i, cur, s["outfit"], sets["look_sets"][s["outfit"]], sorted(sets["casual_sets"])))
         elif cur in sets["casual_sets"] and not look:
-            r.err("beat %d is in the casual set %r: the script needs \"look\": \"C1\" or \"C2\" (casual outfits only live there)" % (i, cur))
+            r.err("beat %d is in the casual set %r: the script needs a casual \"look\" (C1-C7, data/sets.json; casual outfits only live there)" % (i, cur))
         if b.get("shot") == "insert":
             key = "%s/%s" % (cur, sets["casual_sets"][cur]["variant"] if cur in sets["casual_sets"] else sets["variants"].get(cur, {}).get(s["outfit"], ""))
             if b.get("insert") not in sets.get("inserts", {}).get(key, {}):

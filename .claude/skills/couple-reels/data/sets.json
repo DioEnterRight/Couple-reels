@@ -1,5 +1,5 @@
 {
-  "_doc": "The 3D chibi-style sets (art/sets/ -> assets/sets/<set>/<variant>.json, rendered by tools/stage3d.py). Palace sets = a generic drawn Rajasthani wedding palace (no real venue) where Abhishek and Vidhi are wedding GUESTS (the shaadi-gossip episodes), in a dressed-up outfit E1-E5 (look_sets says which sets each outfit uses). Casual sets (restaurant, cinema, boutique) are for the bf/gf date stories in a casual look C1/C2. The outfit always follows the set (code-checked per shot). Valentine's Week (7-14 Feb) adds four casual sets (rose_garden, rooftop, gift_shop, valentine_cafe) and two looks: V1 red date night, V2 matching pink day.",
+  "_doc": "The 3D chibi-style sets (art/sets/ -> assets/sets/<set>/<variant>.json, rendered by tools/stage3d.py). Palace sets = a generic drawn Rajasthani wedding palace (no real venue) where Abhishek and Vidhi are wedding GUESTS (the shaadi-gossip episodes), in a dressed-up outfit E1-E5 (look_sets says which sets each outfit uses). Casual sets (restaurant, cinema, boutique) are for the bf/gf date stories in a casual look C1-C7 (rotating; C3-C7 added 12 Dec 2026). The outfit always follows the set (code-checked per shot). Valentine's Week (7-14 Feb) adds four casual sets (rose_garden, rooftop, gift_shop, valentine_cafe) and two looks: V1 red date night, V2 matching pink day.",
   "look_sets": {
     "E1": [
       "palace_lawn",
@@ -1176,6 +1176,26 @@
     "C2": {
       "vidhi": "coral sweetheart-neck top + white wide-leg trousers + nude flats (vegan), soft bun",
       "abhishek": "rust-maroon casual shirt + dark denim + tan vegan-suede loafers"
+    },
+    "C3": {
+      "vidhi": "mustard-yellow round-neck tee + blue denim midi skirt + white canvas sneakers, high ponytail, small gold hoops",
+      "abhishek": "mid-blue denim shirt, sleeves rolled + black jeans + white canvas sneakers"
+    },
+    "C4": {
+      "vidhi": "terracotta floral-print cotton kurti + ivory wide-leg pants + gold juttis, jhumkas, a mustard hair clip",
+      "abhishek": "olive-green cotton kurta over blue jeans + tan juttis, neat side part"
+    },
+    "C5": {
+      "vidhi": "emerald sweetheart-neck top with cap sleeves + black wide-leg trousers + black block heels, thin gold chain, gold studs",
+      "abhishek": "black full-sleeve shirt + grey trousers + black loafers, neat side part"
+    },
+    "C6": {
+      "vidhi": "cream knit sweater + maroon pleated midi skirt + white sneakers, maroon headband",
+      "abhishek": "grey knit sweater + dark blue jeans + white sneakers"
+    },
+    "C7": {
+      "vidhi": "lilac floral midi dress with short sleeves + white sneakers, lilac bow",
+      "abhishek": "mint-green tee + off-white trousers + white sneakers"
     },
     "V1": {
       "vidhi": "red sweetheart midi dress with puff sleeves and a gold heart belt, red block heels, heart pendant + heart studs, bob with a red satin bow",

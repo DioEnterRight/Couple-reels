@@ -691,6 +691,10 @@ def devotional(s):
     return s
 
 
+CASUAL_LOOKS = ("C1", "C2", "C3", "C4", "C5", "C6", "C7")      # owner, 12 Dec 2026: "add new outfits"
+NEW_LOOKS_FROM = dt.date(2026, 12, 14)                            # 12-13 Dec were already rendered with C1 / C2
+
+
 def build(key, day, k=1):
     """one episode -> one script (Hindi/Hinglish)"""
     fn, title, kind, where, outfit = EPISODES[key]
@@ -702,7 +706,8 @@ def build(key, day, k=1):
     where = relocated(key, fn, outfit, where, cyc)
     first = ev_set(outfit, day.toordinal() + k + cyc) if where == "palace" else where
     if first in casual and look is None:
-        look = ("C1", "C2")[(day.toordinal() + k + cyc) % 2]
+        pool = CASUAL_LOOKS if day >= NEW_LOOKS_FROM else CASUAL_LOOKS[:2]
+        look = pool[(day.toordinal() + k + cyc) % len(pool)]
     raw = fn(outfit, seated_set(first))
     raw[0].setdefault("set", first)
     occ = OCCASION.get(key)
