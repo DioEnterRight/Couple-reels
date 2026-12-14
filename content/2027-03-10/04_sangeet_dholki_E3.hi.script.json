@@ -8,8 +8,8 @@
   "title": "Dholki night",
   "beats": [
     {
-      "line": "विधि, ये ढोलकी के गाने मुझे नहीं आते।",
-      "caption": "Vidhi, ye dholki ke gaane mujhe nahi aate.",
+      "line": "स्नेहा, ये ढोलकी के गाने मुझे नहीं आते।",
+      "caption": "Sneha, ye dholki ke gaane mujhe nahi aate.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

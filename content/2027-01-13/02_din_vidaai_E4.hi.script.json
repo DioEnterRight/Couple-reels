@@ -8,8 +8,8 @@
   "title": "Vidaai ke aansu",
   "beats": [
     {
-      "line": "विधि, तुम रो क्यों रही हो? तुम तो दुल्हन को जानती भी नहीं।",
-      "caption": "Vidhi, tum ro kyun rahi ho? Tum toh dulhan ko jaanti bhi nahi.",
+      "line": "ख़ुशी, तुम रो क्यों रही हो? तुम तो दुल्हन को जानती भी नहीं।",
+      "caption": "Khushi, tum ro kyun rahi ho? Tum toh dulhan ko jaanti bhi nahi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.1,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Gift ghar pe bhool gaye",
   "beats": [
     {
-      "line": "अभिषेक, गिफ़्ट कहाँ है?",
-      "caption": "Abhishek, gift kahan hai?",
+      "line": "समीर, गिफ़्ट कहाँ है?",
+      "caption": "Sameer, gift kahan hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

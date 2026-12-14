@@ -8,8 +8,8 @@
   "title": "Choodiyan pehnao",
   "beats": [
     {
-      "line": "अभिषेक, ये चूड़ियाँ पहनाओ मुझे।",
-      "caption": "Abhishek, ye choodiyan pehnao mujhe.",
+      "line": "कबीर, ये चूड़ियाँ पहनाओ मुझे।",
+      "caption": "Kabir, ye choodiyan pehnao mujhe.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

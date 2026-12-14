@@ -8,8 +8,8 @@
   "title": "Expectation vs reality",
   "beats": [
     {
-      "line": "अभिषेक, प्रपोज़ डे पे लड़कियों की एक्सपेक्टेशन पता है?",
-      "caption": "Abhishek, Propose Day pe ladkiyon ki expectation pata hai?",
+      "line": "रोहन, प्रपोज़ डे पे लड़कियों की एक्सपेक्टेशन पता है?",
+      "caption": "Rohan, Propose Day pe ladkiyon ki expectation pata hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -227,5 +227,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

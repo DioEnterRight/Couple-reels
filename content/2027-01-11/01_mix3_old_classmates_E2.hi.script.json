@@ -8,8 +8,8 @@
   "title": "Purane classmates",
   "beats": [
     {
-      "line": "अभिषेक, शादी में मेरे स्कूल के दोस्त मिल गए!",
-      "caption": "Abhishek, shaadi mein mere school ke dost mil gaye!",
+      "line": "विवेक, शादी में मेरे स्कूल के दोस्त मिल गए!",
+      "caption": "Vivek, shaadi mein mere school ke dost mil gaye!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

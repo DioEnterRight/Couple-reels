@@ -8,8 +8,8 @@
   "title": "Interval ka samosa",
   "beats": [
     {
-      "line": "विधि, इंटरवल में समोसा लें?",
-      "caption": "Vidhi, interval mein samosa lein?",
+      "line": "अनन्या, इंटरवल में समोसा लें?",
+      "caption": "Ananya, interval mein samosa lein?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

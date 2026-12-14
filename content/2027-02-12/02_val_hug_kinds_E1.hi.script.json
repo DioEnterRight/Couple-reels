@@ -8,8 +8,8 @@
   "title": "Teen tarah ke hug",
   "beats": [
     {
-      "line": "अभिषेक, हग तीन तरह के होते हैं। पता है?",
-      "caption": "Abhishek, hug teen tarah ke hote hain. Pata hai?",
+      "line": "अमन, हग तीन तरह के होते हैं। पता है?",
+      "caption": "Aman, hug teen tarah ke hote hain. Pata hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -223,5 +223,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

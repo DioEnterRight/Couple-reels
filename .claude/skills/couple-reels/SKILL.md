@@ -23,7 +23,10 @@ reference for your job. Code enforces the rules; a model only writes `script.jso
    above the heads (12-21 %) or under the subtitle (60-77 %: the comment card, the order card).
 5. **Hindi/Hinglish only.** `line` = what is spoken, Devanagari (English words as said: डांस, आउटफ़िट; numbers in words).
    `caption` = the same line as a Roman-Hinglish subtitle (every spoken line). Title / card text: Roman Hinglish.
-   Names: Abhishek / अभिषेक, Vidhi / विधि (code-checked, incl. the subtitle showing a name the voice says).
+   Names: episodes are written with Abhishek / अभिषेक, Vidhi / विधि; from 15 Dec 2026 (owner: "random names in every
+   video") `content.build` gives every reel its own pair (`HIS_NAMES` / `HER_NAMES`, `names_for`, `rename`: dialogue,
+   voice, subtitles, title, caption, cover; script field `names`). Code-checked: the subtitle shows the name the voice
+   says, and no reel with `names` still says Abhishek / Vidhi.
 6. **Branding from data:** end card, page handle and hashtags come from `data/brand.json`. **Exactly 5 hashtags a caption**
    (`content.pick_tags`: 2 that fit the reel (3 on a festival) + viral tags from `hashtags_viral`, rotating per reel; no fixed page tags; `post_instagram.cap_hashtags` trims any caption to 5; a test checks every planned day). 1 reel in 4 (the night's 4th, 01:00;
    `content.has_ad`, owner 14 Dec 2026 - the other 3 end on their own last line, no card, a follow line in the caption) ends with the

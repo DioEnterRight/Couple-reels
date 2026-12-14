@@ -8,8 +8,8 @@
   "title": "Relay race",
   "beats": [
     {
-      "line": "अभिषेक, रिले में बैटन मुझे देना। गिराना मत।",
-      "caption": "Abhishek, relay mein baton mujhe dena. Girana mat.",
+      "line": "आयुष, रिले में बैटन मुझे देना। गिराना मत।",
+      "caption": "Ayush, relay mein baton mujhe dena. Girana mat.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

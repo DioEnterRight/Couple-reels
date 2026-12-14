@@ -8,8 +8,8 @@
   "title": "Phone neeche",
   "beats": [
     {
-      "line": "अभिषेक, फ़ोन नीचे रखो। ये डेट है।",
-      "caption": "Abhishek, phone neeche rakho. Ye date hai.",
+      "line": "विवेक, फ़ोन नीचे रखो। ये डेट है।",
+      "caption": "Vivek, phone neeche rakho. Ye date hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -95,8 +95,8 @@
       "move": "drift"
     },
     {
-      "line": "पूछ रही हैं, विधि ने क्या ऑर्डर किया।",
-      "caption": "Pooch rahi hain, Vidhi ne kya order kiya.",
+      "line": "पूछ रही हैं, पल्लवी ने क्या ऑर्डर किया।",
+      "caption": "Pooch rahi hain, Pallavi ne kya order kiya.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
       "seconds": 3.6,
@@ -203,5 +203,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

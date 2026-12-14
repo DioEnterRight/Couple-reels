@@ -8,8 +8,8 @@
   "title": "Nimbu chammach race",
   "beats": [
     {
-      "line": "विधि, नींबू चम्मच रेस में मेरा नींबू बार बार गिर रहा है।",
-      "caption": "Vidhi, nimbu chammach race mein mera nimbu baar baar gir raha hai.",
+      "line": "नेहा, नींबू चम्मच रेस में मेरा नींबू बार बार गिर रहा है।",
+      "caption": "Neha, nimbu chammach race mein mera nimbu baar baar gir raha hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

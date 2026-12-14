@@ -8,8 +8,8 @@
   "title": "Tambola ka khel",
   "beats": [
     {
-      "line": "अभिषेक, तंबोला में दो नंबर और!",
-      "caption": "Abhishek, tambola mein do number aur!",
+      "line": "गौरव, तंबोला में दो नंबर और!",
+      "caption": "Gaurav, tambola mein do number aur!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  }
 }

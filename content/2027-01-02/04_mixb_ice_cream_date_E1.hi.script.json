@@ -8,8 +8,8 @@
   "title": "Ice cream date",
   "beats": [
     {
-      "line": "विधि, सर्दी में आइस क्रीम?",
-      "caption": "Vidhi, sardi mein ice cream?",
+      "line": "आरोही, सर्दी में आइस क्रीम?",
+      "caption": "Aarohi, sardi mein ice cream?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -196,5 +196,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C4",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

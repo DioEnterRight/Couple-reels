@@ -8,8 +8,8 @@
   "title": "Mummy se poochna",
   "beats": [
     {
-      "line": "विधि, तुम हर कुर्ता की फ़ोटो मम्मी को क्यों भेज रही हो?",
-      "caption": "Vidhi, tum har kurta ki photo mummy ko kyun bhej rahi ho?",
+      "line": "सोनल, तुम हर कुर्ता की फ़ोटो मम्मी को क्यों भेज रही हो?",
+      "caption": "Sonal, tum har kurta ki photo mummy ko kyun bhej rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -99,8 +99,8 @@
       "react": true
     },
     {
-      "line": "बोला, अभिषेक से पूछो।",
-      "caption": "Bola, Abhishek se poocho.",
+      "line": "बोला, देव से पूछो।",
+      "caption": "Bola, Dev se poocho.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 2.4,
@@ -206,5 +206,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

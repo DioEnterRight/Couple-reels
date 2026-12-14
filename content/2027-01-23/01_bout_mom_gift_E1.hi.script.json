@@ -8,8 +8,8 @@
   "title": "Mummy ke liye gift",
   "beats": [
     {
-      "line": "अभिषेक, तुम्हारी मम्मी के लिए एक सुंदर सा पर्स लेते हैं।",
-      "caption": "Abhishek, tumhari mummy ke liye ek sundar sa purse lete hain.",
+      "line": "देव, तुम्हारी मम्मी के लिए एक सुंदर सा पर्स लेते हैं।",
+      "caption": "Dev, tumhari mummy ke liye ek sundar sa purse lete hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -155,8 +155,8 @@
       "min_s": 3.0
     },
     {
-      "line": "मम्मी ने पूछा, विधि की पसंद है ना?",
-      "caption": "Mummy ne pucha, Vidhi ki pasand hai na?",
+      "line": "मम्मी ने पूछा, स्नेहा की पसंद है ना?",
+      "caption": "Mummy ne pucha, Sneha ki pasand hai na?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Lohri pe bhangra",
   "beats": [
     {
-      "line": "विधि, लोहड़ी है और भांगड़ा नहीं? ऐसा हो सकता है?",
-      "caption": "Vidhi, Lohri hai aur bhangra nahi? Aisa ho sakta hai?",
+      "line": "स्नेहा, लोहड़ी है और भांगड़ा नहीं? ऐसा हो सकता है?",
+      "caption": "Sneha, Lohri hai aur bhangra nahi? Aisa ho sakta hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -224,5 +224,15 @@
   },
   "look": "F1",
   "ad": true,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  },
   "music_mood": "festive_dhol"
 }

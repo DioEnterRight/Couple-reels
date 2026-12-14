@@ -8,8 +8,8 @@
   "title": "Chhupi hui photo",
   "beats": [
     {
-      "line": "अभिषेक, तुम मेरी मेहंदी की फ़ोटो क्यों ले रहे हो?",
-      "caption": "Abhishek, tum meri mehendi ki photo kyun le rahe ho?",
+      "line": "विकास, तुम मेरी मेहंदी की फ़ोटो क्यों ले रहे हो?",
+      "caption": "Vikas, tum meri mehendi ki photo kyun le rahe ho?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -225,5 +225,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

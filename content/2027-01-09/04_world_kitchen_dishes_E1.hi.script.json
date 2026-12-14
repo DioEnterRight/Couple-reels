@@ -8,8 +8,8 @@
   "title": "Bartan ki duty",
   "beats": [
     {
-      "line": "विधि, खाना तुमने बनाया, तो बर्तन मैं धो दूँगा।",
-      "caption": "Vidhi, khana tumne banaya, toh bartan main dho dunga.",
+      "line": "मीरा, खाना तुमने बनाया, तो बर्तन मैं धो दूँगा।",
+      "caption": "Meera, khana tumne banaya, toh bartan main dho dunga.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -190,5 +190,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

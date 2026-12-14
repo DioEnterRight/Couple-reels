@@ -8,8 +8,8 @@
   "title": "Aaj khana main banaunga",
   "beats": [
     {
-      "line": "विधि, वीमेन्स डे पे आज खाना मैं बनाऊँगा!",
-      "caption": "Vidhi, Women's Day pe aaj khana main banaunga!",
+      "line": "निशा, वीमेन्स डे पे आज खाना मैं बनाऊँगा!",
+      "caption": "Nisha, Women's Day pe aaj khana main banaunga!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -22,7 +22,7 @@
         "vidhi": "idle"
       },
       "card": "hook",
-      "card_text": "Abhishek ki kitchen",
+      "card_text": "Mayank ki kitchen",
       "set": "home",
       "move": "crash_zoom",
       "fx": [
@@ -225,5 +225,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

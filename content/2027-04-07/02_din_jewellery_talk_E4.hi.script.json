@@ -8,8 +8,8 @@
   "title": "Aunties ki baatein",
   "beats": [
     {
-      "line": "अभिषेक, आंटीज़ दुल्हन के गहने गिन रही हैं।",
-      "caption": "Abhishek, aunties dulhan ke gehne gin rahi hain.",
+      "line": "विकास, आंटीज़ दुल्हन के गहने गिन रही हैं।",
+      "caption": "Vikas, aunties dulhan ke gehne gin rahi hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

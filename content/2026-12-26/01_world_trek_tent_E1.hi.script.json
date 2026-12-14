@@ -8,8 +8,8 @@
   "title": "Tent lagao",
   "beats": [
     {
-      "line": "विधि, टेंट मैं लगाऊँगा। दो मिनट का काम है।",
-      "caption": "Vidhi, tent main lagaunga. Do minute ka kaam hai.",
+      "line": "कोमल, टेंट मैं लगाऊँगा। दो मिनट का काम है।",
+      "caption": "Komal, tent main lagaunga. Do minute ka kaam hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "W1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Seen pe chhoda",
   "beats": [
     {
-      "line": "अभिषेक, तुमने कल मेरा मैसेज सीन करके छोड़ दिया।",
-      "caption": "Abhishek, tumne kal mera message seen karke chhod diya.",
+      "line": "निखिल, तुमने कल मेरा मैसेज सीन करके छोड़ दिया।",
+      "caption": "Nikhil, tumne kal mera message seen karke chhod diya.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

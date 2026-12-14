@@ -8,8 +8,8 @@
   "title": "Til gud khao, meetha bolo",
   "beats": [
     {
-      "line": "हैप्पी मकर संक्रांति, अभिषेक! तिल गुड़ खाओ, मीठा मीठा बोलो।",
-      "caption": "Happy Makar Sankranti, Abhishek! Til gud khao, meetha meetha bolo.",
+      "line": "हैप्पी मकर संक्रांति, राहुल! तिल गुड़ खाओ, मीठा मीठा बोलो।",
+      "caption": "Happy Makar Sankranti, Rahul! Til gud khao, meetha meetha bolo.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.6,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

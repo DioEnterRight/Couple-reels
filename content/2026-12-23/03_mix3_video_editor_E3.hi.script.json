@@ -8,8 +8,8 @@
   "title": "Shaadi ka video",
   "beats": [
     {
-      "line": "अभिषेक, शादी के वीडियो वाले ने तुम्हारा क्लोज़ अप लिया।",
-      "caption": "Abhishek, shaadi ke video wale ne tumhara close up liya.",
+      "line": "अर्जुन, शादी के वीडियो वाले ने तुम्हारा क्लोज़ अप लिया।",
+      "caption": "Arjun, shaadi ke video wale ne tumhara close up liya.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -22,7 +22,7 @@
         "abhishek": "idle"
       },
       "card": "hook",
-      "card_text": "Video mein Abhishek",
+      "card_text": "Video mein Arjun",
       "set": "banquet_hall",
       "move": "crash_zoom",
       "fx": [
@@ -173,5 +173,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

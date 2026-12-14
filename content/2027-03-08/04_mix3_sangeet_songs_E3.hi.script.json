@@ -8,8 +8,8 @@
   "title": "Ladies sangeet ke geet",
   "beats": [
     {
-      "line": "अभिषेक, लेडीज़ संगीत में सब पुराने गीत गा रहे हैं।",
-      "caption": "Abhishek, ladies sangeet mein sab purane geet ga rahe hain.",
+      "line": "करण, लेडीज़ संगीत में सब पुराने गीत गा रहे हैं।",
+      "caption": "Karan, ladies sangeet mein sab purane geet ga rahe hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -208,5 +208,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

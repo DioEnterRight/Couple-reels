@@ -8,8 +8,8 @@
   "title": "Ghar ki chocolate",
   "beats": [
     {
-      "line": "विधि, मैंने ख़ुद चॉकलेट बनाई। घर पे।",
-      "caption": "Vidhi, maine khud chocolate banayi. Ghar pe.",
+      "line": "पायल, मैंने ख़ुद चॉकलेट बनाई। घर पे।",
+      "caption": "Payal, maine khud chocolate banayi. Ghar pe.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -227,5 +227,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Gehno ki dukaan",
   "beats": [
     {
-      "line": "अभिषेक, ये अँगूठी कितनी सुंदर है ना?",
-      "caption": "Abhishek, ye anguthi kitni sundar hai na?",
+      "line": "प्रणव, ये अँगूठी कितनी सुंदर है ना?",
+      "caption": "Pranav, ye anguthi kitni sundar hai na?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

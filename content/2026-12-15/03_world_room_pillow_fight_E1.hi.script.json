@@ -8,8 +8,8 @@
   "title": "Takiye ki ladai",
   "beats": [
     {
-      "line": "विधि, तकिये की लड़ाई! तैयार हो जाओ!",
-      "caption": "Vidhi, takiye ki ladai! Taiyaar ho jao!",
+      "line": "सोनल, तकिये की लड़ाई! तैयार हो जाओ!",
+      "caption": "Sonal, takiye ki ladai! Taiyaar ho jao!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -34,8 +34,8 @@
       }
     },
     {
-      "line": "अभिषेक! मेरे बाल ख़राब हो गए!",
-      "caption": "Abhishek! Mere baal kharab ho gaye!",
+      "line": "चिराग! मेरे बाल ख़राब हो गए!",
+      "caption": "Chirag! Mere baal kharab ho gaye!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 3.3,
@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Bottle bowling",
   "beats": [
     {
-      "line": "अभिषेक, पानी की बोतलों से बॉलिंग!",
-      "caption": "Abhishek, paani ki botalon se bowling!",
+      "line": "करण, पानी की बोतलों से बॉलिंग!",
+      "caption": "Karan, paani ki botalon se bowling!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Jinesh ke liye party",
   "beats": [
     {
-      "line": "अभिषेक, जिनेश के लिए केक। कैंडल्स तुम जलाओ।",
-      "caption": "Abhishek, Jinesh ke liye cake. Candles tum jalao.",
+      "line": "निखिल, जिनेश के लिए केक। कैंडल्स तुम जलाओ।",
+      "caption": "Nikhil, Jinesh ke liye cake. Candles tum jalao.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -216,5 +216,15 @@
   },
   "look": "N1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  },
   "music_mood": "party_night"
 }

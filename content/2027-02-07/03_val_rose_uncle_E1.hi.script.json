@@ -8,8 +8,8 @@
   "title": "Cart wale uncle",
   "beats": [
     {
-      "line": "अभिषेक, वहाँ पूरी कार्ट भरी है गुलाब से। और तुम एक लाए?",
-      "caption": "Abhishek, wahan poori cart bhari hai gulab se. Aur tum ek laaye?",
+      "line": "ऋषभ, वहाँ पूरी कार्ट भरी है गुलाब से। और तुम एक लाए?",
+      "caption": "Rishabh, wahan poori cart bhari hai gulab se. Aur tum ek laaye?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.4,
@@ -209,5 +209,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

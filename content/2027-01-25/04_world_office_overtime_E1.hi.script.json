@@ -8,8 +8,8 @@
   "title": "Overtime",
   "beats": [
     {
-      "line": "अभिषेक, सात बज गए। घर चलो।",
-      "caption": "Abhishek, saat baj gaye. Ghar chalo.",
+      "line": "ऋषभ, सात बज गए। घर चलो।",
+      "caption": "Rishabh, saat baj gaye. Ghar chalo.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -196,5 +196,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "O1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

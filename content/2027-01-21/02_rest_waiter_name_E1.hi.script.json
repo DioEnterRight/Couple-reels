@@ -8,8 +8,8 @@
   "title": "Waiter ka naam",
   "beats": [
     {
-      "line": "अभिषेक, वेटर तुम्हें नाम से क्यों बुला रहा है?",
-      "caption": "Abhishek, waiter tumhe naam se kyun bula raha hai?",
+      "line": "ऋषभ, वेटर तुम्हें नाम से क्यों बुला रहा है?",
+      "caption": "Rishabh, waiter tumhe naam se kyun bula raha hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -22,7 +22,7 @@
         "abhishek": "idle"
       },
       "card": "hook",
-      "card_text": "Waiter aur Abhishek",
+      "card_text": "Waiter aur Rishabh",
       "set": "restaurant",
       "move": "crash_zoom",
       "fx": [
@@ -203,5 +203,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

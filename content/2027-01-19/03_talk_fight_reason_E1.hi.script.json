@@ -8,8 +8,8 @@
   "title": "Ladai kyun hui thi",
   "beats": [
     {
-      "line": "विधि, कल हमारी लड़ाई किस बात पे हुई थी?",
-      "caption": "Vidhi, kal humari ladai kis baat pe hui thi?",
+      "line": "अनन्या, कल हमारी लड़ाई किस बात पे हुई थी?",
+      "caption": "Ananya, kal humari ladai kis baat pe hui thi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

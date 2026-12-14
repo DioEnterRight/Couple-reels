@@ -8,8 +8,8 @@
   "title": "Chhe swaad, ek zindagi",
   "beats": [
     {
-      "line": "विधि, ये उगादी पचड़ी इतनी अजीब क्यों है? मीठा भी, कड़वा भी।",
-      "caption": "Vidhi, ye Ugadi pachadi itni ajeeb kyun hai? Meetha bhi, kadwa bhi.",
+      "line": "मेघा, ये उगादी पचड़ी इतनी अजीब क्यों है? मीठा भी, कड़वा भी।",
+      "caption": "Megha, ye Ugadi pachadi itni ajeeb kyun hai? Meetha bhi, kadwa bhi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.4,
@@ -210,5 +210,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

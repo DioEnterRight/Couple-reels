@@ -8,8 +8,8 @@
   "title": "Overthinking",
   "beats": [
     {
-      "line": "विधि, तुम चुप क्यों हो?",
-      "caption": "Vidhi, tum chup kyun ho?",
+      "line": "अंजलि, तुम चुप क्यों हो?",
+      "caption": "Anjali, tum chup kyun ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -198,5 +198,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C5",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

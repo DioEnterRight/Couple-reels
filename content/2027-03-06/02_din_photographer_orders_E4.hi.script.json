@@ -8,8 +8,8 @@
   "title": "Photographer ke order",
   "beats": [
     {
-      "line": "अभिषेक, फ़ोटोग्राफ़र हमें ऑर्डर दे रहा है।",
-      "caption": "Abhishek, photographer humein order de raha hai.",
+      "line": "अर्जुन, फ़ोटोग्राफ़र हमें ऑर्डर दे रहा है।",
+      "caption": "Arjun, photographer humein order de raha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -204,5 +204,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

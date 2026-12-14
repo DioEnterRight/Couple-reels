@@ -8,8 +8,8 @@
   "title": "Seeti aur taali",
   "beats": [
     {
-      "line": "अभिषेक, हीरो की एंट्री पे सब सीटी मार रहे हैं।",
-      "caption": "Abhishek, hero ki entry pe sab seeti maar rahe hain.",
+      "line": "ऋषभ, हीरो की एंट्री पे सब सीटी मार रहे हैं।",
+      "caption": "Rishabh, hero ki entry pe sab seeti maar rahe hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

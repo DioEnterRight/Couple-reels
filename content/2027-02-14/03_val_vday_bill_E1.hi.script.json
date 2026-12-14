@@ -8,8 +8,8 @@
   "title": "Valentine dinner ka bill",
   "beats": [
     {
-      "line": "विधि, बिल आ गया। बस एक बार देखना।",
-      "caption": "Vidhi, bill aa gaya. Bas ek baar dekhna.",
+      "line": "तन्वी, बिल आ गया। बस एक बार देखना।",
+      "caption": "Tanvi, bill aa gaya. Bas ek baar dekhna.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -252,5 +252,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

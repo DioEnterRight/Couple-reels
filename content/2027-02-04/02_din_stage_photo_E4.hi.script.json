@@ -8,8 +8,8 @@
   "title": "Stage pe photo",
   "beats": [
     {
-      "line": "अभिषेक, स्टेज पे फ़ोटो की लाइन बहुत लंबी है।",
-      "caption": "Abhishek, stage pe photo ki line bahut lambi hai.",
+      "line": "अर्जुन, स्टेज पे फ़ोटो की लाइन बहुत लंबी है।",
+      "caption": "Arjun, stage pe photo ki line bahut lambi hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  }
 }

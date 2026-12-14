@@ -8,8 +8,8 @@
   "title": "Wallpaper pe kaun",
   "beats": [
     {
-      "line": "विधि, तुम्हारे फ़ोन का वॉलपेपर कौन है?",
-      "caption": "Vidhi, tumhare phone ka wallpaper kaun hai?",
+      "line": "निशा, तुम्हारे फ़ोन का वॉलपेपर कौन है?",
+      "caption": "Nisha, tumhare phone ka wallpaper kaun hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

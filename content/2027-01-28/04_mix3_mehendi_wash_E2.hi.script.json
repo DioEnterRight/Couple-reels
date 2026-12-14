@@ -8,8 +8,8 @@
   "title": "Mehendi dhona",
   "beats": [
     {
-      "line": "अभिषेक, मेहंदी कब धोऊँ?",
-      "caption": "Abhishek, mehendi kab dhoun?",
+      "line": "प्रणव, मेहंदी कब धोऊँ?",
+      "caption": "Pranav, mehendi kab dhoun?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -211,5 +211,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Ramzan Mubarak",
   "beats": [
     {
-      "line": "अभिषेक, आज से रमज़ान शुरू। रमज़ान मुबारक!",
-      "caption": "Abhishek, aaj se Ramzan shuru. Ramzan Mubarak!",
+      "line": "चिराग, आज से रमज़ान शुरू। रमज़ान मुबारक!",
+      "caption": "Chirag, aaj se Ramzan shuru. Ramzan Mubarak!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -196,5 +196,15 @@
   },
   "look": "C2",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  },
   "music_mood": "eid_soft"
 }

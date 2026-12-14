@@ -8,8 +8,8 @@
   "title": "Dhoop ka chhata",
   "beats": [
     {
-      "line": "अभिषेक, धूप बहुत तेज़ है। छाता खोल दो।",
-      "caption": "Abhishek, dhoop bahut tez hai. Chhata khol do.",
+      "line": "आयुष, धूप बहुत तेज़ है। छाता खोल दो।",
+      "caption": "Ayush, dhoop bahut tez hai. Chhata khol do.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -204,5 +204,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

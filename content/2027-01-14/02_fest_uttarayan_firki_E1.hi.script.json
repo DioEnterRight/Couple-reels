@@ -8,8 +8,8 @@
   "title": "Firki kaun pakdega?",
   "beats": [
     {
-      "line": "विधि, तुम फिरकी पकड़ो। मैं पतंग उड़ाता हूँ।",
-      "caption": "Vidhi, tum firki pakdo. Main patang udata hoon.",
+      "line": "रिया, तुम फिरकी पकड़ो। मैं पतंग उड़ाता हूँ।",
+      "caption": "Riya, tum firki pakdo. Main patang udata hoon.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -226,5 +226,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

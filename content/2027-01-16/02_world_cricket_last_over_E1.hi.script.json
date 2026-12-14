@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

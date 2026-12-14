@@ -8,8 +8,8 @@
   "title": "Mehmaan kaun kaun",
   "beats": [
     {
-      "line": "विधि, यहाँ आधे लोग को मैं जानता भी नहीं।",
-      "caption": "Vidhi, yahan aadhe log ko main jaanta bhi nahi.",
+      "line": "कोमल, यहाँ आधे लोग को मैं जानता भी नहीं।",
+      "caption": "Komal, yahan aadhe log ko main jaanta bhi nahi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

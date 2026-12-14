@@ -8,8 +8,8 @@
   "title": "Bees saal baad",
   "beats": [
     {
-      "line": "अभिषेक, बीस साल बाद भी ऐसे ही रहोगे?",
-      "caption": "Abhishek, bees saal baad bhi aise hi rahoge?",
+      "line": "ऋषभ, बीस साल बाद भी ऐसे ही रहोगे?",
+      "caption": "Rishabh, bees saal baad bhi aise hi rahoge?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -117,8 +117,8 @@
       "react": true
     },
     {
-      "line": "अभिषेक!",
-      "caption": "Abhishek!",
+      "line": "ऋषभ!",
+      "caption": "Rishabh!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 1.8,
@@ -243,5 +243,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

@@ -208,6 +208,7 @@ def check_script(path):
         for bad, good in (("vidhee", "Vidhi"), ("vidi ", "Vidhi"), ("abhisek", "Abhishek"), ("abishek", "Abhishek"), ("abhishekh", "Abhishek"), ("विधी", "विधि"), ("अभिशेक", "अभिषेक")):
             if bad in low:
                 r.err("%s spells %r - the name is %s" % (where, bad, good))
+    names = [(v[1], v[0].lower()) for v in s["names"].values()] if s.get("names") else NAMES   # (Devanagari, roman)
     if lang == "hi":
         for i, b in enumerate(beats, 1):
             line = b.get("line", "")
@@ -216,13 +217,18 @@ def check_script(path):
             cap = (b.get("caption") or "").lower()
             if roman and not cap:
                 r.err("beat %d has no caption: every spoken line gets a Roman Hinglish subtitle" % i)
-            for dn, rn in NAMES:
+            for dn, rn in names:
                 if roman and cap and dn in line and rn not in cap:
                     r.err("beat %d says %s but the subtitle does not show %s" % (i, dn, rn.title()))
-    if not any(w in (s.get("title", "") + " ".join(b.get("line", "") for b in beats)).lower() for w in ("vidhi", "विधि")):
-        r.warn("Vidhi is never named")
-    if not any(w in (s.get("title", "") + " ".join(b.get("line", "") for b in beats)).lower() for w in ("abhishek", "अभिषेक")):
-        r.warn("Abhishek is never named")
+    said = (s.get("title", "") + " ".join(b.get("line", "") for b in beats)).lower()
+    for dn, rn in names:                                 # the reel's own names (content.rename, from 15 Dec 2026)
+        if dn not in said and rn not in said:
+            r.warn("%s is never named" % rn.title())
+    if s.get("names"):
+        shown = " ".join([s.get("title", "")] + [b.get(x) or "" for b in beats for x in ("line", "caption", "card_text")]).lower()
+        for old in ("abhishek", "vidhi", "अभिषेक", "विधि"):
+            if re.search(r"(?<![\w\u0900-\u0963\u0966-\u097F])%s(?![\w\u0900-\u0963\u0966-\u097F])" % old, shown):
+                r.err("this reel calls them %s - but it still says %r" % (" & ".join(v[0] for v in s["names"].values()), old))
     pit = [i for i, b in enumerate(beats, 1) if b.get("card") == "pitch"]
     if pit and pit != [len(beats)]:
         r.err("the order pitch (card pitch) must be the LAST beat, and only one")

@@ -8,8 +8,8 @@
   "title": "Photographer ki pasand",
   "beats": [
     {
-      "line": "अभिषेक, फ़ोटोग्राफ़र मुझे ही बार बार क्यों शूट कर रहा है?",
-      "caption": "Abhishek, photographer mujhe hi baar baar kyun shoot kar raha hai?",
+      "line": "करण, फ़ोटोग्राफ़र मुझे ही बार बार क्यों शूट कर रहा है?",
+      "caption": "Karan, photographer mujhe hi baar baar kyun shoot kar raha hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

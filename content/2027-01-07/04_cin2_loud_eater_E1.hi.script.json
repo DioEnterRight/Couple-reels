@@ -8,8 +8,8 @@
   "title": "Chips ki awaaz",
   "beats": [
     {
-      "line": "विधि, बग़ल वाले भैया की चिप्स इतनी आवाज़ क्यों कर रही हैं?",
-      "caption": "Vidhi, bagal wale bhaiya ki chips itni awaaz kyun kar rahi hain?",
+      "line": "पूजा, बग़ल वाले भैया की चिप्स इतनी आवाज़ क्यों कर रही हैं?",
+      "caption": "Pooja, bagal wale bhaiya ki chips itni awaaz kyun kar rahi hain?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -196,5 +196,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

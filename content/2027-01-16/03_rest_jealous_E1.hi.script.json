@@ -8,8 +8,8 @@
   "title": "Jealousy",
   "beats": [
     {
-      "line": "विधि, तुम उस वेटर को देख के क्यों मुस्कुराई?",
-      "caption": "Vidhi, tum us waiter ko dekh ke kyun muskurayi?",
+      "line": "मीरा, तुम उस वेटर को देख के क्यों मुस्कुराई?",
+      "caption": "Meera, tum us waiter ko dekh ke kyun muskurayi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -22,7 +22,7 @@
         "vidhi": "idle"
       },
       "card": "hook",
-      "card_text": "Jealous Abhishek",
+      "card_text": "Jealous Manav",
       "set": "restaurant",
       "move": "crash_zoom",
       "fx": [
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

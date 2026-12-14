@@ -8,8 +8,8 @@
   "title": "Safed kapde kyun?",
   "beats": [
     {
-      "line": "अभिषेक, तुमने होली पे सफ़ेद कुर्ता क्यों पहना?",
-      "caption": "Abhishek, tumne Holi pe safed kurta kyun pehna?",
+      "line": "निखिल, तुमने होली पे सफ़ेद कुर्ता क्यों पहना?",
+      "caption": "Nikhil, tumne Holi pe safed kurta kyun pehna?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -225,5 +225,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "H1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  }
 }

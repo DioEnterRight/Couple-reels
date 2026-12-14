@@ -918,7 +918,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-15 01_talk_phone_wallpaper_E1 - Wallpaper pe kaun
-- **Abhishek:** Vidhi, tumhare phone ka wallpaper kaun hai? _[hook: Wallpaper reveal]_
+- **Abhishek:** Nisha, tumhare phone ka wallpaper kaun hai? _[hook: Wallpaper reveal]_
 - **Vidhi:** Dekh lo.
 - **Abhishek:** Ye toh chai ka cup hai.
 - **Vidhi:** Haan. Tumhare saath wali chai. Pehli date ki.
@@ -928,7 +928,7 @@
 - **Abhishek:** Ab mera wallpaper tumhari chai ka cup. Barabar.
 
 ## 2026-12-15 02_mix2_invite_whatsapp_E4 - Digital card
-- **Abhishek:** Vidhi, shaadi ka card phone pe aaya tha ya ghar pe? _[hook: Card ka scene]_
+- **Abhishek:** Sakshi, shaadi ka card phone pe aaya tha ya ghar pe? _[hook: Card ka scene]_
 - **Vidhi:** Phone pe. Video wala.
 - **Abhishek:** Usme gaana bhi tha.
 - **Vidhi:** Aur tumne kitni baar dekha?
@@ -939,8 +939,8 @@
 - **Vidhi:** Meri awaaz mein? Phir sab aayenge. Mujhe sunne.
 
 ## 2026-12-15 03_world_room_pillow_fight_E1 - Takiye ki ladai
-- **Abhishek:** Vidhi, takiye ki ladai! Taiyaar ho jao! _[hook: Pillow fight]_
-- **Vidhi:** Abhishek! Mere baal kharab ho gaye!
+- **Abhishek:** Sonal, takiye ki ladai! Taiyaar ho jao! _[hook: Pillow fight]_
+- **Vidhi:** Chirag! Mere baal kharab ho gaye!
 - **Abhishek:** Ek zero. Champion yahan hai.
 - **Vidhi:** Champion ko dikhati hoon!
 - **Abhishek:** Ruko, ruko! Takiya phat gaya! Rui har jagah!
@@ -949,7 +949,7 @@
 - **Abhishek:** Saaf kar diya. Bas ek takiya kam ho gaya.
 
 ## 2026-12-15 04_mixb_horror_scream_E1 - Cheekh kisne maari
-- **Abhishek:** Vidhi, abhi poore hall mein sabse zor se cheekh kisne maari? _[hook: Sabse zor ki cheekh]_
+- **Abhishek:** Aditi, abhi poore hall mein sabse zor se cheekh kisne maari? _[hook: Sabse zor ki cheekh]_
 - **Vidhi:** Tumne.
 - **Abhishek:** Nahi. Tumne.
 - **Vidhi:** Video hai. Tumhari cheekh pe sab hans rahe the.
@@ -961,7 +961,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2026-12-16 01_mix3_caterer_friend_E4 - Halwai se dosti
-- **Abhishek:** Vidhi, halwai bhaiya ne mujhe kitchen mein bulaya. _[hook: Kitchen ka VIP]_
+- **Abhishek:** Megha, halwai bhaiya ne mujhe kitchen mein bulaya. _[hook: Kitchen ka VIP]_
 - **Vidhi:** Kyun?
 - **Abhishek:** Unhone bola, tumne sabse zyada tareef ki.
 - **Vidhi:** Kitni plate ki tareef?
@@ -971,7 +971,7 @@
 - **Vidhi:** Ab main bhi jaati hoon. Tumhari girlfriend hoon na.
 
 ## 2026-12-16 02_world_mandir_modak_E1 - Ghar ke modak
-- **Abhishek:** Vidhi, dekho, maine modak banaye. Pehli baar. _[hook: Ghar ke modak]_
+- **Abhishek:** Ananya, dekho, maine modak banaye. Pehli baar. _[hook: Ghar ke modak]_
 - **Vidhi:** Tumne? Kitne sundar bane hain!
 - **Abhishek:** Teen toot gaye. Ye paanch bache.
 - **Vidhi:** Toote wale kahan gaye?
@@ -981,19 +981,19 @@
 - **Vidhi:** Agle saal hum dono milke banayenge.
 
 ## 2026-12-16 03_rest_phone_down_E1 - Phone neeche
-- **Vidhi:** Abhishek, phone neeche rakho. Ye date hai. _[hook: Phone down, date on]_
+- **Vidhi:** Vivek, phone neeche rakho. Ye date hai. _[hook: Phone down, date on]_
 - **Abhishek:** Bas ek message.
 - **Vidhi:** Kiska?
 - **Abhishek:** Mummy ka.
 - **Vidhi:** Kya likha hai?
-- **Abhishek:** Pooch rahi hain, Vidhi ne kya order kiya.
+- **Abhishek:** Pooch rahi hain, Pallavi ne kya order kiya.
 - **Vidhi:** Tumhari mummy humari date follow kar rahi hain?
 - **Abhishek:** Live updates. Wo tumhari fan hain.
 - **Vidhi:** Date pe phone kaun zyada chalata hai? Comment karo! _[cta: Phone addict kaun?]_
 - **Vidhi:** Mummy ko bolo, dessert bhi main chunungi.
 
 ## 2026-12-16 04_mehendi_dry_E2 - Mehendi sukhne tak
-- **Vidhi:** Abhishek, mehendi sukh rahi hai. Main kuch nahi chhu sakti. _[hook: Mehendi sukhne tak...]_
+- **Vidhi:** Kabir, mehendi sukh rahi hai. Main kuch nahi chhu sakti. _[hook: Mehendi sukhne tak...]_
 - **Abhishek:** Koi baat nahi. Main hoon na.
 - **Vidhi:** Toh pehle pani pilao.
 - **Abhishek:** Ye lo.
@@ -1007,7 +1007,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-17 01_world_office_coffee_E1 - Coffee break
-- **Abhishek:** Vidhi, coffee break? _[hook: Coffee break]_
+- **Abhishek:** Ritika, coffee break? _[hook: Coffee break]_
 - **Vidhi:** Phir se? Tumhari toh aaj paanchvi hai.
 - **Abhishek:** Coffee nahi, ye tumse milne ka bahana hai.
 - **Vidhi:** Toh seedha aa jao. Coffee ka kya kasoor?
@@ -1017,7 +1017,7 @@
 - **Abhishek:** Paanch minute. Phir chhatha coffee break.
 
 ## 2026-12-17 02_cin_horror_E1 - Horror movie
-- **Abhishek:** Vidhi, tum horror movie se darti nahi ho? _[hook: Kaun darta hai?]_
+- **Abhishek:** Sneha, tum horror movie se darti nahi ho? _[hook: Kaun darta hai?]_
 - **Vidhi:** Bilkul nahi. Tum darte ho?
 - **Abhishek:** Main? Kabhi nahi.
 - **Vidhi:** Toh tum aankhein band kyun kar rahe ho?
@@ -1028,7 +1028,7 @@
 - **Vidhi:** Main nahi dari. Main tumhe dekh rahi thi.
 
 ## 2026-12-17 03_sangeet_rehearsal_E3 - Rehearsal ka drama
-- **Abhishek:** Vidhi, rehearsal mein sab late kyun hain? _[hook: Rehearsal at 7. Sab at 9.]_
+- **Abhishek:** Kavya, rehearsal mein sab late kyun hain? _[hook: Rehearsal at 7. Sab at 9.]_
 - **Vidhi:** Kyunki sab ko pata hai, rehearsal kabhi time pe nahi hoti.
 - **Abhishek:** Toh hum time pe kyun aaye?
 - **Vidhi:** Kyunki tumne bola tha, hum professional hain.
@@ -1039,7 +1039,7 @@
 - **Abhishek:** Solo rehearsal chalu.
 
 ## 2026-12-17 04_world_game_night_cards_E1 - Patte kaun baante
-- **Vidhi:** Abhishek, patte main baantungi. Tum shuffle mein cheating karte ho. _[hook: Patte kaun baante?]_
+- **Vidhi:** Harsh, patte main baantungi. Tum shuffle mein cheating karte ho. _[hook: Patte kaun baante?]_
 - **Abhishek:** Main? Kabhi nahi.
 - **Vidhi:** Toh tumhari aasteen mein ikka kyun hai?
 - **Abhishek:** Wo... wahan apne aap chala gaya.
@@ -1050,7 +1050,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2026-12-18 01_bout_trial_room_E1 - Trial room ki line
-- **Vidhi:** Abhishek, trial room mein main das kapde le ja rahi hoon. _[hook: Trial room marathon]_
+- **Vidhi:** Nikhil, trial room mein main das kapde le ja rahi hoon. _[hook: Trial room marathon]_
 - **Abhishek:** Das? Toh main kitni der rukun?
 - **Vidhi:** Bas thodi der.
 - **Abhishek:** Tumhari thodi der ek ghanta hoti hai.
@@ -1061,7 +1061,7 @@
 - **Abhishek:** Wow. Wow. Wow. Saatwa wow.
 
 ## 2026-12-18 02_din_joota_price_E4 - Joote ki keemat
-- **Vidhi:** Abhishek, saaliyon ne joote ke ikkis hazaar maange hain. _[hook: Ikkis hazaar ka joota]_
+- **Vidhi:** Akash, saaliyon ne joote ke ikkis hazaar maange hain. _[hook: Ikkis hazaar ka joota]_
 - **Abhishek:** Ikkis hazaar? Joota sone ka hai kya?
 - **Vidhi:** Rasm hai. Dena padega.
 - **Abhishek:** Main bargain karunga.
@@ -1073,7 +1073,7 @@
 - **Vidhi:** Saaliyon ne selfie le li. Paise bhi le liye.
 
 ## 2026-12-18 03_world_hall_guests_E1 - Mehmaan aa rahe hain
-- **Vidhi:** Abhishek, mehmaan aa rahe hain! Hall saaf karo, jaldi! _[hook: Mehmaan aa rahe hain]_
+- **Vidhi:** Kunal, mehmaan aa rahe hain! Hall saaf karo, jaldi! _[hook: Mehmaan aa rahe hain]_
 - **Abhishek:** Abhi? Paanch minute mein?
 - **Vidhi:** Sofa pe tumhare kapde, table pe tumhare chips.
 - **Abhishek:** Sab almari mein daal diya. Done.
@@ -1083,7 +1083,7 @@
 - **Vidhi:** Aunty ne almari khol di. Modern art gir gaya.
 
 ## 2026-12-18 04_game_musical_chairs_E1 - Musical chairs
-- **Abhishek:** Vidhi, musical chairs mein bas hum do bache hain! _[hook: Final round]_
+- **Abhishek:** Aarohi, musical chairs mein bas hum do bache hain! _[hook: Final round]_
 - **Vidhi:** Aur ek kursi.
 - **Abhishek:** Tum baith jao.
 - **Vidhi:** Nahi. Main jeetungi apne dum pe.
@@ -1095,7 +1095,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-19 01_mehendi_battery_E2 - Phone ki battery
-- **Vidhi:** Abhishek, mera phone band ho gaya. Battery khatam. _[hook: Battery zero, shaadi full]_
+- **Vidhi:** Arjun, mera phone band ho gaya. Battery khatam. _[hook: Battery zero, shaadi full]_
 - **Abhishek:** Main power bank laaya hoon.
 - **Vidhi:** Sach mein? Tum sabse acche ho.
 - **Abhishek:** Main hamesha ready rehta hoon.
@@ -1106,8 +1106,8 @@
 - **Vidhi:** Shaadi mein phone ki battery kiski pehle khatam hoti hai? Comment karo! _[cta: Battery kiski khatam?]_
 - **Abhishek:** Ab hum dono ke paas sirf ek dusre ki photos hain. Dimaag mein.
 
-## 2026-12-19 02_world_cricket_coach_E1 - Coach Vidhi
-- **Vidhi:** Abhishek, bat aise nahi pakadte. Main sikhati hoon. _[hook: Coach Vidhi]_
+## 2026-12-19 02_world_cricket_coach_E1 - Coach Komal
+- **Vidhi:** Varun, bat aise nahi pakadte. Main sikhati hoon. _[hook: Coach Komal]_
 - **Abhishek:** Tumhe cricket aata hai?
 - **Vidhi:** School team ki captain thi. Seedha bat, aankh ball pe.
 - **Abhishek:** Main aankh tum pe rakhta hoon. Isliye out hota hoon.
@@ -1117,7 +1117,7 @@
 - **Abhishek:** Coach ne aaj practice cancel ki. Line ke chakkar mein.
 
 ## 2026-12-19 03_rest_love_language_E1 - Pyaar ki bhasha
-- **Vidhi:** Abhishek, tumhari love language kya hai? _[hook: Love language]_
+- **Vidhi:** Gaurav, tumhari love language kya hai? _[hook: Love language]_
 - **Abhishek:** Khana.
 - **Vidhi:** Khana koi love language nahi hai.
 - **Abhishek:** Mere liye hai. Jab tum apni plate se mujhe dete ho.
@@ -1129,7 +1129,7 @@
 - **Vidhi:** Haan. Thodi shopping bhi.
 
 ## 2026-12-19 04_sangeet_corridor_secret_E3 - Corridor wali gossip
-- **Vidhi:** Abhishek, corridor mein do log chhup ke baat kar rahe hain. _[hook: Corridor mein kya chal raha?]_
+- **Vidhi:** Yash, corridor mein do log chhup ke baat kar rahe hain. _[hook: Corridor mein kya chal raha?]_
 - **Abhishek:** Kaun?
 - **Vidhi:** Dulhe ka bhai aur dulhan ki saheli.
 - **Abhishek:** Agli shaadi fix!
@@ -1142,8 +1142,8 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2026-12-20 01_world_football_fan_club_E1 - Fan number one
-- **Vidhi:** Go Abhishek go! Goal maaro! _[hook: Fan number one]_
-- **Abhishek:** Vidhi, itna zor se mat cheekho. Sab dekh rahe hain.
+- **Vidhi:** Go Neel go! Goal maaro! _[hook: Fan number one]_
+- **Abhishek:** Kavya, itna zor se mat cheekho. Sab dekh rahe hain.
 - **Vidhi:** Dekhne do. Main tumhare fan club ki president hoon.
 - **Abhishek:** Fan club mein kitne log hain?
 - **Vidhi:** Ek. Main. Aur wo bhi full time.
@@ -1152,7 +1152,7 @@
 - **Abhishek:** Goal hua? Haan! Par apni hi team pe.
 
 ## 2026-12-20 02_cin2_popcorn_flavour_E1 - Caramel ya salted?
-- **Abhishek:** Vidhi, popcorn caramel ya salted? _[hook: Popcorn ka sawaal]_
+- **Abhishek:** Naina, popcorn caramel ya salted? _[hook: Popcorn ka sawaal]_
 - **Vidhi:** Caramel.
 - **Abhishek:** Main salted.
 - **Vidhi:** Toh do le lo.
@@ -1163,7 +1163,7 @@
 - **Abhishek:** Ab salted bache hain. Mera hissa.
 
 ## 2026-12-20 03_din_ice_cream_E4 - Ice cream ki line
-- **Vidhi:** Abhishek, ice cream counter pe sabse lambi line hai. _[hook: Ice cream queue]_
+- **Vidhi:** Rahul, ice cream counter pe sabse lambi line hai. _[hook: Ice cream queue]_
 - **Abhishek:** Main laga hoon line mein.
 - **Vidhi:** Kitni der?
 - **Abhishek:** Bas bees log aur.
@@ -1175,7 +1175,7 @@
 - **Abhishek:** Counter pe pahucha. Ice cream khatam.
 
 ## 2026-12-20 04_world_stands_popcorn_E1 - Popcorn chor
-- **Vidhi:** Abhishek, match dekh rahe ho ya mera popcorn? _[hook: Popcorn chor]_
+- **Vidhi:** Kartik, match dekh rahe ho ya mera popcorn? _[hook: Popcorn chor]_
 - **Abhishek:** Dono. Ek aankh match pe, ek popcorn pe.
 - **Vidhi:** Aur haath?
 - **Abhishek:** Haath popcorn pe hai. Score karna hai.
@@ -1186,7 +1186,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-21 01_bout2_salesman_E1 - Bhaiya ki tareef
-- **Vidhi:** Abhishek, bhaiya bol rahe hain, ye mujh pe bahut jach raha hai. _[hook: Salesman ki tareef]_
+- **Vidhi:** Vikas, bhaiya bol rahe hain, ye mujh pe bahut jach raha hai. _[hook: Salesman ki tareef]_
 - **Abhishek:** Wo har kisi ko yahi bolte hain.
 - **Vidhi:** Nahi. Sirf mujhe.
 - **Abhishek:** Abhi aunty ko bhi bola.
@@ -1196,7 +1196,7 @@
 - **Abhishek:** Bhaiya ne mujhe bhi bola, aap pe kurta jachega.
 
 ## 2026-12-21 02_dream_entry_song_E5 - Entry ka gaana
-- **Vidhi:** Abhishek, meri entry pe kaunsa gaana bajega? _[hook: Dulhan ki entry song]_
+- **Vidhi:** Mayank, meri entry pe kaunsa gaana bajega? _[hook: Dulhan ki entry song]_
 - **Abhishek:** Koi slow romantic gaana.
 - **Vidhi:** Nahi. Kuch dhamakedaar.
 - **Abhishek:** Dulhan dhamakedaar entry karegi?
@@ -1207,7 +1207,7 @@
 - **Abhishek:** Main bhi smoke chahta hoon. Thoda sa.
 
 ## 2026-12-21 03_world_beach_sandcastle_E1 - Ret ka mahal
-- **Vidhi:** Abhishek, dekho, humara ret ka mahal! _[hook: Ret ka mahal]_
+- **Vidhi:** Karan, dekho, humara ret ka mahal! _[hook: Ret ka mahal]_
 - **Abhishek:** Do kamre, ek balcony, aur ek kitchen.
 - **Vidhi:** Kitchen kyun?
 - **Abhishek:** Kyunki khana main banaunga. Ret ke laddoo.
@@ -1217,7 +1217,7 @@
 - **Vidhi:** Lehar aa gayi! Ghar shift karo!
 
 ## 2026-12-21 04_game2_sixer_E1 - Chhakka
-- **Abhishek:** Vidhi, dekho, chhakka! _[hook: Abhishek ka chhakka]_
+- **Abhishek:** Neha, dekho, chhakka! _[hook: Sahil ka chhakka]_
 - **Vidhi:** Ball kahan gayi?
 - **Abhishek:** Upar. Bahut upar.
 - **Vidhi:** Wo dulhe ke chachaji ki plate mein giri!
@@ -1228,7 +1228,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2026-12-22 01_mix_kids_question_E2 - Bachche ka sawaal
-- **Vidhi:** Abhishek, ek bacche ne pucha, tum dono kab shaadi karoge? _[hook: Bacche ka sawaal]_
+- **Vidhi:** Aditya, ek bacche ne pucha, tum dono kab shaadi karoge? _[hook: Bacche ka sawaal]_
 - **Abhishek:** Aur tumne kya bola?
 - **Vidhi:** Ki jab tum dance seekh loge.
 - **Abhishek:** Matlab kabhi nahi?
@@ -1238,7 +1238,7 @@
 - **Vidhi:** Bacche ne bola, aur practice karo.
 
 ## 2026-12-22 02_world_cruise_mocktail_E1 - Gulaabi mocktail
-- **Abhishek:** Vidhi, ye mocktail try karo. Iska rang tumhari aankhon jaisa hai. _[hook: Mocktail wali line]_
+- **Abhishek:** Sonal, ye mocktail try karo. Iska rang tumhari aankhon jaisa hai. _[hook: Mocktail wali line]_
 - **Vidhi:** Meri aankhein bhoori hain. Ye gulaabi hai.
 - **Abhishek:** Toh tumhare gaalon jaisa. Sharma ke.
 - **Vidhi:** Bach gaye. Achha jod liya.
@@ -1248,7 +1248,7 @@
 - **Abhishek:** Laaya. Par rang hara hai. Ab koi line nahi.
 
 ## 2026-12-22 03_talk_ghosting_E1 - Seen pe chhoda
-- **Vidhi:** Abhishek, tumne kal mera message seen karke chhod diya. _[hook: Seen zone]_
+- **Vidhi:** Nikhil, tumne kal mera message seen karke chhod diya. _[hook: Seen zone]_
 - **Abhishek:** Main meeting mein tha.
 - **Vidhi:** Do ghante ki meeting?
 - **Abhishek:** Haan. Aur boss bhi wahi tha.
@@ -1259,7 +1259,7 @@
 - **Abhishek:** Ab har meeting mein ek dil. Boss ko bhi.
 
 ## 2026-12-22 04_mix2_band_volume_E4 - Band wala bhaiya
-- **Vidhi:** Abhishek, band wale bhaiya tumhe hi dekh ke trumpet baja rahe hain. _[hook: Trumpet attack]_
+- **Vidhi:** Akash, band wale bhaiya tumhe hi dekh ke trumpet baja rahe hain. _[hook: Trumpet attack]_
 - **Abhishek:** Kyunki main naach raha hoon.
 - **Vidhi:** Ya kyunki tum unki tip ka chance ho.
 - **Abhishek:** Dono. Win win.
@@ -1271,7 +1271,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2026-12-23 01_world_bus_or_auto_E1 - Bus ya auto
-- **Abhishek:** Vidhi, auto le lein? Bus ka koi pata nahi. _[hook: Bus ya auto?]_
+- **Abhishek:** Ananya, auto le lein? Bus ka koi pata nahi. _[hook: Bus ya auto?]_
 - **Vidhi:** Auto mehenga hai. Bus mein das rupaye.
 - **Abhishek:** Aur intezaar mein ek ghanta. Wo bhi mehenga hai.
 - **Vidhi:** Intezaar mein tum mere saath ho. Free.
@@ -1281,7 +1281,7 @@
 - **Abhishek:** Ek ghanta ho gaya. Par free tha. Haan?
 
 ## 2026-12-23 02_mixb_gift_wrap_shop_E1 - Gift wrap
-- **Vidhi:** Abhishek, gift wrap ke liye kaunsa kaagaz? _[hook: Gift wrap]_
+- **Vidhi:** Rohan, gift wrap ke liye kaunsa kaagaz? _[hook: Gift wrap]_
 - **Abhishek:** Dil wala.
 - **Vidhi:** Ye mummy ke liye hai.
 - **Abhishek:** Toh phool wala.
@@ -1292,7 +1292,7 @@
 - **Abhishek:** Mujhe akhbaar mein gift milega? Aaj ka?
 
 ## 2026-12-23 03_mix3_video_editor_E3 - Shaadi ka video
-- **Vidhi:** Abhishek, shaadi ke video wale ne tumhara close up liya. _[hook: Video mein Abhishek]_
+- **Vidhi:** Arjun, shaadi ke video wale ne tumhara close up liya. _[hook: Video mein Arjun]_
 - **Abhishek:** Kis waqt?
 - **Vidhi:** Jab tum rasgulla poora muh mein daal rahe the.
 - **Abhishek:** Wo video mein aayega?
@@ -1302,7 +1302,7 @@
 - **Abhishek:** Video wale ne bola, dusra rasgulla bhi khao. Retake.
 
 ## 2026-12-23 04_world_road_playlist_E1 - Humara gaana
-- **Vidhi:** Abhishek, gaana main chalaungi. Tumhari playlist mein sirf purane gaane hain. _[hook: Road trip playlist]_
+- **Vidhi:** Varun, gaana main chalaungi. Tumhari playlist mein sirf purane gaane hain. _[hook: Road trip playlist]_
 - **Abhishek:** Purane gaane hi asli gaane hain.
 - **Vidhi:** Ek hi gaana teen baar?
 - **Abhishek:** Wo humara gaana hai.
@@ -1313,7 +1313,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2026-12-24 01_fest_xmas_eve_tree_E1 - Star kaun lagayega?
-- **Vidhi:** Abhishek, tree ready hai. Bas upar star lagana hai. _[hook: Star kaun lagayega?]_
+- **Vidhi:** Dev, tree ready hai. Bas upar star lagana hai. _[hook: Star kaun lagayega?]_
 - **Abhishek:** Main lagaunga. Main lamba hoon.
 - **Vidhi:** Tum? Pichhli baar stool se gire the.
 - **Abhishek:** Woh stool ki galti thi.
@@ -1325,7 +1325,7 @@
 - **Abhishek:** Waise stool abhi bhi toota hua hai.
 
 ## 2026-12-24 02_rest_spicy_E1 - Teekha challenge
-- **Abhishek:** Vidhi, ye sabse teekha dish hai menu mein. _[hook: Teekha challenge]_
+- **Abhishek:** Neha, ye sabse teekha dish hai menu mein. _[hook: Teekha challenge]_
 - **Vidhi:** Tum kha paoge?
 - **Abhishek:** Main teekha kha leta hoon.
 - **Vidhi:** Pehla bite lo.
@@ -1337,19 +1337,19 @@
 - **Abhishek:** Teen glass paani. Pyaar abhi bhi zinda hai.
 
 ## 2026-12-24 03_mehendi_queue_E2 - Mehendi wali line
-- **Abhishek:** Vidhi, mehendi ki line mein hum kab se khade hain? _[hook: Mehendi ki line]_
+- **Abhishek:** Shruti, mehendi ki line mein hum kab se khade hain? _[hook: Mehendi ki line]_
 - **Vidhi:** Bas paanch log aur.
 - **Abhishek:** Yahi tumne ek ghanta pehle bola tha.
 - **Vidhi:** Tab das log the. Progress hai.
 - **Abhishek:** Main bhi laga loon mehendi?
 - **Vidhi:** Tum? Kya likhwaoge?
-- **Abhishek:** Vidhi. Bada sa. Taaki sabko pata chale main booked hoon.
+- **Abhishek:** Shruti. Bada sa. Taaki sabko pata chale main booked hoon.
 - **Vidhi:** Toh do hath pe likhwao.
 - **Vidhi:** Mehendi ki line mein sabse zyada kitna wait kiya? Comment karo! _[cta: Kitna wait kiya?]_
 - **Abhishek:** Ab mehendi wale bhaiya ka break chal raha hai.
 
 ## 2026-12-24 04_fest_xmas_eve_santa_E1 - Secret Santa ka secret
-- **Abhishek:** Vidhi, kal ke liye Secret Santa gift ready hai. _[hook: Secret Santa!]_
+- **Abhishek:** Priya, kal ke liye Secret Santa gift ready hai. _[hook: Secret Santa!]_
 - **Vidhi:** Kya hai? Ek hint do!
 - **Abhishek:** Secret Santa ka matlab hai secret.
 - **Vidhi:** Toh tum mere Secret Santa ho?
@@ -1362,7 +1362,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-25 01_fest_xmas_morning_E1 - Merry Christmas!
-- **Vidhi:** Merry Christmas, Abhishek! _[hook: Merry Christmas!]_
+- **Vidhi:** Merry Christmas, Kabir! _[hook: Merry Christmas!]_
 - **Abhishek:** Merry Christmas! Ye lo, tumhara gift.
 - **Vidhi:** Kya hai isme? Bada hai!
 - **Abhishek:** Khol ke dekho.
@@ -1375,20 +1375,20 @@
 - **Abhishek:** Mozay bhi pehenna. Santa naraz ho jayega.
 
 ## 2026-12-25 02_fest_xmas_wishlist_E1 - Santa ko chitthi
-- **Abhishek:** Vidhi, tumne Santa ko chitthi likhi thi? Mujhe mil gayi. _[hook: Santa ko chitthi]_
+- **Abhishek:** Muskan, tumne Santa ko chitthi likhi thi? Mujhe mil gayi. _[hook: Santa ko chitthi]_
 - **Vidhi:** Tumne padh li?
-- **Abhishek:** Haan. Pehli wish. Abhishek kam sota rahe.
+- **Abhishek:** Haan. Pehli wish. Pranav kam sota rahe.
 - **Vidhi:** Sahi hai. Har movie mein so jaate ho.
-- **Abhishek:** Doosri wish. Abhishek chai achhi banaye.
+- **Abhishek:** Doosri wish. Pranav chai achhi banaye.
 - **Vidhi:** Ye toh Santa bhi nahi kar sakta.
 - **Abhishek:** Aur teesri?
-- **Vidhi:** Teesri wish. Abhishek hamesha saath rahe.
+- **Vidhi:** Teesri wish. Pranav hamesha saath rahe.
 - **Abhishek:** Ye wali Santa ne pass kar di.
 - **Vidhi:** Tum Santa se kya maangoge? Comment karo! _[cta: Santa se kya maangoge?]_
 - **Abhishek:** Chai wali wish pe Santa abhi bhi soch raha hai.
 
 ## 2026-12-25 03_fest_xmas_cocoa_E1 - Hot chocolate wali sardi
-- **Vidhi:** Abhishek, sardi, Christmas aur hot chocolate. Perfect. _[hook: Perfect Christmas]_
+- **Vidhi:** Vikas, sardi, Christmas aur hot chocolate. Perfect. _[hook: Perfect Christmas]_
 - **Abhishek:** Aur candy cane bhi. Main laaya.
 - **Vidhi:** Candy cane khaate ho ya sajate ho?
 - **Abhishek:** Pehle sajata hoon. Phir khaata hoon.
@@ -1400,7 +1400,7 @@
 - **Abhishek:** Candy cane khatam. Kal phir sajaunga.
 
 ## 2026-12-25 04_fest_xmas_kindness_E1 - Christmas ka asli gift
-- **Vidhi:** Abhishek, ye saare gifts hum kal bachchon ko denge. _[hook: Christmas ka asli gift]_
+- **Vidhi:** Mayank, ye saare gifts hum kal bachchon ko denge. _[hook: Christmas ka asli gift]_
 - **Abhishek:** Kaun se bachche?
 - **Vidhi:** Paas wali basti ke. Unka bhi toh Christmas hai.
 - **Abhishek:** Tum sach mein Santa ho.
@@ -1413,7 +1413,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-26 01_world_trek_tent_E1 - Tent lagao
-- **Abhishek:** Vidhi, tent main lagaunga. Do minute ka kaam hai. _[hook: Tent lagao]_
+- **Abhishek:** Komal, tent main lagaunga. Do minute ka kaam hai. _[hook: Tent lagao]_
 - **Vidhi:** Do minute? Pakka?
 - **Abhishek:** Video mein dekha hai.
 - **Vidhi:** Aadha ghanta ho gaya. Tent ab bhi zameen pe hai.
@@ -1423,7 +1423,7 @@
 - **Abhishek:** Lag gaya! Bas ulta lag gaya.
 
 ## 2026-12-26 02_cin_spoiler_E1 - Spoiler mat do
-- **Vidhi:** Abhishek, tumne ye movie pehle dekhi hai? _[hook: Spoiler alert]_
+- **Vidhi:** Ayush, tumne ye movie pehle dekhi hai? _[hook: Spoiler alert]_
 - **Abhishek:** Nahi. Bilkul nahi.
 - **Vidhi:** Toh tum har scene se pehle muskura kyun rahe ho?
 - **Abhishek:** Bas... andaza lagaya.
@@ -1435,7 +1435,7 @@
 - **Vidhi:** Ab ending bhi batao. Waise bhi sab pata hai.
 
 ## 2026-12-26 03_sangeet_two_left_E3 - Do left pair
-- **Vidhi:** Abhishek, tumhare dono pair left hain kya? _[hook: Do left pair?]_
+- **Vidhi:** Aditya, tumhare dono pair left hain kya? _[hook: Do left pair?]_
 - **Abhishek:** Kyun? Kya hua?
 - **Vidhi:** Tum har step pe meri taraf hi aa jaate ho.
 - **Abhishek:** Wo step nahi. Wo pyaar hai.
@@ -1447,7 +1447,7 @@
 - **Vidhi:** Dheere wala dance. Slow motion.
 
 ## 2026-12-26 04_world_glacier_snowman_E1 - Snowman jaisa kaun
-- **Vidhi:** Abhishek, dekho humara snowman! Tumhare jaisa dikh raha hai. _[hook: Snowman jaisa kaun?]_
+- **Vidhi:** Rishabh, dekho humara snowman! Tumhare jaisa dikh raha hai. _[hook: Snowman jaisa kaun?]_
 - **Abhishek:** Mere jaisa? Kaise?
 - **Vidhi:** Gol gol, aur muskurata hua.
 - **Abhishek:** Gol? Ye compliment hai na?
@@ -1458,7 +1458,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2026-12-27 01_bout_sale_rush_E1 - Sale ka chakkar
-- **Abhishek:** Vidhi, ye sab sale mein le rahi ho? _[hook: Sale ka jaadu]_
+- **Abhishek:** Naina, ye sab sale mein le rahi ho? _[hook: Sale ka jaadu]_
 - **Vidhi:** Haan. Pachaas pratishat off.
 - **Abhishek:** Par tumhe ye chahiye tha?
 - **Vidhi:** Chahiye nahi tha. Par sasta hai.
@@ -1470,7 +1470,7 @@
 - **Abhishek:** Bag uthaya. Ab mujhe bhi sale pe kharid lo.
 
 ## 2026-12-27 02_din_pheras_long_E4 - Phere kitne lambe
-- **Abhishek:** Vidhi, phere kab khatam honge? _[hook: Phere kab khatam?]_
+- **Abhishek:** Tanvi, phere kab khatam honge? _[hook: Phere kab khatam?]_
 - **Vidhi:** Saat phere hote hain.
 - **Abhishek:** Ye kaunsa chal raha hai?
 - **Vidhi:** Teesra.
@@ -1482,7 +1482,7 @@
 - **Abhishek:** Chautha phera. Ab aankhen khuli hain. Thodi.
 
 ## 2026-12-27 03_world_kitchen_thali_E1 - Ghar ki thali
-- **Vidhi:** Abhishek, dekho, poori thali maine sajayi. _[hook: Ghar ki thali]_
+- **Vidhi:** Ishaan, dekho, poori thali maine sajayi. _[hook: Ghar ki thali]_
 - **Abhishek:** Wah! Dal, sabzi, raita, roti, aur kheer bhi!
 - **Vidhi:** Aaj tumhara din hai. Promotion ki khushi mein.
 - **Abhishek:** Promotion? Mujhe toh mila nahi.
@@ -1492,19 +1492,19 @@
 - **Abhishek:** Promotion mil gaya. Ghar mein. Head chef ka.
 
 ## 2026-12-27 04_game_scoreboard_E1 - Scoreboard
-- **Vidhi:** Abhishek, scoreboard pe humari team ka naam galat likha hai. _[hook: Scoreboard pe galti]_
+- **Vidhi:** Rohan, scoreboard pe humari team ka naam galat likha hai. _[hook: Scoreboard pe galti]_
 - **Abhishek:** Kya likha hai?
-- **Vidhi:** Team Abhishek aur Vidya.
+- **Vidhi:** Team Rohan aur Vidya.
 - **Abhishek:** Vidya kaun?
 - **Vidhi:** Mujhe bhi wahi poochna hai.
 - **Abhishek:** Main abhi theek karwata hoon.
 - **Vidhi:** Jaldi. Warna jeet kisi Vidya ke naam ho jayegi.
 - **Vidhi:** Kabhi tumhara naam galat likha gaya hai? Comment karo! _[cta: Galat naam?]_
-- **Abhishek:** Theek ho gaya. Ab likha hai Team Vidhi aur Abhishek.
+- **Abhishek:** Theek ho gaya. Ab likha hai Team Sakshi aur Rohan.
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-28 01_mehendi_saheli_E2 - Dulhan ki saheli
-- **Abhishek:** Vidhi, dulhan ki saheli mujhse dance ke liye pooch rahi hai. _[hook: Saheli ka invitation]_
+- **Abhishek:** Payal, dulhan ki saheli mujhse dance ke liye pooch rahi hai. _[hook: Saheli ka invitation]_
 - **Vidhi:** Accha? Toh?
 - **Abhishek:** Main kya bolun?
 - **Vidhi:** Jo tumhe sahi lage.
@@ -1515,7 +1515,7 @@
 - **Vidhi:** Saheli ko bhi sikha dungi. Tumhara traffic step.
 
 ## 2026-12-28 02_world_room_messy_E1 - Kamra dekho
-- **Vidhi:** Abhishek, ye tumhara kamra hai ya kabaadi ki dukaan? _[hook: Kamra dekho]_
+- **Vidhi:** Chirag, ye tumhara kamra hai ya kabaadi ki dukaan? _[hook: Kamra dekho]_
 - **Abhishek:** Ye organised mess hai. Mujhe sab pata hai kahan hai.
 - **Vidhi:** Achha? Toh mera gift kahan hai? Jo pichhle mahine diya tha.
 - **Abhishek:** Wo... sambhaal ke rakha hai. Kahin.
@@ -1525,7 +1525,7 @@
 - **Vidhi:** Line se kamra saaf nahi hoga. Jhaadu uthao.
 
 ## 2026-12-28 03_rest_overthink_E1 - Overthinking
-- **Abhishek:** Vidhi, tum chup kyun ho? _[hook: Chup kyun?]_
+- **Abhishek:** Anjali, tum chup kyun ho? _[hook: Chup kyun?]_
 - **Vidhi:** Kuch nahi.
 - **Abhishek:** Kuch nahi matlab kuch hai.
 - **Vidhi:** Tumne kal reply nahi kiya.
@@ -1537,7 +1537,7 @@
 - **Abhishek:** Sapne mein bhi tumhe reply kar raha tha.
 
 ## 2026-12-28 04_sangeet_speaker_volume_E3 - Speaker ke paas
-- **Abhishek:** Vidhi, kya bola? Kuch sunai nahi de raha! _[hook: Kuch sunai nahi deta]_
+- **Abhishek:** Ananya, kya bola? Kuch sunai nahi de raha! _[hook: Kuch sunai nahi deta]_
 - **Vidhi:** MAINE BOLA, PAANI CHAHIYE!
 - **Abhishek:** Haan, main bhi nachunga!
 - **Vidhi:** Paani!
@@ -1550,7 +1550,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2026-12-29 01_world_mandir_wish_E1 - Kya maanga
-- **Vidhi:** Abhishek, tumne Bappa se kya maanga? _[hook: Kya maanga?]_
+- **Vidhi:** Kartik, tumne Bappa se kya maanga? _[hook: Kya maanga?]_
 - **Abhishek:** Batane se poora nahi hota.
 - **Vidhi:** Thoda sa bata do. Ek shabd.
 - **Abhishek:** Ek shabd? Tum.
@@ -1560,7 +1560,7 @@
 - **Vidhi:** Maine bhi wahi maanga. Tumhare liye.
 
 ## 2026-12-29 02_cin2_sad_ending_E1 - Ending sad thi
-- **Vidhi:** Abhishek, ending itni sad kyun thi? _[hook: Sad ending trauma]_
+- **Vidhi:** Vivek, ending itni sad kyun thi? _[hook: Sad ending trauma]_
 - **Abhishek:** Hero chala gaya.
 - **Vidhi:** Kyun gaya?
 - **Abhishek:** Shayad usko bhi bill dena tha.
@@ -1571,7 +1571,7 @@
 - **Abhishek:** Sequel mein hero wapas aayega. Main promise karta hoon.
 
 ## 2026-12-29 03_din_cufflink_E4 - Cufflink gaayab
-- **Abhishek:** Vidhi, mera ek cufflink kho gaya. _[hook: Cufflink kahan gaya?]_
+- **Abhishek:** Ritika, mera ek cufflink kho gaya. _[hook: Cufflink kahan gaya?]_
 - **Vidhi:** Kab?
 - **Abhishek:** Varmala ke time. Main bhi taali baja raha tha.
 - **Vidhi:** Taali se cufflink kaise girta hai?
@@ -1582,7 +1582,7 @@
 - **Vidhi:** Mil gaya. Rasmalai ki katori mein.
 
 ## 2026-12-29 04_world_office_deadline_E1 - Deadline aaj
-- **Vidhi:** Abhishek, report aaj shaam tak deni hai! _[hook: Deadline aaj]_
+- **Vidhi:** Pranav, report aaj shaam tak deni hai! _[hook: Deadline aaj]_
 - **Abhishek:** Aaj? Mujhe laga kal hai.
 - **Vidhi:** Kal tumne kaha tha, kal kar lenge.
 - **Abhishek:** Toh aaj karte hain. Do ghante, full focus.
@@ -1593,7 +1593,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2026-12-30 01_bout2_sale_snatch_E1 - Sale wali ladai
-- **Abhishek:** Vidhi, tum us aunty se kurta kyun kheench rahi ho? _[hook: Sale mein jung]_
+- **Abhishek:** Megha, tum us aunty se kurta kyun kheench rahi ho? _[hook: Sale mein jung]_
 - **Vidhi:** Maine pehle pakda tha!
 - **Abhishek:** Aunty bhi yahi bol rahi hain.
 - **Vidhi:** Aunty ke paas teen pehle se hain.
@@ -1604,7 +1604,7 @@
 - **Vidhi:** Aunty ne chai bhi li. Kurta bhi.
 
 ## 2026-12-30 02_dream_varmala_plan_E5 - Varmala ka plan
-- **Abhishek:** Vidhi, varmala pe mere dost mujhe upar uthayenge. _[hook: Varmala strategy]_
+- **Abhishek:** Riya, varmala pe mere dost mujhe upar uthayenge. _[hook: Varmala strategy]_
 - **Vidhi:** Toh mere bhai mujhe uthayenge.
 - **Abhishek:** Phir mere dost table pe chadh jayenge.
 - **Vidhi:** Phir main crane mangwa lungi.
@@ -1615,7 +1615,7 @@
 - **Vidhi:** Hum dono jhuk jayenge. Barabar.
 
 ## 2026-12-30 03_world_game_night_wheel_E1 - Laal ya kaala
-- **Abhishek:** Vidhi, wo ghoomta pahiya dekho! Laal ya kaala? _[hook: Laal ya kaala?]_
+- **Abhishek:** Diya, wo ghoomta pahiya dekho! Laal ya kaala? _[hook: Laal ya kaala?]_
 - **Vidhi:** Laal. Tumhari pasand nahi, meri.
 - **Abhishek:** Theek hai. Laal pe saare khel ke chips!
 - **Vidhi:** Saare? Nakli chips bhi sambhaal ke!
@@ -1625,7 +1625,7 @@
 - **Abhishek:** Sahi. Isliye toh tumhe chuna.
 
 ## 2026-12-30 04_game2_relay_E1 - Relay race
-- **Vidhi:** Abhishek, relay mein baton mujhe dena. Girana mat. _[hook: Relay race]_
+- **Vidhi:** Ayush, relay mein baton mujhe dena. Girana mat. _[hook: Relay race]_
 - **Abhishek:** Main expert hoon.
 - **Vidhi:** Jaldi!
 - **Abhishek:** Baton gir gaya.
@@ -1636,7 +1636,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2026-12-31 01_fest_nye_resolutions_E1 - Resolutions ki list
-- **Vidhi:** Abhishek, naye saal ke resolutions likh liye. _[hook: Resolutions 2027]_
+- **Vidhi:** Akash, naye saal ke resolutions likh liye. _[hook: Resolutions 2027]_
 - **Abhishek:** Main bhi. Pehla. Roz gym.
 - **Vidhi:** Pichhle saal bhi yahi tha. Gym gaye the?
 - **Abhishek:** Ek baar. Membership lene.
@@ -1649,7 +1649,7 @@
 - **Vidhi:** Aur gym wala? Pehli January ko dekhenge.
 
 ## 2026-12-31 02_mix_dulhan_sneakers_E3 - Dulhan ka jugaad
-- **Abhishek:** Vidhi, dulhan ne lehenge ke neeche flat chappal pehni hai! _[hook: Dulhan ka jugaad]_
+- **Abhishek:** Shruti, dulhan ne lehenge ke neeche flat chappal pehni hai! _[hook: Dulhan ka jugaad]_
 - **Vidhi:** Smart hai. Raat bhar naachna hai.
 - **Abhishek:** Tum bhi aisa karogi?
 - **Vidhi:** Main toh nange pair aaungi.
@@ -1659,7 +1659,7 @@
 - **Abhishek:** Main bhi nange pair aaunga. Matching.
 
 ## 2026-12-31 03_fest_nye_plans_E1 - Party ya kambal?
-- **Abhishek:** Vidhi, aaj raat party chalein? _[hook: Party ya kambal?]_
+- **Abhishek:** Priya, aaj raat party chalein? _[hook: Party ya kambal?]_
 - **Vidhi:** Bahar itni sardi hai. Kambal, movie, maggi?
 - **Abhishek:** Naye saal mein kambal mein?
 - **Vidhi:** Kambal bhi naya hai.
@@ -1672,34 +1672,34 @@
 - **Abhishek:** Maggi meri taraf se. Do packet.
 
 ## 2026-12-31 04_fest_nye_countdown_E1 - Countdown!
-- **Abhishek:** Vidhi, bas kuch hi second bache hain. Taiyaar? _[hook: Countdown!]_
+- **Abhishek:** Nisha, bas kuch hi second bache hain. Taiyaar? _[hook: Countdown!]_
 - **Vidhi:** Taiyaar! Popper bhi ready.
 - **Abhishek:** Paanch!
 - **Vidhi:** Chaar!
 - **Abhishek:** Teen! Ruko, mera popper kahan hai?
 - **Vidhi:** Do! Tumhare haath mein hai!
 - **Abhishek:** Ek!
-- **Vidhi:** Happy New Year, Abhishek!
+- **Vidhi:** Happy New Year, Ankit!
 - **Abhishek:** Happy New Year! Naye saal ki pehli muskaan, tumhari.
 - **Vidhi:** Naye saal ki pehli wish kisko di? Comment karo! _[cta: Pehli wish kisko?]_
 - **Abhishek:** Popper abhi bhi nahi chala. Naye saal mein chalega.
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-01 01_fest_ny_selfie_E1 - Naye saal ki pehli selfie
-- **Vidhi:** Abhishek, naye saal ki pehli selfie. Smile! _[hook: Pehli selfie 2027]_
+- **Vidhi:** Varun, naye saal ki pehli selfie. Smile! _[hook: Pehli selfie 2027]_
 - **Abhishek:** Ruko, baal theek kar loon.
 - **Vidhi:** Naya saal hai, naye baal nahi.
 - **Abhishek:** Pichhle saal ki selfie mein aankh band thi.
 - **Vidhi:** Is baar aankh khuli rakhna.
 - **Abhishek:** Ab khuli hai. Par muh khula hai.
-- **Vidhi:** Perfect. Asli Abhishek.
+- **Vidhi:** Perfect. Asli Varun.
 - **Abhishek:** Saal bhar is photo ko dekhoge?
 - **Vidhi:** Haan. Saal bhar.
 - **Abhishek:** Tumhari naye saal ki pehli photo kaisi aayi? Comment karo! _[cta: Pehli photo kaisi?]_
 - **Vidhi:** Wallpaper bana di. Muh khula wala.
 
 ## 2027-01-01 02_fest_ny_gym_E1 - Gym ka pehla din
-- **Vidhi:** Abhishek, aaj pehli January hai. Gym? _[hook: Resolution ka pehla din]_
+- **Vidhi:** Gaurav, aaj pehli January hai. Gym? _[hook: Resolution ka pehla din]_
 - **Abhishek:** Gym band hai. Chhutti hai.
 - **Vidhi:** Gym kabhi band nahi hota.
 - **Abhishek:** Mera wala hota hai. Main hi band hoon.
@@ -1713,7 +1713,7 @@
 - **Abhishek:** Ek push up ho gaya. Ab naashta.
 
 ## 2027-01-01 03_fest_ny_promise_E1 - Naya saal, wahi tum
-- **Abhishek:** Vidhi, naya saal aa gaya. Kuch naya chahiye? _[hook: Naya saal, wahi tum]_
+- **Abhishek:** Kavya, naya saal aa gaya. Kuch naya chahiye? _[hook: Naya saal, wahi tum]_
 - **Vidhi:** Naya phone, nayi dress, naya trip.
 - **Abhishek:** Budget purana hai.
 - **Vidhi:** Toh kya naya doge?
@@ -1724,7 +1724,7 @@
 - **Abhishek:** Balloon ka bill bhi naye saal mein aayega.
 
 ## 2027-01-01 04_world_hall_phone_E1 - Phone neeche
-- **Vidhi:** Abhishek, main kuch bol rahi hoon. Phone neeche rakho. _[hook: Phone neeche]_
+- **Vidhi:** Chirag, main kuch bol rahi hoon. Phone neeche rakho. _[hook: Phone neeche]_
 - **Abhishek:** Haan, sun raha hoon. Bolo.
 - **Vidhi:** Maine kya bola?
 - **Abhishek:** Tumne... kuch bahut zaroori bola.
@@ -1735,17 +1735,17 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-01-02 01_talk_mama_boy_E1 - Mummy ka beta
-- **Abhishek:** Vidhi, mummy ne kaha hai aaj nau baje tak ghar aana hai. _[hook: Mummy ka curfew]_
+- **Abhishek:** Diya, mummy ne kaha hai aaj nau baje tak ghar aana hai. _[hook: Mummy ka curfew]_
 - **Vidhi:** Tum chhabbis saal ke ho.
 - **Abhishek:** Mummy ke liye main ab bhi baccha hoon.
 - **Vidhi:** Toh mujhe bhi mummy se permission leni padegi?
 - **Abhishek:** Tumhe toh mummy hi bhejti hain. Unka favourite ho.
 - **Vidhi:** Toh das baje tak. Mummy ko main bolti hoon.
 - **Vidhi:** Tumhare ghar ka curfew kya hai? Comment karo! _[cta: Curfew time?]_
-- **Abhishek:** Mummy ne reply kiya. Vidhi ke saath gyarah baje tak.
+- **Abhishek:** Mummy ne reply kiya. Diya ke saath gyarah baje tak.
 
 ## 2027-01-02 02_mix2_dulha_nervous_E4 - Dulha ghabraya
-- **Abhishek:** Vidhi, dulha mujhse pooch raha tha, shaadi ke baad zindagi kaisi hoti hai. _[hook: Dulha nervous]_
+- **Abhishek:** Tanya, dulha mujhse pooch raha tha, shaadi ke baad zindagi kaisi hoti hai. _[hook: Dulha nervous]_
 - **Vidhi:** Tumse? Tumhari toh shaadi bhi nahi hui.
 - **Abhishek:** Haan. Maine bhi yahi bola.
 - **Vidhi:** Phir?
@@ -1756,7 +1756,7 @@
 - **Vidhi:** Ye line dulhe ko di? Mujhe kyun nahi?
 
 ## 2027-01-02 03_world_cricket_clouds_E1 - Baadal aa gaye
-- **Abhishek:** Vidhi, match shuru hote hi baadal aa gaye! _[hook: Baadal ka khel]_
+- **Abhishek:** Kriti, match shuru hote hi baadal aa gaye! _[hook: Baadal ka khel]_
 - **Vidhi:** Haan, aur main abhi batting pe aane wali thi.
 - **Abhishek:** Baadal bhi tumse darte hain.
 - **Vidhi:** Nahi. Baadal ko pata hai, main chakke maarungi.
@@ -1766,7 +1766,7 @@
 - **Abhishek:** Mera bahana tha. Baadal nahi, main darr gaya tha.
 
 ## 2027-01-02 04_mixb_ice_cream_date_E1 - Ice cream date
-- **Abhishek:** Vidhi, sardi mein ice cream? _[hook: Sardi aur ice cream]_
+- **Abhishek:** Aarohi, sardi mein ice cream? _[hook: Sardi aur ice cream]_
 - **Vidhi:** Haan! Sardi mein hi maza hai.
 - **Abhishek:** Mere daant baj rahe hain.
 - **Vidhi:** Toh tum garam chai lo.
@@ -1777,7 +1777,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-03 01_mix3_reception_dress_E3 - Reception ki tayyari
-- **Abhishek:** Vidhi, reception ke liye tum teen ghante se taiyaar ho rahi ho. _[hook: Reception ready?]_
+- **Abhishek:** Priya, reception ke liye tum teen ghante se taiyaar ho rahi ho. _[hook: Reception ready?]_
 - **Vidhi:** Bas paanch minute.
 - **Abhishek:** Yahi tumne do ghante pehle bola tha.
 - **Vidhi:** Achha lagna hai na.
@@ -1788,7 +1788,7 @@
 - **Vidhi:** Ready. Ab tum kurta badlo. Ye match nahi karta.
 
 ## 2027-01-03 02_world_football_breath_E1 - Saans phool gayi
-- **Abhishek:** Vidhi, bas paanch minute aur. Phir main ruk jaunga. _[hook: Saans phool gayi]_
+- **Abhishek:** Nisha, bas paanch minute aur. Phir main ruk jaunga. _[hook: Saans phool gayi]_
 - **Vidhi:** Abhi toh match ka teesra minute hai.
 - **Abhishek:** Teesra? Mujhe laga aakhri hai.
 - **Vidhi:** Kal se subah daud. Mere saath.
@@ -1798,7 +1798,7 @@
 - **Abhishek:** Chai ke liye paanch baje bhi uth jaunga.
 
 ## 2027-01-03 03_rest_first_date_E1 - Pehli date yaad hai?
-- **Vidhi:** Abhishek, humari pehli date yaad hai? _[hook: Pehli date]_
+- **Vidhi:** Sahil, humari pehli date yaad hai? _[hook: Pehli date]_
 - **Abhishek:** Haan. Isi restaurant mein.
 - **Vidhi:** Tumhe yaad hai?
 - **Abhishek:** Haan. Tumne meri fries kha li thi.
@@ -1809,7 +1809,7 @@
 - **Abhishek:** Aaj bhi fries order ki hai. Do plate.
 
 ## 2027-01-03 04_mehendi_design_E2 - Kaunsa design?
-- **Vidhi:** Abhishek, ye design accha hai ya wo? _[hook: Design choose karo]_
+- **Vidhi:** Manav, ye design accha hai ya wo? _[hook: Design choose karo]_
 - **Abhishek:** Pehla wala.
 - **Vidhi:** Pakka? Doosra zyada sundar nahi?
 - **Abhishek:** Accha, doosra wala.
@@ -1822,8 +1822,8 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-04 01_world_stands_lucky_spot_E1 - Lucky jagah
-- **Abhishek:** Vidhi, hilna mat! Tum jab se aise khadi ho, chakke lag rahe hain. _[hook: Lucky jagah]_
-- **Vidhi:** Mera pair so gaya hai, Abhishek.
+- **Abhishek:** Meera, hilna mat! Tum jab se aise khadi ho, chakke lag rahe hain. _[hook: Lucky jagah]_
+- **Vidhi:** Mera pair so gaya hai, Rishabh.
 - **Abhishek:** Pair so jaaye. Team jeetni chahiye.
 - **Vidhi:** Aur main?
 - **Abhishek:** Tum toh pehle se jeet chuki ho. Mujhe.
@@ -1832,7 +1832,7 @@
 - **Vidhi:** Jeet gaye! Ab pair bhi jaag gaya.
 
 ## 2027-01-04 02_cin_crying_E1 - Romantic scene
-- **Abhishek:** Vidhi, tum ro rahi ho? _[hook: Movie pe aansu]_
+- **Abhishek:** Anjali, tum ro rahi ho? _[hook: Movie pe aansu]_
 - **Vidhi:** Nahi. Aankh mein popcorn gaya.
 - **Abhishek:** Popcorn?
 - **Vidhi:** Haan. Namak wala.
@@ -1843,7 +1843,7 @@
 - **Abhishek:** Ab mere aankh mein bhi popcorn gaya.
 
 ## 2027-01-04 03_sangeet_antakshari_E3 - Antakshari war
-- **Abhishek:** Vidhi, antakshari mein humari team haar rahi hai. _[hook: Antakshari war]_
+- **Abhishek:** Ananya, antakshari mein humari team haar rahi hai. _[hook: Antakshari war]_
 - **Vidhi:** Kyunki tum har gaana bhool jaate ho.
 - **Abhishek:** Mujhe sirf pehli line aati hai.
 - **Vidhi:** Toh pehli line hi gao.
@@ -1855,7 +1855,7 @@
 - **Abhishek:** Humari team ne mujhe judge bana diya.
 
 ## 2027-01-04 04_world_beach_ball_E1 - Beach ball match
-- **Abhishek:** Vidhi, beach ball match? Haarne wala aaj dinner dega. _[hook: Beach ball match]_
+- **Abhishek:** Pallavi, beach ball match? Haarne wala aaj dinner dega. _[hook: Beach ball match]_
 - **Vidhi:** Deal. Main kabhi nahi haarti.
 - **Abhishek:** Main bhi nahi. Main sirf jeetne deta hoon.
 - **Vidhi:** Matlab tum haarte ho.
@@ -1865,8 +1865,8 @@
 - **Abhishek:** Main haara nahi. Maine dinner jeeta. Tumhare saath.
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
-## 2027-01-05 01_bout_his_kurta_E1 - Abhishek ka kurta
-- **Vidhi:** Abhishek, aaj tumhare liye kurta lete hain. _[hook: Abhishek ki shopping]_
+## 2027-01-05 01_bout_his_kurta_E1 - Rohan ka kurta
+- **Vidhi:** Rohan, aaj tumhare liye kurta lete hain. _[hook: Rohan ki shopping]_
 - **Abhishek:** Mere paas teen hain.
 - **Vidhi:** Teeno ek jaise hain.
 - **Abhishek:** Wahi toh mera style hai.
@@ -1878,7 +1878,7 @@
 - **Vidhi:** Halka rang matlab gulabi. Done.
 
 ## 2027-01-05 02_din_garmi_E4 - Dhoop aur sherwani
-- **Vidhi:** Abhishek, tumhe itna paseena kyun aa raha hai? _[hook: Dhoop vs sherwani]_
+- **Vidhi:** Arjun, tumhe itna paseena kyun aa raha hai? _[hook: Dhoop vs sherwani]_
 - **Abhishek:** Ye kurta mote kapde ka hai.
 - **Vidhi:** Maine bola tha halka pehno.
 - **Abhishek:** Halka wala tumhe pasand nahi aaya tha.
@@ -1889,7 +1889,7 @@
 - **Abhishek:** Paani ki teen bottle khatam. Pyaar abhi bhi hai.
 
 ## 2027-01-05 03_world_cruise_sea_E1 - Samundar ke beech
-- **Vidhi:** Abhishek, chaaron taraf sirf paani. Kitna sukoon hai. _[hook: Samundar ke beech]_
+- **Vidhi:** Varun, chaaron taraf sirf paani. Kitna sukoon hai. _[hook: Samundar ke beech]_
 - **Abhishek:** Aur network bhi nahi. Sach mein sukoon.
 - **Vidhi:** Tumhare phone ko sukoon nahi hai. Dekho kaise dekh rahe ho.
 - **Abhishek:** Bas ek baar network dhoondh raha tha.
@@ -1899,7 +1899,7 @@
 - **Vidhi:** Paanch minute. Record hai. Taali bajao.
 
 ## 2027-01-05 04_game_lemon_spoon_E1 - Nimbu chammach race
-- **Abhishek:** Vidhi, nimbu chammach race mein mera nimbu baar baar gir raha hai. _[hook: Nimbu chammach race]_
+- **Abhishek:** Neha, nimbu chammach race mein mera nimbu baar baar gir raha hai. _[hook: Nimbu chammach race]_
 - **Vidhi:** Chammach seedha pakdo.
 - **Abhishek:** Seedha hi pakda hai.
 - **Vidhi:** Toh tum itna hil kyun rahe ho?
@@ -1911,7 +1911,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-06 01_mehendi_gift_ghar_E2 - Gift ghar pe bhool gaye
-- **Vidhi:** Abhishek, gift kahan hai? _[hook: Gift kahan hai?]_
+- **Vidhi:** Sameer, gift kahan hai? _[hook: Gift kahan hai?]_
 - **Abhishek:** Car mein.
 - **Vidhi:** Toh le aao.
 - **Abhishek:** Car ghar pe hai.
@@ -1933,7 +1933,7 @@
 - **Vidhi:** Mummy ne kaha, ladke ko ghar laao. Bus se.
 
 ## 2027-01-06 03_rest_future_house_E1 - Humara ghar
-- **Vidhi:** Abhishek, humara ghar kaisa hoga? _[hook: Dream ghar]_
+- **Vidhi:** Tushar, humara ghar kaisa hoga? _[hook: Dream ghar]_
 - **Abhishek:** Ek bada kitchen.
 - **Vidhi:** Aur ek balcony. Paudhon wali.
 - **Abhishek:** Aur ek alag kamra. Mere games ke liye.
@@ -1944,7 +1944,7 @@
 - **Abhishek:** Paudhe mere dost honge. Main unse baat karunga.
 
 ## 2027-01-06 04_sangeet_matching_steps_E3 - Couple ka step
-- **Vidhi:** Abhishek, humara couple step yaad hai na? _[hook: Couple step yaad hai?]_
+- **Vidhi:** Rahul, humara couple step yaad hai na? _[hook: Couple step yaad hai?]_
 - **Abhishek:** Haan. Pehle tum ghoomogi, phir main.
 - **Vidhi:** Phir?
 - **Abhishek:** Phir hum dono ghoomenge.
@@ -1957,7 +1957,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-07 01_fest_bday_dikshit_wish_E1 - Happy Birthday Dikshit!
-- **Vidhi:** Abhishek, aaj ek bahut khaas din hai. Yaad hai? _[hook: Aaj kiska birthday?]_
+- **Vidhi:** Pranav, aaj ek bahut khaas din hai. Yaad hai? _[hook: Aaj kiska birthday?]_
 - **Abhishek:** Hamari anniversary? Nahi. Tumhara birthday? Nahi.
 - **Vidhi:** Aaj Dikshit ka birthday hai!
 - **Abhishek:** Arre haan! Dikshit ka birthday!
@@ -1970,7 +1970,7 @@
 - **Abhishek:** Aur cake ka ek piece humein bhi bhejna.
 
 ## 2027-01-07 02_world_road_dhaba_E1 - Dhabe pe rukein
-- **Abhishek:** Vidhi, aage dhaba hai. Paranthe aur chai. Rukein? _[hook: Dhaba stop]_
+- **Abhishek:** Pallavi, aage dhaba hai. Paranthe aur chai. Rukein? _[hook: Dhaba stop]_
 - **Vidhi:** Pakka! Bhookh se haalat kharab hai.
 - **Abhishek:** Main chaar paranthe khaunga.
 - **Vidhi:** Phir gaadi main chalaungi. Tum so jaoge.
@@ -1980,7 +1980,7 @@
 - **Abhishek:** Chai aa gayi. Paranthe ka order chaar hi gaya.
 
 ## 2027-01-07 03_fest_bday_dikshit_party_E1 - Dikshit ke liye cake
-- **Abhishek:** Vidhi, cake aa gaya. Dikshit ke birthday ka. _[hook: Birthday cake ready!]_
+- **Abhishek:** Komal, cake aa gaya. Dikshit ke birthday ka. _[hook: Birthday cake ready!]_
 - **Vidhi:** Kitna sundar hai! Candles bhi!
 - **Abhishek:** Maine khud chuna. Teen dukaan ghooma.
 - **Vidhi:** Aur kitni baar chakha?
@@ -1989,10 +1989,10 @@
 - **Abhishek:** Ab sab milke wish karte hain.
 - **Vidhi:** Happy birthday, Dikshit! Ye saal sabse achha ho.
 - **Abhishek:** Dikshit ko ek wish bhejo. Comment karo! _[cta: Happy Birthday Dikshit]_
-- **Vidhi:** Waise candles bujhane ka kaam bhi Abhishek ne kar diya.
+- **Vidhi:** Waise candles bujhane ka kaam bhi Mayank ne kar diya.
 
 ## 2027-01-07 04_cin2_loud_eater_E1 - Chips ki awaaz
-- **Abhishek:** Vidhi, bagal wale bhaiya ki chips itni awaaz kyun kar rahi hain? _[hook: Chips ki awaaz]_
+- **Abhishek:** Pooja, bagal wale bhaiya ki chips itni awaaz kyun kar rahi hain? _[hook: Chips ki awaaz]_
 - **Vidhi:** Unki chips ka packet dekho. Bada hai.
 - **Abhishek:** Romantic scene mein kurkur.
 - **Vidhi:** Tum bhi toh popcorn chaba rahe the.
@@ -2003,7 +2003,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-08 01_din_umbrella_E4 - Dhoop ka chhata
-- **Vidhi:** Abhishek, dhoop bahut tez hai. Chhata khol do. _[hook: Dhoop ka ilaaj]_
+- **Vidhi:** Ayush, dhoop bahut tez hai. Chhata khol do. _[hook: Dhoop ka ilaaj]_
 - **Abhishek:** Chhata mere hath mein hai. Tum khol lo.
 - **Vidhi:** Mere haath mein plate hai.
 - **Abhishek:** Toh plate rakh do.
@@ -2015,7 +2015,7 @@
 - **Abhishek:** Chhata ulta khul gaya. Ab ye dish hai.
 
 ## 2027-01-08 02_world_trek_stairs_E1 - Pahaad ki hawa
-- **Vidhi:** Abhishek, dheere chalo. Upar hawa kam hoti hai. _[hook: Pahaad ki hawa]_
+- **Vidhi:** Aditya, dheere chalo. Upar hawa kam hoti hai. _[hook: Pahaad ki hawa]_
 - **Abhishek:** Main fit hoon. Roz seedhiyaan chadhta hoon.
 - **Vidhi:** Roz lift se jaate ho. Mujhe pata hai.
 - **Abhishek:** Lift kharab thi ek din. Tab chadha tha.
@@ -2025,7 +2025,7 @@
 - **Vidhi:** Theek hai. Par paani piyo. Har aadhe ghante.
 
 ## 2027-01-08 03_bout2_card_declined_E1 - Card decline
-- **Vidhi:** Abhishek, mera card decline ho gaya! _[hook: Card decline!]_
+- **Vidhi:** Rishabh, mera card decline ho gaya! _[hook: Card decline!]_
 - **Abhishek:** Dobara try karo.
 - **Vidhi:** Phir se decline.
 - **Abhishek:** Main pay kar deta hoon.
@@ -2037,7 +2037,7 @@
 - **Abhishek:** Cash nikala. Chai ke paise bache.
 
 ## 2027-01-08 04_dream_mehendi_name_E5 - Mehendi mein naam
-- **Vidhi:** Abhishek, meri mehendi mein tumhara naam chhupa hoga. _[hook: Naam dhoondh paoge?]_
+- **Vidhi:** Nikhil, meri mehendi mein tumhara naam chhupa hoga. _[hook: Naam dhoondh paoge?]_
 - **Abhishek:** Main ek second mein dhoondh lunga.
 - **Vidhi:** Pakka?
 - **Abhishek:** Haan. Main tumhe dekh ke jaanta hoon, tum kahan chhupati ho.
@@ -2049,7 +2049,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-09 01_world_glacier_chai_E1 - Barf mein chai
-- **Abhishek:** Vidhi, barf ke beech garam chai. Isse achha kuch nahi. _[hook: Barf mein chai]_
+- **Abhishek:** Aditi, barf ke beech garam chai. Isse achha kuch nahi. _[hook: Barf mein chai]_
 - **Vidhi:** Ek mere liye bhi?
 - **Abhishek:** Ek hi bachi thi. Aadhi tumhari.
 - **Vidhi:** Aadhi? Tumne teen ghoont mein khatam kar di!
@@ -2059,7 +2059,7 @@
 - **Abhishek:** Teen cup. Ek extra mere liye.
 
 ## 2027-01-09 02_game2_dance_statue_E1 - Statue
-- **Abhishek:** Vidhi, statue! Hilna mat! _[hook: Statue game]_
+- **Abhishek:** Muskan, statue! Hilna mat! _[hook: Statue game]_
 - **Vidhi:** Main patthar hoon.
 - **Abhishek:** Tum hans rahi ho.
 - **Vidhi:** Tumhara chehra dekh ke hasi aa gayi.
@@ -2070,7 +2070,7 @@
 - **Abhishek:** Ab main statue hoon. Tum kuch bhi karo.
 
 ## 2027-01-09 03_mix_late_night_chai_E3 - Raat do baje chai
-- **Vidhi:** Abhishek, raat ke do baj gaye. Chai milegi? _[hook: Do baje ki chai]_
+- **Vidhi:** Rohan, raat ke do baj gaye. Chai milegi? _[hook: Do baje ki chai]_
 - **Abhishek:** Halwai bhaiya abhi bhi jag rahe hain.
 - **Vidhi:** Chalo!
 - **Abhishek:** Do chai, bhaiya.
@@ -2081,7 +2081,7 @@
 - **Abhishek:** Bhaiya ne kahani sunaai. Teen ghante ki.
 
 ## 2027-01-09 04_world_kitchen_dishes_E1 - Bartan ki duty
-- **Abhishek:** Vidhi, khana tumne banaya, toh bartan main dho dunga. _[hook: Bartan ki duty]_
+- **Abhishek:** Meera, khana tumne banaya, toh bartan main dho dunga. _[hook: Bartan ki duty]_
 - **Vidhi:** Sach mein? Itne achhe kab se ho gaye?
 - **Abhishek:** Hamesha se. Bas aaj dikh raha hai.
 - **Vidhi:** Sink mein bartan ka pahaad hai.
@@ -2092,7 +2092,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-01-10 01_talk_habits_E1 - Buri aadatein
-- **Vidhi:** Abhishek, tumhari ek buri aadat batau? _[hook: Buri aadat list]_
+- **Vidhi:** Chirag, tumhari ek buri aadat batau? _[hook: Buri aadat list]_
 - **Abhishek:** Bas ek?
 - **Vidhi:** Tum khana khaate waqt baat karte ho.
 - **Abhishek:** Aur tum baat karte waqt khana khaati ho.
@@ -2102,7 +2102,7 @@
 - **Vidhi:** Doosri buri aadat: tum hamesha jeet jaate ho baaton mein.
 
 ## 2027-01-10 02_mix2_guest_outfit_twins_E2 - Same outfit cousin
-- **Vidhi:** Abhishek, wo cousin bilkul mere jaise kapde mein hai! _[hook: Twin moment]_
+- **Vidhi:** Dev, wo cousin bilkul mere jaise kapde mein hai! _[hook: Twin moment]_
 - **Abhishek:** Haan. Main toh confuse ho gaya.
 - **Vidhi:** Confuse? Kaise?
 - **Abhishek:** Maine uske haath mein gol gappa de diya. Tumhe samajh ke.
@@ -2112,7 +2112,7 @@
 - **Vidhi:** Jiju? Ab hum bhi photo lete hain. Teeno.
 
 ## 2027-01-10 03_world_room_packing_E1 - Trip ki packing
-- **Vidhi:** Abhishek, kal trip hai. Bag mein sirf chips? _[hook: Trip ki packing]_
+- **Vidhi:** Sameer, kal trip hai. Bag mein sirf chips? _[hook: Trip ki packing]_
 - **Abhishek:** Zaroori cheezein. Chips, charger, aur chips.
 - **Vidhi:** Kapde? Toothbrush?
 - **Abhishek:** Wo... wahan mil jaayenge?
@@ -2122,7 +2122,7 @@
 - **Abhishek:** Bag pack. Chips teen packet. Kapde ek.
 
 ## 2027-01-10 04_mixb_popcorn_bucket_E1 - Bada bucket
-- **Vidhi:** Abhishek, ye popcorn ka bucket hai ya balti? _[hook: Popcorn balti]_
+- **Vidhi:** Neel, ye popcorn ka bucket hai ya balti? _[hook: Popcorn balti]_
 - **Abhishek:** Jumbo. Paanch sau ka.
 - **Vidhi:** Hum do log hain.
 - **Abhishek:** Haan. Ek tum, ek main, aur teen popcorn ke liye.
@@ -2134,7 +2134,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-01-11 01_mix3_old_classmates_E2 - Purane classmates
-- **Vidhi:** Abhishek, shaadi mein mere school ke dost mil gaye! _[hook: School reunion]_
+- **Vidhi:** Vivek, shaadi mein mere school ke dost mil gaye! _[hook: School reunion]_
 - **Abhishek:** Kitne?
 - **Vidhi:** Paanch! Sab poochh rahe hain, ye kaun hai?
 - **Abhishek:** Tumne kya bola?
@@ -2145,7 +2145,7 @@
 - **Abhishek:** Project ne sabko namaste bol diya.
 
 ## 2027-01-11 02_world_mandir_diya_E1 - Diya jalao
-- **Abhishek:** Vidhi, aaj diya main jalaunga. Meri baari. _[hook: Diya jalao]_
+- **Abhishek:** Tanvi, aaj diya main jalaunga. Meri baari. _[hook: Diya jalao]_
 - **Vidhi:** Dhyaan se. Hawa tez hai, khidki band karo.
 - **Abhishek:** Ho gaya. Dekho, kitni pyaari roshni hai.
 - **Vidhi:** Ghar mein diya jalta hai toh mann bhi shaant ho jaata hai.
@@ -2154,7 +2154,7 @@
 - **Vidhi:** Roz shaam ko. Hum dono. Pakka?
 
 ## 2027-01-11 03_rest_diet_E1 - Diet pe date
-- **Abhishek:** Vidhi, tum diet pe ho na? _[hook: Diet aur date]_
+- **Abhishek:** Megha, tum diet pe ho na? _[hook: Diet aur date]_
 - **Vidhi:** Haan. Main sirf salad khaungi.
 - **Abhishek:** Theek hai. Mera pizza aa gaya.
 - **Vidhi:** Ek bite mere liye.
@@ -2166,7 +2166,7 @@
 - **Abhishek:** Ab main salad kha raha hoon. Pizza tumhara.
 
 ## 2027-01-11 04_mehendi_chhupi_E2 - Chhupi hui photo
-- **Vidhi:** Abhishek, tum meri mehendi ki photo kyun le rahe ho? _[hook: Ye photo kyun?]_
+- **Vidhi:** Vikas, tum meri mehendi ki photo kyun le rahe ho? _[hook: Ye photo kyun?]_
 - **Abhishek:** Bas aise hi. Yaadgaar ke liye.
 - **Vidhi:** Sach bolo.
 - **Abhishek:** Mummy ko bhejni hai.
@@ -2179,7 +2179,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-12 01_world_office_lunch_E1 - Lunch exchange
-- **Abhishek:** Vidhi, tumhara lunch mujhe achha lagta hai. Exchange? _[hook: Lunch exchange]_
+- **Abhishek:** Aarohi, tumhara lunch mujhe achha lagta hai. Exchange? _[hook: Lunch exchange]_
 - **Vidhi:** Har din exchange. Tumhara dabba kabhi khula hi nahi.
 - **Abhishek:** Khula hai. Bas usmein kal ka khana hai.
 - **Vidhi:** Kal ka? Ya parson ka?
@@ -2189,7 +2189,7 @@
 - **Abhishek:** Do dabbe! Ab main roz lunch ke liye office aaunga.
 
 ## 2027-01-12 02_cin_phone_light_E1 - Phone ki light
-- **Vidhi:** Abhishek, aage wala uncle phone kyun chala raha hai? _[hook: Phone wale uncle]_
+- **Vidhi:** Harsh, aage wala uncle phone kyun chala raha hai? _[hook: Phone wale uncle]_
 - **Abhishek:** Message padh rahe hain.
 - **Vidhi:** Puri light meri aankh mein aa rahi hai.
 - **Abhishek:** Main bolta hoon.
@@ -2201,7 +2201,7 @@
 - **Vidhi:** Uncle ne ab volume bhi kholi.
 
 ## 2027-01-12 03_sangeet_aunty_dance_E3 - Aunty ka dance
-- **Vidhi:** Abhishek, wo aunty kya dance kar rahi hain! _[hook: Aunty ne aag laga di]_
+- **Vidhi:** Ayush, wo aunty kya dance kar rahi hain! _[hook: Aunty ne aag laga di]_
 - **Abhishek:** Ye toh professional lag rahi hain.
 - **Vidhi:** Pichhle saal unhone dance class join ki thi.
 - **Abhishek:** Aur humne?
@@ -2213,7 +2213,7 @@
 - **Abhishek:** Aunty ne humein bhi stage pe bula liya.
 
 ## 2027-01-12 04_world_game_night_theme_E1 - Theme party
-- **Vidhi:** Abhishek, ye party theme tumne chuni? Sab kitne saje hain! _[hook: Theme party]_
+- **Vidhi:** Aditya, ye party theme tumne chuni? Sab kitne saje hain! _[hook: Theme party]_
 - **Abhishek:** Haan. Game night, filmi style. Velvet coat bhi.
 - **Vidhi:** Coat garmi mein? Pasine se bheeg rahe ho.
 - **Abhishek:** Style ke liye kuch bhi.
@@ -2224,7 +2224,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-01-13 01_bout_mirror_selfie_E1 - Trial room selfie
-- **Abhishek:** Vidhi, trial room mein tum itni der se kya kar rahi ho? _[hook: Trial room mein kya?]_
+- **Abhishek:** Isha, trial room mein tum itni der se kya kar rahi ho? _[hook: Trial room mein kya?]_
 - **Vidhi:** Photo le rahi hoon.
 - **Abhishek:** Kapdon ki?
 - **Vidhi:** Kapdon ki, apni, mirror ki.
@@ -2235,7 +2235,7 @@
 - **Vidhi:** Ikkaliswi photo. Tumhare saath.
 
 ## 2027-01-13 02_din_vidaai_E4 - Vidaai ke aansu
-- **Abhishek:** Vidhi, tum ro kyun rahi ho? Tum toh dulhan ko jaanti bhi nahi. _[hook: Vidaai pe aansu]_
+- **Abhishek:** Khushi, tum ro kyun rahi ho? Tum toh dulhan ko jaanti bhi nahi. _[hook: Vidaai pe aansu]_
 - **Vidhi:** Pata nahi. Sab ro rahe hain, toh main bhi.
 - **Abhishek:** Main toh nahi ro raha.
 - **Vidhi:** Tumhari aankhein laal kyun hain?
@@ -2246,7 +2246,7 @@
 - **Vidhi:** Mera rumaal tumhare paas hai. Rakh lo.
 
 ## 2027-01-13 03_fest_lohri_bonfire_E1 - Lohri ki aag
-- **Vidhi:** Abhishek, Lohri di lakh lakh vadhaiyan! _[hook: Happy Lohri!]_
+- **Vidhi:** Ankit, Lohri di lakh lakh vadhaiyan! _[hook: Happy Lohri!]_
 - **Abhishek:** Lohri Mubarak! Aag kitni pyaari lag rahi hai.
 - **Vidhi:** Chalo, rewari aur moongfali aag mein daalo.
 - **Abhishek:** Daalun ya khaaun?
@@ -2258,7 +2258,7 @@
 - **Abhishek:** Moongfali khatam. Aag ko bhi nahi bachi.
 
 ## 2027-01-13 04_fest_lohri_bhangra_E1 - Lohri pe bhangra
-- **Abhishek:** Vidhi, Lohri hai aur bhangra nahi? Aisa ho sakta hai? _[hook: Lohri ka bhangra!]_
+- **Abhishek:** Sneha, Lohri hai aur bhangra nahi? Aisa ho sakta hai? _[hook: Lohri ka bhangra!]_
 - **Vidhi:** Mujhe bhangra nahi aata.
 - **Abhishek:** Bas kandhe upar neeche. Aur zor se balle balle.
 - **Vidhi:** Itna hi?
@@ -2271,7 +2271,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-01-14 01_fest_uttarayan_morning_E1 - Kai po che!
-- **Vidhi:** Happy Uttarayan, Abhishek! Chalo, pehli patang! _[hook: Happy Uttarayan!]_
+- **Vidhi:** Happy Uttarayan, Gaurav! Chalo, pehli patang! _[hook: Happy Uttarayan!]_
 - **Abhishek:** Aaj poora din terrace pe!
 - **Vidhi:** Sunscreen lagaya?
 - **Abhishek:** Sunscreen nahi, sunglasses. Style pehle.
@@ -2282,7 +2282,7 @@
 - **Vidhi:** Aur haan, sunscreen bag mein hai. Lagao.
 
 ## 2027-01-14 02_fest_uttarayan_firki_E1 - Firki kaun pakdega?
-- **Abhishek:** Vidhi, tum firki pakdo. Main patang udata hoon. _[hook: Firki kaun pakdega?]_
+- **Abhishek:** Riya, tum firki pakdo. Main patang udata hoon. _[hook: Firki kaun pakdega?]_
 - **Vidhi:** Har saal main hi firki pakadti hoon.
 - **Abhishek:** Kyunki tum best firki pakadti ho.
 - **Vidhi:** Ye taareef hai ya chaal?
@@ -2295,7 +2295,7 @@
 - **Abhishek:** Manja ulajh gaya. Firki bhi naraz hai.
 
 ## 2027-01-14 03_fest_uttarayan_kaipoche_E1 - Meri patang kaati!
-- **Abhishek:** Vidhi, dekho meri patang kitni upar hai. _[hook: Patang ki ladai!]_
+- **Abhishek:** Diya, dekho meri patang kitni upar hai. _[hook: Patang ki ladai!]_
 - **Vidhi:** Aur meri bhi. Thoda paas aane do.
 - **Abhishek:** Ruko! Mere manje ke paas mat aao!
 - **Vidhi:** Lapet!
@@ -2308,7 +2308,7 @@
 - **Abhishek:** Ab poore saal ye taana sunna padega. Kai po che.
 
 ## 2027-01-14 04_fest_uttarayan_food_E1 - Undhiyu aur chikki
-- **Vidhi:** Abhishek, patang chhodo. Undhiyu aa gaya! _[hook: Uttarayan ka khana]_
+- **Vidhi:** Dev, patang chhodo. Undhiyu aa gaya! _[hook: Uttarayan ka khana]_
 - **Abhishek:** Undhiyu, jalebi, chikki! Patang baad mein!
 - **Vidhi:** Pehle patang ke liye pagal the.
 - **Abhishek:** Patang kat sakti hai. Chikki nahi.
@@ -2318,11 +2318,11 @@
 - **Abhishek:** Theek hai. Saari plate tumhari. Bas ek laddoo wapas.
 - **Vidhi:** Uttarayan ka sabse meetha hissa, saath baithna.
 - **Vidhi:** Uttarayan pe tumhara favourite khana kya hai? Comment karo! _[cta: Favourite Uttarayan khana?]_
-- **Abhishek:** Ek laddoo bhi nahi bacha. Vidhi ne saare kha liye.
+- **Abhishek:** Ek laddoo bhi nahi bacha. Tanya ne saare kha liye.
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-14 05_fest_uttarayan_tease_E1 - Kal Vasi Uttarayan
-- **Vidhi:** Abhishek, shaam ho gayi. Par kal Vasi Uttarayan hai! _[hook: Kal phir terrace!]_
+- **Vidhi:** Sameer, shaam ho gayi. Par kal Vasi Uttarayan hai! _[hook: Kal phir terrace!]_
 - **Abhishek:** Kal bhi? Mere haath mein manja ke nishaan hain.
 - **Vidhi:** Toh kal tum firki, main patang.
 - **Abhishek:** Har baar firki main hi kyun?
@@ -2333,7 +2333,7 @@
 - **Vidhi:** Sunscreen kal subah tumhare haath mein dungi.
 
 ## 2027-01-15 01_fest_sankranti_tilgul_E1 - Til gud khao, meetha bolo
-- **Vidhi:** Happy Makar Sankranti, Abhishek! Til gud khao, meetha meetha bolo. _[hook: Happy Makar Sankranti!]_
+- **Vidhi:** Happy Makar Sankranti, Rahul! Til gud khao, meetha meetha bolo. _[hook: Happy Makar Sankranti!]_
 - **Abhishek:** Meetha meetha? Main toh hamesha meetha bolta hoon.
 - **Vidhi:** Kal patang katne pe kya bola tha?
 - **Abhishek:** Woh gussa nahi tha. Woh sports spirit tha.
@@ -2346,7 +2346,7 @@
 - **Vidhi:** Chai wali baat pe ek laddoo aur.
 
 ## 2027-01-15 02_world_hall_dinner_E1 - Kya khaogi
-- **Abhishek:** Vidhi, dinner order karte hain. Kya khaogi? _[hook: Kya khaogi?]_
+- **Abhishek:** Shruti, dinner order karte hain. Kya khaogi? _[hook: Kya khaogi?]_
 - **Vidhi:** Kuch bhi.
 - **Abhishek:** Pizza?
 - **Vidhi:** Nahi, kal khaya tha.
@@ -2356,7 +2356,7 @@
 - **Abhishek:** Ghar ka khana. Main banaunga. Ab sab haan bolte hain.
 
 ## 2027-01-15 03_fest_sankranti_pongal_E1 - Pongalo Pongal!
-- **Abhishek:** Vidhi, Pongal ban raha hai? Khushboo yahan tak aa rahi hai. _[hook: Happy Pongal!]_
+- **Abhishek:** Priya, Pongal ban raha hai? Khushboo yahan tak aa rahi hai. _[hook: Happy Pongal!]_
 - **Vidhi:** Haan! Bas ubaal aane wala hai.
 - **Abhishek:** Ubaal aa gaya! Doodh bahar gir raha hai!
 - **Vidhi:** Achha hai! Pongal pe ubaal aana shubh hota hai.
@@ -2368,7 +2368,7 @@
 - **Abhishek:** Kal doodh main ubalunga. Shubh ke liye.
 
 ## 2027-01-15 04_game_three_leg_E1 - Teen taang race
-- **Vidhi:** Abhishek, teen taang race mein hum partners hain. _[hook: Teen taang race]_
+- **Vidhi:** Kabir, teen taang race mein hum partners hain. _[hook: Teen taang race]_
 - **Abhishek:** Hum toh jeet jayenge.
 - **Vidhi:** Pehle left pair.
 - **Abhishek:** Kaunsa left? Tumhara ya mera?
@@ -2380,12 +2380,12 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-01-16 01_mehendi_drone_E2 - Drone camera
-- **Abhishek:** Vidhi, upar drone kab se humein follow kar raha hai. _[hook: Drone follow kar raha hai]_
+- **Abhishek:** Muskan, upar drone kab se humein follow kar raha hai. _[hook: Drone follow kar raha hai]_
 - **Vidhi:** Shayad humari jodi achhi lag rahi hai.
 - **Abhishek:** Ya mera kurta.
 - **Vidhi:** Ya tumhara snacks wala plate.
 - **Abhishek:** Hello drone! Plate share nahi karunga.
-- **Vidhi:** Drone khana nahi khata, Abhishek.
+- **Vidhi:** Drone khana nahi khata, Karan.
 - **Abhishek:** Pata hai. Bas tumhe hasaana tha.
 - **Vidhi:** Shaadi ke drone video mein tum kya kar rahe the? Comment karo! _[cta: Drone mein pakde gaye?]_
 - **Abhishek:** Drone wale ne mera close up le liya. Mooh mein samosa.
@@ -2401,7 +2401,7 @@
 - **Vidhi:** Jeet gaye? Hum dono ek hi team mein the.
 
 ## 2027-01-16 03_rest_jealous_E1 - Jealousy
-- **Abhishek:** Vidhi, tum us waiter ko dekh ke kyun muskurayi? _[hook: Jealous Abhishek]_
+- **Abhishek:** Meera, tum us waiter ko dekh ke kyun muskurayi? _[hook: Jealous Manav]_
 - **Vidhi:** Usne pani diya.
 - **Abhishek:** Paani toh main bhi deta hoon.
 - **Vidhi:** Tum jealous ho?
@@ -2412,7 +2412,7 @@
 - **Vidhi:** Waiter se. Usne bhi yahi bola.
 
 ## 2027-01-16 04_sangeet_mehendi_left_E3 - Mehendi baaki hai
-- **Abhishek:** Vidhi, sangeet mein bhi mehendi ka rang dikh raha hai. _[hook: Mehendi abhi bhi]_
+- **Abhishek:** Anjali, sangeet mein bhi mehendi ka rang dikh raha hai. _[hook: Mehendi abhi bhi]_
 - **Vidhi:** Haan. Ab aur gehra ho gaya.
 - **Abhishek:** Kal toh halka tha.
 - **Vidhi:** Raat bhar nimbu chini lagaya.
@@ -2425,7 +2425,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-17 01_world_football_jersey_E1 - Number saat
-- **Vidhi:** Abhishek, mera jersey number saat kyun hai, pata hai? _[hook: Lucky number]_
+- **Vidhi:** Nikhil, mera jersey number saat kyun hai, pata hai? _[hook: Lucky number]_
 - **Abhishek:** Kyun? Lucky number?
 - **Vidhi:** Humari pehli date saat tareekh ko thi.
 - **Abhishek:** Aur mera das kyun hai?
@@ -2435,18 +2435,18 @@
 - **Abhishek:** Dekho. Abhi bhi das minute aage hai.
 
 ## 2027-01-17 02_cin2_recliner_E1 - Recliner seat
-- **Vidhi:** Abhishek, recliner seat book ki? _[hook: Recliner luxury]_
+- **Vidhi:** Akash, recliner seat book ki? _[hook: Recliner luxury]_
 - **Abhishek:** Haan. Aaj luxury date.
 - **Vidhi:** Seat peeche kaise jaati hai?
 - **Abhishek:** Ye button dabao.
 - **Vidhi:** Ab main let gayi hoon!
-- **Abhishek:** Movie upar nahi hai, Vidhi.
+- **Abhishek:** Movie upar nahi hai, Tanya.
 - **Vidhi:** Mujhe toh chhat bhi sundar lag rahi hai.
 - **Vidhi:** Recliner seat pe kaun so jaata hai? Comment karo! _[cta: Recliner neend?]_
 - **Abhishek:** Ab main bhi let gaya. Chhat sach mein sundar hai.
 
 ## 2027-01-17 03_din_paan_E4 - Meetha paan
-- **Abhishek:** Vidhi, paan counter dekho! Meetha paan. _[hook: Paan counter]_
+- **Abhishek:** Kriti, paan counter dekho! Meetha paan. _[hook: Paan counter]_
 - **Vidhi:** Tum toh paan nahi khaate.
 - **Abhishek:** Shaadi mein khaata hoon. Tradition hai.
 - **Vidhi:** Kab se?
@@ -2469,7 +2469,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-01-18 01_bout2_window_mannequin_E1 - Mannequin se baat
-- **Abhishek:** Vidhi, tum mannequin ko dekh ke muskura kyun rahi ho? _[hook: Mannequin se dosti]_
+- **Abhishek:** Priya, tum mannequin ko dekh ke muskura kyun rahi ho? _[hook: Mannequin se dosti]_
 - **Vidhi:** Uska outfit mujhse match kar raha hai.
 - **Abhishek:** Toh hum teen log date pe hain?
 - **Vidhi:** Wo kam bolta hai. Achha hai.
@@ -2480,7 +2480,7 @@
 - **Vidhi:** Haan. Ab bolna mat. Bas khade raho.
 
 ## 2027-01-18 02_dream_budget_E5 - Shaadi ka budget
-- **Abhishek:** Vidhi, humari shaadi ka budget kya hai? _[hook: Shaadi ka budget]_
+- **Abhishek:** Nisha, humari shaadi ka budget kya hai? _[hook: Shaadi ka budget]_
 - **Vidhi:** Mujhe nahi pata. Bas sab achha hona chahiye.
 - **Abhishek:** Sab achha ka matlab?
 - **Vidhi:** Saree, decoration, khana, photographer, band.
@@ -2491,7 +2491,7 @@
 - **Abhishek:** Bachpan wala gullak tod raha hoon.
 
 ## 2027-01-18 03_world_beach_sunset_E1 - Suraj doob raha hai
-- **Vidhi:** Abhishek, dekho! Suraj paani mein doob raha hai. _[hook: Beach sunset]_
+- **Vidhi:** Gaurav, dekho! Suraj paani mein doob raha hai. _[hook: Beach sunset]_
 - **Abhishek:** Haan. Aur tum us roshni mein aur sundar lag rahi ho.
 - **Vidhi:** Phone rakho. Ye pal yaad rakhna hai.
 - **Abhishek:** Ek selfie. Yaad rakhne ka proof.
@@ -2501,7 +2501,7 @@
 - **Vidhi:** Suraj doob gaya. Selfie ab bhi chal rahi hai.
 
 ## 2027-01-18 04_game2_mehendi_game_E1 - Haath mein kya hai?
-- **Vidhi:** Abhishek, aankh band karo. Haath mein kya hai, batao. _[hook: Guess karo]_
+- **Vidhi:** Yash, aankh band karo. Haath mein kya hai, batao. _[hook: Guess karo]_
 - **Abhishek:** Gol hai. Meetha hai.
 - **Vidhi:** Aur?
 - **Abhishek:** Laddoo.
@@ -2513,7 +2513,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-19 01_mix_cousin_crush_E2 - Cousin ka crush
-- **Abhishek:** Vidhi, mera cousin dulhan ki saheli ko dekh raha hai. _[hook: Cousin ka crush]_
+- **Abhishek:** Meera, mera cousin dulhan ki saheli ko dekh raha hai. _[hook: Cousin ka crush]_
 - **Vidhi:** Kab se?
 - **Abhishek:** Teen function se.
 - **Vidhi:** Aur baat nahi ki?
@@ -2524,7 +2524,7 @@
 - **Vidhi:** Main saheli se baat karti hoon. Cupid mode on.
 
 ## 2027-01-19 02_world_cruise_camera_E1 - Photo session
-- **Vidhi:** Abhishek, photo kheencho. Ship ke saath, samundar peeche. _[hook: Photo session]_
+- **Vidhi:** Tushar, photo kheencho. Ship ke saath, samundar peeche. _[hook: Photo session]_
 - **Abhishek:** Taiyaar. Teen, do, ek!
 - **Vidhi:** Kitni li?
 - **Abhishek:** Pachaas. Har angle se.
@@ -2534,7 +2534,7 @@
 - **Abhishek:** Usmein tum chheenk rahi ho. Par sundar.
 
 ## 2027-01-19 03_talk_fight_reason_E1 - Ladai kyun hui thi
-- **Abhishek:** Vidhi, kal humari ladai kis baat pe hui thi? _[hook: Ladai kyun hui?]_
+- **Abhishek:** Ananya, kal humari ladai kis baat pe hui thi? _[hook: Ladai kyun hui?]_
 - **Vidhi:** Pata nahi. Yaad nahi.
 - **Abhishek:** Mujhe bhi nahi.
 - **Vidhi:** Toh hum teen ghante naraz kyun the?
@@ -2545,7 +2545,7 @@
 - **Vidhi:** Aaj phir ladte hain. Manana practice.
 
 ## 2027-01-19 04_mix2_free_snacks_E2 - Snack trolley
-- **Abhishek:** Vidhi, snack waala trolley har baar mere paas aake ruk jaata hai. _[hook: Snack trolley]_
+- **Abhishek:** Pallavi, snack waala trolley har baar mere paas aake ruk jaata hai. _[hook: Snack trolley]_
 - **Vidhi:** Kyunki tum har baar le lete ho.
 - **Abhishek:** Wo itne pyaar se poochta hai.
 - **Vidhi:** Kitni baar?
@@ -2557,7 +2557,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-20 01_world_bus_heavy_bag_E1 - Bhaari bag
-- **Abhishek:** Vidhi, tumhara bag itna bhaari kyun hai? _[hook: Bhaari bag]_
+- **Abhishek:** Khushi, tumhara bag itna bhaari kyun hai? _[hook: Bhaari bag]_
 - **Vidhi:** Zaroori cheezein. Paani, snacks, charger, chhatri.
 - **Abhishek:** Aur kya? Poori rasoi?
 - **Vidhi:** Aur tumhare liye dawai. Tum hamesha bhool jaate ho.
@@ -2567,7 +2567,7 @@
 - **Abhishek:** Toh aaj se main uthaunga. Aadha. Thoda sa.
 
 ## 2027-01-20 02_mixb_new_year_E1 - Naye saal ka vaada
-- **Abhishek:** Vidhi, naye saal ka resolution kya hai? _[hook: New year resolution]_
+- **Abhishek:** Ritika, naye saal ka resolution kya hai? _[hook: New year resolution]_
 - **Vidhi:** Tumhe gym bhejna.
 - **Abhishek:** Ye tumhara resolution hai ya mera?
 - **Vidhi:** Dono ka. Main motivate karungi.
@@ -2578,7 +2578,7 @@
 - **Vidhi:** Nahi. Gym bhi. Hasa bhi dena wahan.
 
 ## 2027-01-20 03_mix3_groom_friends_dance_E4 - Dulhe ke dost
-- **Abhishek:** Vidhi, dulhe ke dost mujhe apne group mein naachne ko bol rahe hain. _[hook: Dulhe ka squad]_
+- **Abhishek:** Sneha, dulhe ke dost mujhe apne group mein naachne ko bol rahe hain. _[hook: Dulhe ka squad]_
 - **Vidhi:** Jao. Tum toh unke jaise ho.
 - **Abhishek:** Matlab?
 - **Vidhi:** Sab ek jaise naachte ho. Haath upar, kandhe hilao.
@@ -2588,7 +2588,7 @@
 - **Abhishek:** Ab mujhe unke group mein permanent membership mili.
 
 ## 2027-01-20 04_world_road_keys_E1 - Chaabi kahan hai
-- **Vidhi:** Abhishek, gaadi ki chaabi kahan hai? _[hook: Chaabi gum]_
+- **Vidhi:** Sahil, gaadi ki chaabi kahan hai? _[hook: Chaabi gum]_
 - **Abhishek:** Meri jeb mein. Nahi. Tumhare bag mein?
 - **Vidhi:** Tumne kaha tha, chaabi tumhari zimmedari.
 - **Abhishek:** Zimmedari yaad thi. Chaabi bhool gaya.
@@ -2599,7 +2599,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-21 01_fest_bday_creator_wish_E1 - Happy Birthday Jinesh!
-- **Abhishek:** Vidhi, pata hai aaj kiska birthday hai? _[hook: Aaj kiska birthday?]_
+- **Abhishek:** Riya, pata hai aaj kiska birthday hai? _[hook: Aaj kiska birthday?]_
 - **Vidhi:** Kiska?
 - **Abhishek:** Jisne humein banaya. Hamare creator, Jinesh ka.
 - **Vidhi:** Sach mein? Jisne mujhe ye bob cut diya?
@@ -2611,7 +2611,7 @@
 - **Abhishek:** Aur please, mera chashma mat badalna. Mujhe pasand hai.
 
 ## 2027-01-21 02_rest_waiter_name_E1 - Waiter ka naam
-- **Vidhi:** Abhishek, waiter tumhe naam se kyun bula raha hai? _[hook: Waiter aur Abhishek]_
+- **Vidhi:** Rishabh, waiter tumhe naam se kyun bula raha hai? _[hook: Waiter aur Rishabh]_
 - **Abhishek:** Main yahan aksar aata hoon.
 - **Vidhi:** Kiske saath?
 - **Abhishek:** Akela.
@@ -2623,7 +2623,7 @@
 - **Vidhi:** Paneer se mila do. Main jealous hoon.
 
 ## 2027-01-21 03_fest_bday_creator_party_E1 - Jinesh ke liye party
-- **Vidhi:** Abhishek, Jinesh ke liye cake. Candles tum jalao. _[hook: Jinesh ki party!]_
+- **Vidhi:** Nikhil, Jinesh ke liye cake. Candles tum jalao. _[hook: Jinesh ki party!]_
 - **Abhishek:** Kitni candles lagayein?
 - **Vidhi:** Umar nahi poochte. Bas jitni chamak, utni candles.
 - **Abhishek:** Toh poora rooftop jalana padega.
@@ -2635,7 +2635,7 @@
 - **Vidhi:** Aur agla episode thoda jaldi bhejna. Fans wait kar rahe hain.
 
 ## 2027-01-21 04_mehendi_aunty_scan_E2 - Aunty ka scanner
-- **Vidhi:** Abhishek, wo aunty humein kab se dekh rahi hain. _[hook: Aunty scanner on]_
+- **Vidhi:** Akash, wo aunty humein kab se dekh rahi hain. _[hook: Aunty scanner on]_
 - **Abhishek:** Shayad tumhari mehendi dekh rahi hain.
 - **Vidhi:** Nahi. Wo hum dono ko dekh ke kuch likh rahi hain.
 - **Abhishek:** Likh rahi hain? Kya?
@@ -2648,7 +2648,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-22 01_world_trek_photo_point_E1 - Photo point
-- **Abhishek:** Vidhi, us chattan pe khadi ho jao. Perfect photo! _[hook: Photo point]_
+- **Abhishek:** Ananya, us chattan pe khadi ho jao. Perfect photo! _[hook: Photo point]_
 - **Vidhi:** Chattan pe? Wo kinare pe hai.
 - **Abhishek:** Kuch nahi hoga. Main hoon na.
 - **Vidhi:** Tum yahan neeche ho. Wo wahan upar hai.
@@ -2658,7 +2658,7 @@
 - **Abhishek:** Photo aayi. Peeche pahaad, aage tum. Best.
 
 ## 2027-01-22 02_cin_seat_kick_E1 - Peeche se kick
-- **Abhishek:** Vidhi, peeche se koi meri seat pe laat maar raha hai. _[hook: Seat kick]_
+- **Abhishek:** Pallavi, peeche se koi meri seat pe laat maar raha hai. _[hook: Seat kick]_
 - **Vidhi:** Bacche hain.
 - **Abhishek:** Teen ghante se?
 - **Vidhi:** Toh unse baat karo.
@@ -2669,7 +2669,7 @@
 - **Abhishek:** Nayi seat. Aage wala uncle phone ke saath.
 
 ## 2027-01-22 03_sangeet_mehmaan_list_E3 - Mehmaan kaun kaun
-- **Abhishek:** Vidhi, yahan aadhe log ko main jaanta bhi nahi. _[hook: Ye sab kaun hain?]_
+- **Abhishek:** Komal, yahan aadhe log ko main jaanta bhi nahi. _[hook: Ye sab kaun hain?]_
 - **Vidhi:** Main bhi nahi.
 - **Abhishek:** Toh hum yahan kyun aaye?
 - **Vidhi:** Dulhe ki mummy ne bulaya.
@@ -2681,9 +2681,9 @@
 - **Abhishek:** Building ke watchman bhi aaye hain. Unse photo leni hai.
 
 ## 2027-01-22 04_world_glacier_slip_E1 - Barf pe phisalna
-- **Vidhi:** Abhishek, sambhal ke! Barf pe phisalan hai! _[hook: Barf pe phisalna]_
+- **Vidhi:** Varun, sambhal ke! Barf pe phisalan hai! _[hook: Barf pe phisalna]_
 - **Abhishek:** Main pro hoon. Dekho, aise chalte hain.
-- **Vidhi:** Abhishek! Gire!
+- **Vidhi:** Varun! Gire!
 - **Abhishek:** Gira nahi. Baith ke barf check kar raha tha.
 - **Vidhi:** Haan, bahut garam hai na barf?
 - **Abhishek:** Haath do. Pro ko bhi madad chahiye.
@@ -2692,7 +2692,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-23 01_bout_mom_gift_E1 - Mummy ke liye gift
-- **Vidhi:** Abhishek, tumhari mummy ke liye ek sundar sa purse lete hain. _[hook: Mummy ka gift]_
+- **Vidhi:** Dev, tumhari mummy ke liye ek sundar sa purse lete hain. _[hook: Mummy ka gift]_
 - **Abhishek:** Mere ghar walon ke liye?
 - **Vidhi:** Haan. Unhe impress karna hai.
 - **Abhishek:** Wo pehle se impressed hain.
@@ -2700,10 +2700,10 @@
 - **Abhishek:** Haan. Tum unki baatein sunti ho. Main nahi sunta.
 - **Vidhi:** Toh purse bhi meri taraf se. Tum sirf de dena.
 - **Vidhi:** Partner ki family ke liye tumne kya gift liya? Comment karo! _[cta: Family gift?]_
-- **Abhishek:** Mummy ne pucha, Vidhi ki pasand hai na?
+- **Abhishek:** Mummy ne pucha, Sneha ki pasand hai na?
 
 ## 2027-01-23 02_din_buffet_strategy_E4 - Buffet strategy
-- **Vidhi:** Abhishek, buffet ki strategy kya hai? _[hook: Buffet ka plan]_
+- **Vidhi:** Sameer, buffet ki strategy kya hai? _[hook: Buffet ka plan]_
 - **Abhishek:** Pehle chaat. Phir paneer. Phir dessert.
 - **Vidhi:** Aur roti?
 - **Abhishek:** Roti se jaldi bhookh mit jaati hai. Ye galti nahi karni.
@@ -2715,7 +2715,7 @@
 - **Abhishek:** Dessert counter khul gaya. Mission badal gaya.
 
 ## 2027-01-23 03_world_kitchen_coffee_E1 - Subah ki coffee
-- **Vidhi:** Abhishek, coffee pi lo. Phir baat karna. _[hook: Subah ki coffee]_
+- **Vidhi:** Neel, coffee pi lo. Phir baat karna. _[hook: Subah ki coffee]_
 - **Abhishek:** Main... jaag raha hoon.
 - **Vidhi:** Tumne ulti chappal pehni hai.
 - **Abhishek:** Ye naya fashion hai.
@@ -2725,7 +2725,7 @@
 - **Abhishek:** Ab sab seedha hai. Bas chappal abhi bhi ulti.
 
 ## 2027-01-23 04_game_dumb_charades_E1 - Dumb charades
-- **Abhishek:** Vidhi, dumb charades mein mujhe ye movie samjhao. _[hook: Dumb charades]_
+- **Abhishek:** Tanvi, dumb charades mein mujhe ye movie samjhao. _[hook: Dumb charades]_
 - **Vidhi:** Teen words. Pehla word.
 - **Abhishek:** Haath ghuma rahi ho? Gaadi?
 - **Vidhi:** Nahi! Ye pyaar hai.
@@ -2738,7 +2738,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-24 01_mehendi_kaju_E2 - Aakhri kaju katli
-- **Vidhi:** Abhishek, plate mein aakhri kaju katli hai. _[hook: Aakhri kaju katli]_
+- **Vidhi:** Kabir, plate mein aakhri kaju katli hai. _[hook: Aakhri kaju katli]_
 - **Abhishek:** Tum le lo.
 - **Vidhi:** Nahi, tum le lo.
 - **Abhishek:** Pakka?
@@ -2750,7 +2750,7 @@
 - **Vidhi:** Mera aadha bada tha. Pyaar kam ho gaya?
 
 ## 2027-01-24 02_world_room_laptop_E1 - Sunday ko bhi kaam
-- **Vidhi:** Abhishek, Sunday hai. Laptop band karo! _[hook: Sunday ko bhi kaam]_
+- **Vidhi:** Pranav, Sunday hai. Laptop band karo! _[hook: Sunday ko bhi kaam]_
 - **Abhishek:** Bas ek mail. Paanch minute.
 - **Vidhi:** Ye teesra paanch minute hai.
 - **Abhishek:** Boss ka mail tha. Urgent.
@@ -2760,7 +2760,7 @@
 - **Vidhi:** Ab chalo. Chai aur movie. Phone bhi band.
 
 ## 2027-01-24 03_rest_hypothetical_E1 - Agar main gaayab ho jaaun
-- **Vidhi:** Abhishek, agar main ek din gaayab ho jaaun toh? _[hook: Agar main gaayab...]_
+- **Vidhi:** Vikas, agar main ek din gaayab ho jaaun toh? _[hook: Agar main gaayab...]_
 - **Abhishek:** Kahan?
 - **Vidhi:** Kahin bhi. Toh tum kya karoge?
 - **Abhishek:** Main dhoondhunga.
@@ -2772,7 +2772,7 @@
 - **Abhishek:** Mall nahi mili. Toh boutique.
 
 ## 2027-01-24 04_sangeet_singing_cousin_E3 - Gaane wala cousin
-- **Vidhi:** Abhishek, wo cousin bahut sur mein ga raha hai. _[hook: Asli singer mil gaya]_
+- **Vidhi:** Mayank, wo cousin bahut sur mein ga raha hai. _[hook: Asli singer mil gaya]_
 - **Abhishek:** Haan. Main uske baad gaunga.
 - **Vidhi:** Uske baad? Pakka?
 - **Abhishek:** Kyun? Kya problem hai?
@@ -2784,7 +2784,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-01-25 01_world_mandir_rangoli_E1 - Phoolon ki rangoli
-- **Vidhi:** Abhishek, mandir ke saamne rangoli banate hain. Phoolon wali. _[hook: Phoolon ki rangoli]_
+- **Vidhi:** Harsh, mandir ke saamne rangoli banate hain. Phoolon wali. _[hook: Phoolon ki rangoli]_
 - **Abhishek:** Main gende ke phool laata hoon.
 - **Vidhi:** Main design banati hoon. Tum rang bharo.
 - **Abhishek:** Mera rang line ke bahar chala gaya.
@@ -2794,7 +2794,7 @@
 - **Abhishek:** Agli baar line ke andar. Promise.
 
 ## 2027-01-25 02_cin2_after_movie_E1 - Movie ke baad
-- **Abhishek:** Vidhi, movie ke baad tum hero jaise kyun chal rahi ho? _[hook: Movie hangover]_
+- **Abhishek:** Sakshi, movie ke baad tum hero jaise kyun chal rahi ho? _[hook: Movie hangover]_
 - **Vidhi:** Main ab action heroine hoon.
 - **Abhishek:** Kab se?
 - **Vidhi:** Do ghante se.
@@ -2805,7 +2805,7 @@
 - **Vidhi:** Parking tak slow motion. Peeche gaana bajao.
 
 ## 2027-01-25 03_din_dadi_blessing_E4 - Dadi ka aashirwad
-- **Vidhi:** Abhishek, dulhe ki dadi ne humein bulaya hai. _[hook: Dadi ne bulaya]_
+- **Vidhi:** Aditya, dulhe ki dadi ne humein bulaya hai. _[hook: Dadi ne bulaya]_
 - **Abhishek:** Humein? Kyun?
 - **Vidhi:** Bol rahi thi, achhi jodi hai.
 - **Abhishek:** Dadi ka aashirwad mil gaya?
@@ -2817,7 +2817,7 @@
 - **Vidhi:** Dadi ne lifafa bhi diya. Advance mein.
 
 ## 2027-01-25 04_world_office_overtime_E1 - Overtime
-- **Vidhi:** Abhishek, saat baj gaye. Ghar chalo. _[hook: Overtime]_
+- **Vidhi:** Rishabh, saat baj gaye. Ghar chalo. _[hook: Overtime]_
 - **Abhishek:** Bas ye email. Phir chalte hain.
 - **Vidhi:** Tum email likh rahe ho ya novel?
 - **Abhishek:** Boss ke liye. Respect se likhna padta hai.
@@ -2828,7 +2828,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-01-26 01_fest_republic_morning_E1 - Jai Hind!
-- **Abhishek:** Happy Republic Day, Vidhi! _[hook: Happy Republic Day!]_
+- **Abhishek:** Happy Republic Day, Naina! _[hook: Happy Republic Day!]_
 - **Vidhi:** Happy Republic Day! Parade dekhi subah?
 - **Abhishek:** Haan. Har saal dekh ke rongte khade ho jaate hain.
 - **Vidhi:** Toh aaj ek salute, sabke liye jo desh ke liye khade hain.
@@ -2839,7 +2839,7 @@
 - **Abhishek:** Waise school mein parade mein main sabse aage tha. Sabse chhota tha isliye.
 
 ## 2027-01-26 02_fest_republic_rights_E1 - Adhikar aur kartavya
-- **Vidhi:** Abhishek, aaj samvidhan ka din hai. Mere adhikar pata hain? _[hook: Adhikar aur kartavya]_
+- **Vidhi:** Ankit, aaj samvidhan ka din hai. Mere adhikar pata hain? _[hook: Adhikar aur kartavya]_
 - **Abhishek:** Bolo.
 - **Vidhi:** Mera adhikar. Aakhri samosa.
 - **Abhishek:** Ye samvidhan mein likha hai?
@@ -2852,7 +2852,7 @@
 - **Vidhi:** Agle saal samosa do lena. Amendment.
 
 ## 2027-01-26 03_fest_republic_kites_E1 - Teen rang ki patang
-- **Vidhi:** Abhishek, dekho, teen rang ki patang! _[hook: Tiranga patang]_
+- **Vidhi:** Ishaan, dekho, teen rang ki patang! _[hook: Tiranga patang]_
 - **Abhishek:** Kesariya, safed aur hara. Wah!
 - **Vidhi:** Aaj ye sabse upar udegi.
 - **Abhishek:** Jaise hamara desh.
@@ -2863,7 +2863,7 @@
 - **Vidhi:** Patang upar hai. Firki phir se tumhare haath mein.
 
 ## 2027-01-26 04_bout2_color_blind_E1 - Rang ka chakkar
-- **Vidhi:** Abhishek, mujhe ye maroon wala do. _[hook: Maroon kaunsa hai?]_
+- **Vidhi:** Rohan, mujhe ye maroon wala do. _[hook: Maroon kaunsa hai?]_
 - **Abhishek:** Ye wala?
 - **Vidhi:** Ye toh laal hai.
 - **Abhishek:** Aur ye?
@@ -2876,7 +2876,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-27 01_dream_honeymoon_E5 - Honeymoon kahan?
-- **Vidhi:** Abhishek, honeymoon pe kahan chalenge? _[hook: Honeymoon plan]_
+- **Vidhi:** Yash, honeymoon pe kahan chalenge? _[hook: Honeymoon plan]_
 - **Abhishek:** Pahadon pe. Thanda, shaant.
 - **Vidhi:** Nahi. Beach pe. Dhoop, samundar.
 - **Abhishek:** Pahad.
@@ -2888,7 +2888,7 @@
 - **Vidhi:** Beach. Aur tum pahad jaisa chashma pehen lena.
 
 ## 2027-01-27 02_world_game_night_dance_E1 - Jeet ka dance
-- **Abhishek:** Vidhi, maine ek game jeeta! Jeet ka dance banta hai! _[hook: Jeet ka dance]_
+- **Abhishek:** Simran, maine ek game jeeta! Jeet ka dance banta hai! _[hook: Jeet ka dance]_
 - **Vidhi:** Ek game? Pichhle das haare the.
 - **Abhishek:** Das haar, ek jeet. Dance toh jeet pe hota hai.
 - **Vidhi:** Tumhara hisaab kamaal ka hai.
@@ -2898,7 +2898,7 @@
 - **Abhishek:** Ek gaana. Teen baar. Jeet badi thi.
 
 ## 2027-01-27 03_game2_ludo_rematch_E1 - Ludo rematch
-- **Abhishek:** Vidhi, ludo ka rematch! Aaj main jeetunga. _[hook: Rematch]_
+- **Abhishek:** Neha, ludo ka rematch! Aaj main jeetunga. _[hook: Rematch]_
 - **Vidhi:** Pichhli baar bhi yahi bola tha.
 - **Abhishek:** Is baar strategy hai.
 - **Vidhi:** Kaunsi?
@@ -2909,7 +2909,7 @@
 - **Vidhi:** Main phir jeet gayi. Pyaar mein bhi.
 
 ## 2027-01-27 04_mix_heat_wave_E2 - Garmi mein mehendi
-- **Vidhi:** Abhishek, itni garmi mein mehendi kyun rakhi? _[hook: Garmi aur mehendi]_
+- **Vidhi:** Sameer, itni garmi mein mehendi kyun rakhi? _[hook: Garmi aur mehendi]_
 - **Abhishek:** Kyunki mahurat tha.
 - **Vidhi:** Mahurat garmi nahi dekhta?
 - **Abhishek:** Panditji AC mein baithe the.
@@ -2921,7 +2921,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-01-28 01_talk_age_gap_E1 - Kaun bada hai
-- **Vidhi:** Abhishek, main tumse teen mahine badi hoon. _[hook: Kaun bada?]_
+- **Vidhi:** Kartik, main tumse teen mahine badi hoon. _[hook: Kaun bada?]_
 - **Abhishek:** Toh?
 - **Vidhi:** Toh tumhe meri baat maanni padegi.
 - **Abhishek:** Teen mahine se kya hota hai?
@@ -2932,7 +2932,7 @@
 - **Abhishek:** Theek hai. Boss.
 
 ## 2027-01-28 02_mix2_sangeet_props_E3 - Props ka khazana
-- **Vidhi:** Abhishek, dance ke liye kaunsi topi pehnoge? _[hook: Prop dance]_
+- **Vidhi:** Vivek, dance ke liye kaunsi topi pehnoge? _[hook: Prop dance]_
 - **Abhishek:** Wo badi wali. Hero jaisi.
 - **Vidhi:** Wo bahut dheeli hai.
 - **Abhishek:** Dheeli topi ke saath dance karna art hai.
@@ -2943,7 +2943,7 @@
 - **Abhishek:** Topi udd gayi. Uncle ke sar pe.
 
 ## 2027-01-28 03_mixb_try_bangles_E1 - Choodiyan pehnao
-- **Vidhi:** Abhishek, ye choodiyan pehnao mujhe. _[hook: Choodi pehnao]_
+- **Vidhi:** Kabir, ye choodiyan pehnao mujhe. _[hook: Choodi pehnao]_
 - **Abhishek:** Main? Kaise?
 - **Vidhi:** Dheere se. Haath daba ke.
 - **Abhishek:** Aise?
@@ -2954,7 +2954,7 @@
 - **Abhishek:** Ab bhaiya pehnayenge. Main dekhunga. Seekhunga.
 
 ## 2027-01-28 04_mix3_mehendi_wash_E2 - Mehendi dhona
-- **Vidhi:** Abhishek, mehendi kab dhoun? _[hook: Mehendi kab dhoyein?]_
+- **Vidhi:** Pranav, mehendi kab dhoun? _[hook: Mehendi kab dhoyein?]_
 - **Abhishek:** Ab dho lo. Chaar ghante ho gaye.
 - **Vidhi:** Aunty bol rahi hain, raat bhar rakho.
 - **Abhishek:** Toh raat bhar haath upar karke sogi?
@@ -2966,7 +2966,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-01-29 01_rest_anniversary_E1 - Anniversary bhool gaye?
-- **Vidhi:** Abhishek, aaj kya din hai? _[hook: Aaj kya din hai?]_
+- **Vidhi:** Sahil, aaj kya din hai? _[hook: Aaj kya din hai?]_
 - **Abhishek:** Aaj? Saturday?
 - **Vidhi:** Aur?
 - **Abhishek:** Mahine ki pandrah?
@@ -2978,7 +2978,7 @@
 - **Vidhi:** Phone ko bhi thank you bol do.
 
 ## 2027-01-29 02_mehendi_dhol_E2 - Dhol wale bhaiya
-- **Abhishek:** Vidhi, dhol bajte hi tum kahan chali gayi? _[hook: Dhol baja, Vidhi gayi]_
+- **Abhishek:** Komal, dhol bajte hi tum kahan chali gayi? _[hook: Dhol baja, Komal gayi]_
 - **Vidhi:** Dance floor pe! Aao!
 - **Abhishek:** Mujhe dance nahi aata.
 - **Vidhi:** Bas shoulder hilao. Aise.
@@ -2990,7 +2990,7 @@
 - **Abhishek:** Fridge wala step trending hoga.
 
 ## 2027-01-29 03_cin_3d_glasses_E1 - Teen D chashma
-- **Vidhi:** Abhishek, ye teen D chashma tumpe kitna funny lag raha hai. _[hook: Teen D look]_
+- **Vidhi:** Harsh, ye teen D chashma tumpe kitna funny lag raha hai. _[hook: Teen D look]_
 - **Abhishek:** Main cool lag raha hoon.
 - **Vidhi:** Bilkul. Jaise science teacher.
 - **Abhishek:** Science teacher bhi cool hote hain.
@@ -3001,7 +3001,7 @@
 - **Abhishek:** Tum teen D mein bhi sabse sundar ho.
 
 ## 2027-01-29 04_sangeet_light_off_E3 - Light chali gayi
-- **Vidhi:** Abhishek, light chali gayi! _[hook: Light chali gayi!]_
+- **Vidhi:** Ayush, light chali gayi! _[hook: Light chali gayi!]_
 - **Abhishek:** Generator abhi chalu hoga.
 - **Vidhi:** Tab tak kya karein?
 - **Abhishek:** Tab tak main gaana gaata hoon.
@@ -3014,7 +3014,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-01-30 01_bout_budget_E1 - Budget kitna hai?
-- **Abhishek:** Vidhi, budget do hazaar tha na? _[hook: Budget ka sach]_
+- **Abhishek:** Neha, budget do hazaar tha na? _[hook: Budget ka sach]_
 - **Vidhi:** Haan.
 - **Abhishek:** Ye outfit das hazaar ka hai.
 - **Vidhi:** Budget flexible hai.
@@ -3026,7 +3026,7 @@
 - **Abhishek:** Wallet ne resign kar diya.
 
 ## 2027-01-30 02_din_dulha_late_E4 - Baraat late hai
-- **Abhishek:** Vidhi, baraat do ghante late hai. _[hook: Baraat late!]_
+- **Abhishek:** Shruti, baraat do ghante late hai. _[hook: Baraat late!]_
 - **Vidhi:** Dulhe ke dost naach rahe hain abhi bhi.
 - **Abhishek:** Kis gaane pe?
 - **Vidhi:** Har gaane pe. Ruk hi nahi rahe.
@@ -3038,7 +3038,7 @@
 - **Abhishek:** Dost toh rokenge. Main bhaag aaunga.
 
 ## 2027-01-30 03_game_treasure_hunt_E1 - Treasure hunt
-- **Vidhi:** Abhishek, treasure hunt ka pehla clue mila! _[hook: Treasure hunt]_
+- **Vidhi:** Aman, treasure hunt ka pehla clue mila! _[hook: Treasure hunt]_
 - **Abhishek:** Kya likha hai?
 - **Vidhi:** Jahan paani gaata hai, wahan dhoondho.
 - **Abhishek:** Paani gaata hai? Bathroom?
@@ -3049,7 +3049,7 @@
 - **Abhishek:** Doosra clue. Jahan dulha sota hai. Matlab mandap?
 
 ## 2027-01-30 04_mehendi_dulhe_entry_E2 - Dulhe ki mehendi entry
-- **Abhishek:** Vidhi, dulha mehendi pe dance karte hue aaya. _[hook: Dulhe ki entry]_
+- **Abhishek:** Nisha, dulha mehendi pe dance karte hue aaya. _[hook: Dulhe ki entry]_
 - **Vidhi:** Kitna cute! Sab taali baja rahe hain.
 - **Abhishek:** Main bhi aise aaunga?
 - **Vidhi:** Tum toh walk karte hue bhi gir jaate ho.
@@ -3061,18 +3061,18 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-01-31 01_rest_old_photos_E1 - Purani photos
-- **Abhishek:** Vidhi, ye tumhari bachpan ki photo hai? _[hook: Bachpan ki photo]_
+- **Abhishek:** Muskan, ye tumhari bachpan ki photo hai? _[hook: Bachpan ki photo]_
 - **Vidhi:** Haan. Mat dekho.
 - **Abhishek:** Ye chashma kitna bada hai!
 - **Vidhi:** Fashion tha tab.
 - **Abhishek:** Aur ye baal?
 - **Vidhi:** Mummy ne kaate the.
-- **Abhishek:** Mujhe ye chhoti Vidhi bahut pasand hai. Badi wali bhi.
+- **Abhishek:** Mujhe ye chhoti Muskan bahut pasand hai. Badi wali bhi.
 - **Vidhi:** Bachpan ki sabse funny photo kis ki hai? Comment karo! _[cta: Bachpan ki photo?]_
 - **Vidhi:** Ab tumhari bachpan ki dikhao. Barabar.
 
 ## 2027-01-31 02_sangeet_mocktail_E3 - Mocktail ka naam
-- **Abhishek:** Vidhi, is mocktail ka naam Love Potion hai. _[hook: Love Potion mocktail]_
+- **Abhishek:** Payal, is mocktail ka naam Love Potion hai. _[hook: Love Potion mocktail]_
 - **Vidhi:** Toh?
 - **Abhishek:** Main teen pee chuka hoon.
 - **Vidhi:** Aur kuch hua?
@@ -3083,7 +3083,7 @@
 - **Vidhi:** Chauthi mat peena. Phir tum shayari karoge.
 
 ## 2027-01-31 03_cin2_crowd_kids_E1 - Bacche aage
-- **Vidhi:** Abhishek, aage wale bacche screen ke saamne khade ho gaye. _[hook: Bacche ka shadow]_
+- **Vidhi:** Yash, aage wale bacche screen ke saamne khade ho gaye. _[hook: Bacche ka shadow]_
 - **Abhishek:** Unki parchhai dikh rahi hai.
 - **Vidhi:** Movie mein ab teen naye characters hain.
 - **Abhishek:** Shadow show. Free mein.
@@ -3094,7 +3094,7 @@
 - **Abhishek:** Bacche baith gaye. Movie boring ho gayi.
 
 ## 2027-01-31 04_din_confetti_cannon_E4 - Confetti ka dhamaka
-- **Abhishek:** Vidhi, varmala pe confetti cannon chala aur sab mere upar gira. _[hook: Confetti attack]_
+- **Abhishek:** Anjali, varmala pe confetti cannon chala aur sab mere upar gira. _[hook: Confetti attack]_
 - **Vidhi:** Tum toh glitter ka pahad lag rahe ho.
 - **Abhishek:** Pura saal ye nikalta rahega.
 - **Vidhi:** Har jagah shaadi ki yaad.
@@ -3105,8 +3105,8 @@
 - **Abhishek:** Ghar pahuch ke chai mein bhi glitter tha.
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
-## 2027-02-01 01_bout2_try_on_him_E1 - Abhishek ka trial
-- **Abhishek:** Vidhi, tum mujhe trial room mein kitne kapde bhej rahi ho? _[hook: Abhishek ki fashion show]_
+## 2027-02-01 01_bout2_try_on_him_E1 - Tushar ka trial
+- **Abhishek:** Pooja, tum mujhe trial room mein kitne kapde bhej rahi ho? _[hook: Tushar ki fashion show]_
 - **Vidhi:** Paanch.
 - **Abhishek:** Paanch?
 - **Vidhi:** Aur har baar bahar aake ghoomna hai.
@@ -3117,7 +3117,7 @@
 - **Vidhi:** Paanchwa wala final. Pehla wala.
 
 ## 2027-02-01 02_dream_first_dance_E5 - Pehla dance
-- **Abhishek:** Vidhi, shaadi mein humara first dance kaisa hoga? _[hook: First dance plan]_
+- **Abhishek:** Isha, shaadi mein humara first dance kaisa hoga? _[hook: First dance plan]_
 - **Vidhi:** Slow. Romantic. Sab ki aankhon mein aansu.
 - **Abhishek:** Aansu kyun?
 - **Vidhi:** Kyunki tum mere pair kuchloge.
@@ -3128,17 +3128,17 @@
 - **Abhishek:** Practice shuru. Takiye ke saath.
 
 ## 2027-02-01 03_game2_cricket_commentary_E1 - Commentary
-- **Vidhi:** Abhishek, aaj tum commentary karoge? _[hook: Commentator Abhishek]_
+- **Vidhi:** Kartik, aaj tum commentary karoge? _[hook: Commentator Kartik]_
 - **Abhishek:** Aur ye raha ball, aur ye gaya!
 - **Vidhi:** Kahan gaya?
 - **Abhishek:** Pata nahi. Main tumhe dekh raha tha.
 - **Vidhi:** Commentary mein mujhe dekhoge?
 - **Abhishek:** Haan. Sabse achha player toh tum ho. Cheer leader.
 - **Vidhi:** Game mein tum player ho ya commentator? Comment karo! _[cta: Player ya commentator?]_
-- **Abhishek:** Aur Vidhi ne smile maari. Chhakka!
+- **Abhishek:** Aur Khushi ne smile maari. Chhakka!
 
 ## 2027-02-01 04_mix_dance_shy_E3 - Main nahi naachungi
-- **Abhishek:** Vidhi, chalo naachte hain. _[hook: Vidhi shy kyun?]_
+- **Abhishek:** Ritika, chalo naachte hain. _[hook: Ritika shy kyun?]_
 - **Vidhi:** Nahi. Sab dekh rahe hain.
 - **Abhishek:** Sab naach rahe hain. Koi nahi dekh raha.
 - **Vidhi:** Tumhari mummy dekh rahi hain.
@@ -3150,7 +3150,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-02-02 01_talk_social_media_E1 - Post kab karoge?
-- **Abhishek:** Vidhi, humari photo kab post karogi? _[hook: Soft launch]_
+- **Abhishek:** Tanvi, humari photo kab post karogi? _[hook: Soft launch]_
 - **Vidhi:** Abhi soft launch karungi.
 - **Abhishek:** Soft launch kya hota hai?
 - **Vidhi:** Sirf tumhara haath. Chehra nahi.
@@ -3161,7 +3161,7 @@
 - **Vidhi:** Haan. Episode wise.
 
 ## 2027-02-02 02_mix2_food_coma_E4 - Khana kha ke neend
-- **Abhishek:** Vidhi, lunch ke baad meri aankhein band ho rahi hain. _[hook: Food coma]_
+- **Abhishek:** Megha, lunch ke baad meri aankhein band ho rahi hain. _[hook: Food coma]_
 - **Vidhi:** Kitna khaya?
 - **Abhishek:** Bas thoda sa.
 - **Vidhi:** Thoda sa matlab?
@@ -3172,7 +3172,7 @@
 - **Vidhi:** Kandha booked. Pehle se. Meri bhookh ke liye.
 
 ## 2027-02-02 03_mixb_sequel_debate_E1 - Part two achha tha?
-- **Abhishek:** Vidhi, part two pehle se achha tha? _[hook: Sequel debate]_
+- **Abhishek:** Riya, part two pehle se achha tha? _[hook: Sequel debate]_
 - **Vidhi:** Nahi. Part one best tha.
 - **Abhishek:** Part two mein zyada action tha.
 - **Vidhi:** Aur kahani?
@@ -3184,7 +3184,7 @@
 - **Abhishek:** Part two ki ticket abhi se book.
 
 ## 2027-02-02 04_mix3_buffet_queue_talk_E4 - Line mein gossip
-- **Abhishek:** Vidhi, buffet ki line mein aunties kya baat kar rahi hain? _[hook: Buffet line gossip]_
+- **Abhishek:** Diya, buffet ki line mein aunties kya baat kar rahi hain? _[hook: Buffet line gossip]_
 - **Vidhi:** Dulhan ke gehno ki.
 - **Abhishek:** Aur?
 - **Vidhi:** Dulhe ki naukri ki.
@@ -3197,7 +3197,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-02-03 01_rest_photo_food_E1 - Pehle photo
-- **Abhishek:** Vidhi, khana thanda ho raha hai. _[hook: Pehle photo, phir khana]_
+- **Abhishek:** Meera, khana thanda ho raha hai. _[hook: Pehle photo, phir khana]_
 - **Vidhi:** Ruko. Pehle photo.
 - **Abhishek:** Teen photo ho gayi.
 - **Vidhi:** Light achhi nahi aayi.
@@ -3209,7 +3209,7 @@
 - **Abhishek:** Waiter ne bhi photo li. Humari.
 
 ## 2027-02-03 02_mehendi_cousin_E2 - Dulhan ki cousin
-- **Vidhi:** Abhishek, dulhan ki cousin tumse baat kyun kar rahi thi? _[hook: Cousin wali baat]_
+- **Vidhi:** Nikhil, dulhan ki cousin tumse baat kyun kar rahi thi? _[hook: Cousin wali baat]_
 - **Abhishek:** Wo bas pooch rahi thi.
 - **Vidhi:** Kya?
 - **Abhishek:** Ki main single hoon ya nahi.
@@ -3221,7 +3221,7 @@
 - **Vidhi:** Uska number main delete kar rahi hoon.
 
 ## 2027-02-03 03_cin_interval_samosa_E1 - Interval ka samosa
-- **Abhishek:** Vidhi, interval mein samosa lein? _[hook: Interval samosa]_
+- **Abhishek:** Ananya, interval mein samosa lein? _[hook: Interval samosa]_
 - **Vidhi:** Yahan samosa teen sau ka hai.
 - **Abhishek:** Teen sau? Ek samosa?
 - **Vidhi:** Haan. Aur chai do sau.
@@ -3232,7 +3232,7 @@
 - **Abhishek:** Samose thande hain. Par pyaar garam hai.
 
 ## 2027-02-03 04_sangeet_dulha_dance_E3 - Dulhe ka dance
-- **Abhishek:** Vidhi, dulha dance karne se mana kar raha hai. _[hook: Dulha nahi naachega?]_
+- **Abhishek:** Pallavi, dulha dance karne se mana kar raha hai. _[hook: Dulha nahi naachega?]_
 - **Vidhi:** Kyun?
 - **Abhishek:** Kehta hai, sharam aati hai.
 - **Vidhi:** Shaadi uski hai aur sharam bhi usi ko?
@@ -3245,7 +3245,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-02-04 01_bout_pehle_wala_E1 - Pehle wala hi theek
-- **Vidhi:** Abhishek, chalo, pehle wali dukaan wapas chalte hain. _[hook: Pehle wala hi theek tha]_
+- **Vidhi:** Rohan, chalo, pehle wali dukaan wapas chalte hain. _[hook: Pehle wala hi theek tha]_
 - **Abhishek:** Kyun? Humne das dukaan dekhi.
 - **Vidhi:** Pehle wala kurta sabse achha tha.
 - **Abhishek:** Maine tab bhi yahi bola tha.
@@ -3256,7 +3256,7 @@
 - **Abhishek:** Pehli dukaan band ho gayi.
 
 ## 2027-02-04 02_din_stage_photo_E4 - Stage pe photo
-- **Vidhi:** Abhishek, stage pe photo ki line bahut lambi hai. _[hook: Stage photo queue]_
+- **Vidhi:** Arjun, stage pe photo ki line bahut lambi hai. _[hook: Stage photo queue]_
 - **Abhishek:** Toh baad mein chalte hain.
 - **Vidhi:** Baad mein dulhan thak jayegi.
 - **Abhishek:** Toh abhi chalte hain.
@@ -3268,7 +3268,7 @@
 - **Abhishek:** Hum aa gaye. Dulhan so gayi.
 
 ## 2027-02-04 03_game_quiz_couple_E1 - Couple quiz
-- **Abhishek:** Vidhi, couple quiz mein pehla sawaal: humari pehli mulakat kahan hui? _[hook: Couple quiz]_
+- **Abhishek:** Sneha, couple quiz mein pehla sawaal: humari pehli mulakat kahan hui? _[hook: Couple quiz]_
 - **Vidhi:** Library mein.
 - **Abhishek:** Library? Wo toh coffee shop tha.
 - **Vidhi:** Nahi. Library. Tum kitaab gira rahe the.
@@ -3279,7 +3279,7 @@
 - **Vidhi:** Quiz mein zero. Par kahani full marks.
 
 ## 2027-02-04 04_mehendi_tambola_E2 - Tambola ka khel
-- **Vidhi:** Abhishek, tambola mein do number aur! _[hook: Tambola tension]_
+- **Vidhi:** Gaurav, tambola mein do number aur! _[hook: Tambola tension]_
 - **Abhishek:** Kaunse?
 - **Vidhi:** Bais aur saath.
 - **Abhishek:** Mere paas bhi bas do bache hain!
@@ -3292,7 +3292,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-02-05 01_rest_sorry_food_E1 - Sorry wala khana
-- **Vidhi:** Abhishek, kal ki ladai ke liye sorry. _[hook: Sorry ka khana]_
+- **Vidhi:** Sameer, kal ki ladai ke liye sorry. _[hook: Sorry ka khana]_
 - **Abhishek:** Sorry bolne ke liye restaurant laayi?
 - **Vidhi:** Haan. Khana sorry ka kaam karta hai.
 - **Abhishek:** Toh har hafte ladai karte hain.
@@ -3302,7 +3302,7 @@
 - **Abhishek:** Ladai yaad nahi. Paneer yaad rahega.
 
 ## 2027-02-05 02_sangeet_stage_fall_E3 - Stage se utarte hue
-- **Vidhi:** Abhishek, tum stage se utarte hue gir kaise gaye? _[hook: Stage se gire?]_
+- **Vidhi:** Neel, tum stage se utarte hue gir kaise gaye? _[hook: Stage se gire?]_
 - **Abhishek:** Wo... seedhi thi hi nahi.
 - **Vidhi:** Seedhi thi. Tumne dekhi nahi.
 - **Abhishek:** Main audience ko wave kar raha tha.
@@ -3314,7 +3314,7 @@
 - **Abhishek:** Encore ke liye log seedhi dikha rahe hain.
 
 ## 2027-02-05 03_cin2_first_movie_E1 - Pehli movie saath
-- **Abhishek:** Vidhi, humari pehli movie yaad hai? _[hook: Pehli movie date]_
+- **Abhishek:** Tanya, humari pehli movie yaad hai? _[hook: Pehli movie date]_
 - **Vidhi:** Haan. Tum poori movie mein mere popcorn se khelte rahe.
 - **Abhishek:** Main nervous tha.
 - **Vidhi:** Aur haath pakadne ki koshish ki thi.
@@ -3325,7 +3325,7 @@
 - **Vidhi:** Popcorn neeche. Haath yahan.
 
 ## 2027-02-05 04_din_groom_prank_E4 - Dosto ka prank
-- **Vidhi:** Abhishek, dulhe ke dost uska phone kyun le gaye? _[hook: Dulhe ka phone gaayab]_
+- **Vidhi:** Rahul, dulhe ke dost uska phone kyun le gaye? _[hook: Dulhe ka phone gaayab]_
 - **Abhishek:** Prank hai. Uski wallpaper badalni hai.
 - **Vidhi:** Kya lagayenge?
 - **Abhishek:** Uski bachpan wali photo. Bina daant wali.
@@ -3338,7 +3338,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-02-06 01_bout2_jewellery_store_E1 - Gehno ki dukaan
-- **Vidhi:** Abhishek, ye anguthi kitni sundar hai na? _[hook: Anguthi ka ishara]_
+- **Vidhi:** Pranav, ye anguthi kitni sundar hai na? _[hook: Anguthi ka ishara]_
 - **Abhishek:** Haan. Bahut.
 - **Vidhi:** Bas itna hi bologe?
 - **Abhishek:** Mujhe pata hai tum kya keh rahi ho.
@@ -3349,7 +3349,7 @@
 - **Abhishek:** Savings ka gullak le aaya. Pehla sikka.
 
 ## 2027-02-06 02_dream_mandap_E5 - Mandap ke saat phere
-- **Vidhi:** Abhishek, socho. Mandap, havan, aur hum. _[hook: Saat phere, saath hum]_
+- **Vidhi:** Vikas, socho. Mandap, havan, aur hum. _[hook: Saat phere, saath hum]_
 - **Abhishek:** Aur pandit ji ke lambe mantra.
 - **Vidhi:** Tum so toh nahi jaoge?
 - **Abhishek:** Nahi. Main har phere pe tumse ek promise karunga.
@@ -3360,7 +3360,7 @@
 - **Abhishek:** Saatwa promise: tumhari chai mein kabhi namak nahi.
 
 ## 2027-02-06 03_game2_cards_E1 - Taash
-- **Abhishek:** Vidhi, taash mein tumhare paas sab ikke kaise aate hain? _[hook: Taash ki jadugarni]_
+- **Abhishek:** Nisha, taash mein tumhare paas sab ikke kaise aate hain? _[hook: Taash ki jadugarni]_
 - **Vidhi:** Kismat.
 - **Abhishek:** Teen baar?
 - **Vidhi:** Badi kismat.
@@ -3371,7 +3371,7 @@
 - **Vidhi:** Ek ikka aur. Kismat se.
 
 ## 2027-02-06 04_mix_photographer_crush_E4 - Photographer ki pasand
-- **Vidhi:** Abhishek, photographer mujhe hi baar baar kyun shoot kar raha hai? _[hook: Photographer ka focus]_
+- **Vidhi:** Karan, photographer mujhe hi baar baar kyun shoot kar raha hai? _[hook: Photographer ka focus]_
 - **Abhishek:** Shayad tum sundar ho.
 - **Vidhi:** Shayad?
 - **Abhishek:** Pakka. Par mujhe pasand nahi aa raha.
@@ -3383,7 +3383,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-02-07 01_val_rose_kickoff_E1 - Saat din, saat surprise
-- **Vidhi:** Abhishek, aaj se Valentine week shuru. Saat din, saat surprise chahiye. _[hook: Saat din, saat surprise!]_
+- **Vidhi:** Ayush, aaj se Valentine week shuru. Saat din, saat surprise chahiye. _[hook: Saat din, saat surprise!]_
 - **Abhishek:** Saat? Mere paas toh ek hi surprise hai.
 - **Vidhi:** Kaunsa?
 - **Abhishek:** Main khud. Aur ye gulab.
@@ -3393,8 +3393,8 @@
 - **Abhishek:** Mujhe toh kisi ne nahi diya. Hint hint.
 
 ## 2027-02-07 02_val_rose_colours_E1 - Kaunsa rose, kya matlab?
-- **Abhishek:** Vidhi, ye pila gulab tumhare liye. _[hook: Pila gulab matlab?]_
-- **Vidhi:** Pila? Pila gulab dosti ka hota hai, Abhishek!
+- **Abhishek:** Kavya, ye pila gulab tumhare liye. _[hook: Pila gulab matlab?]_
+- **Vidhi:** Pila? Pila gulab dosti ka hota hai, Aditya!
 - **Abhishek:** Toh laal kiska hota hai?
 - **Vidhi:** Laal pyaar ka. Gulabi pasand ka. Safed sorry ka.
 - **Abhishek:** Toh mujhe safed wala dena padega pehle.
@@ -3405,7 +3405,7 @@
 - **Vidhi:** Aur pila wala apne dost ko de do.
 
 ## 2027-02-07 03_val_rose_uncle_E1 - Cart wale uncle
-- **Vidhi:** Abhishek, wahan poori cart bhari hai gulab se. Aur tum ek laaye? _[hook: Poori cart vs ek gulab]_
+- **Vidhi:** Rishabh, wahan poori cart bhari hai gulab se. Aur tum ek laaye? _[hook: Poori cart vs ek gulab]_
 - **Abhishek:** Ek hai. Par special hai.
 - **Vidhi:** Special kaise?
 - **Abhishek:** Cart wale uncle ne free diya.
@@ -3417,7 +3417,7 @@
 - **Vidhi:** Uncle ko bhi ek gulab dena chahiye tha.
 
 ## 2027-02-07 04_val_rose_types_E1 - Rose Day pe teen ladke
-- **Vidhi:** Abhishek, Rose Day pe teen tarah ke ladke hote hain. _[question: Teen tarah ke ladke]_
+- **Vidhi:** Nikhil, Rose Day pe teen tarah ke ladke hote hain. _[question: Teen tarah ke ladke]_
 - **Abhishek:** Kaun kaun?
 - **Vidhi:** Ek, jo poora bouquet laata hai.
 - **Abhishek:** Do?
@@ -3431,19 +3431,19 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-02-07 05_val_rose_mummy_E1 - Do gulab, do log
-- **Abhishek:** Vidhi, ek gulab tumhare liye, ek mummy ke liye. _[hook: Do gulab, do log]_
+- **Abhishek:** Megha, ek gulab tumhare liye, ek mummy ke liye. _[hook: Do gulab, do log]_
 - **Vidhi:** Mummy ke liye bhi?
-- **Abhishek:** Haan. Unhone hi bola tha, Vidhi ko gulab dena.
+- **Abhishek:** Haan. Unhone hi bola tha, Megha ko gulab dena.
 - **Vidhi:** Matlab idea mummy ka tha?
 - **Abhishek:** Idea mummy ka. Paise papa ke. Effort mera.
 - **Vidhi:** Effort kya kiya?
 - **Abhishek:** Mummy se poochke aaya ki laal ya gulabi.
-- **Vidhi:** Mummy ko bolna, Vidhi ne thank you bola.
+- **Vidhi:** Mummy ko bolna, Megha ne thank you bola.
 - **Abhishek:** Kya tum apni mummy ko bhi rose doge? Comment karo! _[cta: Mummy ko rose?]_
 - **Vidhi:** Aur papa ko bill ke liye thank you.
 
 ## 2027-02-07 06_val_rose_boys_E1 - Ladke ko bhi gulab
-- **Vidhi:** Abhishek, aaj tumhare liye. _[hook: Ladke ko gulab!]_
+- **Vidhi:** Kunal, aaj tumhare liye. _[hook: Ladke ko gulab!]_
 - **Abhishek:** Mere liye? Mujhe kabhi kisi ne phool nahi diya.
 - **Vidhi:** Isiliye. Ladkon ko bhi phool milne chahiye.
 - **Abhishek:** Main ro dunga. Abhi. Yahin.
@@ -3455,7 +3455,7 @@
 - **Abhishek:** Status pe likha hai, mera bhi koi hai.
 
 ## 2027-02-07 07_val_rose_tease_E1 - Kal Propose Day hai
-- **Vidhi:** Abhishek, kal Propose Day hai. Kuch plan hai? _[hook: Kal Propose Day...]_
+- **Vidhi:** Aman, kal Propose Day hai. Kuch plan hai? _[hook: Kal Propose Day...]_
 - **Abhishek:** Plan? Mera? Kuch nahi.
 - **Vidhi:** Bilkul kuch nahi?
 - **Abhishek:** Bilkul kuch nahi. Kuch bhi nahi. Zero.
@@ -3465,10 +3465,10 @@
 - **Abhishek:** Kuch aisa jismein haan bolna aasaan ho.
 - **Vidhi:** Haan bolna?!
 - **Abhishek:** Kal ka reel miss mat karna. Follow karo! _[cta: Kal: Propose Day]_
-- **Vidhi:** Abhishek, ab neend kaise aayegi?
+- **Vidhi:** Aman, ab neend kaise aayegi?
 
 ## 2027-02-08 01_val_propose_morning_E1 - Subah ka propose
-- **Abhishek:** Vidhi, ek sawaal poochna hai. Bahut serious. _[hook: Serious sawaal...]_
+- **Abhishek:** Tanya, ek sawaal poochna hai. Bahut serious. _[hook: Serious sawaal...]_
 - **Vidhi:** Haan? Poocho.
 - **Abhishek:** Kya tum meri chai mein cheeni kam karogi?
 - **Vidhi:** Ye propose tha?!
@@ -3480,7 +3480,7 @@
 - **Abhishek:** Raat ka propose dekhna. Tissue saath rakhna.
 
 ## 2027-02-08 02_val_propose_practice_E1 - Teddy ko propose?!
-- **Vidhi:** Abhishek, tum teddy ko propose kar rahe ho? _[hook: Teddy ko propose?!]_
+- **Vidhi:** Ishaan, tum teddy ko propose kar rahe ho? _[hook: Teddy ko propose?!]_
 - **Abhishek:** Practice. Bas practice.
 - **Vidhi:** Teddy ne kya bola?
 - **Abhishek:** Haan bola. Pehli baar mein.
@@ -3492,7 +3492,7 @@
 - **Abhishek:** Teddy ab mujhse naraz hai. Usko kya bolun?
 
 ## 2027-02-08 03_val_propose_reality_E1 - Expectation vs reality
-- **Vidhi:** Abhishek, Propose Day pe ladkiyon ki expectation pata hai? _[question: Expectation vs Reality]_
+- **Vidhi:** Rohan, Propose Day pe ladkiyon ki expectation pata hai? _[question: Expectation vs Reality]_
 - **Abhishek:** Kya?
 - **Vidhi:** Gulab ki baarish, ghutne pe ladka, aur sab taaliyan bajaayein.
 - **Abhishek:** Aur reality?
@@ -3505,7 +3505,7 @@
 - **Abhishek:** Ghutne ka dard sach mein hai. Doctor ka number do.
 
 ## 2027-02-08 04_val_propose_voicenote_E1 - Raat teen baje ka voice note
-- **Vidhi:** Abhishek, tumhara pehla propose yaad hai? _[hook: Pehla propose...]_
+- **Vidhi:** Arjun, tumhara pehla propose yaad hai? _[hook: Pehla propose...]_
 - **Abhishek:** Mat yaad dilao.
 - **Vidhi:** Raat ke teen baje voice note bheja tha.
 - **Abhishek:** Aur do minute baad delete bhi kiya.
@@ -3519,7 +3519,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-02-08 05_val_propose_ring_size_E1 - Ring ka size
-- **Abhishek:** Vidhi, apna haath do. Bas aise hi. _[hook: Haath kyun chahiye?]_
+- **Abhishek:** Neha, apna haath do. Bas aise hi. _[hook: Haath kyun chahiye?]_
 - **Vidhi:** Kyun? Kya naap rahe ho?
 - **Abhishek:** Kuch nahi. Haath ki lakeerein padh raha hoon.
 - **Vidhi:** Dhaage se lakeerein padhte ho?
@@ -3531,19 +3531,19 @@
 - **Vidhi:** Waise size chhe hai. Likh lo.
 
 ## 2027-02-08 06_val_propose_rooftop_E1 - Will you be my Valentine?
-- **Vidhi:** Abhishek, ye sab tumne kiya? Candles, gulab, lights? _[hook: Rooftop surprise!]_
+- **Vidhi:** Gaurav, ye sab tumne kiya? Candles, gulab, lights? _[hook: Rooftop surprise!]_
 - **Abhishek:** Haan. Teen din se plan kar raha tha.
 - **Vidhi:** Aur ye gulab ka dil?
 - **Abhishek:** Paanch sau pankhudiyan. Maine gini hain.
 - **Vidhi:** Pagal ho tum.
-- **Abhishek:** Vidhi, kya tum hamesha meri Valentine banogi?
+- **Abhishek:** Shruti, kya tum hamesha meri Valentine banogi?
 - **Vidhi:** Haan. Sau baar haan.
 - **Abhishek:** Toh ye promise ring. Asli wali, ek din. _[reveal: Promise ring]_
 - **Vidhi:** Tumhe aise koi poochhe toh kya bologe? Comment karo! _[cta: Haan ya haan?]_
 - **Abhishek:** Ab paanch sau pankhudiyan uthani bhi hain.
 
-## 2027-02-08 07_val_propose_tease_E1 - Kal Vidhi ki baari
-- **Vidhi:** Abhishek, kal Chocolate Day hai. Kal meri baari. _[hook: Kal: Chocolate Day]_
+## 2027-02-08 07_val_propose_tease_E1 - Kal Priya ki baari
+- **Vidhi:** Yash, kal Chocolate Day hai. Kal meri baari. _[hook: Kal: Chocolate Day]_
 - **Abhishek:** Tum mujhe chocolate dogi?
 - **Vidhi:** Haan. Par ek shart pe.
 - **Abhishek:** Shart? Valentine week mein shart?
@@ -3556,7 +3556,7 @@
 - **Vidhi:** Aur ring ki kisht tum bharoge.
 
 ## 2027-02-09 01_fest_ramzan_mubarak_E1 - Ramzan Mubarak
-- **Vidhi:** Abhishek, aaj se Ramzan shuru. Ramzan Mubarak! _[hook: Ramzan Mubarak]_
+- **Vidhi:** Chirag, aaj se Ramzan shuru. Ramzan Mubarak! _[hook: Ramzan Mubarak]_
 - **Abhishek:** Ramzan Mubarak! Sameer ka aaj pehla roza hai.
 - **Vidhi:** Toh aaj office mein uske saamne lunch mat karna.
 - **Abhishek:** Pakka. Shaam ko iftar ke liye khajoor aur samose le jaunga.
@@ -3567,7 +3567,7 @@
 - **Abhishek:** Khajoor le liye. Samose bhi. Sab pack.
 
 ## 2027-02-09 02_val_choco_morning_E1 - Aadha mera
-- **Vidhi:** Happy Chocolate Day, Abhishek! _[hook: Happy Chocolate Day!]_
+- **Vidhi:** Happy Chocolate Day, Dev! _[hook: Happy Chocolate Day!]_
 - **Abhishek:** Itna bada dabba! Sab mera?
 - **Vidhi:** Aadha. Shart yaad hai na?
 - **Abhishek:** Kaunsa aadha? Upar wala ya neeche wala?
@@ -3579,7 +3579,7 @@
 - **Abhishek:** Abhi dabba khola. Ek bhi nahi bachi.
 
 ## 2027-02-09 03_val_choco_choosing_E1 - Aadha ghanta, ek chocolate
-- **Abhishek:** Vidhi, aadha ghanta ho gaya. Ek chocolate chunni hai. _[hook: Aadha ghanta, ek chocolate]_
+- **Abhishek:** Sonal, aadha ghanta ho gaya. Ek chocolate chunni hai. _[hook: Aadha ghanta, ek chocolate]_
 - **Vidhi:** Ye bahut important decision hai.
 - **Abhishek:** Shaadi ka decision bhi itna time nahi lega.
 - **Vidhi:** Shaadi ke liye toh maine pehle hi chun liya.
@@ -3591,7 +3591,7 @@
 - **Abhishek:** Ab tak nahi chuni. Dukaan band ho rahi hai.
 
 ## 2027-02-09 04_val_choco_melted_E1 - Subah se jeb mein
-- **Abhishek:** Vidhi, ye tumhare liye. Subah se jeb mein rakhi thi. _[hook: Subah se jeb mein...]_
+- **Abhishek:** Aditi, ye tumhare liye. Subah se jeb mein rakhi thi. _[hook: Subah se jeb mein...]_
 - **Vidhi:** Subah se? Dhoop mein?
 - **Abhishek:** Haan. Dil ke paas rakhi thi.
 - **Vidhi:** Ye chocolate nahi, chocolate ka paani hai.
@@ -3604,7 +3604,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-02-09 05_val_choco_lastpiece_E1 - Aakhri piece kiska?
-- **Vidhi:** Abhishek, ye aakhri piece mera hai. _[hook: Aakhri piece kiska?]_
+- **Vidhi:** Tushar, ye aakhri piece mera hai. _[hook: Aakhri piece kiska?]_
 - **Abhishek:** Maine pehle dekha tha.
 - **Vidhi:** Maine pehle socha tha.
 - **Abhishek:** Maine pehle sapne mein khaya tha.
@@ -3617,7 +3617,7 @@
 - **Vidhi:** Waise woh aakhri nahi tha. Bag mein aur hain.
 
 ## 2027-02-09 06_val_choco_homemade_E1 - Ghar ki chocolate
-- **Abhishek:** Vidhi, maine khud chocolate banayi. Ghar pe. _[hook: Ghar ki chocolate]_
+- **Abhishek:** Payal, maine khud chocolate banayi. Ghar pe. _[hook: Ghar ki chocolate]_
 - **Vidhi:** Sach mein? Tumne?
 - **Abhishek:** Haan. Video dekh ke. Teen ghante lage.
 - **Vidhi:** Ye chocolate hai ya eent?
@@ -3630,7 +3630,7 @@
 - **Abhishek:** Rasoi abhi bhi saaf karni hai. Mummy wait kar rahi hain.
 
 ## 2027-02-09 07_val_choco_tease_E1 - Mujhse bada teddy
-- **Vidhi:** Abhishek, kal Teddy Day hai. Bas itna bolungi. Bada. _[hook: Kal: Teddy Day]_
+- **Vidhi:** Kartik, kal Teddy Day hai. Bas itna bolungi. Bada. _[hook: Kal: Teddy Day]_
 - **Abhishek:** Kitna bada?
 - **Vidhi:** Mujhse bada.
 - **Abhishek:** Tumse bada teddy main scooter pe kaise laaunga?
@@ -3643,8 +3643,8 @@
 - **Vidhi:** Aur haan, gulabi wala.
 
 ## 2027-02-10 01_val_teddy_morning_E1 - Tumse bada teddy
-- **Abhishek:** Happy Teddy Day, Vidhi! Tumse bada, jaise kaha tha. _[hook: Happy Teddy Day!]_
-- **Vidhi:** Abhishek! Ye toh sach mein bada hai!
+- **Abhishek:** Happy Teddy Day, Anjali! Tumse bada, jaise kaha tha. _[hook: Happy Teddy Day!]_
+- **Vidhi:** Vivek! Ye toh sach mein bada hai!
 - **Abhishek:** Scooter pe aage baitha tha. Log haath hila rahe the.
 - **Vidhi:** Teddy ko?
 - **Abhishek:** Haan. Mujhe kisi ne nahi dekha.
@@ -3652,10 +3652,10 @@
 - **Abhishek:** Jab main na rahoon, ye tumhe hug karega.
 - **Vidhi:** Par mujhe toh dono chahiye.
 - **Abhishek:** Tumhe kitna bada teddy chahiye? Comment karo! _[cta: Kitna bada teddy?]_
-- **Vidhi:** Iska naam Abhishek Junior rakha hai.
+- **Vidhi:** Iska naam Vivek Junior rakha hai.
 
 ## 2027-02-10 02_val_teddy_name_E1 - Teddy ka naam?
-- **Vidhi:** Abhishek, iska naam kya rakhein? _[hook: Teddy ka naam?]_
+- **Vidhi:** Kabir, iska naam kya rakhein? _[hook: Teddy ka naam?]_
 - **Abhishek:** Golu.
 - **Vidhi:** Golu? Ye cute hai, mota nahi.
 - **Abhishek:** Toh Chotu.
@@ -3668,7 +3668,7 @@
 - **Vidhi:** Aur tumhara naam aaj se Chotu.
 
 ## 2027-02-10 03_val_teddy_jealous_E1 - Teddy se jealous
-- **Abhishek:** Vidhi, aaj tumne teddy ko teen baar hug kiya. Mujhe ek baar bhi nahi. _[hook: Teddy se jealous?]_
+- **Abhishek:** Pallavi, aaj tumne teddy ko teen baar hug kiya. Mujhe ek baar bhi nahi. _[hook: Teddy se jealous?]_
 - **Vidhi:** Tum teddy se jealous ho?
 - **Abhishek:** Haan. Woh kuch bolta bhi nahi, phir bhi favourite hai.
 - **Vidhi:** Isiliye favourite hai. Kuch bolta nahi.
@@ -3681,7 +3681,7 @@
 - **Abhishek:** Kal se main bhi kuch nahi bolunga. Favourite banna hai.
 
 ## 2027-02-10 04_val_teddy_vs_bf_E1 - Teddy ya boyfriend?
-- **Abhishek:** Vidhi, ladkiyon ko teddy itna pasand kyun hai? _[question: Teddy ya boyfriend?]_
+- **Abhishek:** Komal, ladkiyon ko teddy itna pasand kyun hai? _[question: Teddy ya boyfriend?]_
 - **Vidhi:** Teddy kabhi seen pe nahi chhodta.
 - **Abhishek:** Achha.
 - **Vidhi:** Teddy kabhi match ke liye date cancel nahi karta.
@@ -3695,7 +3695,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-02-10 05_val_teddy_for_him_E1 - Ladke ko teddy
-- **Vidhi:** Abhishek, tumhare liye bhi ek teddy. _[hook: Ladke ko teddy!]_
+- **Vidhi:** Mayank, tumhare liye bhi ek teddy. _[hook: Ladke ko teddy!]_
 - **Abhishek:** Mere liye? Main toh bada ladka hoon.
 - **Vidhi:** Bade ladke ko bhi raat ko darr lagta hai.
 - **Abhishek:** Mujhe kabhi darr nahi lagta.
@@ -3704,10 +3704,10 @@
 - **Vidhi:** Isko apne paas rakhna. Main na rahoon, toh ye rahega.
 - **Abhishek:** Isko roz goodnight bolunga. Tumhari tarah.
 - **Vidhi:** Ladkon ko bhi teddy pasand hai? Comment karo! _[cta: Boys love teddies?]_
-- **Abhishek:** Iska naam Vidhi Junior. Ab barabar.
+- **Abhishek:** Iska naam Pooja Junior. Ab barabar.
 
 ## 2027-02-10 06_val_teddy_riya_E1 - Saheli ka teddy bada
-- **Vidhi:** Abhishek, Riya ko usse bhi bada teddy mila. Do manzil jitna. _[hook: Saheli ka teddy bada!]_
+- **Vidhi:** Karan, Riya ko usse bhi bada teddy mila. Do manzil jitna. _[hook: Saheli ka teddy bada!]_
 - **Abhishek:** Do manzil? Woh teddy hai ya building?
 - **Vidhi:** Uski photo pe tees hazaar likes.
 - **Abhishek:** Mere teddy pe tumhara pyaar hai. Likes nahi.
@@ -3720,20 +3720,20 @@
 - **Vidhi:** Waise mujhe chhota wala hi pasand hai. Gale lag jaata hai.
 
 ## 2027-02-10 07_val_teddy_tease_E1 - Sau promise ka jar
-- **Vidhi:** Abhishek, kal Promise Day hai. Kal sirf sach bolna. _[hook: Kal: Promise Day]_
+- **Vidhi:** Sahil, kal Promise Day hai. Kal sirf sach bolna. _[hook: Kal: Promise Day]_
 - **Abhishek:** Sirf sach? Poore din?
 - **Vidhi:** Haan. Ek bhi jhooth nahi.
 - **Abhishek:** Toh kal main chup rahunga.
 - **Vidhi:** Kyun? Itne jhooth bolte ho?
 - **Abhishek:** Nahi. Par tumhari cooking ke baare mein sach nahi bol sakta.
-- **Vidhi:** Abhishek!
+- **Vidhi:** Sahil!
 - **Abhishek:** Mazaak tha. Kal ke liye ek jar bhara hai. Sau promise.
 - **Vidhi:** Sau?!
 - **Vidhi:** Kal Promise Day ka reel dekhna. Follow karo! _[cta: Kal: sau promise]_
 - **Abhishek:** Pehla promise, cooking ki taareef karunga.
 
 ## 2027-02-11 01_val_promise_jar_E1 - Sau promise, ek jar
-- **Abhishek:** Happy Promise Day, Vidhi! Sau promise, ek jar mein. _[hook: Sau promise, ek jar]_
+- **Abhishek:** Happy Promise Day, Aarohi! Sau promise, ek jar mein. _[hook: Sau promise, ek jar]_
 - **Vidhi:** Pehla padho!
 - **Abhishek:** Pehla. Tumhari har photo mein main achha dikhunga.
 - **Vidhi:** Ye promise mere liye hai ya tumhare liye?
@@ -3745,7 +3745,7 @@
 - **Vidhi:** Bache hue atthanve bhi padhne hain. Shuru karo.
 
 ## 2027-02-11 02_val_promise_pinky_E1 - Pinky promise
-- **Vidhi:** Abhishek, pinky promise karo. Kabhi jhooth nahi bologe. _[hook: Pinky promise?]_
+- **Vidhi:** Harsh, pinky promise karo. Kabhi jhooth nahi bologe. _[hook: Pinky promise?]_
 - **Abhishek:** Kabhi bhi nahi?
 - **Vidhi:** Kabhi bhi nahi.
 - **Abhishek:** Toh pehle ek sach bata doon?
@@ -3758,7 +3758,7 @@
 - **Vidhi:** Aur haan, cheeni do chammach.
 
 ## 2027-02-11 03_val_promise_real_E1 - Realistic promises only
-- **Vidhi:** Abhishek, chaand taare wale promise nahi. Realistic promise do. _[question: Realistic promises only]_
+- **Vidhi:** Ayush, chaand taare wale promise nahi. Realistic promise do. _[question: Realistic promises only]_
 - **Abhishek:** Theek hai. Main kabhi late nahi aaunga.
 - **Vidhi:** Realistic bola maine.
 - **Abhishek:** Achha. Late aaunga, par khana leke aaunga.
@@ -3771,7 +3771,7 @@
 - **Abhishek:** Shikayat nahi karunga. Bas aankhon se karunga.
 
 ## 2027-02-11 04_val_promise_phone_E1 - Promise toota?
-- **Vidhi:** Abhishek, ek ghante pehle promise kiya tha. Phone nahi. _[hook: Promise toota?]_
+- **Vidhi:** Aditya, ek ghante pehle promise kiya tha. Phone nahi. _[hook: Promise toota?]_
 - **Abhishek:** Ye phone nahi hai.
 - **Vidhi:** Toh kya hai?
 - **Abhishek:** Ye calculator hai. Tumhare gifts ka budget.
@@ -3784,13 +3784,13 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-02-11 05_val_promise_future_E1 - Bees saal baad
-- **Vidhi:** Abhishek, bees saal baad bhi aise hi rahoge? _[hook: Bees saal baad...]_
+- **Vidhi:** Rishabh, bees saal baad bhi aise hi rahoge? _[hook: Bees saal baad...]_
 - **Abhishek:** Nahi. Aur achha rahunga.
 - **Vidhi:** Kaise?
 - **Abhishek:** Tab tak cooking seekh lunga.
 - **Vidhi:** Bees saal lagenge?
 - **Abhishek:** Tumhari chai dekh ke? Haan.
-- **Vidhi:** Abhishek!
+- **Vidhi:** Rishabh!
 - **Abhishek:** Par ek cheez nahi badlegi. Har subah tumhe dekh ke wahi muskaan.
 - **Vidhi:** Promise?
 - **Abhishek:** Promise. Bees kya, pachaas saal.
@@ -3798,7 +3798,7 @@
 - **Abhishek:** Aur chai tab bhi main banaunga.
 
 ## 2027-02-11 06_val_promise_papa_E1 - Papa ka sawaal
-- **Abhishek:** Vidhi, papa ne poocha, ladki kaisi hai. _[hook: Papa ka sawaal]_
+- **Abhishek:** Nisha, papa ne poocha, ladki kaisi hai. _[hook: Papa ka sawaal]_
 - **Vidhi:** Tumne kya bola?
 - **Abhishek:** Bola, bilkul mummy jaisi. Daantti hai, par pyaar se.
 - **Vidhi:** Main daantti hoon?
@@ -3812,7 +3812,7 @@
 - **Vidhi:** Papa ka number do. Seedha baat karungi.
 
 ## 2027-02-11 07_val_promise_tease_E1 - Jab tak main na chhodun
-- **Vidhi:** Abhishek, kal Hug Day hai. Taiyaar ho? _[hook: Kal: Hug Day]_
+- **Vidhi:** Akash, kal Hug Day hai. Taiyaar ho? _[hook: Kal: Hug Day]_
 - **Abhishek:** Main hamesha taiyaar hoon.
 - **Vidhi:** Ek shart. Hug tab tak, jab tak main na chhodun.
 - **Abhishek:** Aur agar office jaana ho?
@@ -3825,7 +3825,7 @@
 - **Vidhi:** Aur haan, mera teddy bhi hug mein aayega.
 
 ## 2027-02-12 01_val_hug_morning_E1 - Lambi wali jhappi
-- **Vidhi:** Happy Hug Day, Abhishek! Ek jhappi chahiye. _[hook: Happy Hug Day!]_
+- **Vidhi:** Happy Hug Day, Kunal! Ek jhappi chahiye. _[hook: Happy Hug Day!]_
 - **Abhishek:** Sirf ek?
 - **Vidhi:** Ek, par lambi wali.
 - **Abhishek:** Kitni lambi?
@@ -3837,7 +3837,7 @@
 - **Abhishek:** Mummy ka phone aa raha hai. Jhappi ke beech mein.
 
 ## 2027-02-12 02_val_hug_kinds_E1 - Teen tarah ke hug
-- **Vidhi:** Abhishek, hug teen tarah ke hote hain. Pata hai? _[question: Teen tarah ke hug]_
+- **Vidhi:** Aman, hug teen tarah ke hote hain. Pata hai? _[question: Teen tarah ke hug]_
 - **Abhishek:** Hug bhi teen tarah ke?
 - **Vidhi:** Ek, peeth pe thap thap wala. Matlab bas dost ho.
 - **Abhishek:** Do?
@@ -3850,7 +3850,7 @@
 - **Vidhi:** Thap thap kiya toh breakup.
 
 ## 2027-02-12 03_val_hug_coupon_E1 - Hug coupon
-- **Vidhi:** Main tumse baat nahi kar rahi. _[hook: Naraz Vidhi]_
+- **Vidhi:** Main tumse baat nahi kar rahi. _[hook: Naraz Muskan]_
 - **Abhishek:** Toh main akela baat kar leta hoon.
 - **Vidhi:** Karo. Main sun bhi nahi rahi.
 - **Abhishek:** Ye hug coupon hai. Hamesha ke liye valid.
@@ -3863,7 +3863,7 @@
 - **Vidhi:** Baaki nau ke liye ladai bacha ke rakhungi.
 
 ## 2027-02-12 04_val_hug_emoji_E1 - Emoji wala hug
-- **Vidhi:** Abhishek, kal raat tumne sirf hug wala emoji bheja. _[hook: Emoji wala hug?]_
+- **Vidhi:** Ishaan, kal raat tumne sirf hug wala emoji bheja. _[hook: Emoji wala hug?]_
 - **Abhishek:** Haan. Pyaar se bheja tha.
 - **Vidhi:** Emoji se garmi nahi milti.
 - **Abhishek:** Maine teen bheje the. Teen guna garmi.
@@ -3877,7 +3877,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-02-12 05_val_hug_teddy_middle_E1 - Hug ke beech mein teddy
-- **Abhishek:** Vidhi, Hug Day pe teddy ko bhi laayi ho? _[hook: Hug mein teddy?!]_
+- **Abhishek:** Meera, Hug Day pe teddy ko bhi laayi ho? _[hook: Hug mein teddy?!]_
 - **Vidhi:** Ye bhi family hai.
 - **Abhishek:** Ab hug kaise karun? Ye beech mein hai.
 - **Vidhi:** Pehle teddy ko hug karo.
@@ -3890,7 +3890,7 @@
 - **Abhishek:** Teddy dekh raha hai. Jealous lag raha hai.
 
 ## 2027-02-12 06_val_hug_badday_E1 - Bura din, ek jhappi
-- **Abhishek:** Vidhi, aaj chup chup kyun ho? _[hook: Bura din?]_
+- **Abhishek:** Anjali, aaj chup chup kyun ho? _[hook: Bura din?]_
 - **Vidhi:** Office mein bahut bura din tha.
 - **Abhishek:** Kya hua?
 - **Vidhi:** Sab kuch galat. Kaam bhi, boss bhi.
@@ -3904,7 +3904,7 @@
 - **Abhishek:** Waise cheeni kam. Pichhli baar wali yaad hai.
 
 ## 2027-02-12 07_val_hug_tease_E1 - Kal Kiss Day hai
-- **Vidhi:** Abhishek, kal Kiss Day hai. _[hook: Kal: Kiss Day]_
+- **Vidhi:** Varun, kal Kiss Day hai. _[hook: Kal: Kiss Day]_
 - **Abhishek:** Kal main shehar se bahar hoon.
 - **Vidhi:** Achha? Kahan?
 - **Abhishek:** Pata nahi. Bas bahar.
@@ -3916,7 +3916,7 @@
 - **Vidhi:** Kal ke liye ek aur bhej dungi. Backup.
 
 ## 2027-02-13 01_val_kiss_morning_E1 - Flying kiss pakdo
-- **Vidhi:** Happy Kiss Day, Abhishek! Ye lo. _[hook: Happy Kiss Day!]_
+- **Vidhi:** Happy Kiss Day, Gaurav! Ye lo. _[hook: Happy Kiss Day!]_
 - **Abhishek:** Ye kya tha?
 - **Vidhi:** Flying kiss. Pakdo!
 - **Abhishek:** Mere paas aaya hi nahi. Hawa mein ud gaya.
@@ -3928,21 +3928,21 @@
 - **Abhishek:** Hawa ko thank you. Aaj ki hero.
 
 ## 2027-02-13 02_val_kiss_mummy_call_E1 - Har baar mummy!
-- **Abhishek:** Vidhi, aaj ki raat kitni pyaari hai. _[hook: Romantic moment...]_
+- **Abhishek:** Komal, aaj ki raat kitni pyaari hai. _[hook: Romantic moment...]_
 - **Vidhi:** Haan. Taare bhi, candles bhi.
 - **Abhishek:** Aur tum bhi.
-- **Vidhi:** Abhishek...
-- **Abhishek:** Vidhi...
+- **Vidhi:** Yash...
+- **Abhishek:** Komal...
 - **Vidhi:** Mummy ka phone!
 - **Abhishek:** Har baar! Har baar!
 - **Vidhi:** Mummy ko pata chal jaata hai.
 - **Abhishek:** Mummy ke paas radar hai.
 - **Vidhi:** Ye lo. Mummy ke aane se pehle.
 - **Abhishek:** Tumhare romantic moment mein kaun aata hai? Comment karo! _[cta: Kaun aata hai beech mein?]_
-- **Vidhi:** Mummy bol rahi hain, Abhishek ko namaste bolo.
+- **Vidhi:** Mummy bol rahi hain, Yash ko namaste bolo.
 
 ## 2027-02-13 03_val_kiss_forehead_E1 - Sabse pyaara kiss
-- **Vidhi:** Abhishek, pata hai sabse pyaara kiss kaunsa hota hai? _[question: Sabse pyaara kiss?]_
+- **Vidhi:** Chirag, pata hai sabse pyaara kiss kaunsa hota hai? _[question: Sabse pyaara kiss?]_
 - **Abhishek:** Jo free mein milta hai.
 - **Vidhi:** Seriously!
 - **Abhishek:** Achha. Kaunsa?
@@ -3956,7 +3956,7 @@
 - **Abhishek:** Photo mein kajal theek aaya. Main nahi.
 
 ## 2027-02-13 04_val_kiss_mark_E1 - Gaal pe laal nishaan
-- **Vidhi:** Abhishek, tumhare gaal pe ye laal nishaan kya hai? _[hook: Gaal pe nishaan?!]_
+- **Vidhi:** Dev, tumhare gaal pe ye laal nishaan kya hai? _[hook: Gaal pe nishaan?!]_
 - **Abhishek:** Kaunsa nishaan?
 - **Vidhi:** Lipstick ka!
 - **Abhishek:** Tumhara hi hai. Subah wala flying kiss.
@@ -3970,7 +3970,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-02-13 05_val_kiss_count_E1 - Kitne kiss mile?
-- **Vidhi:** Abhishek, tumne is saal mujhe teen sau pachaas kiss emoji bheje. _[hook: Teen sau pachaas emoji!]_
+- **Vidhi:** Sameer, tumne is saal mujhe teen sau pachaas kiss emoji bheje. _[hook: Teen sau pachaas emoji!]_
 - **Abhishek:** Kam hain. Agle saal double.
 - **Vidhi:** Aur asli mein kitne mile?
 - **Abhishek:** Ginti ki zaroorat nahi.
@@ -3984,7 +3984,7 @@
 - **Abhishek:** Ab ginti main bhi rakhunga. Teen.
 
 ## 2027-02-13 06_val_kiss_movie_E1 - Aankhen band kyun?
-- **Vidhi:** Abhishek, movie mein romantic scene aaya aur tumne aankhen band kar li? _[hook: Aankhen band?!]_
+- **Vidhi:** Neel, movie mein romantic scene aaya aur tumne aankhen band kar li? _[hook: Aankhen band?!]_
 - **Abhishek:** Mujhe sharam aati hai.
 - **Vidhi:** Tum chhabbis saal ke ho.
 - **Abhishek:** Sharam ki koi umar nahi hoti.
@@ -3997,7 +3997,7 @@
 - **Abhishek:** Popcorn se aankhen dhak leta hoon. Dono kaam ho jaate hain.
 
 ## 2027-02-13 07_val_kiss_tease_E1 - Kal sabse bada surprise
-- **Vidhi:** Abhishek, kal Valentine's Day hai. Kal ka plan? _[hook: Kal: Valentine's Day]_
+- **Vidhi:** Tushar, kal Valentine's Day hai. Kal ka plan? _[hook: Kal: Valentine's Day]_
 - **Abhishek:** Secret hai.
 - **Vidhi:** Ek hint toh do.
 - **Abhishek:** Hint. Tumhe rona aayega.
@@ -4007,10 +4007,10 @@
 - **Abhishek:** Main bhi. Ek saal se.
 - **Vidhi:** Ek saal se?!
 - **Abhishek:** Kal ka reel bilkul miss mat karna. Follow karo! _[cta: Kal: sabse bada surprise]_
-- **Vidhi:** Abhishek, ek hint aur! Please!
+- **Vidhi:** Tushar, ek hint aur! Please!
 
 ## 2027-02-14 01_val_vday_morning_E1 - Hawa wala dil
-- **Abhishek:** Happy Valentine's Day, Vidhi! _[hook: Happy Valentine's Day!]_
+- **Abhishek:** Happy Valentine's Day, Kavya! _[hook: Happy Valentine's Day!]_
 - **Vidhi:** Itni subah? Balloon ke saath?
 - **Abhishek:** Saat din ka aakhri din. Shuruaat dhamaakedaar.
 - **Vidhi:** Saat din mein kitna kharcha hua?
@@ -4024,7 +4024,7 @@
 - **Abhishek:** Waise balloon bhi udhaar ka hai.
 
 ## 2027-02-14 02_val_vday_same_gift_E1 - Same gift?!
-- **Vidhi:** Abhishek, pehle tum kholo. _[hook: Gift exchange]_
+- **Vidhi:** Kartik, pehle tum kholo. _[hook: Gift exchange]_
 - **Abhishek:** Nahi, pehle tum. Ladies first.
 - **Vidhi:** Saath mein. Ek, do, teen!
 - **Abhishek:** Couple ghadi?! _[reveal: Same gift?!]_
@@ -4038,7 +4038,7 @@
 - **Abhishek:** Ek jodi uncle ko wapas karenge. Refund pe.
 
 ## 2027-02-14 03_val_vday_bill_E1 - Valentine dinner ka bill
-- **Abhishek:** Vidhi, bill aa gaya. Bas ek baar dekhna. _[hook: Valentine dinner ka bill]_
+- **Abhishek:** Tanvi, bill aa gaya. Bas ek baar dekhna. _[hook: Valentine dinner ka bill]_
 - **Vidhi:** Kya hua? Itna zyada?
 - **Abhishek:** Gulab wali table ka alag charge hai.
 - **Vidhi:** Gulab ka charge?
@@ -4052,7 +4052,7 @@
 - **Vidhi:** Waise ye candle main ghar le ja rahi hoon. Paise diye hain.
 
 ## 2027-02-14 04_val_vday_singles_E1 - Singles, ye tumhare liye
-- **Vidhi:** Abhishek, aaj single log kya kar rahe honge? _[hook: Singles, ye reel tumhari]_
+- **Vidhi:** Kabir, aaj single log kya kar rahe honge? _[hook: Singles, ye reel tumhari]_
 - **Abhishek:** Hamari reels dekh rahe honge. Jalte hue.
 - **Vidhi:** Bura mat bolo!
 - **Abhishek:** Achha. Woh sabse khush hain. Kisi ko gift nahi dena.
@@ -4065,20 +4065,20 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-02-14 05_val_vday_letters_E1 - Ek saal ka surprise
-- **Vidhi:** Abhishek, ye kya hai? Itne saare letter? _[hook: Ek saal ka surprise]_
+- **Vidhi:** Pranav, ye kya hai? Itne saare letter? _[hook: Ek saal ka surprise]_
 - **Abhishek:** Teen sau painsath. Har din ek. Ek saal se likh raha tha.
 - **Vidhi:** Har din?
 - **Abhishek:** Har din. Jis din ladai hui, us din bhi.
 - **Vidhi:** Us din kya likha?
 - **Abhishek:** Likha, aaj bhi pyaar hai. Bas thoda kam.
-- **Vidhi:** Abhishek!
-- **Abhishek:** Aur aaj ka letter yahi hai. Happy Valentine's Day, Vidhi.
+- **Vidhi:** Pranav!
+- **Abhishek:** Aur aaj ka letter yahi hai. Happy Valentine's Day, Riya.
 - **Vidhi:** Ye mera sabse pyaara gift hai. Hamesha.
 - **Abhishek:** Tumhare liye sabse pyaara gift kya hoga? Comment karo! _[cta: Sabse pyaara gift?]_
 - **Vidhi:** Ab teen sau painsath padhne hain. Kal chhutti lo.
 
 ## 2027-02-14 06_val_vday_dance_E1 - Rooftop dance
-- **Abhishek:** Vidhi, ek dance? Bas hum dono. _[hook: Rooftop dance]_
+- **Abhishek:** Diya, ek dance? Bas hum dono. _[hook: Rooftop dance]_
 - **Vidhi:** Yahan? Sab dekh rahe honge.
 - **Abhishek:** Sirf taare dekh rahe hain.
 - **Vidhi:** Theek hai. Par pair mat kuchalna.
@@ -4089,7 +4089,7 @@
 - **Abhishek:** Pair bacha liya. Haath kuchla gaya.
 
 ## 2027-02-14 07_val_vday_score_E1 - Valentine week ka score
-- **Vidhi:** Abhishek, saat din khatam. Score sunoge? _[hook: Valentine week ka score]_
+- **Vidhi:** Mayank, saat din khatam. Score sunoge? _[hook: Valentine week ka score]_
 - **Abhishek:** Darr lag raha hai. Bolo.
 - **Vidhi:** Rose Day, saat. Gulab chhota tha.
 - **Abhishek:** Uncle ne free diya tha!
@@ -4099,11 +4099,11 @@
 - **Abhishek:** Dil garam hai mera.
 - **Vidhi:** Aur aaj ka? Sau mein se sau.
 - **Abhishek:** Agle saal bhi saath. Har din Valentine.
-- **Vidhi:** Abhishek aur Vidhi ko kitne number doge? Comment karo! _[cta: Kitne number doge?]_
+- **Vidhi:** Mayank aur Tanya ko kitne number doge? Comment karo! _[cta: Kitne number doge?]_
 - **Abhishek:** Saat din ka bill aa gaya. Ab saal bhar ki kisht.
 
 ## 2027-03-05 01_rest_brag_friends_E1 - Dosto ko dikhana
-- **Vidhi:** Abhishek, tum hamesha apne dosto ko meri photo kyun dikhate ho? _[hook: Show off]_
+- **Vidhi:** Rishabh, tum hamesha apne dosto ko meri photo kyun dikhate ho? _[hook: Show off]_
 - **Abhishek:** Kyunki tum sundar ho.
 - **Vidhi:** Aur?
 - **Abhishek:** Aur unki girlfriends unhe meri girlfriend ki photo dikhati hain.
@@ -4114,7 +4114,7 @@
 - **Abhishek:** Dosto ne bola, isse milwao. Unki girlfriends ne bhi.
 
 ## 2027-03-05 02_sangeet_gift_dance_E3 - Dance ka inaam
-- **Vidhi:** Abhishek, best dancer ka inaam tumhe mila! _[hook: Best dancer award!]_
+- **Vidhi:** Nikhil, best dancer ka inaam tumhe mila! _[hook: Best dancer award!]_
 - **Abhishek:** Mujhe? Sach mein?
 - **Vidhi:** Haan. Uncle ne announce kiya.
 - **Abhishek:** Main jaanta tha. Practice rang laayi.
@@ -4125,7 +4125,7 @@
 - **Abhishek:** Inaam mein ek box mila. Andar ek aur box. Andar chocolate.
 
 ## 2027-03-05 03_fest_ramzan_iftar_E1 - Iftar ka intezaar
-- **Abhishek:** Vidhi, iftar mein bas paanch minute bache hain. _[hook: Iftar ka intezaar]_
+- **Abhishek:** Shruti, iftar mein bas paanch minute bache hain. _[hook: Iftar ka intezaar]_
 - **Vidhi:** Dekho, kitni pyaari table sajayi hai.
 - **Abhishek:** Mujhe toh bhook lag rahi hai. Aur roza Sameer ka hai.
 - **Vidhi:** Sabr karo. Roza rakhne walon se seekho.
@@ -4137,18 +4137,18 @@
 - **Vidhi:** Waise Sameer ne kaha, samose tumhare liye alag rakhe hain.
 
 ## 2027-03-05 04_cin2_actor_fan_E1 - Fan wala pagalpan
-- **Abhishek:** Vidhi, tum hero ki entry pe itna kyun chillayi? _[hook: Fan girl moment]_
+- **Abhishek:** Priya, tum hero ki entry pe itna kyun chillayi? _[hook: Fan girl moment]_
 - **Vidhi:** Wo mera favourite hai!
 - **Abhishek:** Main bhi entry karta hoon roz. Ghar mein.
 - **Vidhi:** Tumhari entry pe mummy chillati hain. Joote utaaro bolke.
 - **Abhishek:** Wo bhi fan girl hain. Strict wali.
 - **Vidhi:** Accha. Agli baar tumhari entry pe main chillaungi.
 - **Vidhi:** Tum kis actor ki entry pe chillate ho? Comment karo! _[cta: Kiske fan?]_
-- **Abhishek:** Ghar mein entry. Vidhi chillayi. Mummy bhi.
+- **Abhishek:** Ghar mein entry. Priya chillayi. Mummy bhi.
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-03-06 01_fest_shivratri_E1 - Pehla vrat
-- **Vidhi:** Har Har Mahadev, Abhishek! Happy Maha Shivratri. _[hook: Har Har Mahadev]_
+- **Vidhi:** Har Har Mahadev, Rohan! Happy Maha Shivratri. _[hook: Har Har Mahadev]_
 - **Abhishek:** Har Har Mahadev. Aaj maine bhi vrat rakha hai.
 - **Vidhi:** Tumne? Pehli baar?
 - **Abhishek:** Haan. Mummy ke saath. Shaam tak.
@@ -4160,7 +4160,7 @@
 - **Abhishek:** Om Namah Shivaya. Sabko Shivratri ki shubhkamnayein.
 
 ## 2027-03-06 02_din_photographer_orders_E4 - Photographer ke order
-- **Vidhi:** Abhishek, photographer humein order de raha hai. _[hook: Photographer boss]_
+- **Vidhi:** Arjun, photographer humein order de raha hai. _[hook: Photographer boss]_
 - **Abhishek:** Kya bola?
 - **Vidhi:** Thoda left. Thoda right. Ab haso.
 - **Abhishek:** Main has raha hoon.
@@ -4172,7 +4172,7 @@
 - **Abhishek:** Photographer ne bola, ye couple ready hai. Shaadi ke liye.
 
 ## 2027-03-06 03_bout2_return_E1 - Return karna hai
-- **Vidhi:** Abhishek, ye wapas karna hai. _[hook: Return queue]_
+- **Vidhi:** Varun, ye wapas karna hai. _[hook: Return queue]_
 - **Abhishek:** Kal hi toh liya tha.
 - **Vidhi:** Ghar pe achha nahi laga.
 - **Abhishek:** Dukaan mein achha tha?
@@ -4183,7 +4183,7 @@
 - **Abhishek:** Return ke saath ek naya bhi liya. Exchange.
 
 ## 2027-03-06 04_dream_vows_E5 - Shaadi ki kasam
-- **Vidhi:** Abhishek, shaadi mein apni kasmein khud likhenge. _[hook: Apni kasmein]_
+- **Vidhi:** Gaurav, shaadi mein apni kasmein khud likhenge. _[hook: Apni kasmein]_
 - **Abhishek:** Main likh chuka hoon.
 - **Vidhi:** Sunao.
 - **Abhishek:** Main tumhe hamesha hasaunga.
@@ -4196,7 +4196,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-03-08 01_fest_womens_day_E1 - Sirf aaj nahi
-- **Abhishek:** Happy Women's Day, Vidhi! _[hook: Happy Women's Day!]_
+- **Abhishek:** Happy Women's Day, Shruti! _[hook: Happy Women's Day!]_
 - **Vidhi:** Phool? Mere liye?
 - **Abhishek:** Tumhare liye. Aur mummy ke liye alag.
 - **Vidhi:** Aaj kya special hai?
@@ -4209,7 +4209,7 @@
 - **Abhishek:** Aaj ka khana main banaunga. Kal ka bhi. Pakka.
 
 ## 2027-03-08 02_mixb_shoe_bite_E1 - Naye joote
-- **Abhishek:** Vidhi, naye joote kaat rahe hain. _[hook: Joote kaat rahe hain]_
+- **Abhishek:** Priya, naye joote kaat rahe hain. _[hook: Joote kaat rahe hain]_
 - **Vidhi:** Pehle din aisa hota hai.
 - **Abhishek:** Mujhe bandage chahiye.
 - **Vidhi:** Mere bag mein hai.
@@ -4220,7 +4220,7 @@
 - **Vidhi:** First aid ki fees: ek chai.
 
 ## 2027-03-08 03_fest_womens_day_kitchen_E1 - Aaj khana main banaunga
-- **Abhishek:** Vidhi, Women's Day pe aaj khana main banaunga! _[hook: Abhishek ki kitchen]_
+- **Abhishek:** Nisha, Women's Day pe aaj khana main banaunga! _[hook: Mayank ki kitchen]_
 - **Vidhi:** Tum? Kya banaoge?
 - **Abhishek:** Daal, chawal, sabzi. Poora khana.
 - **Vidhi:** Daal mein kitna paani?
@@ -4233,7 +4233,7 @@
 - **Abhishek:** Daal tair rahi hai. Chawal so gaye.
 
 ## 2027-03-08 04_mix3_sangeet_songs_E3 - Ladies sangeet ke geet
-- **Vidhi:** Abhishek, ladies sangeet mein sab purane geet ga rahe hain. _[hook: Purane geet]_
+- **Vidhi:** Karan, ladies sangeet mein sab purane geet ga rahe hain. _[hook: Purane geet]_
 - **Abhishek:** Mujhe ek bhi nahi aata.
 - **Vidhi:** Bas taali bajao.
 - **Abhishek:** Aur jab sab mujhe dekhen?
@@ -4245,7 +4245,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-03-09 01_rest_ex_spotted_E1 - Ex dikh gaya
-- **Vidhi:** Abhishek, peeche mat dekhna. Mera ex wahan baitha hai. _[hook: Ex alert!]_
+- **Vidhi:** Ayush, peeche mat dekhna. Mera ex wahan baitha hai. _[hook: Ex alert!]_
 - **Abhishek:** Peeche?
 - **Vidhi:** Mat dekho!
 - **Abhishek:** Main use dekh nahi raha. Main tumhe dekh raha hoon.
@@ -4255,7 +4255,7 @@
 - **Abhishek:** Usne mujhe hello bola. Ab hum dost hain.
 
 ## 2027-03-09 02_mehendi_gift_lifafa_E2 - Shagun ka lifafa
-- **Abhishek:** Vidhi, shagun ke lifafe mein kitne daalein? _[hook: Shagun kitna?]_
+- **Abhishek:** Meera, shagun ke lifafe mein kitne daalein? _[hook: Shagun kitna?]_
 - **Vidhi:** Pichhli baar kitne diye the?
 - **Abhishek:** Paanch sau ek.
 - **Vidhi:** Toh is baar bhi paanch sau ek.
@@ -4268,7 +4268,7 @@
 - **Vidhi:** Lifafa tumhara, paise mere. Classic.
 
 ## 2027-03-09 03_cin_crowd_clap_E1 - Seeti aur taali
-- **Vidhi:** Abhishek, hero ki entry pe sab seeti maar rahe hain. _[hook: Hero entry]_
+- **Vidhi:** Rishabh, hero ki entry pe sab seeti maar rahe hain. _[hook: Hero entry]_
 - **Abhishek:** Main bhi maarta hoon.
 - **Vidhi:** Tumhe seeti aati hai?
 - **Abhishek:** Haan. Dekho.
@@ -4279,7 +4279,7 @@
 - **Abhishek:** Peeche wale uncle ne meri seeti pe taali bajayi.
 
 ## 2027-03-09 04_fest_chand_raat_E1 - Chand dikh gaya!
-- **Vidhi:** Abhishek, dekho! Chand dikh gaya! _[hook: Chand Raat Mubarak]_
+- **Vidhi:** Nikhil, dekho! Chand dikh gaya! _[hook: Chand Raat Mubarak]_
 - **Abhishek:** Kahan? Mujhe toh sirf lanterns dikh rahe hain.
 - **Vidhi:** Upar dekho. Lanterns neeche hain.
 - **Abhishek:** Haan! Chand! Kal Eid hai!
@@ -4292,7 +4292,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-03-10 01_fest_eid_mubarak_E1 - Eid Mubarak!
-- **Abhishek:** Eid Mubarak, Vidhi! _[hook: Eid Mubarak!]_
+- **Abhishek:** Eid Mubarak, Isha! _[hook: Eid Mubarak!]_
 - **Vidhi:** Eid Mubarak! Kitni pyaari subah hai.
 - **Abhishek:** Pata hai, Eid pe teen baar gale milte hain.
 - **Vidhi:** Teen baar? Toh shuru karo.
@@ -4304,7 +4304,7 @@
 - **Abhishek:** Teen baar kam hain. Chauthi baar ke liye agli Eid ka wait.
 
 ## 2027-03-10 02_fest_eid_eidi_E1 - Meri eidi kahan hai?
-- **Vidhi:** Abhishek, Eid Mubarak! Ab meri eidi do. _[hook: Meri eidi?]_
+- **Vidhi:** Ishaan, Eid Mubarak! Ab meri eidi do. _[hook: Meri eidi?]_
 - **Abhishek:** Eidi toh bachchon ko milti hai.
 - **Vidhi:** Main dil se bachchi hoon.
 - **Abhishek:** Dil se bachchi, shopping mein badi.
@@ -4317,7 +4317,7 @@
 - **Vidhi:** Ab Sameer se bhi lungi. Wahan bhi bachchi hoon.
 
 ## 2027-03-10 03_fest_eid_sheer_khurma_E1 - Teesri katori
-- **Vidhi:** Abhishek, ye sheer khurma ki teesri katori hai. _[hook: Teesri katori!]_
+- **Vidhi:** Rohan, ye sheer khurma ki teesri katori hai. _[hook: Teesri katori!]_
 - **Abhishek:** Aunty ne pyaar se di. Mana kaise karoon?
 - **Vidhi:** Pehli bhi pyaar se thi. Doosri bhi.
 - **Abhishek:** Aur teesri? Respect ke liye.
@@ -4329,7 +4329,7 @@
 - **Abhishek:** Chauthi katori aa rahi hai. Respect ke liye.
 
 ## 2027-03-10 04_sangeet_dholki_E3 - Dholki night
-- **Abhishek:** Vidhi, ye dholki ke gaane mujhe nahi aate. _[hook: Dholki ke gaane]_
+- **Abhishek:** Sneha, ye dholki ke gaane mujhe nahi aate. _[hook: Dholki ke gaane]_
 - **Vidhi:** Bas taali bajao.
 - **Abhishek:** Taali bhi beat pe?
 - **Vidhi:** Haan, beat pe.
@@ -4342,7 +4342,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-03-21 01_bout_size_issue_E1 - Size ka panga
-- **Abhishek:** Vidhi, trial room se awaaz kyun aa rahi hai? _[hook: Size ka panga]_
+- **Abhishek:** Aditi, trial room se awaaz kyun aa rahi hai? _[hook: Size ka panga]_
 - **Vidhi:** Zip nahi lag rahi.
 - **Abhishek:** Size badal lo.
 - **Vidhi:** Nahi. Main yahi size hoon.
@@ -4353,7 +4353,7 @@
 - **Vidhi:** Bada size laao. Kurta sudhar jayega.
 
 ## 2027-03-21 02_din_band_baaja_E4 - Band baaja
-- **Vidhi:** Abhishek, band wale tumhe bula rahe hain. _[hook: Band wale bula rahe hain]_
+- **Vidhi:** Mayank, band wale tumhe bula rahe hain. _[hook: Band wale bula rahe hain]_
 - **Abhishek:** Mujhe? Kyun?
 - **Vidhi:** Kehte hain, tum sabse zyada naach rahe the.
 - **Abhishek:** Haan. Main toh hoon hi star.
@@ -4364,7 +4364,7 @@
 - **Abhishek:** Tip di. Ab wo mera gaana baja rahe hain.
 
 ## 2027-03-21 03_game_bowling_E1 - Bottle bowling
-- **Vidhi:** Abhishek, paani ki botalon se bowling! _[hook: Bottle bowling]_
+- **Vidhi:** Karan, paani ki botalon se bowling! _[hook: Bottle bowling]_
 - **Abhishek:** Main ek baar mein sab gira dunga.
 - **Vidhi:** Achha?
 - **Abhishek:** Dekho.
@@ -4375,7 +4375,7 @@
 - **Abhishek:** Khana wale bhaiya ne mujhe bhi gira diya. Game se.
 
 ## 2027-03-21 04_fest_holika_dahan_E1 - Buri aadat jalao
-- **Vidhi:** Abhishek, aaj Holika Dahan hai. Ek buri aadat aag mein daalo. _[hook: Holika Dahan]_
+- **Vidhi:** Sahil, aaj Holika Dahan hai. Ek buri aadat aag mein daalo. _[hook: Holika Dahan]_
 - **Abhishek:** Ek hi? Meri toh list hai.
 - **Vidhi:** Sabse badi wali.
 - **Abhishek:** Late reply. Aaj se band.
@@ -4390,8 +4390,8 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-03-22 01_fest_holi_morning_E1 - Bura na mano, Holi hai!
-- **Abhishek:** Happy Holi, Vidhi! _[hook: Happy Holi!]_
-- **Vidhi:** Abhishek! Subah subah gulal?
+- **Abhishek:** Happy Holi, Komal! _[hook: Happy Holi!]_
+- **Vidhi:** Aditya! Subah subah gulal?
 - **Abhishek:** Bura na mano, Holi hai!
 - **Vidhi:** Ruko! Mera badla!
 - **Abhishek:** Main peeche, tum aage. Aaram se!
@@ -4403,7 +4403,7 @@
 - **Abhishek:** Ye rang teen din nahi jayega. Office mein bhi Holi.
 
 ## 2027-03-22 02_fest_holi_pichkari_E1 - Pichkari ki ladai
-- **Vidhi:** Abhishek, haath upar! Pichkari bhari hui hai! _[hook: Pichkari ki ladai]_
+- **Vidhi:** Rishabh, haath upar! Pichkari bhari hui hai! _[hook: Pichkari ki ladai]_
 - **Abhishek:** Ruko! Sabse pehle shanti ki baat karte hain.
 - **Vidhi:** Holi mein shanti nahi hoti.
 - **Abhishek:** Mere paas pura drum hai.
@@ -4415,7 +4415,7 @@
 - **Abhishek:** Drum mein ab sirf rang bacha hai. Aur main.
 
 ## 2027-03-22 03_fest_holi_white_E1 - Safed kapde kyun?
-- **Vidhi:** Abhishek, tumne Holi pe safed kurta kyun pehna? _[hook: Safed kurta kyun?]_
+- **Vidhi:** Nikhil, tumne Holi pe safed kurta kyun pehna? _[hook: Safed kurta kyun?]_
 - **Abhishek:** Taaki saare rang dikhein.
 - **Vidhi:** Ab ye safed nahi, rainbow hai.
 - **Abhishek:** Isiliye toh. Ye mera Holi ka canvas hai.
@@ -4428,7 +4428,7 @@
 - **Abhishek:** Mummy ne kurta dekh ke kaha, ab ye Holi ka hi kurta hai.
 
 ## 2027-03-22 04_fest_holi_gujiya_E1 - Gujiya aur thandai
-- **Abhishek:** Vidhi, mummy ki gujiya aa gayi! _[hook: Gujiya time!]_
+- **Abhishek:** Khushi, mummy ki gujiya aa gayi! _[hook: Gujiya time!]_
 - **Vidhi:** Gujiya! Aur thandai bhi?
 - **Abhishek:** Haan. Sirf thandai. Aur kuch nahi.
 - **Vidhi:** Achha hai. Pichhli baar tum gujiya mein sabse zyada naache the.
@@ -4442,8 +4442,8 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-03-22 05_fest_holi_evening_E1 - Ye rang nahi utrega
-- **Vidhi:** Abhishek, teen baar nahayi. Rang abhi bhi hai. _[hook: Rang nahi utra!]_
-- **Abhishek:** Mera bhi. Main ab gulabi Abhishek hoon.
+- **Vidhi:** Kunal, teen baar nahayi. Rang abhi bhi hai. _[hook: Rang nahi utra!]_
+- **Abhishek:** Mera bhi. Main ab gulabi Kunal hoon.
 - **Vidhi:** Kal office kaise jaaungi?
 - **Abhishek:** Bolna, Holi ka certificate hai.
 - **Vidhi:** Tum hamesha aise bahane bana lete ho.
@@ -4454,7 +4454,7 @@
 - **Abhishek:** Sabun khatam. Rang wahin ka wahin.
 
 ## 2027-03-26 01_fest_good_friday_E1 - Maafi ka din
-- **Vidhi:** Abhishek, aaj Good Friday hai. Chup chaap sochne ka din. _[question: Good Friday]_
+- **Vidhi:** Harsh, aaj Good Friday hai. Chup chaap sochne ka din. _[question: Good Friday]_
 - **Abhishek:** Haan. Pyaar, qurbani aur maafi ka din.
 - **Vidhi:** Maafi. Kitna mushkil hota hai na, maaf karna.
 - **Abhishek:** Aur maafi maangna bhi.
@@ -4466,7 +4466,7 @@
 - **Abhishek:** Sabko shanti mile. Aaj aur hamesha.
 
 ## 2027-03-26 02_mix3_wedding_planner_E2 - Planner ka panga
-- **Abhishek:** Vidhi, wedding planner bhaag bhaag ke pagal ho gaya. _[hook: Planner ka panga]_
+- **Abhishek:** Riya, wedding planner bhaag bhaag ke pagal ho gaya. _[hook: Planner ka panga]_
 - **Vidhi:** Kyun?
 - **Abhishek:** Phool galat rang ke aa gaye.
 - **Vidhi:** Kaunse aaye?
@@ -4477,7 +4477,7 @@
 - **Vidhi:** Planner ne mujhe job offer kiya.
 
 ## 2027-03-26 03_rest_tip_debate_E1 - Kitni tip?
-- **Abhishek:** Vidhi, waiter ko kitni tip dein? _[hook: Tip kitni?]_
+- **Abhishek:** Diya, waiter ko kitni tip dein? _[hook: Tip kitni?]_
 - **Vidhi:** Wo bahut achha tha.
 - **Abhishek:** Haan. Usne humari photo bhi li.
 - **Vidhi:** Aur cake bhi laaya.
@@ -4488,12 +4488,12 @@
 - **Vidhi:** Aaj ki date: chaar star. Paani zyada tha.
 
 ## 2027-03-26 04_mehendi_bhabhi_E2 - Bhabhi ka sawaal
-- **Abhishek:** Vidhi, meri bhabhi tumse kya pooch rahi thi? _[hook: Bhabhi ka interview]_
+- **Abhishek:** Tanya, meri bhabhi tumse kya pooch rahi thi? _[hook: Bhabhi ka interview]_
 - **Vidhi:** Bas normal baatein.
 - **Abhishek:** Jaise?
 - **Vidhi:** Khana banana aata hai? Gaana aata hai? Tum kitna ghoomte ho?
 - **Abhishek:** Aur tumne kya bola?
-- **Vidhi:** Maine bola, khana main banati hoon. Bartan Abhishek dhota hai.
+- **Vidhi:** Maine bola, khana main banati hoon. Bartan Rishabh dhota hai.
 - **Abhishek:** Ab ghar pe meri duty fix ho gayi.
 - **Vidhi:** Aur main tumhari favourite chai banaungi. Deal?
 - **Vidhi:** Tumhare partner se tumhari family ne kya poocha tha? Comment karo! _[cta: Family interview]_
@@ -4501,7 +4501,7 @@
 - **Vidhi:** Shaadi ki video, aapke naam ke saath? DM karo, ORDER!
 
 ## 2027-03-28 01_fest_easter_E1 - Anda dhoondho!
-- **Vidhi:** Happy Easter, Abhishek! Ghar mein rang wale ande chhupaye hain. _[hook: Happy Easter!]_
+- **Vidhi:** Happy Easter, Yash! Ghar mein rang wale ande chhupaye hain. _[hook: Happy Easter!]_
 - **Abhishek:** Easter egg hunt! Kitne hain?
 - **Vidhi:** Das. Dhoondho.
 - **Abhishek:** Ek mila! Sofa ke peeche!
@@ -4514,7 +4514,7 @@
 - **Abhishek:** Ab paanch. Bhook phir lag gayi.
 
 ## 2027-03-28 02_game_rock_paper_E1 - Pathar kagaz kainchi
-- **Abhishek:** Vidhi, last rasgulla kiska? Pathar kagaz kainchi. _[hook: Last rasgulla]_
+- **Abhishek:** Payal, last rasgulla kiska? Pathar kagaz kainchi. _[hook: Last rasgulla]_
 - **Vidhi:** Ek. Do. Teen.
 - **Abhishek:** Pathar.
 - **Vidhi:** Kagaz. Main jeet gayi.
@@ -4525,7 +4525,7 @@
 - **Vidhi:** Aadha? Main toh kha gayi.
 
 ## 2027-03-28 03_mehendi_poem_E2 - Mehendi pe shayari
-- **Abhishek:** Vidhi, tumhari mehendi pe ek shayari likhi hai. _[hook: Abhishek ki shayari]_
+- **Abhishek:** Meera, tumhari mehendi pe ek shayari likhi hai. _[hook: Dev ki shayari]_
 - **Vidhi:** Sunao!
 - **Abhishek:** Tumhari mehendi ka rang hai laal.
 - **Vidhi:** Aur?
@@ -4537,7 +4537,7 @@
 - **Abhishek:** Doosri line likh raha hoon. Kal tak.
 
 ## 2027-03-28 04_rest_dont_tell_E1 - Kisi ko mat batana
-- **Vidhi:** Abhishek, ek secret batau? Kisi ko mat batana. _[hook: Secret]_
+- **Vidhi:** Sameer, ek secret batau? Kisi ko mat batana. _[hook: Secret]_
 - **Abhishek:** Promise.
 - **Vidhi:** Meri behen ka bhi boyfriend hai.
 - **Abhishek:** Kya! Kaun?
@@ -4549,7 +4549,7 @@
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-04-07 01_fest_gudi_padwa_E1 - Doosra naya saal!
-- **Vidhi:** Abhishek, Happy Gudi Padwa! Happy Ugadi! Naya saal Mubarak! _[hook: Phir se naya saal!]_
+- **Vidhi:** Pranav, Happy Gudi Padwa! Happy Ugadi! Naya saal Mubarak! _[hook: Phir se naya saal!]_
 - **Abhishek:** Phir se naya saal? January mein toh hua tha!
 - **Vidhi:** Ye hamara naya saal hai. Navvarsh.
 - **Abhishek:** Matlab resolutions dobara?
@@ -4561,7 +4561,7 @@
 - **Abhishek:** Ek resolution pakka. Shrikhand roz.
 
 ## 2027-04-07 02_din_jewellery_talk_E4 - Aunties ki baatein
-- **Vidhi:** Abhishek, aunties dulhan ke gehne gin rahi hain. _[hook: Aunty ka hisaab]_
+- **Vidhi:** Vikas, aunties dulhan ke gehne gin rahi hain. _[hook: Aunty ka hisaab]_
 - **Abhishek:** Gin rahi hain?
 - **Vidhi:** Haar, jhumke, kangan. Sab ka hisaab.
 - **Abhishek:** Aur tumhara?
@@ -4573,7 +4573,7 @@
 - **Vidhi:** Ab tum sasta pyaar bhi karoge?
 
 ## 2027-04-07 03_fest_ugadi_pachadi_E1 - Chhe swaad, ek zindagi
-- **Abhishek:** Vidhi, ye Ugadi pachadi itni ajeeb kyun hai? Meetha bhi, kadwa bhi. _[hook: Ugadi Pachadi]_
+- **Abhishek:** Megha, ye Ugadi pachadi itni ajeeb kyun hai? Meetha bhi, kadwa bhi. _[hook: Ugadi Pachadi]_
 - **Vidhi:** Kyunki isme chhe swaad hain. Zindagi ki tarah.
 - **Abhishek:** Chhe?
 - **Vidhi:** Meetha khushi ka, kadwa dukh ka, khatta hairani ka.
@@ -4585,7 +4585,7 @@
 - **Abhishek:** Mera favourite meetha. Isliye do chammach shakkar aur.
 
 ## 2027-04-07 04_game_kabaddi_E1 - Kabaddi
-- **Abhishek:** Vidhi, main kabaddi mein raid pe ja raha hoon. _[hook: Kabaddi raid]_
+- **Abhishek:** Riya, main kabaddi mein raid pe ja raha hoon. _[hook: Kabaddi raid]_
 - **Vidhi:** Saans mat todna.
 - **Abhishek:** Kabaddi kabaddi kabaddi...
 - **Vidhi:** Tumne kisi ko chhua kyun nahi?
@@ -4596,7 +4596,7 @@
 - **Abhishek:** Aapke naam ke saath aisi video chahiye? Humein DM karo, ORDER!
 
 ## 2027-04-14 01_fest_baisakhi_dhol_E1 - Baisakhi da dhol
-- **Abhishek:** Baisakhi diyan lakh lakh vadhaiyan, Vidhi! _[hook: Happy Baisakhi!]_
+- **Abhishek:** Baisakhi diyan lakh lakh vadhaiyan, Tanvi! _[hook: Happy Baisakhi!]_
 - **Vidhi:** Dhol! Tum bajaoge?
 - **Abhishek:** Dhol bajega, poora mohalla naachega.
 - **Vidhi:** Pichhli baar saare padosi bhaage the.
@@ -4607,7 +4607,7 @@
 - **Abhishek:** Padosi phir se bhaag gaye. Dhol ki galti.
 
 ## 2027-04-14 02_din_aunty_fan_E4 - Aunty ka fan
-- **Abhishek:** Vidhi, wo aunty kab se mujhe hand fan se hawa de rahi hain. _[hook: Aunty ka pankha]_
+- **Abhishek:** Nisha, wo aunty kab se mujhe hand fan se hawa de rahi hain. _[hook: Aunty ka pankha]_
 - **Vidhi:** Kyunki tumhe paseena aa raha hai.
 - **Abhishek:** Ya kyunki unki beti single hai?
 - **Vidhi:** Dono.
@@ -4618,7 +4618,7 @@
 - **Vidhi:** Aunty ne ab mujhe bhi hawa di. Approved.
 
 ## 2027-04-14 03_fest_baisakhi_bhangra_E1 - Baisakhi bhangra
-- **Vidhi:** Abhishek, Baisakhi hai! Aaj bhangra hoga! _[hook: Baisakhi bhangra!]_
+- **Vidhi:** Chirag, Baisakhi hai! Aaj bhangra hoga! _[hook: Baisakhi bhangra!]_
 - **Abhishek:** Taiyaar! Kandhe garam kar liye.
 - **Vidhi:** Pichhli baar Lohri pe kandhe dard kar rahe the.
 - **Abhishek:** Is baar practice ki hai. Teen din.
@@ -4630,19 +4630,19 @@
 - **Abhishek:** Kandhe phir dard. Shower wali practice kaam nahi aayi.
 
 ## 2027-04-14 04_bout2_photo_for_mom_E1 - Mummy se poochna
-- **Abhishek:** Vidhi, tum har kurta ki photo mummy ko kyun bhej rahi ho? _[hook: Mummy approval]_
+- **Abhishek:** Sonal, tum har kurta ki photo mummy ko kyun bhej rahi ho? _[hook: Mummy approval]_
 - **Vidhi:** Unki permission ke bina nahi leti.
 - **Abhishek:** Mummy kya bol rahi hain?
 - **Vidhi:** Teen mein se do pe dil wala emoji.
 - **Abhishek:** Aur teesre pe?
-- **Vidhi:** Bola, Abhishek se poocho.
+- **Vidhi:** Bola, Dev se poocho.
 - **Abhishek:** Mummy ko mujh pe bharosa hai.
 - **Vidhi:** Shopping mein mummy se poochte ho? Comment karo! _[cta: Mummy approval?]_
 - **Vidhi:** Haan. Unhe pata hai tum sab mein haan bologe.
 - **Vidhi:** Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.
 
 ## 2027-04-15 01_fest_ram_navami_E1 - Vachan nibhana
-- **Vidhi:** Abhishek, Ram Navami ki shubhkamnayein. _[hook: Ram Navami]_
+- **Vidhi:** Rahul, Ram Navami ki shubhkamnayein. _[hook: Ram Navami]_
 - **Abhishek:** Aapko bhi. Aaj mandir chalenge?
 - **Vidhi:** Haan. Mummy ke saath.
 - **Abhishek:** Pata hai, Ram ji se sabse badi seekh kya hai?
@@ -4656,7 +4656,7 @@
 - **Abhishek:** Jai Siya Ram. Sabko shubhkamnayein.
 
 ## 2027-04-15 02_dream_proposal_redo_E5 - Proposal dobara
-- **Abhishek:** Vidhi, shaadi se pehle main tumhe dobara propose karunga. _[hook: Proposal 2.0]_
+- **Abhishek:** Anjali, shaadi se pehle main tumhe dobara propose karunga. _[hook: Proposal 2.0]_
 - **Vidhi:** Dobara? Kyun?
 - **Abhishek:** Pehli baar mein main bhool gaya tha ghutne pe baithna.
 - **Vidhi:** Haan. Tum sofa pe baithe the. Chips kha rahe the.
@@ -4666,7 +4666,7 @@
 - **Abhishek:** Chips aur diye. Perfect.
 
 ## 2027-04-15 03_game2_prize_distribution_E1 - Inaam vitaran
-- **Vidhi:** Abhishek, inaam mein humein ek pressure cooker mila! _[hook: Pressure cooker inaam]_
+- **Vidhi:** Vivek, inaam mein humein ek pressure cooker mila! _[hook: Pressure cooker inaam]_
 - **Abhishek:** Game day mein cooker?
 - **Vidhi:** Haan. Sabko kitchen ka saman mila.
 - **Abhishek:** Ab humare paas mixer aur cooker dono hain.
@@ -4676,7 +4676,7 @@
 - **Vidhi:** Pehli seeti tumhari chai ke liye.
 
 ## 2027-04-15 04_mix_vidaai_song_E4 - Vidaai ka gaana
-- **Abhishek:** Vidhi, vidaai ka gaana bajte hi sab ro rahe hain. _[hook: Vidaai song effect]_
+- **Abhishek:** Pallavi, vidaai ka gaana bajte hi sab ro rahe hain. _[hook: Vidaai song effect]_
 - **Vidhi:** Gaana hi aisa hai.
 - **Abhishek:** Main nahi roonga.
 - **Vidhi:** Tumhari aankh geeli kyun hai?
@@ -4688,7 +4688,7 @@
 - **Abhishek:** Apni shaadi ki aisi video banwani hai? DM karo, ORDER!
 
 ## 2027-04-19 01_fest_mahavir_jayanti_E1 - Jiyo aur jeene do
-- **Abhishek:** Vidhi, Mahavir Jayanti ki shubhkamnayein. _[hook: Mahavir Jayanti]_
+- **Abhishek:** Sneha, Mahavir Jayanti ki shubhkamnayein. _[hook: Mahavir Jayanti]_
 - **Vidhi:** Aapko bhi. Aaj ka sabse pyaara sandesh pata hai?
 - **Abhishek:** Jiyo aur jeene do.
 - **Vidhi:** Haan. Kisi ko dukh na dena. Na baaton se, na kaam se.
@@ -4699,7 +4699,7 @@
 - **Abhishek:** Jiyo aur jeene do. Sabko shubhkamnayein.
 
 ## 2027-04-19 02_rest_late_night_E1 - Raat ka khana
-- **Vidhi:** Abhishek, restaurant band hone wala hai. _[hook: Last order]_
+- **Vidhi:** Tushar, restaurant band hone wala hai. _[hook: Last order]_
 - **Abhishek:** Bas ek aur chai.
 - **Vidhi:** Waiter ne do baar dekha.
 - **Abhishek:** Teesri baar dekhega toh chalenge.
@@ -4710,7 +4710,7 @@
 - **Abhishek:** Waiter ne chai pack kar di. Ghar ke liye.
 
 ## 2027-04-19 03_sangeet_photo_mirror_E3 - Mirror selfie
-- **Vidhi:** Abhishek, corridor ke mirror mein selfie lete hain. _[hook: Mirror selfie]_
+- **Vidhi:** Rahul, corridor ke mirror mein selfie lete hain. _[hook: Mirror selfie]_
 - **Abhishek:** Light kahan se aa rahi hai?
 - **Vidhi:** Upar se. Perfect hai.
 - **Abhishek:** Mera chehra kyun nahi dikh raha?
@@ -4721,7 +4721,7 @@
 - **Abhishek:** Doosri selfie. Ab mera sar bhi hai. Aadha.
 
 ## 2027-04-19 04_cin2_three_hour_E1 - Teen ghante ki movie
-- **Abhishek:** Vidhi, movie teen ghante ki hai. _[hook: Teen ghante ki movie]_
+- **Abhishek:** Tanvi, movie teen ghante ki hai. _[hook: Teen ghante ki movie]_
 - **Vidhi:** Toh?
 - **Abhishek:** Mujhe paani, popcorn, nachos, aur ek takiya chahiye.
 - **Vidhi:** Takiya?

@@ -8,8 +8,8 @@
   "title": "Patte kaun baante",
   "beats": [
     {
-      "line": "अभिषेक, पत्ते मैं बाँटूँगी। तुम शफ़ल में चीटिंग करते हो।",
-      "caption": "Abhishek, patte main baantungi. Tum shuffle mein cheating karte ho.",
+      "line": "हर्ष, पत्ते मैं बाँटूँगी। तुम शफ़ल में चीटिंग करते हो।",
+      "caption": "Harsh, patte main baantungi. Tum shuffle mein cheating karte ho.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.1,
@@ -193,5 +193,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "N1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

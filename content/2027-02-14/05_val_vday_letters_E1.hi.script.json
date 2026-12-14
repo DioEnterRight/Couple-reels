@@ -8,8 +8,8 @@
   "title": "Ek saal ka surprise",
   "beats": [
     {
-      "line": "अभिषेक, ये क्या है? इतने सारे लेटर?",
-      "caption": "Abhishek, ye kya hai? Itne saare letter?",
+      "line": "प्रणव, ये क्या है? इतने सारे लेटर?",
+      "caption": "Pranav, ye kya hai? Itne saare letter?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -129,8 +129,8 @@
       "react": true
     },
     {
-      "line": "अभिषेक!",
-      "caption": "Abhishek!",
+      "line": "प्रणव!",
+      "caption": "Pranav!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 1.8,
@@ -147,8 +147,8 @@
       "react": true
     },
     {
-      "line": "और आज का लेटर यही है। हैप्पी वैलेंटाइन्स डे, विधि।",
-      "caption": "Aur aaj ka letter yahi hai. Happy Valentine's Day, Vidhi.",
+      "line": "और आज का लेटर यही है। हैप्पी वैलेंटाइन्स डे, रिया।",
+      "caption": "Aur aaj ka letter yahi hai. Happy Valentine's Day, Riya.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -234,5 +234,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

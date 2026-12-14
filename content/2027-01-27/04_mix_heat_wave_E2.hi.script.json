@@ -8,8 +8,8 @@
   "title": "Garmi mein mehendi",
   "beats": [
     {
-      "line": "अभिषेक, इतनी गर्मी में मेहंदी क्यों रखी?",
-      "caption": "Abhishek, itni garmi mein mehendi kyun rakhi?",
+      "line": "समीर, इतनी गर्मी में मेहंदी क्यों रखी?",
+      "caption": "Sameer, itni garmi mein mehendi kyun rakhi?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -211,5 +211,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

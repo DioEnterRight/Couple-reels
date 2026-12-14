@@ -8,8 +8,8 @@
   "title": "Snack trolley",
   "beats": [
     {
-      "line": "विधि, स्नैक वाला ट्रॉली हर बार मेरे पास आके रुक जाता है।",
-      "caption": "Vidhi, snack waala trolley har baar mere paas aake ruk jaata hai.",
+      "line": "पल्लवी, स्नैक वाला ट्रॉली हर बार मेरे पास आके रुक जाता है।",
+      "caption": "Pallavi, snack waala trolley har baar mere paas aake ruk jaata hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.1,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

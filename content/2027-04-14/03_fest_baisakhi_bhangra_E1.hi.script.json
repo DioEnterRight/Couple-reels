@@ -8,8 +8,8 @@
   "title": "Baisakhi bhangra",
   "beats": [
     {
-      "line": "अभिषेक, बैसाखी है! आज भांगड़ा होगा!",
-      "caption": "Abhishek, Baisakhi hai! Aaj bhangra hoga!",
+      "line": "चिराग, बैसाखी है! आज भांगड़ा होगा!",
+      "caption": "Chirag, Baisakhi hai! Aaj bhangra hoga!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -202,5 +202,15 @@
   },
   "look": "F1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  },
   "music_mood": "festive_dhol"
 }

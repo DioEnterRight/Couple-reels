@@ -8,8 +8,8 @@
   "title": "Naye saal ka vaada",
   "beats": [
     {
-      "line": "विधि, नए साल का रेज़ोल्यूशन क्या है?",
-      "caption": "Vidhi, naye saal ka resolution kya hai?",
+      "line": "रितिका, नए साल का रेज़ोल्यूशन क्या है?",
+      "caption": "Ritika, naye saal ka resolution kya hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  }
 }

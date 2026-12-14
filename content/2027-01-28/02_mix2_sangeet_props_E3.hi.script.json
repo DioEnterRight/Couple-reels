@@ -8,8 +8,8 @@
   "title": "Props ka khazana",
   "beats": [
     {
-      "line": "अभिषेक, डांस के लिए कौन-सी टोपी पहनोगे?",
-      "caption": "Abhishek, dance ke liye kaunsi topi pehnoge?",
+      "line": "विवेक, डांस के लिए कौन-सी टोपी पहनोगे?",
+      "caption": "Vivek, dance ke liye kaunsi topi pehnoge?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

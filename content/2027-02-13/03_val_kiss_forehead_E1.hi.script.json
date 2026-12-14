@@ -8,8 +8,8 @@
   "title": "Sabse pyaara kiss",
   "beats": [
     {
-      "line": "अभिषेक, पता है सबसे प्यारा किस कौन-सा होता है?",
-      "caption": "Abhishek, pata hai sabse pyaara kiss kaunsa hota hai?",
+      "line": "चिराग, पता है सबसे प्यारा किस कौन-सा होता है?",
+      "caption": "Chirag, pata hai sabse pyaara kiss kaunsa hota hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -243,5 +243,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

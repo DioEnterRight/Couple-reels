@@ -8,8 +8,8 @@
   "title": "Ladke ko teddy",
   "beats": [
     {
-      "line": "अभिषेक, तुम्हारे लिए भी एक टेडी।",
-      "caption": "Abhishek, tumhare liye bhi ek teddy.",
+      "line": "मयंक, तुम्हारे लिए भी एक टेडी।",
+      "caption": "Mayank, tumhare liye bhi ek teddy.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -182,8 +182,8 @@
       "min_s": 3.0
     },
     {
-      "line": "इसका नाम विधि जूनियर। अब बराबर।",
-      "caption": "Iska naam Vidhi Junior. Ab barabar.",
+      "line": "इसका नाम पूजा जूनियर। अब बराबर।",
+      "caption": "Iska naam Pooja Junior. Ab barabar.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -211,5 +211,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

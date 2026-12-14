@@ -8,8 +8,8 @@
   "title": "Movie ke baad",
   "beats": [
     {
-      "line": "विधि, मूवी के बाद तुम हीरो जैसे क्यों चल रही हो?",
-      "caption": "Vidhi, movie ke baad tum hero jaise kyun chal rahi ho?",
+      "line": "साक्षी, मूवी के बाद तुम हीरो जैसे क्यों चल रही हो?",
+      "caption": "Sakshi, movie ke baad tum hero jaise kyun chal rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

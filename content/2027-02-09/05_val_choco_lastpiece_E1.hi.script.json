@@ -8,8 +8,8 @@
   "title": "Aakhri piece kiska?",
   "beats": [
     {
-      "line": "अभिषेक, ये आख़िरी पीस मेरा है।",
-      "caption": "Abhishek, ye aakhri piece mera hai.",
+      "line": "तुषार, ये आख़िरी पीस मेरा है।",
+      "caption": "Tushar, ye aakhri piece mera hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -223,5 +223,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Sirf aaj nahi",
   "beats": [
     {
-      "line": "हैप्पी वीमेन्स डे, विधि!",
-      "caption": "Happy Women's Day, Vidhi!",
+      "line": "हैप्पी वीमेन्स डे, श्रुति!",
+      "caption": "Happy Women's Day, Shruti!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -235,5 +235,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

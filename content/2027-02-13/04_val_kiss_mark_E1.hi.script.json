@@ -8,8 +8,8 @@
   "title": "Gaal pe laal nishaan",
   "beats": [
     {
-      "line": "अभिषेक, तुम्हारे गाल पे ये लाल निशान क्या है?",
-      "caption": "Abhishek, tumhare gaal pe ye laal nishaan kya hai?",
+      "line": "देव, तुम्हारे गाल पे ये लाल निशान क्या है?",
+      "caption": "Dev, tumhare gaal pe ye laal nishaan kya hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -243,5 +243,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  }
 }

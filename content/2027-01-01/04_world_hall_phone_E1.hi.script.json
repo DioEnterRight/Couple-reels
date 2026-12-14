@@ -8,8 +8,8 @@
   "title": "Phone neeche",
   "beats": [
     {
-      "line": "अभिषेक, मैं कुछ बोल रही हूँ। फ़ोन नीचे रखो।",
-      "caption": "Abhishek, main kuch bol rahi hoon. Phone neeche rakho.",
+      "line": "चिराग, मैं कुछ बोल रही हूँ। फ़ोन नीचे रखो।",
+      "caption": "Chirag, main kuch bol rahi hoon. Phone neeche rakho.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -196,5 +196,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

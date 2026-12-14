@@ -8,8 +8,8 @@
   "title": "Coffee break",
   "beats": [
     {
-      "line": "विधि, कॉफ़ी ब्रेक?",
-      "caption": "Vidhi, coffee break?",
+      "line": "रितिका, कॉफ़ी ब्रेक?",
+      "caption": "Ritika, coffee break?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "O1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  }
 }

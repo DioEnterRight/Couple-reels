@@ -8,8 +8,8 @@
   "title": "Couple ka step",
   "beats": [
     {
-      "line": "अभिषेक, हमारा कपल स्टेप याद है ना?",
-      "caption": "Abhishek, humara couple step yaad hai na?",
+      "line": "राहुल, हमारा कपल स्टेप याद है ना?",
+      "caption": "Rahul, humara couple step yaad hai na?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

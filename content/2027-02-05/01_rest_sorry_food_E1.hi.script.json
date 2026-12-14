@@ -8,8 +8,8 @@
   "title": "Sorry wala khana",
   "beats": [
     {
-      "line": "अभिषेक, कल की लड़ाई के लिए सॉरी।",
-      "caption": "Abhishek, kal ki ladai ke liye sorry.",
+      "line": "समीर, कल की लड़ाई के लिए सॉरी।",
+      "caption": "Sameer, kal ki ladai ke liye sorry.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -174,5 +174,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

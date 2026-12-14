@@ -8,8 +8,8 @@
   "title": "Gulaabi mocktail",
   "beats": [
     {
-      "line": "विधि, ये मॉकटेल ट्राई करो। इसका रंग तुम्हारी आँखों जैसा है।",
-      "caption": "Vidhi, ye mocktail try karo. Iska rang tumhari aankhon jaisa hai.",
+      "line": "सोनल, ये मॉकटेल ट्राई करो। इसका रंग तुम्हारी आँखों जैसा है।",
+      "caption": "Sonal, ye mocktail try karo. Iska rang tumhari aankhon jaisa hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.4,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "B1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

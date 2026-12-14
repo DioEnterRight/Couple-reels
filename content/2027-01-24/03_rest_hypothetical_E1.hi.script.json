@@ -8,8 +8,8 @@
   "title": "Agar main gaayab ho jaaun",
   "beats": [
     {
-      "line": "अभिषेक, अगर मैं एक दिन ग़ायब हो जाऊँ तो?",
-      "caption": "Abhishek, agar main ek din gaayab ho jaaun toh?",
+      "line": "विकास, अगर मैं एक दिन ग़ायब हो जाऊँ तो?",
+      "caption": "Vikas, agar main ek din gaayab ho jaaun toh?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -206,5 +206,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

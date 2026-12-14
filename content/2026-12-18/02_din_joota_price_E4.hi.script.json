@@ -8,8 +8,8 @@
   "title": "Joote ki keemat",
   "beats": [
     {
-      "line": "अभिषेक, सालियों ने जूते के इक्कीस हज़ार माँगे हैं।",
-      "caption": "Abhishek, saaliyon ne joote ke ikkis hazaar maange hain.",
+      "line": "आकाश, सालियों ने जूते के इक्कीस हज़ार माँगे हैं।",
+      "caption": "Akash, saaliyon ne joote ke ikkis hazaar maange hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

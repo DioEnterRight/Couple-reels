@@ -8,8 +8,8 @@
   "title": "Maafi ka din",
   "beats": [
     {
-      "line": "अभिषेक, आज गुड फ़्राइडे है। चुप चाप सोचने का दिन।",
-      "caption": "Abhishek, aaj Good Friday hai. Chup chaap sochne ka din.",
+      "line": "हर्ष, आज गुड फ़्राइडे है। चुप चाप सोचने का दिन।",
+      "caption": "Harsh, aaj Good Friday hai. Chup chaap sochne ka din.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -217,5 +217,15 @@
   },
   "look": "C2",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  },
   "music_mood": "reflective"
 }

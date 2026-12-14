@@ -8,8 +8,8 @@
   "title": "Lambi wali jhappi",
   "beats": [
     {
-      "line": "हैप्पी हग डे, अभिषेक! एक झप्पी चाहिए।",
-      "caption": "Happy Hug Day, Abhishek! Ek jhappi chahiye.",
+      "line": "हैप्पी हग डे, कुणाल! एक झप्पी चाहिए।",
+      "caption": "Happy Hug Day, Kunal! Ek jhappi chahiye.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -204,5 +204,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

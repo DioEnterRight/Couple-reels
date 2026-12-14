@@ -8,8 +8,8 @@
   "title": "Pathar kagaz kainchi",
   "beats": [
     {
-      "line": "विधि, लास्ट रसगुल्ला किसका? पत्थर काग़ज़ कैंची।",
-      "caption": "Vidhi, last rasgulla kiska? Pathar kagaz kainchi.",
+      "line": "पायल, लास्ट रसगुल्ला किसका? पत्थर काग़ज़ कैंची।",
+      "caption": "Payal, last rasgulla kiska? Pathar kagaz kainchi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

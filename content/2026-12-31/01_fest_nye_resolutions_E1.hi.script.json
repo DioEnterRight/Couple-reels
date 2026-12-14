@@ -8,8 +8,8 @@
   "title": "Resolutions ki list",
   "beats": [
     {
-      "line": "अभिषेक, नए साल के रेज़ोल्यूशन्स लिख लिए।",
-      "caption": "Abhishek, naye saal ke resolutions likh liye.",
+      "line": "आकाश, नए साल के रेज़ोल्यूशन्स लिख लिए।",
+      "caption": "Akash, naye saal ke resolutions likh liye.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

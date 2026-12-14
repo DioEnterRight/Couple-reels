@@ -8,8 +8,8 @@
   "title": "Shagun ka lifafa",
   "beats": [
     {
-      "line": "विधि, शगुन के लिफ़ाफ़े में कितने डालें?",
-      "caption": "Vidhi, shagun ke lifafe mein kitne daalein?",
+      "line": "मीरा, शगुन के लिफ़ाफ़े में कितने डालें?",
+      "caption": "Meera, shagun ke lifafe mein kitne daalein?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -210,5 +210,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

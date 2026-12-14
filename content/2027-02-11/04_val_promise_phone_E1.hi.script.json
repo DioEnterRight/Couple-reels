@@ -8,8 +8,8 @@
   "title": "Promise toota?",
   "beats": [
     {
-      "line": "अभिषेक, एक घंटे पहले प्रॉमिस किया था। फ़ोन नहीं।",
-      "caption": "Abhishek, ek ghante pehle promise kiya tha. Phone nahi.",
+      "line": "आदित्य, एक घंटे पहले प्रॉमिस किया था। फ़ोन नहीं।",
+      "caption": "Aditya, ek ghante pehle promise kiya tha. Phone nahi.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -232,5 +232,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

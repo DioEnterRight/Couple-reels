@@ -8,8 +8,8 @@
   "title": "Dikshit ke liye cake",
   "beats": [
     {
-      "line": "विधि, केक आ गया। दीक्षित के बर्थडे का।",
-      "caption": "Vidhi, cake aa gaya. Dikshit ke birthday ka.",
+      "line": "कोमल, केक आ गया। दीक्षित के बर्थडे का।",
+      "caption": "Komal, cake aa gaya. Dikshit ke birthday ka.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -178,8 +178,8 @@
       "min_s": 3.0
     },
     {
-      "line": "वैसे कैंडल्स बुझाने का काम भी अभिषेक ने कर दिया।",
-      "caption": "Waise candles bujhane ka kaam bhi Abhishek ne kar diya.",
+      "line": "वैसे कैंडल्स बुझाने का काम भी मयंक ने कर दिया।",
+      "caption": "Waise candles bujhane ka kaam bhi Mayank ne kar diya.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.5,
@@ -208,5 +208,15 @@
   },
   "look": "N1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  },
   "music_mood": "party_night"
 }

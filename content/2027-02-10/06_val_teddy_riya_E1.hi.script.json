@@ -8,8 +8,8 @@
   "title": "Saheli ka teddy bada",
   "beats": [
     {
-      "line": "अभिषेक, रिया को उससे भी बड़ा टेडी मिला। दो मंज़िल जितना।",
-      "caption": "Abhishek, Riya ko usse bhi bada teddy mila. Do manzil jitna.",
+      "line": "करण, रिया को उससे भी बड़ा टेडी मिला। दो मंज़िल जितना।",
+      "caption": "Karan, Riya ko usse bhi bada teddy mila. Do manzil jitna.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.1,
@@ -226,5 +226,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Singles, ye tumhare liye",
   "beats": [
     {
-      "line": "अभिषेक, आज सिंगल लोग क्या कर रहे होंगे?",
-      "caption": "Abhishek, aaj single log kya kar rahe honge?",
+      "line": "कबीर, आज सिंगल लोग क्या कर रहे होंगे?",
+      "caption": "Kabir, aaj single log kya kar rahe honge?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -232,5 +232,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

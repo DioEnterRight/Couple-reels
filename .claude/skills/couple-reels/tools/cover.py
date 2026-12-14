@@ -77,7 +77,9 @@ def cover(plan, t, title, out, where="top"):
             x += ww
         y += 132
     brand = load("brand")
-    tag = "%s  ·  %s" % (brand["couple"], brand["page"])
+    nm = read_json(plan).get("names")          # this reel's names (a new pair every reel from 15 Dec 2026)
+    couple = "%s & %s" % (nm["abhishek"][0], nm["vidhi"][0]) if nm else brand["couple"]
+    tag = "%s  ·  %s" % (couple, brand["page"])
     tw = d.textlength(tag, font=small)
     pad = 26
     ty = 1560 if where == "top" else 300

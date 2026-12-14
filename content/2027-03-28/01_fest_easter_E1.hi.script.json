@@ -8,8 +8,8 @@
   "title": "Anda dhoondho!",
   "beats": [
     {
-      "line": "हैप्पी ईस्टर, अभिषेक! घर में रंग वाले अंडे छुपाए हैं।",
-      "caption": "Happy Easter, Abhishek! Ghar mein rang wale ande chhupaye hain.",
+      "line": "हैप्पी ईस्टर, यश! घर में रंग वाले अंडे छुपाए हैं।",
+      "caption": "Happy Easter, Yash! Ghar mein rang wale ande chhupaye hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.1,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

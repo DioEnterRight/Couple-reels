@@ -8,8 +8,8 @@
   "title": "Kal sabse bada surprise",
   "beats": [
     {
-      "line": "अभिषेक, कल वैलेंटाइन्स डे है। कल का प्लान?",
-      "caption": "Abhishek, kal Valentine's Day hai. Kal ka plan?",
+      "line": "तुषार, कल वैलेंटाइन्स डे है। कल का प्लान?",
+      "caption": "Tushar, kal Valentine's Day hai. Kal ka plan?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -199,8 +199,8 @@
       "min_s": 3.0
     },
     {
-      "line": "अभिषेक, एक हिंट और! प्लीज़!",
-      "caption": "Abhishek, ek hint aur! Please!",
+      "line": "तुषार, एक हिंट और! प्लीज़!",
+      "caption": "Tushar, ek hint aur! Please!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

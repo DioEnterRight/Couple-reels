@@ -8,8 +8,8 @@
   "title": "Subah ki coffee",
   "beats": [
     {
-      "line": "अभिषेक, कॉफ़ी पी लो। फिर बात करना।",
-      "caption": "Abhishek, coffee pi lo. Phir baat karna.",
+      "line": "नील, कॉफ़ी पी लो। फिर बात करना।",
+      "caption": "Neel, coffee pi lo. Phir baat karna.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

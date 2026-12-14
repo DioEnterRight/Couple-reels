@@ -8,8 +8,8 @@
   "title": "Mehendi mein naam",
   "beats": [
     {
-      "line": "अभिषेक, मेरी मेहंदी में तुम्हारा नाम छुपा होगा।",
-      "caption": "Abhishek, meri mehendi mein tumhara naam chhupa hoga.",
+      "line": "निखिल, मेरी मेहंदी में तुम्हारा नाम छुपा होगा।",
+      "caption": "Nikhil, meri mehendi mein tumhara naam chhupa hoga.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Gym ka pehla din",
   "beats": [
     {
-      "line": "अभिषेक, आज पहली जनवरी है। जिम?",
-      "caption": "Abhishek, aaj pehli January hai. Gym?",
+      "line": "गौरव, आज पहली जनवरी है। जिम?",
+      "caption": "Gaurav, aaj pehli January hai. Gym?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -241,5 +241,15 @@
   },
   "look": "C1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  },
   "music_mood": "party_night"
 }

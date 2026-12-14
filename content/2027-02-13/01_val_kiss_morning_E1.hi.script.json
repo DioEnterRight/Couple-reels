@@ -8,8 +8,8 @@
   "title": "Flying kiss pakdo",
   "beats": [
     {
-      "line": "हैप्पी किस डे, अभिषेक! ये लो।",
-      "caption": "Happy Kiss Day, Abhishek! Ye lo.",
+      "line": "हैप्पी किस डे, गौरव! ये लो।",
+      "caption": "Happy Kiss Day, Gaurav! Ye lo.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -204,5 +204,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Fan wala pagalpan",
   "beats": [
     {
-      "line": "विधि, तुम हीरो की एंट्री पे इतना क्यों चिल्लाई?",
-      "caption": "Vidhi, tum hero ki entry pe itna kyun chillayi?",
+      "line": "प्रिया, तुम हीरो की एंट्री पे इतना क्यों चिल्लाई?",
+      "caption": "Priya, tum hero ki entry pe itna kyun chillayi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -142,8 +142,8 @@
       "min_s": 3.0
     },
     {
-      "line": "घर में एंट्री। विधि चिल्लाई। मम्मी भी।",
-      "caption": "Ghar mein entry. Vidhi chillayi. Mummy bhi.",
+      "line": "घर में एंट्री। प्रिया चिल्लाई। मम्मी भी।",
+      "caption": "Ghar mein entry. Priya chillayi. Mummy bhi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -193,5 +193,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C3",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

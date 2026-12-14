@@ -8,8 +8,8 @@
   "title": "Fan number one",
   "beats": [
     {
-      "line": "गो अभिषेक गो! गोल मारो!",
-      "caption": "Go Abhishek go! Goal maaro!",
+      "line": "गो नील गो! गोल मारो!",
+      "caption": "Go Neel go! Goal maaro!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -31,8 +31,8 @@
       "min_s": 2.6
     },
     {
-      "line": "विधि, इतना ज़ोर से मत चीख़ो। सब देख रहे हैं।",
-      "caption": "Vidhi, itna zor se mat cheekho. Sab dekh rahe hain.",
+      "line": "काव्या, इतना ज़ोर से मत चीख़ो। सब देख रहे हैं।",
+      "caption": "Kavya, itna zor se mat cheekho. Sab dekh rahe hain.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
       "seconds": 4.3,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  }
 }

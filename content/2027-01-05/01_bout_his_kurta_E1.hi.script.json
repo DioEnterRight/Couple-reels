@@ -5,11 +5,11 @@
   "series": "bfgf:bout_his_kurta",
   "post_date": "2027-01-05",
   "video_id": "2027-01-05-bout_his_kurta-E1",
-  "title": "Abhishek ka kurta",
+  "title": "Rohan ka kurta",
   "beats": [
     {
-      "line": "अभिषेक, आज तुम्हारे लिए कुर्ता लेते हैं।",
-      "caption": "Abhishek, aaj tumhare liye kurta lete hain.",
+      "line": "रोहन, आज तुम्हारे लिए कुर्ता लेते हैं।",
+      "caption": "Rohan, aaj tumhare liye kurta lete hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -22,7 +22,7 @@
         "abhishek": "idle"
       },
       "card": "hook",
-      "card_text": "Abhishek ki shopping",
+      "card_text": "Rohan ki shopping",
       "set": "boutique",
       "move": "crash_zoom",
       "fx": [
@@ -200,5 +200,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

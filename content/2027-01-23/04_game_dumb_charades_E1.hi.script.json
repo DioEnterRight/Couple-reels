@@ -8,8 +8,8 @@
   "title": "Dumb charades",
   "beats": [
     {
-      "line": "विधि, डम्ब शरेड्स में मुझे ये मूवी समझाओ।",
-      "caption": "Vidhi, dumb charades mein mujhe ye movie samjhao.",
+      "line": "तन्वी, डम्ब शरेड्स में मुझे ये मूवी समझाओ।",
+      "caption": "Tanvi, dumb charades mein mujhe ye movie samjhao.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

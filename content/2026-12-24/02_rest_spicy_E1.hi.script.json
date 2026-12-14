@@ -8,8 +8,8 @@
   "title": "Teekha challenge",
   "beats": [
     {
-      "line": "विधि, ये सबसे तीखा डिश है मेन्यू में।",
-      "caption": "Vidhi, ye sabse teekha dish hai menu mein.",
+      "line": "नेहा, ये सबसे तीखा डिश है मेन्यू में।",
+      "caption": "Neha, ye sabse teekha dish hai menu mein.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -206,5 +206,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

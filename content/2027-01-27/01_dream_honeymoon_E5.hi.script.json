@@ -8,8 +8,8 @@
   "title": "Honeymoon kahan?",
   "beats": [
     {
-      "line": "अभिषेक, हनीमून पे कहाँ चलेंगे?",
-      "caption": "Abhishek, honeymoon pe kahan chalenge?",
+      "line": "यश, हनीमून पे कहाँ चलेंगे?",
+      "caption": "Yash, honeymoon pe kahan chalenge?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

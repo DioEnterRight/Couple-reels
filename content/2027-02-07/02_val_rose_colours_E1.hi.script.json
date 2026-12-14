@@ -8,8 +8,8 @@
   "title": "Kaunsa rose, kya matlab?",
   "beats": [
     {
-      "line": "विधि, ये पिला गुलाब तुम्हारे लिए।",
-      "caption": "Vidhi, ye pila gulab tumhare liye.",
+      "line": "काव्या, ये पिला गुलाब तुम्हारे लिए।",
+      "caption": "Kavya, ye pila gulab tumhare liye.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -34,8 +34,8 @@
       }
     },
     {
-      "line": "पिला? पिला गुलाब दोस्ती का होता है, अभिषेक!",
-      "caption": "Pila? Pila gulab dosti ka hota hai, Abhishek!",
+      "line": "पिला? पिला गुलाब दोस्ती का होता है, आदित्य!",
+      "caption": "Pila? Pila gulab dosti ka hota hai, Aditya!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 4.1,
@@ -205,5 +205,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  }
 }

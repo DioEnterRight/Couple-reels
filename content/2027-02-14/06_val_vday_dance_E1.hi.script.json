@@ -8,8 +8,8 @@
   "title": "Rooftop dance",
   "beats": [
     {
-      "line": "विधि, एक डांस? बस हम दोनों।",
-      "caption": "Vidhi, ek dance? Bas hum dono.",
+      "line": "दिया, एक डांस? बस हम दोनों।",
+      "caption": "Diya, ek dance? Bas hum dono.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -177,5 +177,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

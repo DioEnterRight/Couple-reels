@@ -8,8 +8,8 @@
   "title": "Barf mein chai",
   "beats": [
     {
-      "line": "विधि, बर्फ़ के बीच गरम चाय। इससे अच्छा कुछ नहीं।",
-      "caption": "Vidhi, barf ke beech garam chai. Isse achha kuch nahi.",
+      "line": "अदिति, बर्फ़ के बीच गरम चाय। इससे अच्छा कुछ नहीं।",
+      "caption": "Aditi, barf ke beech garam chai. Isse achha kuch nahi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "W1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

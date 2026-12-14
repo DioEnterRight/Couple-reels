@@ -8,8 +8,8 @@
   "title": "Bura na mano, Holi hai!",
   "beats": [
     {
-      "line": "हैप्पी होली, विधि!",
-      "caption": "Happy Holi, Vidhi!",
+      "line": "हैप्पी होली, कोमल!",
+      "caption": "Happy Holi, Komal!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -31,8 +31,8 @@
       "min_s": 2.6
     },
     {
-      "line": "अभिषेक! सुबह सुबह गुलाल?",
-      "caption": "Abhishek! Subah subah gulal?",
+      "line": "आदित्य! सुबह सुबह गुलाल?",
+      "caption": "Aditya! Subah subah gulal?",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 3.1,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "H1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

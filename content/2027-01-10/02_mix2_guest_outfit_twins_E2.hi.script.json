@@ -8,8 +8,8 @@
   "title": "Same outfit cousin",
   "beats": [
     {
-      "line": "अभिषेक, वो कज़िन बिल्कुल मेरे जैसे कपड़े में है!",
-      "caption": "Abhishek, wo cousin bilkul mere jaise kapde mein hai!",
+      "line": "देव, वो कज़िन बिल्कुल मेरे जैसे कपड़े में है!",
+      "caption": "Dev, wo cousin bilkul mere jaise kapde mein hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -167,5 +167,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

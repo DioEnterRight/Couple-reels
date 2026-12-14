@@ -8,8 +8,8 @@
   "title": "Bhaari bag",
   "beats": [
     {
-      "line": "विधि, तुम्हारा बैग इतना भारी क्यों है?",
-      "caption": "Vidhi, tumhara bag itna bhaari kyun hai?",
+      "line": "ख़ुशी, तुम्हारा बैग इतना भारी क्यों है?",
+      "caption": "Khushi, tumhara bag itna bhaari kyun hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

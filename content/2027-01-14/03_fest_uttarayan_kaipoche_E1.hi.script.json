@@ -8,8 +8,8 @@
   "title": "Meri patang kaati!",
   "beats": [
     {
-      "line": "विधि, देखो मेरी पतंग कितनी ऊपर है।",
-      "caption": "Vidhi, dekho meri patang kitni upar hai.",
+      "line": "दिया, देखो मेरी पतंग कितनी ऊपर है।",
+      "caption": "Diya, dekho meri patang kitni upar hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -232,5 +232,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

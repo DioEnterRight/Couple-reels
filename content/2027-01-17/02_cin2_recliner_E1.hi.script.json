@@ -8,8 +8,8 @@
   "title": "Recliner seat",
   "beats": [
     {
-      "line": "अभिषेक, रिक्लाइनर सीट बुक की?",
-      "caption": "Abhishek, recliner seat book ki?",
+      "line": "आकाश, रिक्लाइनर सीट बुक की?",
+      "caption": "Akash, recliner seat book ki?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -97,8 +97,8 @@
       "react": true
     },
     {
-      "line": "मूवी ऊपर नहीं है, विधि।",
-      "caption": "Movie upar nahi hai, Vidhi.",
+      "line": "मूवी ऊपर नहीं है, तान्या।",
+      "caption": "Movie upar nahi hai, Tanya.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
       "seconds": 2.6,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

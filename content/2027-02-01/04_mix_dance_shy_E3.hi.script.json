@@ -8,8 +8,8 @@
   "title": "Main nahi naachungi",
   "beats": [
     {
-      "line": "विधि, चलो नाचते हैं।",
-      "caption": "Vidhi, chalo naachte hain.",
+      "line": "रितिका, चलो नाचते हैं।",
+      "caption": "Ritika, chalo naachte hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -22,7 +22,7 @@
         "vidhi": "idle"
       },
       "card": "hook",
-      "card_text": "Vidhi shy kyun?",
+      "card_text": "Ritika shy kyun?",
       "set": "corridor",
       "move": "crash_zoom",
       "fx": [
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Mirror selfie",
   "beats": [
     {
-      "line": "अभिषेक, कॉरिडोर के मिरर में सेल्फ़ी लेते हैं।",
-      "caption": "Abhishek, corridor ke mirror mein selfie lete hain.",
+      "line": "राहुल, कॉरिडोर के मिरर में सेल्फ़ी लेते हैं।",
+      "caption": "Rahul, corridor ke mirror mein selfie lete hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

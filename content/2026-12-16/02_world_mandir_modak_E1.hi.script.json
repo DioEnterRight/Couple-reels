@@ -8,8 +8,8 @@
   "title": "Ghar ke modak",
   "beats": [
     {
-      "line": "विधि, देखो, मैंने मोदक बनाए। पहली बार।",
-      "caption": "Vidhi, dekho, maine modak banaye. Pehli baar.",
+      "line": "अनन्या, देखो, मैंने मोदक बनाए। पहली बार।",
+      "caption": "Ananya, dekho, maine modak banaye. Pehli baar.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -170,5 +170,15 @@
   },
   "look": "F1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  },
   "music_mood": "devotional"
 }

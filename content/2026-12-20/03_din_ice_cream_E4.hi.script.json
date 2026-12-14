@@ -8,8 +8,8 @@
   "title": "Ice cream ki line",
   "beats": [
     {
-      "line": "अभिषेक, आइस क्रीम काउंटर पे सबसे लंबी लाइन है।",
-      "caption": "Abhishek, ice cream counter pe sabse lambi line hai.",
+      "line": "राहुल, आइस क्रीम काउंटर पे सबसे लंबी लाइन है।",
+      "caption": "Rahul, ice cream counter pe sabse lambi line hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -204,5 +204,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

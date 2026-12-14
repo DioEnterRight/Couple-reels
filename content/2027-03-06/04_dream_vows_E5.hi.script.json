@@ -8,8 +8,8 @@
   "title": "Shaadi ki kasam",
   "beats": [
     {
-      "line": "अभिषेक, शादी में अपनी क़समें ख़ुद लिखेंगे।",
-      "caption": "Abhishek, shaadi mein apni kasmein khud likhenge.",
+      "line": "गौरव, शादी में अपनी क़समें ख़ुद लिखेंगे।",
+      "caption": "Gaurav, shaadi mein apni kasmein khud likhenge.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

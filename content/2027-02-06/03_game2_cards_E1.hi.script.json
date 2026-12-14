@@ -8,8 +8,8 @@
   "title": "Taash",
   "beats": [
     {
-      "line": "विधि, ताश में तुम्हारे पास सब इक्के कैसे आते हैं?",
-      "caption": "Vidhi, taash mein tumhare paas sab ikke kaise aate hain?",
+      "line": "निशा, ताश में तुम्हारे पास सब इक्के कैसे आते हैं?",
+      "caption": "Nisha, taash mein tumhare paas sab ikke kaise aate hain?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -185,5 +185,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

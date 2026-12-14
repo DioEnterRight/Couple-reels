@@ -8,8 +8,8 @@
   "title": "Kai po che!",
   "beats": [
     {
-      "line": "हैप्पी उत्तरायण, अभिषेक! चलो, पहली पतंग!",
-      "caption": "Happy Uttarayan, Abhishek! Chalo, pehli patang!",
+      "line": "हैप्पी उत्तरायण, गौरव! चलो, पहली पतंग!",
+      "caption": "Happy Uttarayan, Gaurav! Chalo, pehli patang!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -192,5 +192,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

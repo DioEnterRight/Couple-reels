@@ -8,8 +8,8 @@
   "title": "Laal ya kaala",
   "beats": [
     {
-      "line": "विधि, वो घूमता पहिया देखो! लाल या काला?",
-      "caption": "Vidhi, wo ghoomta pahiya dekho! Laal ya kaala?",
+      "line": "दिया, वो घूमता पहिया देखो! लाल या काला?",
+      "caption": "Diya, wo ghoomta pahiya dekho! Laal ya kaala?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "N1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

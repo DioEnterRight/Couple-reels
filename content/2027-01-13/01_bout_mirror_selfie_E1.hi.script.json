@@ -8,8 +8,8 @@
   "title": "Trial room selfie",
   "beats": [
     {
-      "line": "विधि, ट्रायल रूम में तुम इतनी देर से क्या कर रही हो?",
-      "caption": "Vidhi, trial room mein tum itni der se kya kar rahi ho?",
+      "line": "ईशा, ट्रायल रूम में तुम इतनी देर से क्या कर रही हो?",
+      "caption": "Isha, trial room mein tum itni der se kya kar rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C5",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  }
 }

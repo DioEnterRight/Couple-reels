@@ -8,8 +8,8 @@
   "title": "Do gulab, do log",
   "beats": [
     {
-      "line": "विधि, एक गुलाब तुम्हारे लिए, एक मम्मी के लिए।",
-      "caption": "Vidhi, ek gulab tumhare liye, ek mummy ke liye.",
+      "line": "मेघा, एक गुलाब तुम्हारे लिए, एक मम्मी के लिए।",
+      "caption": "Megha, ek gulab tumhare liye, ek mummy ke liye.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -50,8 +50,8 @@
       "move": "push_in"
     },
     {
-      "line": "हाँ। उन्होंने ही बोला था, विधि को गुलाब देना।",
-      "caption": "Haan. Unhone hi bola tha, Vidhi ko gulab dena.",
+      "line": "हाँ। उन्होंने ही बोला था, मेघा को गुलाब देना।",
+      "caption": "Haan. Unhone hi bola tha, Megha ko gulab dena.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
       "seconds": 3.9,
@@ -138,8 +138,8 @@
       "react": true
     },
     {
-      "line": "मम्मी को बोलना, विधि ने थैंक यू बोला।",
-      "caption": "Mummy ko bolna, Vidhi ne thank you bola.",
+      "line": "मम्मी को बोलना, मेघा ने थैंक यू बोला।",
+      "caption": "Mummy ko bolna, Megha ne thank you bola.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -210,5 +210,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Tumse bada teddy",
   "beats": [
     {
-      "line": "हैप्पी टेडी डे, विधि! तुमसे बड़ा, जैसे कहा था।",
-      "caption": "Happy Teddy Day, Vidhi! Tumse bada, jaise kaha tha.",
+      "line": "हैप्पी टेडी डे, अंजलि! तुमसे बड़ा, जैसे कहा था।",
+      "caption": "Happy Teddy Day, Anjali! Tumse bada, jaise kaha tha.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -34,8 +34,8 @@
       }
     },
     {
-      "line": "अभिषेक! ये तो सच में बड़ा है!",
-      "caption": "Abhishek! Ye toh sach mein bada hai!",
+      "line": "विवेक! ये तो सच में बड़ा है!",
+      "caption": "Vivek! Ye toh sach mein bada hai!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 2.9,
@@ -190,8 +190,8 @@
       "min_s": 3.0
     },
     {
-      "line": "इसका नाम अभिषेक जूनियर रखा है।",
-      "caption": "Iska naam Abhishek Junior rakha hai.",
+      "line": "इसका नाम विवेक जूनियर रखा है।",
+      "caption": "Iska naam Vivek Junior rakha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -219,5 +219,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

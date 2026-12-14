@@ -8,8 +8,8 @@
   "title": "Christmas ka asli gift",
   "beats": [
     {
-      "line": "अभिषेक, ये सारे गिफ़्ट्स हम कल बच्चों को देंगे।",
-      "caption": "Abhishek, ye saare gifts hum kal bachchon ko denge.",
+      "line": "मयंक, ये सारे गिफ़्ट्स हम कल बच्चों को देंगे।",
+      "caption": "Mayank, ye saare gifts hum kal bachchon ko denge.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -235,5 +235,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "X1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Phere kitne lambe",
   "beats": [
     {
-      "line": "विधि, फेरे कब ख़त्म होंगे?",
-      "caption": "Vidhi, phere kab khatam honge?",
+      "line": "तन्वी, फेरे कब ख़त्म होंगे?",
+      "caption": "Tanvi, phere kab khatam honge?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -197,5 +197,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

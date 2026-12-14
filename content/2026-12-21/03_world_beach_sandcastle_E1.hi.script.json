@@ -8,8 +8,8 @@
   "title": "Ret ka mahal",
   "beats": [
     {
-      "line": "अभिषेक, देखो, हमारा रेत का महल!",
-      "caption": "Abhishek, dekho, humara ret ka mahal!",
+      "line": "करण, देखो, हमारा रेत का महल!",
+      "caption": "Karan, dekho, humara ret ka mahal!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "B1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

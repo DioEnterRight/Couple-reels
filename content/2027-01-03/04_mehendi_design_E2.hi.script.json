@@ -8,8 +8,8 @@
   "title": "Kaunsa design?",
   "beats": [
     {
-      "line": "अभिषेक, ये डिज़ाइन अच्छा है या वो?",
-      "caption": "Abhishek, ye design accha hai ya wo?",
+      "line": "मानव, ये डिज़ाइन अच्छा है या वो?",
+      "caption": "Manav, ye design accha hai ya wo?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -216,5 +216,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

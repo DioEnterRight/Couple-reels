@@ -8,8 +8,8 @@
   "title": "Pongalo Pongal!",
   "beats": [
     {
-      "line": "विधि, पोंगल बन रहा है? ख़ुशबू यहाँ तक आ रही है।",
-      "caption": "Vidhi, Pongal ban raha hai? Khushboo yahan tak aa rahi hai.",
+      "line": "प्रिया, पोंगल बन रहा है? ख़ुशबू यहाँ तक आ रही है।",
+      "caption": "Priya, Pongal ban raha hai? Khushboo yahan tak aa rahi hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -207,5 +207,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

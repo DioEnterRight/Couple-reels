@@ -8,8 +8,8 @@
   "title": "Teddy ko propose?!",
   "beats": [
     {
-      "line": "अभिषेक, तुम टेडी को प्रपोज़ कर रहे हो?",
-      "caption": "Abhishek, tum teddy ko propose kar rahe ho?",
+      "line": "ईशान, तुम टेडी को प्रपोज़ कर रहे हो?",
+      "caption": "Ishaan, tum teddy ko propose kar rahe ho?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -213,5 +213,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

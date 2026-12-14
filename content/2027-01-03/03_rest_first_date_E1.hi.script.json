@@ -8,8 +8,8 @@
   "title": "Pehli date yaad hai?",
   "beats": [
     {
-      "line": "अभिषेक, हमारी पहली डेट याद है?",
-      "caption": "Abhishek, humari pehli date yaad hai?",
+      "line": "साहिल, हमारी पहली डेट याद है?",
+      "caption": "Sahil, humari pehli date yaad hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -185,5 +185,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

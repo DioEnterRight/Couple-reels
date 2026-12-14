@@ -8,8 +8,8 @@
   "title": "Drone camera",
   "beats": [
     {
-      "line": "विधि, ऊपर ड्रोन कब से हमें फ़ॉलो कर रहा है।",
-      "caption": "Vidhi, upar drone kab se humein follow kar raha hai.",
+      "line": "मुस्कान, ऊपर ड्रोन कब से हमें फ़ॉलो कर रहा है।",
+      "caption": "Muskan, upar drone kab se humein follow kar raha hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -97,8 +97,8 @@
       "react": true
     },
     {
-      "line": "ड्रोन खाना नहीं खाता, अभिषेक।",
-      "caption": "Drone khana nahi khata, Abhishek.",
+      "line": "ड्रोन खाना नहीं खाता, करण।",
+      "caption": "Drone khana nahi khata, Karan.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 3.1,
@@ -186,5 +186,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

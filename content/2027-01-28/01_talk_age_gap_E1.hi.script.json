@@ -8,8 +8,8 @@
   "title": "Kaun bada hai",
   "beats": [
     {
-      "line": "अभिषेक, मैं तुमसे तीन महीने बड़ी हूँ।",
-      "caption": "Abhishek, main tumse teen mahine badi hoon.",
+      "line": "कार्तिक, मैं तुमसे तीन महीने बड़ी हूँ।",
+      "caption": "Kartik, main tumse teen mahine badi hoon.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -186,5 +186,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

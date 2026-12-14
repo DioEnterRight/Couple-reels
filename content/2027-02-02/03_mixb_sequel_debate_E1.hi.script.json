@@ -8,8 +8,8 @@
   "title": "Part two achha tha?",
   "beats": [
     {
-      "line": "विधि, पार्ट टू पहले से अच्छा था?",
-      "caption": "Vidhi, part two pehle se achha tha?",
+      "line": "रिया, पार्ट टू पहले से अच्छा था?",
+      "caption": "Riya, part two pehle se achha tha?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -206,5 +206,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

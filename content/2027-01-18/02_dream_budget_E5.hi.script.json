@@ -8,8 +8,8 @@
   "title": "Shaadi ka budget",
   "beats": [
     {
-      "line": "विधि, हमारी शादी का बजट क्या है?",
-      "caption": "Vidhi, humari shaadi ka budget kya hai?",
+      "line": "निशा, हमारी शादी का बजट क्या है?",
+      "caption": "Nisha, humari shaadi ka budget kya hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Romantic scene",
   "beats": [
     {
-      "line": "विधि, तुम रो रही हो?",
-      "caption": "Vidhi, tum ro rahi ho?",
+      "line": "अंजलि, तुम रो रही हो?",
+      "caption": "Anjali, tum ro rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -190,5 +190,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

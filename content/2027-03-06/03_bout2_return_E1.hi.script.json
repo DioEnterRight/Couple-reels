@@ -8,8 +8,8 @@
   "title": "Return karna hai",
   "beats": [
     {
-      "line": "अभिषेक, ये वापस करना है।",
-      "caption": "Abhishek, ye wapas karna hai.",
+      "line": "वरुण, ये वापस करना है।",
+      "caption": "Varun, ye wapas karna hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

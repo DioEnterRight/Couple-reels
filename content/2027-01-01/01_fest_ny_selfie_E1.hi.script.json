@@ -8,8 +8,8 @@
   "title": "Naye saal ki pehli selfie",
   "beats": [
     {
-      "line": "अभिषेक, नए साल की पहली सेल्फ़ी। स्माइल!",
-      "caption": "Abhishek, naye saal ki pehli selfie. Smile!",
+      "line": "वरुण, नए साल की पहली सेल्फ़ी। स्माइल!",
+      "caption": "Varun, naye saal ki pehli selfie. Smile!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -120,8 +120,8 @@
       "react": true
     },
     {
-      "line": "परफेक्ट। असली अभिषेक।",
-      "caption": "Perfect. Asli Abhishek.",
+      "line": "परफेक्ट। असली वरुण।",
+      "caption": "Perfect. Asli Varun.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 2.9,
@@ -229,5 +229,15 @@
   },
   "look": "C2",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  },
   "music_mood": "party_night"
 }

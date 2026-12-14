@@ -8,8 +8,8 @@
   "title": "Halwai se dosti",
   "beats": [
     {
-      "line": "विधि, हलवाई भैया ने मुझे किचन में बुलाया।",
-      "caption": "Vidhi, halwai bhaiya ne mujhe kitchen mein bulaya.",
+      "line": "मेघा, हलवाई भैया ने मुझे किचन में बुलाया।",
+      "caption": "Megha, halwai bhaiya ne mujhe kitchen mein bulaya.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -173,5 +173,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

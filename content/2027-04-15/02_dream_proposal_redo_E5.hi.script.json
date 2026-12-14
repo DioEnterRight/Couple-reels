@@ -8,8 +8,8 @@
   "title": "Proposal dobara",
   "beats": [
     {
-      "line": "विधि, शादी से पहले मैं तुम्हें दोबारा प्रपोज़ करूँगा।",
-      "caption": "Vidhi, shaadi se pehle main tumhe dobara propose karunga.",
+      "line": "अंजलि, शादी से पहले मैं तुम्हें दोबारा प्रपोज़ करूँगा।",
+      "caption": "Anjali, shaadi se pehle main tumhe dobara propose karunga.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -167,5 +167,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

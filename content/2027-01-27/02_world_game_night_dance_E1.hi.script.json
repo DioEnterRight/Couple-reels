@@ -8,8 +8,8 @@
   "title": "Jeet ka dance",
   "beats": [
     {
-      "line": "विधि, मैंने एक गेम जीता! जीत का डांस बनता है!",
-      "caption": "Vidhi, maine ek game jeeta! Jeet ka dance banta hai!",
+      "line": "सिमरन, मैंने एक गेम जीता! जीत का डांस बनता है!",
+      "caption": "Simran, maine ek game jeeta! Jeet ka dance banta hai!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "N1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Simran",
+      "सिमरन"
+    ]
+  }
 }

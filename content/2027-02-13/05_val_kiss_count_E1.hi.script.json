@@ -8,8 +8,8 @@
   "title": "Kitne kiss mile?",
   "beats": [
     {
-      "line": "अभिषेक, तुमने इस साल मुझे तीन सौ पचास किस इमोजी भेजे।",
-      "caption": "Abhishek, tumne is saal mujhe teen sau pachaas kiss emoji bheje.",
+      "line": "समीर, तुमने इस साल मुझे तीन सौ पचास किस इमोजी भेजे।",
+      "caption": "Sameer, tumne is saal mujhe teen sau pachaas kiss emoji bheje.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -252,5 +252,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

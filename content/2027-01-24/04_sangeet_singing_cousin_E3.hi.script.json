@@ -8,8 +8,8 @@
   "title": "Gaane wala cousin",
   "beats": [
     {
-      "line": "अभिषेक, वो कज़िन बहुत सुर में गा रहा है।",
-      "caption": "Abhishek, wo cousin bahut sur mein ga raha hai.",
+      "line": "मयंक, वो कज़िन बहुत सुर में गा रहा है।",
+      "caption": "Mayank, wo cousin bahut sur mein ga raha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -208,5 +208,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Simran",
+      "सिमरन"
+    ]
+  }
 }

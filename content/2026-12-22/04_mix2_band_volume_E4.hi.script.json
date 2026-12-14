@@ -8,8 +8,8 @@
   "title": "Band wala bhaiya",
   "beats": [
     {
-      "line": "अभिषेक, बंद वाले भैया तुम्हें ही देख के ट्रम्पेट बजा रहे हैं।",
-      "caption": "Abhishek, band wale bhaiya tumhe hi dekh ke trumpet baja rahe hain.",
+      "line": "आकाश, बंद वाले भैया तुम्हें ही देख के ट्रम्पेट बजा रहे हैं।",
+      "caption": "Akash, band wale bhaiya tumhe hi dekh ke trumpet baja rahe hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.5,
@@ -211,5 +211,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

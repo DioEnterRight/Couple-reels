@@ -8,8 +8,8 @@
   "title": "Light chali gayi",
   "beats": [
     {
-      "line": "अभिषेक, लाइट चली गई!",
-      "caption": "Abhishek, light chali gayi!",
+      "line": "आयुष, लाइट चली गई!",
+      "caption": "Ayush, light chali gayi!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -219,5 +219,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  }
 }

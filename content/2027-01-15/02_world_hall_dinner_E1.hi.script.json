@@ -8,8 +8,8 @@
   "title": "Kya khaogi",
   "beats": [
     {
-      "line": "विधि, डिनर ऑर्डर करते हैं। क्या खाओगी?",
-      "caption": "Vidhi, dinner order karte hain. Kya khaogi?",
+      "line": "श्रुति, डिनर ऑर्डर करते हैं। क्या खाओगी?",
+      "caption": "Shruti, dinner order karte hain. Kya khaogi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

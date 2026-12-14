@@ -8,8 +8,8 @@
   "title": "Aadha mera",
   "beats": [
     {
-      "line": "हैप्पी चॉकलेट डे, अभिषेक!",
-      "caption": "Happy Chocolate Day, Abhishek!",
+      "line": "हैप्पी चॉकलेट डे, देव!",
+      "caption": "Happy Chocolate Day, Dev!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -208,5 +208,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

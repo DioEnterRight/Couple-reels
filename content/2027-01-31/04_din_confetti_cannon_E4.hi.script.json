@@ -8,8 +8,8 @@
   "title": "Confetti ka dhamaka",
   "beats": [
     {
-      "line": "विधि, वरमाला पे कॉन्फ़ेटी कैनन चला और सब मेरे ऊपर गिरा।",
-      "caption": "Vidhi, varmala pe confetti cannon chala aur sab mere upar gira.",
+      "line": "अंजलि, वरमाला पे कॉन्फ़ेटी कैनन चला और सब मेरे ऊपर गिरा।",
+      "caption": "Anjali, varmala pe confetti cannon chala aur sab mere upar gira.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.5,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

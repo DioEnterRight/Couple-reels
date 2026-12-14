@@ -8,8 +8,8 @@
   "title": "Musical chairs",
   "beats": [
     {
-      "line": "विधि, म्यूज़िकल चेयर्स में बस हम दो बचे हैं!",
-      "caption": "Vidhi, musical chairs mein bas hum do bache hain!",
+      "line": "आरोही, म्यूज़िकल चेयर्स में बस हम दो बचे हैं!",
+      "caption": "Aarohi, musical chairs mein bas hum do bache hain!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

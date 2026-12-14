@@ -8,8 +8,8 @@
   "title": "Teddy se jealous",
   "beats": [
     {
-      "line": "विधि, आज तुमने टेडी को तीन बार हग किया। मुझे एक बार भी नहीं।",
-      "caption": "Vidhi, aaj tumne teddy ko teen baar hug kiya. Mujhe ek baar bhi nahi.",
+      "line": "पल्लवी, आज तुमने टेडी को तीन बार हग किया। मुझे एक बार भी नहीं।",
+      "caption": "Pallavi, aaj tumne teddy ko teen baar hug kiya. Mujhe ek baar bhi nahi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.6,
@@ -228,5 +228,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

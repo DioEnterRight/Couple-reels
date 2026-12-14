@@ -8,8 +8,8 @@
   "title": "Photo point",
   "beats": [
     {
-      "line": "विधि, उस चट्टान पे खड़ी हो जाओ। परफेक्ट फ़ोटो!",
-      "caption": "Vidhi, us chattan pe khadi ho jao. Perfect photo!",
+      "line": "अनन्या, उस चट्टान पे खड़ी हो जाओ। परफेक्ट फ़ोटो!",
+      "caption": "Ananya, us chattan pe khadi ho jao. Perfect photo!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "W1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

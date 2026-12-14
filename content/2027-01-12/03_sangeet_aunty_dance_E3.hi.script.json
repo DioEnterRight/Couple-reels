@@ -8,8 +8,8 @@
   "title": "Aunty ka dance",
   "beats": [
     {
-      "line": "अभिषेक, वो आंटी क्या डांस कर रही हैं!",
-      "caption": "Abhishek, wo aunty kya dance kar rahi hain!",
+      "line": "आयुष, वो आंटी क्या डांस कर रही हैं!",
+      "caption": "Ayush, wo aunty kya dance kar rahi hain!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

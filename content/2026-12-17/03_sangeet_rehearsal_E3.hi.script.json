@@ -8,8 +8,8 @@
   "title": "Rehearsal ka drama",
   "beats": [
     {
-      "line": "विधि, रिहर्सल में सब लेट क्यों हैं?",
-      "caption": "Vidhi, rehearsal mein sab late kyun hain?",
+      "line": "काव्या, रिहर्सल में सब लेट क्यों हैं?",
+      "caption": "Kavya, rehearsal mein sab late kyun hain?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -181,5 +181,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Meetha paan",
   "beats": [
     {
-      "line": "विधि, पान काउंटर देखो! मीठा पान।",
-      "caption": "Vidhi, paan counter dekho! Meetha paan.",
+      "line": "कृति, पान काउंटर देखो! मीठा पान।",
+      "caption": "Kriti, paan counter dekho! Meetha paan.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

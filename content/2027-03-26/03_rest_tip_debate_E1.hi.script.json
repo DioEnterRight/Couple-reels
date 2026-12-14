@@ -8,8 +8,8 @@
   "title": "Kitni tip?",
   "beats": [
     {
-      "line": "विधि, वेटर को कितनी टिप दें?",
-      "caption": "Vidhi, waiter ko kitni tip dein?",
+      "line": "दिया, वेटर को कितनी टिप दें?",
+      "caption": "Diya, waiter ko kitni tip dein?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Pehle wala hi theek",
   "beats": [
     {
-      "line": "अभिषेक, चलो, पहले वाली दुकान वापस चलते हैं।",
-      "caption": "Abhishek, chalo, pehle wali dukaan wapas chalte hain.",
+      "line": "रोहन, चलो, पहले वाली दुकान वापस चलते हैं।",
+      "caption": "Rohan, chalo, pehle wali dukaan wapas chalte hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Band baaja",
   "beats": [
     {
-      "line": "अभिषेक, बंद वाले तुम्हें बुला रहे हैं।",
-      "caption": "Abhishek, band wale tumhe bula rahe hain.",
+      "line": "मयंक, बंद वाले तुम्हें बुला रहे हैं।",
+      "caption": "Mayank, band wale tumhe bula rahe hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

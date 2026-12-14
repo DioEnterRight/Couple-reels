@@ -8,8 +8,8 @@
   "title": "Hawa wala dil",
   "beats": [
     {
-      "line": "हैप्पी वैलेंटाइन्स डे, विधि!",
-      "caption": "Happy Valentine's Day, Vidhi!",
+      "line": "हैप्पी वैलेंटाइन्स डे, काव्या!",
+      "caption": "Happy Valentine's Day, Kavya!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -245,5 +245,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  }
 }

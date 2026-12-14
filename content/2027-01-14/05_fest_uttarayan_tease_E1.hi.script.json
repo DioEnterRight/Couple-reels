@@ -8,8 +8,8 @@
   "title": "Kal Vasi Uttarayan",
   "beats": [
     {
-      "line": "अभिषेक, शाम हो गई। पर कल वासी उत्तरायण है!",
-      "caption": "Abhishek, shaam ho gayi. Par kal Vasi Uttarayan hai!",
+      "line": "समीर, शाम हो गई। पर कल वासी उत्तरायण है!",
+      "caption": "Sameer, shaam ho gayi. Par kal Vasi Uttarayan hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -189,5 +189,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

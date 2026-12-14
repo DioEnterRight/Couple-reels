@@ -8,8 +8,8 @@
   "title": "Raat teen baje ka voice note",
   "beats": [
     {
-      "line": "अभिषेक, तुम्हारा पहला प्रपोज़ याद है?",
-      "caption": "Abhishek, tumhara pehla propose yaad hai?",
+      "line": "अर्जुन, तुम्हारा पहला प्रपोज़ याद है?",
+      "caption": "Arjun, tumhara pehla propose yaad hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -253,5 +253,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

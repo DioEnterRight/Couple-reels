@@ -8,8 +8,8 @@
   "title": "Speaker ke paas",
   "beats": [
     {
-      "line": "विधि, क्या बोला? कुछ सुनाई नहीं दे रहा!",
-      "caption": "Vidhi, kya bola? Kuch sunai nahi de raha!",
+      "line": "अनन्या, क्या बोला? कुछ सुनाई नहीं दे रहा!",
+      "caption": "Ananya, kya bola? Kuch sunai nahi de raha!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

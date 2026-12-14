@@ -8,8 +8,8 @@
   "title": "Diet pe date",
   "beats": [
     {
-      "line": "विधि, तुम डाइट पे हो ना?",
-      "caption": "Vidhi, tum diet pe ho na?",
+      "line": "मेघा, तुम डाइट पे हो ना?",
+      "caption": "Megha, tum diet pe ho na?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -203,5 +203,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C5",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

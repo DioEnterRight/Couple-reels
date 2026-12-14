@@ -8,8 +8,8 @@
   "title": "Party ya kambal?",
   "beats": [
     {
-      "line": "विधि, आज रात पार्टी चलें?",
-      "caption": "Vidhi, aaj raat party chalein?",
+      "line": "प्रिया, आज रात पार्टी चलें?",
+      "caption": "Priya, aaj raat party chalein?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -223,5 +223,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

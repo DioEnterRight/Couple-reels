@@ -8,8 +8,8 @@
   "title": "Commentary",
   "beats": [
     {
-      "line": "अभिषेक, आज तुम कमेंट्री करोगे?",
-      "caption": "Abhishek, aaj tum commentary karoge?",
+      "line": "कार्तिक, आज तुम कमेंट्री करोगे?",
+      "caption": "Kartik, aaj tum commentary karoge?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -22,7 +22,7 @@
         "abhishek": "idle"
       },
       "card": "hook",
-      "card_text": "Commentator Abhishek",
+      "card_text": "Commentator Kartik",
       "set": "palace_lawn",
       "move": "crash_zoom",
       "fx": [
@@ -139,8 +139,8 @@
       "min_s": 3.0
     },
     {
-      "line": "और विधि ने स्माइल मारी। छक्का!",
-      "caption": "Aur Vidhi ne smile maari. Chhakka!",
+      "line": "और ख़ुशी ने स्माइल मारी। छक्का!",
+      "caption": "Aur Khushi ne smile maari. Chhakka!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -167,5 +167,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

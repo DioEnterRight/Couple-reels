@@ -8,8 +8,8 @@
   "title": "Bada bucket",
   "beats": [
     {
-      "line": "अभिषेक, ये पॉपकॉर्न का बकेट है या बाल्टी?",
-      "caption": "Abhishek, ye popcorn ka bucket hai ya balti?",
+      "line": "नील, ये पॉपकॉर्न का बकेट है या बाल्टी?",
+      "caption": "Neel, ye popcorn ka bucket hai ya balti?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -212,5 +212,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C5",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

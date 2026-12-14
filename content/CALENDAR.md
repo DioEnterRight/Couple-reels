@@ -100,7 +100,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2026-12-18 | 3 | bfgf:world_hall_guests | Mehmaan aa rahe hain | Mehmaan aa rahe hain |
 | 2026-12-18 | 4 | bfgf:game_musical_chairs | Musical chairs | Final round |
 | 2026-12-19 | 1 | shaadi:mehendi_battery | Phone ki battery | Battery zero, shaadi full |
-| 2026-12-19 | 2 | bfgf:world_cricket_coach | Coach Vidhi | Coach Vidhi |
+| 2026-12-19 | 2 | bfgf:world_cricket_coach | Coach Komal | Coach Komal |
 | 2026-12-19 | 3 | bfgf:rest_love_language | Pyaar ki bhasha | Love language |
 | 2026-12-19 | 4 | shaadi:sangeet_corridor_secret | Corridor wali gossip | Corridor mein kya chal raha? |
 | 2026-12-20 | 1 | bfgf:world_football_fan_club | Fan number one | Fan number one |
@@ -110,14 +110,14 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2026-12-21 | 1 | bfgf:bout2_salesman | Bhaiya ki tareef | Salesman ki tareef |
 | 2026-12-21 | 2 | dream:dream_entry_song | Entry ka gaana | Dulhan ki entry song |
 | 2026-12-21 | 3 | bfgf:world_beach_sandcastle | Ret ka mahal | Ret ka mahal |
-| 2026-12-21 | 4 | bfgf:game2_sixer | Chhakka | Abhishek ka chhakka |
+| 2026-12-21 | 4 | bfgf:game2_sixer | Chhakka | Sahil ka chhakka |
 | 2026-12-22 | 1 | shaadi:mix_kids_question | Bachche ka sawaal | Bacche ka sawaal |
 | 2026-12-22 | 2 | bfgf:world_cruise_mocktail | Gulaabi mocktail | Mocktail wali line |
 | 2026-12-22 | 3 | bfgf:talk_ghosting | Seen pe chhoda | Seen zone |
 | 2026-12-22 | 4 | shaadi:mix2_band_volume | Band wala bhaiya | Trumpet attack |
 | 2026-12-23 | 1 | bfgf:world_bus_or_auto | Bus ya auto | Bus ya auto? |
 | 2026-12-23 | 2 | bfgf:mixb_gift_wrap_shop | Gift wrap | Gift wrap |
-| 2026-12-23 | 3 | shaadi:mix3_video_editor | Shaadi ka video | Video mein Abhishek |
+| 2026-12-23 | 3 | shaadi:mix3_video_editor | Shaadi ka video | Video mein Arjun |
 | 2026-12-23 | 4 | bfgf:world_road_playlist | Humara gaana | Road trip playlist |
 | 2026-12-24 | 1 | festival:fest_xmas_eve_tree | Star kaun lagayega? | Star kaun lagayega? |
 | 2026-12-24 | 2 | bfgf:rest_spicy | Teekha challenge | Teekha challenge |
@@ -167,7 +167,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-01-04 | 2 | bfgf:cin_crying | Romantic scene | Movie pe aansu |
 | 2027-01-04 | 3 | shaadi:sangeet_antakshari | Antakshari war | Antakshari war |
 | 2027-01-04 | 4 | bfgf:world_beach_ball | Beach ball match | Beach ball match |
-| 2027-01-05 | 1 | bfgf:bout_his_kurta | Abhishek ka kurta | Abhishek ki shopping |
+| 2027-01-05 | 1 | bfgf:bout_his_kurta | Rohan ka kurta | Rohan ki shopping |
 | 2027-01-05 | 2 | shaadi:din_garmi | Dhoop aur sherwani | Dhoop vs sherwani |
 | 2027-01-05 | 3 | bfgf:world_cruise_sea | Samundar ke beech | Samundar ke beech |
 | 2027-01-05 | 4 | bfgf:game_lemon_spoon | Nimbu chammach race | Nimbu chammach race |
@@ -214,7 +214,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-01-15 | 4 | bfgf:game_three_leg | Teen taang race | Teen taang race |
 | 2027-01-16 | 1 | shaadi:mehendi_drone | Drone camera | Drone follow kar raha hai |
 | 2027-01-16 | 2 | bfgf:world_cricket_last_over | Aakhri over | Last over thriller |
-| 2027-01-16 | 3 | bfgf:rest_jealous | Jealousy | Jealous Abhishek |
+| 2027-01-16 | 3 | bfgf:rest_jealous | Jealousy | Jealous Manav |
 | 2027-01-16 | 4 | shaadi:sangeet_mehendi_left | Mehendi baaki hai | Mehendi abhi bhi |
 | 2027-01-17 | 1 | bfgf:world_football_jersey | Number saat | Lucky number |
 | 2027-01-17 | 2 | bfgf:cin2_recliner | Recliner seat | Recliner luxury |
@@ -233,7 +233,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-01-20 | 3 | shaadi:mix3_groom_friends_dance | Dulhe ke dost | Dulhe ka squad |
 | 2027-01-20 | 4 | bfgf:world_road_keys | Chaabi kahan hai | Chaabi gum |
 | 2027-01-21 | 1 | festival:fest_bday_creator_wish | Happy Birthday Jinesh! | Aaj kiska birthday? |
-| 2027-01-21 | 2 | bfgf:rest_waiter_name | Waiter ka naam | Waiter aur Abhishek |
+| 2027-01-21 | 2 | bfgf:rest_waiter_name | Waiter ka naam | Waiter aur Rishabh |
 | 2027-01-21 | 3 | festival:fest_bday_creator_party | Jinesh ke liye party | Jinesh ki party! |
 | 2027-01-21 | 4 | shaadi:mehendi_aunty_scan | Aunty ka scanner | Aunty scanner on |
 | 2027-01-22 | 1 | bfgf:world_trek_photo_point | Photo point | Photo point |
@@ -265,7 +265,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-01-28 | 3 | bfgf:mixb_try_bangles | Choodiyan pehnao | Choodi pehnao |
 | 2027-01-28 | 4 | shaadi:mix3_mehendi_wash | Mehendi dhona | Mehendi kab dhoyein? |
 | 2027-01-29 | 1 | bfgf:rest_anniversary | Anniversary bhool gaye? | Aaj kya din hai? |
-| 2027-01-29 | 2 | shaadi:mehendi_dhol | Dhol wale bhaiya | Dhol baja, Vidhi gayi |
+| 2027-01-29 | 2 | shaadi:mehendi_dhol | Dhol wale bhaiya | Dhol baja, Komal gayi |
 | 2027-01-29 | 3 | bfgf:cin_3d_glasses | Teen D chashma | Teen D look |
 | 2027-01-29 | 4 | shaadi:sangeet_light_off | Light chali gayi | Light chali gayi! |
 | 2027-01-30 | 1 | bfgf:bout_budget | Budget kitna hai? | Budget ka sach |
@@ -276,10 +276,10 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-01-31 | 2 | shaadi:sangeet_mocktail | Mocktail ka naam | Love Potion mocktail |
 | 2027-01-31 | 3 | bfgf:cin2_crowd_kids | Bacche aage | Bacche ka shadow |
 | 2027-01-31 | 4 | shaadi:din_confetti_cannon | Confetti ka dhamaka | Confetti attack |
-| 2027-02-01 | 1 | bfgf:bout2_try_on_him | Abhishek ka trial | Abhishek ki fashion show |
+| 2027-02-01 | 1 | bfgf:bout2_try_on_him | Tushar ka trial | Tushar ki fashion show |
 | 2027-02-01 | 2 | dream:dream_first_dance | Pehla dance | First dance plan |
-| 2027-02-01 | 3 | bfgf:game2_cricket_commentary | Commentary | Commentator Abhishek |
-| 2027-02-01 | 4 | shaadi:mix_dance_shy | Main nahi naachungi | Vidhi shy kyun? |
+| 2027-02-01 | 3 | bfgf:game2_cricket_commentary | Commentary | Commentator Kartik |
+| 2027-02-01 | 4 | shaadi:mix_dance_shy | Main nahi naachungi | Ritika shy kyun? |
 | 2027-02-02 | 1 | bfgf:talk_social_media | Post kab karoge? | Soft launch |
 | 2027-02-02 | 2 | shaadi:mix2_food_coma | Khana kha ke neend | Food coma |
 | 2027-02-02 | 3 | bfgf:mixb_sequel_debate | Part two achha tha? | Sequel debate |
@@ -313,7 +313,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-02-08 | 4 | valentine:val_propose_voicenote | Raat teen baje ka voice note | Pehla propose... |
 | 2027-02-08 | 5 | valentine:val_propose_ring_size | Ring ka size | Haath kyun chahiye? |
 | 2027-02-08 | 6 | valentine:val_propose_rooftop | Will you be my Valentine? | Rooftop surprise! |
-| 2027-02-08 | 7 | valentine:val_propose_tease | Kal Vidhi ki baari | Kal: Chocolate Day |
+| 2027-02-08 | 7 | valentine:val_propose_tease | Kal Priya ki baari | Kal: Chocolate Day |
 | 2027-02-09 | 1 | festival:fest_ramzan_mubarak | Ramzan Mubarak | Ramzan Mubarak |
 | 2027-02-09 | 2 | valentine:val_choco_morning | Aadha mera | Happy Chocolate Day! |
 | 2027-02-09 | 3 | valentine:val_choco_choosing | Aadha ghanta, ek chocolate | Aadha ghanta, ek chocolate |
@@ -337,7 +337,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-02-11 | 7 | valentine:val_promise_tease | Jab tak main na chhodun | Kal: Hug Day |
 | 2027-02-12 | 1 | valentine:val_hug_morning | Lambi wali jhappi | Happy Hug Day! |
 | 2027-02-12 | 2 | valentine:val_hug_kinds | Teen tarah ke hug | Teen tarah ke hug |
-| 2027-02-12 | 3 | valentine:val_hug_coupon | Hug coupon | Naraz Vidhi |
+| 2027-02-12 | 3 | valentine:val_hug_coupon | Hug coupon | Naraz Muskan |
 | 2027-02-12 | 4 | valentine:val_hug_emoji | Emoji wala hug | Emoji wala hug? |
 | 2027-02-12 | 5 | valentine:val_hug_teddy_middle | Hug ke beech mein teddy | Hug mein teddy?! |
 | 2027-02-12 | 6 | valentine:val_hug_badday | Bura din, ek jhappi | Bura din? |
@@ -356,7 +356,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-02-14 | 5 | valentine:val_vday_letters | Ek saal ka surprise | Ek saal ka surprise |
 | 2027-02-14 | 6 | valentine:val_vday_dance | Rooftop dance | Rooftop dance |
 | 2027-02-14 | 7 | valentine:val_vday_score | Valentine week ka score | Valentine week ka score |
-| 2027-02-15 | 1 | bfgf:talk_cooking_fail | Pehla khana banaya | Vidhi ka pasta |
+| 2027-02-15 | 1 | bfgf:talk_cooking_fail | Pehla khana banaya | Kriti ka pasta |
 | 2027-02-15 | 2 | shaadi:mix2_aunty_dance_floor | Aunty ki entry | Aunty squad |
 | 2027-02-15 | 3 | bfgf:mixb_food_delivery | Ghar pe date | Ghar pe date |
 | 2027-02-15 | 4 | shaadi:mix3_sangeet_costume | Costume change | Costume change |
@@ -375,7 +375,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-02-19 | 1 | bfgf:bout2_gift_for_him | Uske liye gift | Gift kiska? |
 | 2027-02-19 | 2 | dream:dream_card | Shaadi ka card | Card pe kya likhein? |
 | 2027-02-19 | 3 | bfgf:game2_tug_of_war2 | Rassa kashi round two | Round two |
-| 2027-02-19 | 4 | shaadi:mix_food_critic | Khane ka review | Food critic Abhishek |
+| 2027-02-19 | 4 | shaadi:mix_food_critic | Khane ka review | Food critic Sahil |
 | 2027-02-20 | 1 | bfgf:talk_long_distance | Door ho gaye toh | Long distance? |
 | 2027-02-20 | 2 | shaadi:mix2_gift_card | Lifafe pe kya likhein | Lifafe ki line |
 | 2027-02-20 | 3 | bfgf:mixb_boutique_ghost | Trial room ki awaaz | Trial room ka raaz |
@@ -383,11 +383,11 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-02-21 | 1 | bfgf:rest_sharing | Share karna padega | Share karna padega |
 | 2027-02-21 | 2 | shaadi:mehendi_selfie | Dulhan ke saath selfie | Selfie mission |
 | 2027-02-21 | 3 | bfgf:cin_romance_awkward | Awkward scene | Awkward scene |
-| 2027-02-21 | 4 | shaadi:sangeet_dj_wars | DJ se ladai | DJ vs Abhishek |
+| 2027-02-21 | 4 | shaadi:sangeet_dj_wars | DJ se ladai | DJ vs Varun |
 | 2027-02-22 | 1 | bfgf:bout_mannequin | Mannequin wala look | Mannequin wala look |
 | 2027-02-22 | 2 | shaadi:din_jijaji | Jijaji ka ego | Jijaji naraz kyun? |
 | 2027-02-22 | 3 | bfgf:game_carrom | Carrom | Queen kiski? |
-| 2027-02-22 | 4 | shaadi:mehendi_photo_bomb | Photo bomb king | Har photo mein Abhishek |
+| 2027-02-22 | 4 | shaadi:mehendi_photo_bomb | Photo bomb king | Har photo mein Tushar |
 | 2027-02-23 | 1 | bfgf:rest_plans_weekend | Weekend plan | Weekend plan |
 | 2027-02-23 | 2 | shaadi:sangeet_bua_judge | Bua ka judgement | Bua ka verdict |
 | 2027-02-23 | 3 | bfgf:cin2_dubbed | Dubbed movie | Dubbed movie |
@@ -407,7 +407,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-02-27 | 1 | bfgf:bout_shopkeeper | Bhaiya se bargain | Bargain queen |
 | 2027-02-27 | 2 | shaadi:din_bride_entry | Dulhan ki entry | Dulhan ki entry |
 | 2027-02-27 | 3 | bfgf:game_dance_off | Dance off | Dance off |
-| 2027-02-27 | 4 | shaadi:mehendi_ghoonghat | Bachchon ka khel | Chachu Abhishek |
+| 2027-02-27 | 4 | shaadi:mehendi_ghoonghat | Bachchon ka khel | Chachu Pranav |
 | 2027-02-28 | 1 | bfgf:rest_cooking_test | Khana kaun banayega | Kitchen ka boss |
 | 2027-02-28 | 2 | shaadi:sangeet_wrong_name | Galat naam | Galat naam! |
 | 2027-02-28 | 3 | bfgf:cin2_wrong_hall | Galat hall | Galat hall! |
@@ -423,7 +423,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-03-03 | 1 | bfgf:rest_birthday_song | Birthday surprise | Birthday surprise |
 | 2027-03-03 | 2 | shaadi:mehendi_kurta_match | Kurta match | Match nahi hua |
 | 2027-03-03 | 3 | bfgf:cin_couple_seat | Couple seat | Couple seat |
-| 2027-03-03 | 4 | shaadi:sangeet_heels | Heels ka dard | Heels vs Vidhi |
+| 2027-03-03 | 4 | shaadi:sangeet_heels | Heels ka dard | Heels vs Muskan |
 | 2027-03-04 | 1 | bfgf:bout_matching_outfit | Matching kapde | Couple matching |
 | 2027-03-04 | 2 | shaadi:din_rasmalai | Rasmalai ka chakkar | Paanch rasmalai? |
 | 2027-03-04 | 3 | bfgf:game_arm_wrestle | Panja ladana | Panja ladao |
@@ -442,7 +442,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-03-07 | 4 | shaadi:mix2_photo_booth_frame | Frame wali photo | Frame chhota hai |
 | 2027-03-08 | 1 | festival:fest_womens_day | Sirf aaj nahi | Happy Women's Day! |
 | 2027-03-08 | 2 | bfgf:mixb_shoe_bite | Naye joote | Joote kaat rahe hain |
-| 2027-03-08 | 3 | festival:fest_womens_day_kitchen | Aaj khana main banaunga | Abhishek ki kitchen |
+| 2027-03-08 | 3 | festival:fest_womens_day_kitchen | Aaj khana main banaunga | Mayank ki kitchen |
 | 2027-03-08 | 4 | shaadi:mix3_sangeet_songs | Ladies sangeet ke geet | Purane geet |
 | 2027-03-09 | 1 | bfgf:rest_ex_spotted | Ex dikh gaya | Ex alert! |
 | 2027-03-09 | 2 | shaadi:mehendi_gift_lifafa | Shagun ka lifafa | Shagun kitna? |
@@ -481,7 +481,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-03-17 | 3 | bfgf:cin2_screen_couple | Screen pe humara trailer | Ye toh hum hain |
 | 2027-03-17 | 4 | shaadi:din_dulha_kiss | Maathe pe | Saas ka pyaar |
 | 2027-03-18 | 1 | bfgf:bout2_try_hat | Hat try | Hat wala hero |
-| 2027-03-18 | 2 | dream:dream_food_menu | Shaadi ka menu | Menu Abhishek ka |
+| 2027-03-18 | 2 | dream:dream_food_menu | Shaadi ka menu | Menu Akash ka |
 | 2027-03-18 | 3 | bfgf:game2_balance_book | Sar pe kitaab | Balance game |
 | 2027-03-18 | 4 | shaadi:mix_mandap_ac | Mandap ka cooler | Mandap ka cooler |
 | 2027-03-19 | 1 | bfgf:talk_promise_gym | Gym ka vaada | Gym promise |
@@ -523,7 +523,7 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-03-27 | 4 | shaadi:din_lunch_time | Lunch kab? | Lunch kab milega? |
 | 2027-03-28 | 1 | festival:fest_easter | Anda dhoondho! | Happy Easter! |
 | 2027-03-28 | 2 | bfgf:game_rock_paper | Pathar kagaz kainchi | Last rasgulla |
-| 2027-03-28 | 3 | shaadi:mehendi_poem | Mehendi pe shayari | Abhishek ki shayari |
+| 2027-03-28 | 3 | shaadi:mehendi_poem | Mehendi pe shayari | Dev ki shayari |
 | 2027-03-28 | 4 | bfgf:rest_dont_tell | Kisi ko mat batana | Secret |
 | 2027-03-29 | 1 | shaadi:sangeet_tired_feet | Pair thak gaye | Pair ne strike kar di |
 | 2027-03-29 | 2 | bfgf:cin2_intermission_selfie | Interval selfie | Interval selfie |
@@ -533,20 +533,20 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-03-30 | 2 | bfgf:game2_selfie_contest | Selfie contest | Selfie contest |
 | 2027-03-30 | 3 | shaadi:mix_mother_compare | Mummy ki tulna | Mummy ka test |
 | 2027-03-30 | 4 | bfgf:talk_movie_night_home | Ghar pe movie | Ghar pe movie night |
-| 2027-03-31 | 1 | shaadi:mix2_cousin_wedding_plan | Cousin ka planning | Anchor Abhishek |
+| 2027-03-31 | 1 | shaadi:mix2_cousin_wedding_plan | Cousin ka planning | Anchor Akash |
 | 2027-03-31 | 2 | bfgf:mixb_tip_jar | Gaane wala restaurant | Live singer |
 | 2027-03-31 | 3 | shaadi:mix3_shoe_squeeze | Joote kaat rahe | Joote ka dard |
 | 2027-03-31 | 4 | bfgf:rest_rain_date | Baarish mein date | Baarish aur chai |
 | 2027-04-01 | 1 | shaadi:mehendi_lehenga_heavy | Lehenga kitna bhaari? | Lehenga ka weight |
 | 2027-04-01 | 2 | bfgf:cin_heroine_compare | Heroine jaisi | Heroine se compare |
 | 2027-04-01 | 3 | shaadi:sangeet_maasi_rishta | Maasi ka rishta | Maasi ka rishta |
-| 2027-04-01 | 4 | bfgf:bout_jewellery | Jhumke ki pasand | Abhishek ki pasand |
+| 2027-04-01 | 4 | bfgf:bout_jewellery | Jhumke ki pasand | Chirag ki pasand |
 | 2027-04-02 | 1 | shaadi:din_pandit_selfie | Panditji ki selfie | Panditji ke saath selfie |
 | 2027-04-02 | 2 | bfgf:game_trophy | Trophy kiski? | Trophy humari! |
 | 2027-04-02 | 3 | shaadi:mehendi_dulhan_sister | Saali ka sawaal | Saali ka sawaal |
 | 2027-04-02 | 4 | bfgf:rest_bucket_list | Saath ki list | Couple bucket list |
 | 2027-04-03 | 1 | shaadi:sangeet_bride_pov | Dulhan ka nazariya | Dulhan tensed kyun? |
-| 2027-04-03 | 2 | bfgf:cin2_crying_together | Dono ro rahe hain | Abhishek ro raha hai? |
+| 2027-04-03 | 2 | bfgf:cin2_crying_together | Dono ro rahe hain | Karan ro raha hai? |
 | 2027-04-03 | 3 | shaadi:din_gift_heavy | Bhaari gift | Ye gift hai ya gym? |
 | 2027-04-03 | 4 | bfgf:bout2_tailor | Darzi ke paas | Darzi aur gudgudi |
 | 2027-04-04 | 1 | dream:dream_kanyadaan_papa | Papa ki yaad | Papa ka dil |
@@ -557,9 +557,9 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-04-05 | 2 | bfgf:mixb_birthday_cinema | Birthday screening | Screen pe naam |
 | 2027-04-05 | 3 | shaadi:mix3_dance_request_dj | Ek aur gaana | Ek aur gaana! |
 | 2027-04-05 | 4 | bfgf:rest_cheese_pull | Cheese pull video | Cheese pull |
-| 2027-04-06 | 1 | shaadi:mehendi_cone | Mehendi ka cone | Mehendi artist Abhishek |
+| 2027-04-06 | 1 | shaadi:mehendi_cone | Mehendi ka cone | Mehendi artist Sameer |
 | 2027-04-06 | 2 | bfgf:cin_ac_cold | AC bahut thanda | AC ki thand |
-| 2027-04-06 | 3 | shaadi:sangeet_kids_dance | Bacchon ka dance | Bacche vs Abhishek |
+| 2027-04-06 | 3 | shaadi:sangeet_kids_dance | Bacchon ka dance | Bacche vs Tushar |
 | 2027-04-06 | 4 | bfgf:bout_birthday_gift | Gift kya loon? | Birthday gift |
 | 2027-04-07 | 1 | festival:fest_gudi_padwa | Doosra naya saal! | Phir se naya saal! |
 | 2027-04-07 | 2 | shaadi:din_jewellery_talk | Aunties ki baatein | Aunty ka hisaab |
@@ -568,8 +568,8 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-04-08 | 1 | shaadi:mehendi_kids_sweets | Mithai chor | Mithai chor gang |
 | 2027-04-08 | 2 | bfgf:rest_mind_reading | Main jaanta hoon | Mind reading |
 | 2027-04-08 | 3 | shaadi:sangeet_flash_mob | Flash mob | Flash mob time |
-| 2027-04-08 | 4 | bfgf:cin2_quote | Dialogue maarna | Dialogue Abhishek |
-| 2027-04-09 | 1 | shaadi:din_suit_tight | Tight kurta | Abhishek seedha kyun? |
+| 2027-04-08 | 4 | bfgf:cin2_quote | Dialogue maarna | Dialogue Nikhil |
+| 2027-04-09 | 1 | shaadi:din_suit_tight | Tight kurta | Ankit seedha kyun? |
 | 2027-04-09 | 2 | bfgf:bout2_perfume | Perfume test | Perfume test |
 | 2027-04-09 | 3 | dream:dream_bachelor | Bachelor party | Bachelor party |
 | 2027-04-09 | 4 | bfgf:game2_musical_chair2 | Phir se kursi | Revenge round |
@@ -602,13 +602,13 @@ Rendered by .github/workflows/daily.yml the day before from 14:05 India time, po
 | 2027-04-16 | 3 | bfgf:mixb_rain_cinema_exit | Bheege bheege | Barish mein chalein? |
 | 2027-04-16 | 4 | shaadi:mix3_relatives_food_count | Kitni roti khayi | Bua ka counter |
 | 2027-04-17 | 1 | bfgf:rest_quiz | Kitna jaante ho? | Kitna jaanti ho? |
-| 2027-04-17 | 2 | shaadi:mehendi_mehendi_on_him | Abhishek ki mehendi | Abhishek ki mehendi? |
+| 2027-04-17 | 2 | shaadi:mehendi_mehendi_on_him | Akash ki mehendi | Akash ki mehendi? |
 | 2027-04-17 | 3 | bfgf:cin_hand_hold | Haath pakadna | Haath pakdu? |
-| 2027-04-17 | 4 | shaadi:sangeet_sharmila | Sharmila dulha | Abhishek chup kyun? |
+| 2027-04-17 | 4 | shaadi:sangeet_sharmila | Sharmila dulha | Aman chup kyun? |
 | 2027-04-18 | 1 | bfgf:bout_compliment_trap | Mujhe moti dikha raha hai? | Khatarnak sawaal |
 | 2027-04-18 | 2 | shaadi:din_gift_unwrap | Gift kya hai? | Dinner set ki baarish |
 | 2027-04-18 | 3 | bfgf:game_cheating | Cheating ka ilzaam | Cheating ka ilzaam |
-| 2027-04-18 | 4 | shaadi:mehendi_dupatta_pin | Safety pin | Vidhi ka magic bag |
+| 2027-04-18 | 4 | shaadi:mehendi_dupatta_pin | Safety pin | Pooja ka magic bag |
 | 2027-04-19 | 1 | festival:fest_mahavir_jayanti | Jiyo aur jeene do | Mahavir Jayanti |
 | 2027-04-19 | 2 | bfgf:rest_late_night | Raat ka khana | Last order |
 | 2027-04-19 | 3 | shaadi:sangeet_photo_mirror | Mirror selfie | Mirror selfie |

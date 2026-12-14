@@ -8,8 +8,8 @@
   "title": "Lucky jagah",
   "beats": [
     {
-      "line": "विधि, हिलना मत! तुम जब से ऐसे खड़ी हो, छक्के लग रहे हैं।",
-      "caption": "Vidhi, hilna mat! Tum jab se aise khadi ho, chakke lag rahe hain.",
+      "line": "मीरा, हिलना मत! तुम जब से ऐसे खड़ी हो, छक्के लग रहे हैं।",
+      "caption": "Meera, hilna mat! Tum jab se aise khadi ho, chakke lag rahe hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.4,
@@ -31,8 +31,8 @@
       "min_s": 2.6
     },
     {
-      "line": "मेरा पैर सो गया है, अभिषेक।",
-      "caption": "Mera pair so gaya hai, Abhishek.",
+      "line": "मेरा पैर सो गया है, ऋषभ।",
+      "caption": "Mera pair so gaya hai, Rishabh.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 2.9,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

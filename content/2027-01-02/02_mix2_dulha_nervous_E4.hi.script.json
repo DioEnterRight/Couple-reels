@@ -8,8 +8,8 @@
   "title": "Dulha ghabraya",
   "beats": [
     {
-      "line": "विधि, दूल्हा मुझसे पूछ रहा था, शादी के बाद ज़िंदगी कैसी होती है।",
-      "caption": "Vidhi, dulha mujhse pooch raha tha, shaadi ke baad zindagi kaisi hoti hai.",
+      "line": "तान्या, दूल्हा मुझसे पूछ रहा था, शादी के बाद ज़िंदगी कैसी होती है।",
+      "caption": "Tanya, dulha mujhse pooch raha tha, shaadi ke baad zindagi kaisi hoti hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.4,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

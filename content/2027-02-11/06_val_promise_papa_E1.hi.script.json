@@ -8,8 +8,8 @@
   "title": "Papa ka sawaal",
   "beats": [
     {
-      "line": "विधि, पापा ने पूछा, लड़की कैसी है।",
-      "caption": "Vidhi, papa ne poocha, ladki kaisi hai.",
+      "line": "निशा, पापा ने पूछा, लड़की कैसी है।",
+      "caption": "Nisha, papa ne poocha, ladki kaisi hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -244,5 +244,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

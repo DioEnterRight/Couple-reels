@@ -8,8 +8,8 @@
   "title": "Pehle photo",
   "beats": [
     {
-      "line": "विधि, खाना ठंडा हो रहा है।",
-      "caption": "Vidhi, khana thanda ho raha hai.",
+      "line": "मीरा, खाना ठंडा हो रहा है।",
+      "caption": "Meera, khana thanda ho raha hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -203,5 +203,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C5",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

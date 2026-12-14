@@ -8,8 +8,8 @@
   "title": "Saat din, saat surprise",
   "beats": [
     {
-      "line": "अभिषेक, आज से वैलेंटाइन वीक शुरू। सात दिन, सात सरप्राइज़ चाहिए।",
-      "caption": "Abhishek, aaj se Valentine week shuru. Saat din, saat surprise chahiye.",
+      "line": "आयुष, आज से वैलेंटाइन वीक शुरू। सात दिन, सात सरप्राइज़ चाहिए।",
+      "caption": "Ayush, aaj se Valentine week shuru. Saat din, saat surprise chahiye.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 6.5,
@@ -175,5 +175,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

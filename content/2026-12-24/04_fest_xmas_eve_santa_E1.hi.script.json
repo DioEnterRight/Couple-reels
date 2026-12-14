@@ -8,8 +8,8 @@
   "title": "Secret Santa ka secret",
   "beats": [
     {
-      "line": "विधि, कल के लिए सीक्रेट सांता गिफ़्ट रेडी है।",
-      "caption": "Vidhi, kal ke liye Secret Santa gift ready hai.",
+      "line": "प्रिया, कल के लिए सीक्रेट सांता गिफ़्ट रेडी है।",
+      "caption": "Priya, kal ke liye Secret Santa gift ready hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -234,5 +234,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "X1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

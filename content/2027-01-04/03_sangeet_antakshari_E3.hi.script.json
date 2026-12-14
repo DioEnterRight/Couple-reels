@@ -8,8 +8,8 @@
   "title": "Antakshari war",
   "beats": [
     {
-      "line": "विधि, अंताक्षरी में हमारी टीम हार रही है।",
-      "caption": "Vidhi, antakshari mein humari team haar rahi hai.",
+      "line": "अनन्या, अंताक्षरी में हमारी टीम हार रही है।",
+      "caption": "Ananya, antakshari mein humari team haar rahi hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

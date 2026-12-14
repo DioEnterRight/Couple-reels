@@ -8,8 +8,8 @@
   "title": "Statue",
   "beats": [
     {
-      "line": "विधि, स्टैच्यू! हिलना मत!",
-      "caption": "Vidhi, statue! Hilna mat!",
+      "line": "मुस्कान, स्टैच्यू! हिलना मत!",
+      "caption": "Muskan, statue! Hilna mat!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

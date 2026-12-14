@@ -8,8 +8,8 @@
   "title": "Trip ki packing",
   "beats": [
     {
-      "line": "अभिषेक, कल ट्रिप है। बैग में सिर्फ़ चिप्स?",
-      "caption": "Abhishek, kal trip hai. Bag mein sirf chips?",
+      "line": "समीर, कल ट्रिप है। बैग में सिर्फ़ चिप्स?",
+      "caption": "Sameer, kal trip hai. Bag mein sirf chips?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  }
 }

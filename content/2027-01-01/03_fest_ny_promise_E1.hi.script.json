@@ -8,8 +8,8 @@
   "title": "Naya saal, wahi tum",
   "beats": [
     {
-      "line": "विधि, नया साल आ गया। कुछ नया चाहिए?",
-      "caption": "Vidhi, naya saal aa gaya. Kuch naya chahiye?",
+      "line": "काव्या, नया साल आ गया। कुछ नया चाहिए?",
+      "caption": "Kavya, naya saal aa gaya. Kuch naya chahiye?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -195,5 +195,15 @@
   },
   "look": "N1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  },
   "music_mood": "party_night"
 }

@@ -8,8 +8,8 @@
   "title": "Mannequin se baat",
   "beats": [
     {
-      "line": "विधि, तुम मैनिक्विन को देख के मुस्कुरा क्यों रही हो?",
-      "caption": "Vidhi, tum mannequin ko dekh ke muskura kyun rahi ho?",
+      "line": "प्रिया, तुम मैनिक्विन को देख के मुस्कुरा क्यों रही हो?",
+      "caption": "Priya, tum mannequin ko dekh ke muskura kyun rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

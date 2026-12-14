@@ -8,8 +8,8 @@
   "title": "Raat do baje chai",
   "beats": [
     {
-      "line": "अभिषेक, रात के दो बज गए। चाय मिलेगी?",
-      "caption": "Abhishek, raat ke do baj gaye. Chai milegi?",
+      "line": "रोहन, रात के दो बज गए। चाय मिलेगी?",
+      "caption": "Rohan, raat ke do baj gaye. Chai milegi?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

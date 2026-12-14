@@ -8,8 +8,8 @@
   "title": "Dadi ka aashirwad",
   "beats": [
     {
-      "line": "अभिषेक, दूल्हे की दादी ने हमें बुलाया है।",
-      "caption": "Abhishek, dulhe ki dadi ne humein bulaya hai.",
+      "line": "आदित्य, दूल्हे की दादी ने हमें बुलाया है।",
+      "caption": "Aditya, dulhe ki dadi ne humein bulaya hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

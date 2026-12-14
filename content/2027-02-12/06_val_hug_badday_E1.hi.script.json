@@ -8,8 +8,8 @@
   "title": "Bura din, ek jhappi",
   "beats": [
     {
-      "line": "विधि, आज चुप चुप क्यों हो?",
-      "caption": "Vidhi, aaj chup chup kyun ho?",
+      "line": "अंजलि, आज चुप चुप क्यों हो?",
+      "caption": "Anjali, aaj chup chup kyun ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -246,5 +246,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

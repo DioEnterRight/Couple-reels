@@ -8,8 +8,8 @@
   "title": "Dulhe ka dance",
   "beats": [
     {
-      "line": "विधि, दूल्हा डांस करने से मना कर रहा है।",
-      "caption": "Vidhi, dulha dance karne se mana kar raha hai.",
+      "line": "पल्लवी, दूल्हा डांस करने से मना कर रहा है।",
+      "caption": "Pallavi, dulha dance karne se mana kar raha hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

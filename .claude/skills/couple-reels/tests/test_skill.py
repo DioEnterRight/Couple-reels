@@ -1078,6 +1078,53 @@ def wide_world_pack():
 
 
 @test
+def new_names_in_every_reel():
+    """owner, 15 Dec 2026: "don't just use Abhishek and Vidhi - keep using random names in every video". Same two
+    characters (faces, voices, looks); from 15 Dec every reel calls them by its own pair of names - dialogue, voice,
+    subtitles, title, caption, cover - and the validator refuses a reel that still says Abhishek / Vidhi"""
+    import content
+    import re as _re
+    D = content.NAMES_FROM
+    assert D == datetime.date(2026, 12, 15) and content.names_for(D - datetime.timedelta(days=1), 1) is None
+    pairs = [content.names_for(D + datetime.timedelta(days=d), k) for d in range(14) for k in range(1, 8)]
+    assert len({(a[0], b[0]) for a, b in pairs}) == len(pairs)                   # two weeks: never the same couple
+    for d in range(30):                                                         # nobody twice in one night
+        night = [content.names_for(D + datetime.timedelta(days=d), k) for k in range(1, 5)]
+        assert len({a[0] for a, _ in night}) == 4 and len({b[0] for _, b in night}) == 4, night
+    every = [n for n, _ in content.HIS_NAMES + content.HER_NAMES]
+    assert not {"Abhishek", "Vidhi", "Jinesh", "Dikshit", "Ram", "Sita", "Radha", "Krishna", "Shiva", "Parvati"} & set(every)
+    assert all(re.fullmatch(r"[A-Z][a-z]+", n) for n in every) and all(validate.DEV.search(dv) for _, dv in content.HIS_NAMES + content.HER_NAMES)
+    assert not any(p in content.NO_PAIRS for p in ((a[0], b[0]) for a, b in pairs))
+    seen = set()
+    d = D
+    for _ in range(21):
+        for k, key in enumerate(content.plan_day(d), 1):
+            s = content.build(key, d, k)
+            him, her = s["names"]["abhishek"], s["names"]["vidhi"]
+            assert him[0] != her[0] and him[0] in [n for n, _ in content.HIS_NAMES] and her[0] in [n for n, _ in content.HER_NAMES]
+            txt = " ".join([s["title"]] + [b.get(x, "") for b in s["beats"] for x in ("line", "caption", "card_text")])
+            assert not _re.search(r"\bAbhishek\b|\bVidhi\b|अभिषेक|विधि", txt), (d, key)
+            assert "Abhishek" not in content.post_caption(s) and "Vidhi" not in content.post_caption(s)
+            for b in s["beats"]:                      # the voice says the name the subtitle shows
+                for rom, dev in (him, her):
+                    assert (dev in b.get("line", "")) == (rom in b.get("caption", "")), (key, b["line"], b["caption"])
+            assert script_rc(s)[0] == 0, (key, script_rc(s)[1])
+            seen.add(him[0])
+        d += datetime.timedelta(days=1)
+    assert len(seen) >= 20                                                      # really random, not two or three names
+    old = content.build("talk_phone_wallpaper", datetime.date(2026, 12, 14), 1)
+    assert "names" not in old and "Vidhi" in old["beats"][0]["caption"]          # before 15 Dec: as they were
+    s = content.build("talk_phone_wallpaper", D, 1)
+    s["beats"][0]["caption"] += " Vidhi."
+    assert script_rc(s)[0] != 0                                                  # a leftover old name is refused
+    s = content.build("sangeet_wrong_name", D, 1)                               # "Komal. Komal. Komal." - every one
+    assert "विधि" not in json.dumps(s, ensure_ascii=False) and s["names"]["vidhi"][1] in s["beats"][0]["line"]
+    for k in range(1, 8):                             # it talks about Neha and Pooja: she is never called either
+        s = content.build("sangeet_wrong_name", D + datetime.timedelta(days=k), k)
+        assert s["names"]["vidhi"][0] not in ("Neha", "Pooja") and s["names"]["abhishek"][0] not in ("Neha", "Pooja")
+
+
+@test
 def screen_template_everything_has_a_space():
     """owner, 15 Dec 2026 (a reel: "everything has a space on screen" - watch this and implement): Instagram covers the
     top 11 %, the bottom 17 % and the side 14 % with its buttons, so nothing that matters goes there; the eyes sit on

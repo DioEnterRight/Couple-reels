@@ -8,8 +8,8 @@
   "title": "Rose Day pe teen ladke",
   "beats": [
     {
-      "line": "अभिषेक, रोज़ डे पे तीन तरह के लड़के होते हैं।",
-      "caption": "Abhishek, Rose Day pe teen tarah ke ladke hote hain.",
+      "line": "निखिल, रोज़ डे पे तीन तरह के लड़के होते हैं।",
+      "caption": "Nikhil, Rose Day pe teen tarah ke ladke hote hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -250,5 +250,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

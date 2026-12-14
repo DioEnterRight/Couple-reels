@@ -8,8 +8,8 @@
   "title": "Naye joote",
   "beats": [
     {
-      "line": "विधि, नए जूते काट रहे हैं।",
-      "caption": "Vidhi, naye joote kaat rahe hain.",
+      "line": "प्रिया, नए जूते काट रहे हैं।",
+      "caption": "Priya, naye joote kaat rahe hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -187,5 +187,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

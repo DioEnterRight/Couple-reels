@@ -8,8 +8,8 @@
   "title": "Emoji wala hug",
   "beats": [
     {
-      "line": "अभिषेक, कल रात तुमने सिर्फ़ हग वाला इमोजी भेजा।",
-      "caption": "Abhishek, kal raat tumne sirf hug wala emoji bheja.",
+      "line": "ईशान, कल रात तुमने सिर्फ़ हग वाला इमोजी भेजा।",
+      "caption": "Ishaan, kal raat tumne sirf hug wala emoji bheja.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -248,5 +248,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

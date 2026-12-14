@@ -8,8 +8,8 @@
   "title": "Teen D chashma",
   "beats": [
     {
-      "line": "अभिषेक, ये तीन डी चश्मा तुमपे कितना फ़नी लग रहा है।",
-      "caption": "Abhishek, ye teen D chashma tumpe kitna funny lag raha hai.",
+      "line": "हर्ष, ये तीन डी चश्मा तुमपे कितना फ़नी लग रहा है।",
+      "caption": "Harsh, ye teen D chashma tumpe kitna funny lag raha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

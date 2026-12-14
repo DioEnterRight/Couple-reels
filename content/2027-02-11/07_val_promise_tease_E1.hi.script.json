@@ -8,8 +8,8 @@
   "title": "Jab tak main na chhodun",
   "beats": [
     {
-      "line": "अभिषेक, कल हग डे है। तैयार हो?",
-      "caption": "Abhishek, kal Hug Day hai. Taiyaar ho?",
+      "line": "आकाश, कल हग डे है। तैयार हो?",
+      "caption": "Akash, kal Hug Day hai. Taiyaar ho?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -228,5 +228,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

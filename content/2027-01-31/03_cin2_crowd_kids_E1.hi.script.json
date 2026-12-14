@@ -8,8 +8,8 @@
   "title": "Bacche aage",
   "beats": [
     {
-      "line": "अभिषेक, आगे वाले बच्चे स्क्रीन के सामने खड़े हो गए।",
-      "caption": "Abhishek, aage wale bacche screen ke saamne khade ho gaye.",
+      "line": "यश, आगे वाले बच्चे स्क्रीन के सामने खड़े हो गए।",
+      "caption": "Yash, aage wale bacche screen ke saamne khade ho gaye.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Hug ke beech mein teddy",
   "beats": [
     {
-      "line": "विधि, हग डे पे टेडी को भी लाई हो?",
-      "caption": "Vidhi, Hug Day pe teddy ko bhi laayi ho?",
+      "line": "मीरा, हग डे पे टेडी को भी लाई हो?",
+      "caption": "Meera, Hug Day pe teddy ko bhi laayi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

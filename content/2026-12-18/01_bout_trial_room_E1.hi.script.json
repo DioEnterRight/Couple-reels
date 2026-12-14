@@ -8,8 +8,8 @@
   "title": "Trial room ki line",
   "beats": [
     {
-      "line": "अभिषेक, ट्रायल रूम में मैं दस कपड़े ले जा रही हूँ।",
-      "caption": "Abhishek, trial room mein main das kapde le ja rahi hoon.",
+      "line": "निखिल, ट्रायल रूम में मैं दस कपड़े ले जा रही हूँ।",
+      "caption": "Nikhil, trial room mein main das kapde le ja rahi hoon.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

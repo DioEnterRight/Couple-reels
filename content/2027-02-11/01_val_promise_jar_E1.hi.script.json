@@ -8,8 +8,8 @@
   "title": "Sau promise, ek jar",
   "beats": [
     {
-      "line": "हैप्पी प्रॉमिस डे, विधि! सौ प्रॉमिस, एक जार में।",
-      "caption": "Happy Promise Day, Vidhi! Sau promise, ek jar mein.",
+      "line": "हैप्पी प्रॉमिस डे, आरोही! सौ प्रॉमिस, एक जार में।",
+      "caption": "Happy Promise Day, Aarohi! Sau promise, ek jar mein.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -209,5 +209,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

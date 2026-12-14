@@ -8,8 +8,8 @@
   "title": "Post kab karoge?",
   "beats": [
     {
-      "line": "विधि, हमारी फ़ोटो कब पोस्ट करोगी?",
-      "caption": "Vidhi, humari photo kab post karogi?",
+      "line": "तन्वी, हमारी फ़ोटो कब पोस्ट करोगी?",
+      "caption": "Tanvi, humari photo kab post karogi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

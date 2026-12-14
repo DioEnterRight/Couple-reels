@@ -8,8 +8,8 @@
   "title": "Same gift?!",
   "beats": [
     {
-      "line": "अभिषेक, पहले तुम खोलो।",
-      "caption": "Abhishek, pehle tum kholo.",
+      "line": "कार्तिक, पहले तुम खोलो।",
+      "caption": "Kartik, pehle tum kholo.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -249,5 +249,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

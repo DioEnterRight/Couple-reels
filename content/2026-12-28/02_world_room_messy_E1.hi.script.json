@@ -8,8 +8,8 @@
   "title": "Kamra dekho",
   "beats": [
     {
-      "line": "अभिषेक, ये तुम्हारा कमरा है या कबाड़ी की दुकान?",
-      "caption": "Abhishek, ye tumhara kamra hai ya kabaadi ki dukaan?",
+      "line": "चिराग, ये तुम्हारा कमरा है या कबाड़ी की दुकान?",
+      "caption": "Chirag, ye tumhara kamra hai ya kabaadi ki dukaan?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

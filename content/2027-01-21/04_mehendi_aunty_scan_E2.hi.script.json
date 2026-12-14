@@ -8,8 +8,8 @@
   "title": "Aunty ka scanner",
   "beats": [
     {
-      "line": "अभिषेक, वो आंटी हमें कब से देख रही हैं।",
-      "caption": "Abhishek, wo aunty humein kab se dekh rahi hain.",
+      "line": "आकाश, वो आंटी हमें कब से देख रही हैं।",
+      "caption": "Akash, wo aunty humein kab se dekh rahi hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -227,5 +227,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Diya jalao",
   "beats": [
     {
-      "line": "विधि, आज दिया मैं जलाऊँगा। मेरी बारी।",
-      "caption": "Vidhi, aaj diya main jalaunga. Meri baari.",
+      "line": "तन्वी, आज दिया मैं जलाऊँगा। मेरी बारी।",
+      "caption": "Tanvi, aaj diya main jalaunga. Meri baari.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -153,5 +153,15 @@
   },
   "look": "C2",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  },
   "music_mood": "devotional"
 }

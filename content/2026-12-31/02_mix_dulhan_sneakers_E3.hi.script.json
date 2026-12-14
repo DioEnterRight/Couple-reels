@@ -8,8 +8,8 @@
   "title": "Dulhan ka jugaad",
   "beats": [
     {
-      "line": "विधि, दुल्हन ने लहंगे के नीचे फ़्लैट चप्पल पहनी है!",
-      "caption": "Vidhi, dulhan ne lehenge ke neeche flat chappal pehni hai!",
+      "line": "श्रुति, दुल्हन ने लहंगे के नीचे फ़्लैट चप्पल पहनी है!",
+      "caption": "Shruti, dulhan ne lehenge ke neeche flat chappal pehni hai!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -167,5 +167,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

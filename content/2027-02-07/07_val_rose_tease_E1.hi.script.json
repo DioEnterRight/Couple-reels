@@ -8,8 +8,8 @@
   "title": "Kal Propose Day hai",
   "beats": [
     {
-      "line": "अभिषेक, कल प्रपोज़ डे है। कुछ प्लान है?",
-      "caption": "Abhishek, kal Propose Day hai. Kuch plan hai?",
+      "line": "अमन, कल प्रपोज़ डे है। कुछ प्लान है?",
+      "caption": "Aman, kal Propose Day hai. Kuch plan hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -197,8 +197,8 @@
       "min_s": 3.0
     },
     {
-      "line": "अभिषेक, अब नींद कैसे आएगी?",
-      "caption": "Abhishek, ab neend kaise aayegi?",
+      "line": "अमन, अब नींद कैसे आएगी?",
+      "caption": "Aman, ab neend kaise aayegi?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -226,5 +226,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

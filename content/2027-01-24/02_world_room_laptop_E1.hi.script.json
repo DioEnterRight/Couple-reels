@@ -8,8 +8,8 @@
   "title": "Sunday ko bhi kaam",
   "beats": [
     {
-      "line": "अभिषेक, संडे है। लैपटॉप बंद करो!",
-      "caption": "Abhishek, Sunday hai. Laptop band karo!",
+      "line": "प्रणव, संडे है। लैपटॉप बंद करो!",
+      "caption": "Pranav, Sunday hai. Laptop band karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

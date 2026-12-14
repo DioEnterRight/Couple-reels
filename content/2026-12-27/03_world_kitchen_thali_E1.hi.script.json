@@ -8,8 +8,8 @@
   "title": "Ghar ki thali",
   "beats": [
     {
-      "line": "अभिषेक, देखो, पूरी थाली मैंने सजाई।",
-      "caption": "Abhishek, dekho, poori thali maine sajayi.",
+      "line": "ईशान, देखो, पूरी थाली मैंने सजाई।",
+      "caption": "Ishaan, dekho, poori thali maine sajayi.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

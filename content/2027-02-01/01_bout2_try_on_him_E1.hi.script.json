@@ -5,11 +5,11 @@
   "series": "bfgf:bout2_try_on_him",
   "post_date": "2027-02-01",
   "video_id": "2027-02-01-bout2_try_on_him-E1",
-  "title": "Abhishek ka trial",
+  "title": "Tushar ka trial",
   "beats": [
     {
-      "line": "विधि, तुम मुझे ट्रायल रूम में कितने कपड़े भेज रही हो?",
-      "caption": "Vidhi, tum mujhe trial room mein kitne kapde bhej rahi ho?",
+      "line": "पूजा, तुम मुझे ट्रायल रूम में कितने कपड़े भेज रही हो?",
+      "caption": "Pooja, tum mujhe trial room mein kitne kapde bhej rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -22,7 +22,7 @@
         "vidhi": "idle"
       },
       "card": "hook",
-      "card_text": "Abhishek ki fashion show",
+      "card_text": "Tushar ki fashion show",
       "set": "boutique",
       "move": "crash_zoom",
       "fx": [
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

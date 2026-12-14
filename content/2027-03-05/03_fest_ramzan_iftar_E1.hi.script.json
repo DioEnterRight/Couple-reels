@@ -8,8 +8,8 @@
   "title": "Iftar ka intezaar",
   "beats": [
     {
-      "line": "विधि, इफ़्तार में बस पाँच मिनट बचे हैं।",
-      "caption": "Vidhi, iftar mein bas paanch minute bache hain.",
+      "line": "श्रुति, इफ़्तार में बस पाँच मिनट बचे हैं।",
+      "caption": "Shruti, iftar mein bas paanch minute bache hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -220,5 +220,15 @@
   },
   "look": "D1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  },
   "music_mood": "eid_soft"
 }

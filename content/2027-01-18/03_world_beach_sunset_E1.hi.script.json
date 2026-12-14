@@ -8,8 +8,8 @@
   "title": "Suraj doob raha hai",
   "beats": [
     {
-      "line": "अभिषेक, देखो! सूरज पानी में डूब रहा है।",
-      "caption": "Abhishek, dekho! Suraj paani mein doob raha hai.",
+      "line": "गौरव, देखो! सूरज पानी में डूब रहा है।",
+      "caption": "Gaurav, dekho! Suraj paani mein doob raha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "B1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

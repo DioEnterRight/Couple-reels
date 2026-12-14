@@ -8,8 +8,8 @@
   "title": "Samundar ke beech",
   "beats": [
     {
-      "line": "अभिषेक, चारों तरफ़ सिर्फ़ पानी। कितना सुकून है।",
-      "caption": "Abhishek, chaaron taraf sirf paani. Kitna sukoon hai.",
+      "line": "वरुण, चारों तरफ़ सिर्फ़ पानी। कितना सुकून है।",
+      "caption": "Varun, chaaron taraf sirf paani. Kitna sukoon hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -174,5 +174,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "B1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Simran",
+      "सिमरन"
+    ]
+  }
 }

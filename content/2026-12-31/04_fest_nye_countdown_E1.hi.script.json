@@ -8,8 +8,8 @@
   "title": "Countdown!",
   "beats": [
     {
-      "line": "विधि, बस कुछ ही सेकंड बचे हैं। तैयार?",
-      "caption": "Vidhi, bas kuch hi second bache hain. Taiyaar?",
+      "line": "निशा, बस कुछ ही सेकंड बचे हैं। तैयार?",
+      "caption": "Nisha, bas kuch hi second bache hain. Taiyaar?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -137,8 +137,8 @@
       "move": "drift"
     },
     {
-      "line": "हैप्पी न्यू ईयर, अभिषेक!",
-      "caption": "Happy New Year, Abhishek!",
+      "line": "हैप्पी न्यू ईयर, अंकित!",
+      "caption": "Happy New Year, Ankit!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.0,
@@ -246,5 +246,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "N1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

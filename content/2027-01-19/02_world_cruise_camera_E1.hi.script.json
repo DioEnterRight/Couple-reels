@@ -8,8 +8,8 @@
   "title": "Photo session",
   "beats": [
     {
-      "line": "अभिषेक, फ़ोटो खींचो। शिप के साथ, समंदर पीछे।",
-      "caption": "Abhishek, photo kheencho. Ship ke saath, samundar peeche.",
+      "line": "तुषार, फ़ोटो खींचो। शिप के साथ, समंदर पीछे।",
+      "caption": "Tushar, photo kheencho. Ship ke saath, samundar peeche.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "B1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

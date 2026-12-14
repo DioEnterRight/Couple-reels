@@ -8,8 +8,8 @@
   "title": "Gujiya aur thandai",
   "beats": [
     {
-      "line": "विधि, मम्मी की गुजिया आ गई!",
-      "caption": "Vidhi, mummy ki gujiya aa gayi!",
+      "line": "ख़ुशी, मम्मी की गुजिया आ गई!",
+      "caption": "Khushi, mummy ki gujiya aa gayi!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -251,5 +251,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "H1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

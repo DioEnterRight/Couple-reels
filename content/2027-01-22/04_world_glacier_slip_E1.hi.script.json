@@ -8,8 +8,8 @@
   "title": "Barf pe phisalna",
   "beats": [
     {
-      "line": "अभिषेक, सँभाल के! बर्फ़ पे फिसलन है!",
-      "caption": "Abhishek, sambhal ke! Barf pe phisalan hai!",
+      "line": "वरुण, सँभाल के! बर्फ़ पे फिसलन है!",
+      "caption": "Varun, sambhal ke! Barf pe phisalan hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -47,8 +47,8 @@
       "move": "push_in"
     },
     {
-      "line": "अभिषेक! गिरे!",
-      "caption": "Abhishek! Gire!",
+      "line": "वरुण! गिरे!",
+      "caption": "Varun! Gire!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 1.9,
@@ -190,5 +190,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "W1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

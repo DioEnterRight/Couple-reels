@@ -8,8 +8,8 @@
   "title": "Teen taang race",
   "beats": [
     {
-      "line": "अभिषेक, तीन टाँग रेस में हम पार्टनर्स हैं।",
-      "caption": "Abhishek, teen taang race mein hum partners hain.",
+      "line": "कबीर, तीन टाँग रेस में हम पार्टनर्स हैं।",
+      "caption": "Kabir, teen taang race mein hum partners hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

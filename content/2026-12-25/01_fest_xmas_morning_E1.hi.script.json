@@ -8,8 +8,8 @@
   "title": "Merry Christmas!",
   "beats": [
     {
-      "line": "मेरी क्रिसमस, अभिषेक!",
-      "caption": "Merry Christmas, Abhishek!",
+      "line": "मेरी क्रिसमस, कबीर!",
+      "caption": "Merry Christmas, Kabir!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "X1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

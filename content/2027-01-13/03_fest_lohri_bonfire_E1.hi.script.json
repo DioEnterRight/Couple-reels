@@ -8,8 +8,8 @@
   "title": "Lohri ki aag",
   "beats": [
     {
-      "line": "अभिषेक, लोहड़ी दी लख लख वधाइयाँ!",
-      "caption": "Abhishek, Lohri di lakh lakh vadhaiyan!",
+      "line": "अंकित, लोहड़ी दी लख लख वधाइयाँ!",
+      "caption": "Ankit, Lohri di lakh lakh vadhaiyan!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -212,5 +212,15 @@
   },
   "look": "F1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  },
   "music_mood": "festive_dhol"
 }

@@ -8,8 +8,8 @@
   "title": "Eid Mubarak!",
   "beats": [
     {
-      "line": "ईद मुबारक, विधि!",
-      "caption": "Eid Mubarak, Vidhi!",
+      "line": "ईद मुबारक, ईशा!",
+      "caption": "Eid Mubarak, Isha!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -206,5 +206,15 @@
   },
   "look": "D1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  },
   "music_mood": "eid_soft"
 }

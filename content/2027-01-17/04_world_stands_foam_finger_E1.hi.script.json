@@ -196,5 +196,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

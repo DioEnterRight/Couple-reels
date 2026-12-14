@@ -8,8 +8,8 @@
   "title": "Snowman jaisa kaun",
   "beats": [
     {
-      "line": "अभिषेक, देखो हमारा स्नोमैन! तुम्हारे जैसा दिख रहा है।",
-      "caption": "Abhishek, dekho humara snowman! Tumhare jaisa dikh raha hai.",
+      "line": "ऋषभ, देखो हमारा स्नोमैन! तुम्हारे जैसा दिख रहा है।",
+      "caption": "Rishabh, dekho humara snowman! Tumhare jaisa dikh raha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.1,
@@ -190,5 +190,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "W1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

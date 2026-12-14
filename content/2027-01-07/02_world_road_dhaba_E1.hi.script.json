@@ -8,8 +8,8 @@
   "title": "Dhabe pe rukein",
   "beats": [
     {
-      "line": "विधि, आगे ढाबा है। पराँठे और चाय। रुकें?",
-      "caption": "Vidhi, aage dhaba hai. Paranthe aur chai. Rukein?",
+      "line": "पल्लवी, आगे ढाबा है। पराँठे और चाय। रुकें?",
+      "caption": "Pallavi, aage dhaba hai. Paranthe aur chai. Rukein?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

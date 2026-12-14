@@ -8,8 +8,8 @@
   "title": "Popcorn chor",
   "beats": [
     {
-      "line": "अभिषेक, मैच देख रहे हो या मेरा पॉपकॉर्न?",
-      "caption": "Abhishek, match dekh rahe ho ya mera popcorn?",
+      "line": "कार्तिक, मैच देख रहे हो या मेरा पॉपकॉर्न?",
+      "caption": "Kartik, match dekh rahe ho ya mera popcorn?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -193,5 +193,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

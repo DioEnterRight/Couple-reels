@@ -8,8 +8,8 @@
   "title": "Ludo rematch",
   "beats": [
     {
-      "line": "विधि, लूडो का रीमैच! आज मैं जीतूँगा।",
-      "caption": "Vidhi, ludo ka rematch! Aaj main jeetunga.",
+      "line": "नेहा, लूडो का रीमैच! आज मैं जीतूँगा।",
+      "caption": "Neha, ludo ka rematch! Aaj main jeetunga.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

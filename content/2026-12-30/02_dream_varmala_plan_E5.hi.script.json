@@ -8,8 +8,8 @@
   "title": "Varmala ka plan",
   "beats": [
     {
-      "line": "विधि, वरमाला पे मेरे दोस्त मुझे ऊपर उठाएँगे।",
-      "caption": "Vidhi, varmala pe mere dost mujhe upar uthayenge.",
+      "line": "रिया, वरमाला पे मेरे दोस्त मुझे ऊपर उठाएँगे।",
+      "caption": "Riya, varmala pe mere dost mujhe upar uthayenge.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

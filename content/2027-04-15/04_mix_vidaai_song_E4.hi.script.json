@@ -8,8 +8,8 @@
   "title": "Vidaai ka gaana",
   "beats": [
     {
-      "line": "विधि, विदाई का गाना बजते ही सब रो रहे हैं।",
-      "caption": "Vidhi, vidaai ka gaana bajte hi sab ro rahe hain.",
+      "line": "पल्लवी, विदाई का गाना बजते ही सब रो रहे हैं।",
+      "caption": "Pallavi, vidaai ka gaana bajte hi sab ro rahe hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Aankhen band kyun?",
   "beats": [
     {
-      "line": "अभिषेक, मूवी में रोमैंटिक सीन आया और तुमने आँखें बंद कर ली?",
-      "caption": "Abhishek, movie mein romantic scene aaya aur tumne aankhen band kar li?",
+      "line": "नील, मूवी में रोमैंटिक सीन आया और तुमने आँखें बंद कर ली?",
+      "caption": "Neel, movie mein romantic scene aaya aur tumne aankhen band kar li?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.5,
@@ -226,5 +226,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  }
 }

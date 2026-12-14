@@ -8,8 +8,8 @@
   "title": "Sale wali ladai",
   "beats": [
     {
-      "line": "विधि, तुम उस आंटी से कुर्ता क्यों खींच रही हो?",
-      "caption": "Vidhi, tum us aunty se kurta kyun kheench rahi ho?",
+      "line": "मेघा, तुम उस आंटी से कुर्ता क्यों खींच रही हो?",
+      "caption": "Megha, tum us aunty se kurta kyun kheench rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -190,5 +190,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C5",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

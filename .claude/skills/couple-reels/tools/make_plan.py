@@ -465,6 +465,7 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
                                                 int(crowd.get("count", 12)))
     return {
         "video_id": script.get("video_id") or "%s-%s-%s" % (eid, ev["slug"], lang),
+        "names": script.get("names"),             # this reel's names for the two of them (content.rename)
         "outfit": eid, "lang": lang, "screen_script": scr, "seconds": seconds, "bpm": ev["bpm"],
         "render": {k: render[k] for k in ("width", "height", "fps", "engine", "samples", "denoise")} | {"preview_samples": render["preview"]["samples"]},
         "location": location,

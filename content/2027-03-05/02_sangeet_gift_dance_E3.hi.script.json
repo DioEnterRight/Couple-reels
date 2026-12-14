@@ -8,8 +8,8 @@
   "title": "Dance ka inaam",
   "beats": [
     {
-      "line": "अभिषेक, बेस्ट डांसर का इनाम तुम्हें मिला!",
-      "caption": "Abhishek, best dancer ka inaam tumhe mila!",
+      "line": "निखिल, बेस्ट डांसर का इनाम तुम्हें मिला!",
+      "caption": "Nikhil, best dancer ka inaam tumhe mila!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -186,5 +186,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

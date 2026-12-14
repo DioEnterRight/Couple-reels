@@ -8,8 +8,8 @@
   "title": "Theme party",
   "beats": [
     {
-      "line": "अभिषेक, ये पार्टी थीम तुमने चुनी? सब कितने सजे हैं!",
-      "caption": "Abhishek, ye party theme tumne chuni? Sab kitne saje hain!",
+      "line": "आदित्य, ये पार्टी थीम तुमने चुनी? सब कितने सजे हैं!",
+      "caption": "Aditya, ye party theme tumne chuni? Sab kitne saje hain!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -193,5 +193,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "N1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

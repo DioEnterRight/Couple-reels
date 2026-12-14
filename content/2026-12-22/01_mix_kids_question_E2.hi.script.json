@@ -8,8 +8,8 @@
   "title": "Bachche ka sawaal",
   "beats": [
     {
-      "line": "अभिषेक, एक बच्चे ने पूछा, तुम दोनों कब शादी करोगे?",
-      "caption": "Abhishek, ek bacche ne pucha, tum dono kab shaadi karoge?",
+      "line": "आदित्य, एक बच्चे ने पूछा, तुम दोनों कब शादी करोगे?",
+      "caption": "Aditya, ek bacche ne pucha, tum dono kab shaadi karoge?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -167,5 +167,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Subah se jeb mein",
   "beats": [
     {
-      "line": "विधि, ये तुम्हारे लिए। सुबह से जेब में रखी थी।",
-      "caption": "Vidhi, ye tumhare liye. Subah se jeb mein rakhi thi.",
+      "line": "अदिति, ये तुम्हारे लिए। सुबह से जेब में रखी थी।",
+      "caption": "Aditi, ye tumhare liye. Subah se jeb mein rakhi thi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -233,5 +233,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

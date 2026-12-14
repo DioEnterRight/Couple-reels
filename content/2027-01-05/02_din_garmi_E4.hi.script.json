@@ -8,8 +8,8 @@
   "title": "Dhoop aur sherwani",
   "beats": [
     {
-      "line": "अभिषेक, तुम्हें इतना पसीना क्यों आ रहा है?",
-      "caption": "Abhishek, tumhe itna paseena kyun aa raha hai?",
+      "line": "अर्जुन, तुम्हें इतना पसीना क्यों आ रहा है?",
+      "caption": "Arjun, tumhe itna paseena kyun aa raha hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -181,5 +181,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

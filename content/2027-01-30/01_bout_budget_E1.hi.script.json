@@ -8,8 +8,8 @@
   "title": "Budget kitna hai?",
   "beats": [
     {
-      "line": "विधि, बजट दो हज़ार था ना?",
-      "caption": "Vidhi, budget do hazaar tha na?",
+      "line": "नेहा, बजट दो हज़ार था ना?",
+      "caption": "Neha, budget do hazaar tha na?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -200,5 +200,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Akash",
+      "आकाश"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

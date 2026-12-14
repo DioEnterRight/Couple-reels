@@ -8,8 +8,8 @@
   "title": "Dulhan ki cousin",
   "beats": [
     {
-      "line": "अभिषेक, दुल्हन की कज़िन तुमसे बात क्यों कर रही थी?",
-      "caption": "Abhishek, dulhan ki cousin tumse baat kyun kar rahi thi?",
+      "line": "निखिल, दुल्हन की कज़िन तुमसे बात क्यों कर रही थी?",
+      "caption": "Nikhil, dulhan ki cousin tumse baat kyun kar rahi thi?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -197,5 +197,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

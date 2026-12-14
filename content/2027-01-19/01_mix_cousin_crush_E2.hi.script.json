@@ -8,8 +8,8 @@
   "title": "Cousin ka crush",
   "beats": [
     {
-      "line": "विधि, मेरा कज़िन दुल्हन की सहेली को देख रहा है।",
-      "caption": "Vidhi, mera cousin dulhan ki saheli ko dekh raha hai.",
+      "line": "मीरा, मेरा कज़िन दुल्हन की सहेली को देख रहा है।",
+      "caption": "Meera, mera cousin dulhan ki saheli ko dekh raha hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

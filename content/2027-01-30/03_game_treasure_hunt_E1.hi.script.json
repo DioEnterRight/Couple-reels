@@ -8,8 +8,8 @@
   "title": "Treasure hunt",
   "beats": [
     {
-      "line": "अभिषेक, ट्रेज़र हंट का पहला क्लू मिला!",
-      "caption": "Abhishek, treasure hunt ka pehla clue mila!",
+      "line": "अमन, ट्रेज़र हंट का पहला क्लू मिला!",
+      "caption": "Aman, treasure hunt ka pehla clue mila!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

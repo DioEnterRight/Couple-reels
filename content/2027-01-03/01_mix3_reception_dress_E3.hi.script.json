@@ -8,8 +8,8 @@
   "title": "Reception ki tayyari",
   "beats": [
     {
-      "line": "विधि, रिसेप्शन के लिए तुम तीन घंटे से तैयार हो रही हो।",
-      "caption": "Vidhi, reception ke liye tum teen ghante se taiyaar ho rahi ho.",
+      "line": "प्रिया, रिसेप्शन के लिए तुम तीन घंटे से तैयार हो रही हो।",
+      "caption": "Priya, reception ke liye tum teen ghante se taiyaar ho rahi ho.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Chand dikh gaya!",
   "beats": [
     {
-      "line": "अभिषेक, देखो! चाँद दिख गया!",
-      "caption": "Abhishek, dekho! Chand dikh gaya!",
+      "line": "निखिल, देखो! चाँद दिख गया!",
+      "caption": "Nikhil, dekho! Chand dikh gaya!",
       "speaker": "vidhi",
       "shot": "insert",
       "seconds": 3.1,
@@ -231,5 +231,15 @@
   },
   "look": "D1",
   "ad": true,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  },
   "music_mood": "eid_soft"
 }

@@ -8,8 +8,8 @@
   "title": "Kisi ko mat batana",
   "beats": [
     {
-      "line": "अभिषेक, एक सीक्रेट बताऊँ? किसी को मत बताना।",
-      "caption": "Abhishek, ek secret batau? Kisi ko mat batana.",
+      "line": "समीर, एक सीक्रेट बताऊँ? किसी को मत बताना।",
+      "caption": "Sameer, ek secret batau? Kisi ko mat batana.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -206,5 +206,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C5",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

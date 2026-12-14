@@ -8,8 +8,8 @@
   "title": "Realistic promises only",
   "beats": [
     {
-      "line": "अभिषेक, चाँद तारे वाले प्रॉमिस नहीं। रियलिस्टिक प्रॉमिस दो।",
-      "caption": "Abhishek, chaand taare wale promise nahi. Realistic promise do.",
+      "line": "आयुष, चाँद तारे वाले प्रॉमिस नहीं। रियलिस्टिक प्रॉमिस दो।",
+      "caption": "Ayush, chaand taare wale promise nahi. Realistic promise do.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.6,
@@ -228,5 +228,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

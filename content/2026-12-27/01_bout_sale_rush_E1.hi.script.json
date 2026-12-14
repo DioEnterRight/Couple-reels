@@ -8,8 +8,8 @@
   "title": "Sale ka chakkar",
   "beats": [
     {
-      "line": "विधि, ये सब सेल में ले रही हो?",
-      "caption": "Vidhi, ye sab sale mein le rahi ho?",
+      "line": "नैना, ये सब सेल में ले रही हो?",
+      "caption": "Naina, ye sab sale mein le rahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -200,5 +200,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

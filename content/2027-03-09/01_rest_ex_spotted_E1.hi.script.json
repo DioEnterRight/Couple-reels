@@ -8,8 +8,8 @@
   "title": "Ex dikh gaya",
   "beats": [
     {
-      "line": "अभिषेक, पीछे मत देखना। मेरा एक्स वहाँ बैठा है।",
-      "caption": "Abhishek, peeche mat dekhna. Mera ex wahan baitha hai.",
+      "line": "आयुष, पीछे मत देखना। मेरा एक्स वहाँ बैठा है।",
+      "caption": "Ayush, peeche mat dekhna. Mera ex wahan baitha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Planner ka panga",
   "beats": [
     {
-      "line": "विधि, वेडिंग प्लानर भाग भाग के पागल हो गया।",
-      "caption": "Vidhi, wedding planner bhaag bhaag ke pagal ho gaya.",
+      "line": "रिया, वेडिंग प्लानर भाग भाग के पागल हो गया।",
+      "caption": "Riya, wedding planner bhaag bhaag ke pagal ho gaya.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

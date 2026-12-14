@@ -8,8 +8,8 @@
   "title": "Chhakka",
   "beats": [
     {
-      "line": "विधि, देखो, छक्का!",
-      "caption": "Vidhi, dekho, chhakka!",
+      "line": "नेहा, देखो, छक्का!",
+      "caption": "Neha, dekho, chhakka!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -22,7 +22,7 @@
         "vidhi": "idle"
       },
       "card": "hook",
-      "card_text": "Abhishek ka chhakka",
+      "card_text": "Sahil ka chhakka",
       "set": "palace_lawn",
       "move": "crash_zoom",
       "fx": [
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

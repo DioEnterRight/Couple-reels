@@ -8,8 +8,8 @@
   "title": "Aunty ka fan",
   "beats": [
     {
-      "line": "विधि, वो आंटी कब से मुझे हैंड फ़ैन से हवा दे रही हैं।",
-      "caption": "Vidhi, wo aunty kab se mujhe hand fan se hawa de rahi hain.",
+      "line": "निशा, वो आंटी कब से मुझे हैंड फ़ैन से हवा दे रही हैं।",
+      "caption": "Nisha, wo aunty kab se mujhe hand fan se hawa de rahi hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Caramel ya salted?",
   "beats": [
     {
-      "line": "विधि, पॉपकॉर्न कैरामेल या सॉल्टेड?",
-      "caption": "Vidhi, popcorn caramel ya salted?",
+      "line": "नैना, पॉपकॉर्न कैरामेल या सॉल्टेड?",
+      "caption": "Naina, popcorn caramel ya salted?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -190,5 +190,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Baadal aa gaye",
   "beats": [
     {
-      "line": "विधि, मैच शुरू होते ही बादल आ गए!",
-      "caption": "Vidhi, match shuru hote hi baadal aa gaye!",
+      "line": "कृति, मैच शुरू होते ही बादल आ गए!",
+      "caption": "Kriti, match shuru hote hi baadal aa gaye!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Baraat late hai",
   "beats": [
     {
-      "line": "विधि, बारात दो घंटे लेट है।",
-      "caption": "Vidhi, baraat do ghante late hai.",
+      "line": "श्रुति, बारात दो घंटे लेट है।",
+      "caption": "Shruti, baraat do ghante late hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

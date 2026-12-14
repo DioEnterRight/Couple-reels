@@ -8,8 +8,8 @@
   "title": "Ladke ko bhi gulab",
   "beats": [
     {
-      "line": "अभिषेक, आज तुम्हारे लिए।",
-      "caption": "Abhishek, aaj tumhare liye.",
+      "line": "कुणाल, आज तुम्हारे लिए।",
+      "caption": "Kunal, aaj tumhare liye.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.9,
@@ -211,5 +211,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

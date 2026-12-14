@@ -8,8 +8,8 @@
   "title": "Star kaun lagayega?",
   "beats": [
     {
-      "line": "अभिषेक, ट्री रेडी है। बस ऊपर स्टार लगाना है।",
-      "caption": "Abhishek, tree ready hai. Bas upar star lagana hai.",
+      "line": "देव, ट्री रेडी है। बस ऊपर स्टार लगाना है।",
+      "caption": "Dev, tree ready hai. Bas upar star lagana hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -203,5 +203,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "X1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

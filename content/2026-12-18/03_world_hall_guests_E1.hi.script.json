@@ -8,8 +8,8 @@
   "title": "Mehmaan aa rahe hain",
   "beats": [
     {
-      "line": "अभिषेक, मेहमान आ रहे हैं! हॉल साफ़ करो, जल्दी!",
-      "caption": "Abhishek, mehmaan aa rahe hain! Hall saaf karo, jaldi!",
+      "line": "कुणाल, मेहमान आ रहे हैं! हॉल साफ़ करो, जल्दी!",
+      "caption": "Kunal, mehmaan aa rahe hain! Hall saaf karo, jaldi!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

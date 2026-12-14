@@ -8,8 +8,8 @@
   "title": "Undhiyu aur chikki",
   "beats": [
     {
-      "line": "अभिषेक, पतंग छोड़ो। उंधियू आ गया!",
-      "caption": "Abhishek, patang chhodo. Undhiyu aa gaya!",
+      "line": "देव, पतंग छोड़ो। उंधियू आ गया!",
+      "caption": "Dev, patang chhodo. Undhiyu aa gaya!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -201,8 +201,8 @@
       "min_s": 3.0
     },
     {
-      "line": "एक लड्डू भी नहीं बचा। विधि ने सारे खा लिए।",
-      "caption": "Ek laddoo bhi nahi bacha. Vidhi ne saare kha liye.",
+      "line": "एक लड्डू भी नहीं बचा। तान्या ने सारे खा लिए।",
+      "caption": "Ek laddoo bhi nahi bacha. Tanya ne saare kha liye.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -252,5 +252,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

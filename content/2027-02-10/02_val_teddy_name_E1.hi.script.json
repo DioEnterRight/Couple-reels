@@ -8,8 +8,8 @@
   "title": "Teddy ka naam?",
   "beats": [
     {
-      "line": "अभिषेक, इसका नाम क्या रखें?",
-      "caption": "Abhishek, iska naam kya rakhein?",
+      "line": "कबीर, इसका नाम क्या रखें?",
+      "caption": "Kabir, iska naam kya rakhein?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -223,5 +223,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

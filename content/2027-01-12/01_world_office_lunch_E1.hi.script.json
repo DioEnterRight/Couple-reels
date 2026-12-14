@@ -8,8 +8,8 @@
   "title": "Lunch exchange",
   "beats": [
     {
-      "line": "विधि, तुम्हारा लंच मुझे अच्छा लगता है। एक्सचेंज?",
-      "caption": "Vidhi, tumhara lunch mujhe achha lagta hai. Exchange?",
+      "line": "आरोही, तुम्हारा लंच मुझे अच्छा लगता है। एक्सचेंज?",
+      "caption": "Aarohi, tumhara lunch mujhe achha lagta hai. Exchange?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "O1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Card decline",
   "beats": [
     {
-      "line": "अभिषेक, मेरा कार्ड डिक्लाइन हो गया!",
-      "caption": "Abhishek, mera card decline ho gaya!",
+      "line": "ऋषभ, मेरा कार्ड डिक्लाइन हो गया!",
+      "caption": "Rishabh, mera card decline ho gaya!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -203,5 +203,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

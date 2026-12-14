@@ -8,8 +8,8 @@
   "title": "Couple quiz",
   "beats": [
     {
-      "line": "विधि, कपल क्विज़ में पहला सवाल: हमारी पहली मुलाक़ात कहाँ हुई?",
-      "caption": "Vidhi, couple quiz mein pehla sawaal: humari pehli mulakat kahan hui?",
+      "line": "स्नेहा, कपल क्विज़ में पहला सवाल: हमारी पहली मुलाक़ात कहाँ हुई?",
+      "caption": "Sneha, couple quiz mein pehla sawaal: humari pehli mulakat kahan hui?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 6.0,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

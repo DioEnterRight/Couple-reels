@@ -8,8 +8,8 @@
   "title": "Dhol wale bhaiya",
   "beats": [
     {
-      "line": "विधि, ढोल बजते ही तुम कहाँ चली गई?",
-      "caption": "Vidhi, dhol bajte hi tum kahan chali gayi?",
+      "line": "कोमल, ढोल बजते ही तुम कहाँ चली गई?",
+      "caption": "Komal, dhol bajte hi tum kahan chali gayi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -22,7 +22,7 @@
         "vidhi": "idle"
       },
       "card": "hook",
-      "card_text": "Dhol baja, Vidhi gayi",
+      "card_text": "Dhol baja, Komal gayi",
       "set": "palace_lawn",
       "move": "crash_zoom",
       "fx": [
@@ -197,5 +197,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

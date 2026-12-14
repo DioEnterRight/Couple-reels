@@ -8,8 +8,8 @@
   "title": "Bhabhi ka sawaal",
   "beats": [
     {
-      "line": "विधि, मेरी भाभी तुमसे क्या पूछ रही थी?",
-      "caption": "Vidhi, meri bhabhi tumse kya pooch rahi thi?",
+      "line": "तान्या, मेरी भाभी तुमसे क्या पूछ रही थी?",
+      "caption": "Tanya, meri bhabhi tumse kya pooch rahi thi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -95,8 +95,8 @@
       "move": "drift"
     },
     {
-      "line": "मैंने बोला, खाना मैं बनाती हूँ। बर्तन अभिषेक धोता है।",
-      "caption": "Maine bola, khana main banati hoon. Bartan Abhishek dhota hai.",
+      "line": "मैंने बोला, खाना मैं बनाती हूँ। बर्तन ऋषभ धोता है।",
+      "caption": "Maine bola, khana main banati hoon. Bartan Rishabh dhota hai.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 4.8,
@@ -225,5 +225,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

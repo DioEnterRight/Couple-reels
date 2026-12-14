@@ -8,8 +8,8 @@
   "title": "Happy Birthday Dikshit!",
   "beats": [
     {
-      "line": "अभिषेक, आज एक बहुत ख़ास दिन है। याद है?",
-      "caption": "Abhishek, aaj ek bahut khaas din hai. Yaad hai?",
+      "line": "प्रणव, आज एक बहुत ख़ास दिन है। याद है?",
+      "caption": "Pranav, aaj ek bahut khaas din hai. Yaad hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -226,5 +226,15 @@
   },
   "look": "C1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  },
   "music_mood": "party_night"
 }

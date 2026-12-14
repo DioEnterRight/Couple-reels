@@ -8,8 +8,8 @@
   "title": "Buri aadatein",
   "beats": [
     {
-      "line": "अभिषेक, तुम्हारी एक बुरी आदत बताऊँ?",
-      "caption": "Abhishek, tumhari ek buri aadat batau?",
+      "line": "चिराग, तुम्हारी एक बुरी आदत बताऊँ?",
+      "caption": "Chirag, tumhari ek buri aadat batau?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -171,5 +171,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Chirag",
+      "चिराग"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

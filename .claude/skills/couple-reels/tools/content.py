@@ -703,6 +703,64 @@ def devotional(s):
     return s
 
 
+# owner, 15 Dec 2026: "don't just use Abhishek and Vidhi - keep using random names in every video". The two characters
+# keep their faces, voices and looks; every reel from 15 Dec calls them by a new pair of (fictional, common) names, in
+# the dialogue, the voice, the subtitles, the title, the caption and the cover. "abhishek" / "vidhi" stay as the
+# characters' ids inside the code (speaker, rig, voice). No deity names, no famous real or film couples, nobody the
+# page tags (Jinesh, Dikshit). Two lists of different lengths: the pairs keep changing; a name comes back after ~a week.
+NAMES_FROM = dt.date(2026, 12, 15)
+HIS_NAMES = [("Rahul", "राहुल"), ("Karan", "करण"), ("Rohan", "रोहन"), ("Aman", "अमन"), ("Arjun", "अर्जुन"), ("Kabir", "कबीर"),
+             ("Nikhil", "निखिल"), ("Varun", "वरुण"), ("Yash", "यश"), ("Aditya", "आदित्य"), ("Kunal", "कुणाल"),
+             ("Ankit", "अंकित"), ("Vivek", "विवेक"), ("Harsh", "हर्ष"), ("Mayank", "मयंक"), ("Gaurav", "गौरव"), ("Sahil", "साहिल"),
+             ("Ishaan", "ईशान"), ("Dev", "देव"), ("Akash", "आकाश"), ("Tushar", "तुषार"), ("Pranav", "प्रणव"), ("Manav", "मानव"),
+             ("Rishabh", "ऋषभ"), ("Kartik", "कार्तिक"), ("Neel", "नील"), ("Sameer", "समीर"), ("Ayush", "आयुष"), ("Chirag", "चिराग"),
+             ("Vikas", "विकास")]
+HER_NAMES = [("Priya", "प्रिया"), ("Sneha", "स्नेहा"), ("Neha", "नेहा"), ("Riya", "रिया"), ("Pooja", "पूजा"), ("Kavya", "काव्या"),
+             ("Isha", "ईशा"), ("Tanvi", "तन्वी"), ("Meera", "मीरा"), ("Ananya", "अनन्या"), ("Nisha", "निशा"), ("Aditi", "अदिति"),
+             ("Shruti", "श्रुति"), ("Pallavi", "पल्लवी"), ("Komal", "कोमल"), ("Megha", "मेघा"), ("Diya", "दिया"), ("Sakshi", "साक्षी"),
+             ("Muskan", "मुस्कान"), ("Tanya", "तान्या"), ("Kriti", "कृति"), ("Payal", "पायल"), ("Sonal", "सोनल"), ("Ritika", "रितिका"),
+             ("Aarohi", "आरोही"), ("Khushi", "ख़ुशी"), ("Naina", "नैना"), ("Simran", "सिमरन"), ("Anjali", "अंजलि")]
+NO_PAIRS = {("Rahul", "Anjali"), ("Kabir", "Naina"), ("Aditya", "Naina"), ("Rahul", "Simran"), ("Karan", "Simran"),
+            ("Arjun", "Simran"), ("Dev", "Simran")}       # film couples people would recognise
+_HIS_ORDER = random.Random("his-names").sample(range(len(HIS_NAMES)), len(HIS_NAMES))
+_HER_ORDER = random.Random("her-names").sample(range(len(HER_NAMES)), len(HER_NAMES))
+_DEV_WORD = r"(?<![\u0900-\u0963\u0966-\u097F])%s(?![\u0900-\u0963\u0966-\u097F])"   # the danda (।) ends a word
+
+
+def names_for(day, k, avoid=()):
+    """(his (Roman, Devanagari), hers) for reel k of `day`; None before NAMES_FROM (the Abhishek & Vidhi days).
+    `avoid` = names the episode already uses for somebody else ("Uska naam toh Pooja hai")."""
+    if day < NAMES_FROM:
+        return None
+    n = (day - NAMES_FROM).days * 7 + k - 1          # 7 per day: festival nights never repeat a name
+    i, j = n, n * 3 + n // len(HER_NAMES)
+    while HIS_NAMES[_HIS_ORDER[i % len(HIS_NAMES)]][0] in avoid:
+        i += 7
+    while True:
+        him, her = HIS_NAMES[_HIS_ORDER[i % len(HIS_NAMES)]], HER_NAMES[_HER_ORDER[j % len(HER_NAMES)]]
+        if (him[0], her[0]) not in NO_PAIRS and her[0] not in avoid:
+            return him, her
+        j += 7
+
+
+def rename(s, him, her):
+    """the reel's own names for the two of them: every Abhishek / अभिषेक -> him, Vidhi / विधि -> her (whole words)"""
+    subs = [(re.compile(r"\bAbhishek\b"), him[0]), (re.compile(r"\bVidhi\b"), her[0]),
+            (re.compile(_DEV_WORD % "अभिषेक"), him[1]), (re.compile(_DEV_WORD % "विधि"), her[1])]
+
+    def fix(t):
+        for rx, new in subs:
+            t = rx.sub(new, t)
+        return t
+    s["title"] = fix(s["title"])
+    for b in s["beats"]:
+        for key in ("line", "caption", "card_text"):
+            if b.get(key):
+                b[key] = fix(b[key])
+    s["names"] = {"abhishek": list(him), "vidhi": list(her)}
+    return s
+
+
 CASUAL_LOOKS = ("C1", "C2", "C3", "C4", "C5", "C6", "C7")      # owner, 12 Dec 2026: "add new outfits"
 NEW_LOOKS_FROM = dt.date(2026, 12, 14)                            # 12-13 Dec were already rendered with C1 / C2
 
@@ -741,6 +799,10 @@ def build(key, day, k=1):
     s = script(key, outfit, day, k, title, beats, look=look, end_fx=next((r.get("fx") for r in raw if r.get("card") == "cta"), raw[-1].get("fx")), seated_end=seated_set(last))
     s["series"] = "%s:%s" % (kind, key)
     s["ad"] = ad                                       # the order pitch + DM card at the end (1 reel in 4)
+    said = set(re.findall(r"[A-Z][a-z]+", " ".join([s["title"]] + [b.get(x, "") for b in s["beats"] for x in ("caption", "card_text")])))
+    nm = names_for(day, k, avoid=said)
+    if nm:
+        rename(s, *nm)                                 # a new pair of names in every reel (from 15 Dec 2026)
     if occ and occ.get("music"):                       # a festival day's own music mood (patriotic, reflective...)
         s["music_mood"] = occ["music"]
     return devotional(s)
@@ -915,9 +977,9 @@ def pick_tags(brand, *topical, seed=0):
 SHARE_LINES = ["Apne partner ko bhejo 😂", "Tag karo apni jodi ko 👀", "Partner ko send karo, reaction batana 😏",
                "Uss dost ko bhejo jo bilkul aisa hai 😂", "Tag karo jisko ye dikhana zaroori hai 👀", "Send karo, dekhte hain kya bolte hain 😌"]
 CLOSE_LINES = ["Aisi video aapke naam se? DM \"ORDER\" {page} 💌", "Roz naya scene. Follow {page} 🎬",
-               "Apni shaadi ki aisi video? DM \"ORDER\" {page} 💌", "Follow {page} for daily Abhishek & Vidhi 🎬"]
-FOLLOW_LINES = ["Roz naya scene. Follow {page} 🎬", "Follow {page} for daily Abhishek & Vidhi 🎬",
-                "Har raat naya scene. Follow {page} 🌙", "Abhishek & Vidhi ki agli nok-jhok kal raat. Follow {page} 💛"]
+               "Apni shaadi ki aisi video? DM \"ORDER\" {page} 💌", "Follow {page} for daily couple scenes 🎬"]
+FOLLOW_LINES = ["Roz naya scene. Follow {page} 🎬", "Follow {page} for daily couple scenes 🎬",
+                "Har raat naya scene. Follow {page} 🌙", "Agli nok-jhok kal raat. Follow {page} 💛"]
 
 
 def _short(t, n=58):

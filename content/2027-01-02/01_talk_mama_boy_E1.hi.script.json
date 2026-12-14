@@ -8,8 +8,8 @@
   "title": "Mummy ka beta",
   "beats": [
     {
-      "line": "विधि, मम्मी ने कहा है आज नौ बजे तक घर आना है।",
-      "caption": "Vidhi, mummy ne kaha hai aaj nau baje tak ghar aana hai.",
+      "line": "दिया, मम्मी ने कहा है आज नौ बजे तक घर आना है।",
+      "caption": "Diya, mummy ne kaha hai aaj nau baje tak ghar aana hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -139,8 +139,8 @@
       "min_s": 3.0
     },
     {
-      "line": "मम्मी ने रिप्लाई किया। विधि के साथ ग्यारह बजे तक।",
-      "caption": "Mummy ne reply kiya. Vidhi ke saath gyarah baje tak.",
+      "line": "मम्मी ने रिप्लाई किया। दिया के साथ ग्यारह बजे तक।",
+      "caption": "Mummy ne reply kiya. Diya ke saath gyarah baje tak.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Digital card",
   "beats": [
     {
-      "line": "विधि, शादी का कार्ड फ़ोन पे आया था या घर पे?",
-      "caption": "Vidhi, shaadi ka card phone pe aaya tha ya ghar pe?",
+      "line": "साक्षी, शादी का कार्ड फ़ोन पे आया था या घर पे?",
+      "caption": "Sakshi, shaadi ka card phone pe aaya tha ya ghar pe?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Mehendi wali line",
   "beats": [
     {
-      "line": "विधि, मेहंदी की लाइन में हम कब से खड़े हैं?",
-      "caption": "Vidhi, mehendi ki line mein hum kab se khade hain?",
+      "line": "श्रुति, मेहंदी की लाइन में हम कब से खड़े हैं?",
+      "caption": "Shruti, mehendi ki line mein hum kab se khade hain?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -114,8 +114,8 @@
       "move": "push_in"
     },
     {
-      "line": "विधि। बड़ा सा। ताकि सबको पता चले मैं बुक्ड हूँ।",
-      "caption": "Vidhi. Bada sa. Taaki sabko pata chale main booked hoon.",
+      "line": "श्रुति। बड़ा सा। ताकि सबको पता चले मैं बुक्ड हूँ।",
+      "caption": "Shruti. Bada sa. Taaki sabko pata chale main booked hoon.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
       "seconds": 4.3,
@@ -203,5 +203,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

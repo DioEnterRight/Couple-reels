@@ -8,8 +8,8 @@
   "title": "Inaam vitaran",
   "beats": [
     {
-      "line": "अभिषेक, इनाम में हमें एक प्रेशर कुकर मिला!",
-      "caption": "Abhishek, inaam mein humein ek pressure cooker mila!",
+      "line": "विवेक, इनाम में हमें एक प्रेशर कुकर मिला!",
+      "caption": "Vivek, inaam mein humein ek pressure cooker mila!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -170,5 +170,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

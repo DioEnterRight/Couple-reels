@@ -8,8 +8,8 @@
   "title": "Gift wrap",
   "beats": [
     {
-      "line": "अभिषेक, गिफ़्ट रैप के लिए कौन-सा काग़ज़?",
-      "caption": "Abhishek, gift wrap ke liye kaunsa kaagaz?",
+      "line": "रोहन, गिफ़्ट रैप के लिए कौन-सा काग़ज़?",
+      "caption": "Rohan, gift wrap ke liye kaunsa kaagaz?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -190,5 +190,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C6",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

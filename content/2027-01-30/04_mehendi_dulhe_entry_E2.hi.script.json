@@ -8,8 +8,8 @@
   "title": "Dulhe ki mehendi entry",
   "beats": [
     {
-      "line": "विधि, दूल्हा मेहंदी पे डांस करते हुए आया।",
-      "caption": "Vidhi, dulha mehendi pe dance karte hue aaya.",
+      "line": "निशा, दूल्हा मेहंदी पे डांस करते हुए आया।",
+      "caption": "Nisha, dulha mehendi pe dance karte hue aaya.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -211,5 +211,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

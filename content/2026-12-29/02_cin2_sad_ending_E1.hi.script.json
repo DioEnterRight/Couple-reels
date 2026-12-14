@@ -8,8 +8,8 @@
   "title": "Ending sad thi",
   "beats": [
     {
-      "line": "अभिषेक, एंडिंग इतनी सैड क्यों थी?",
-      "caption": "Abhishek, ending itni sad kyun thi?",
+      "line": "विवेक, एंडिंग इतनी सैड क्यों थी?",
+      "caption": "Vivek, ending itni sad kyun thi?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C5",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vivek",
+      "विवेक"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

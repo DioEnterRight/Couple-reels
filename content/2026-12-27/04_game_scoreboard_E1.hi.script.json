@@ -8,8 +8,8 @@
   "title": "Scoreboard",
   "beats": [
     {
-      "line": "अभिषेक, स्कोरबोर्ड पे हमारी टीम का नाम ग़लत लिखा है।",
-      "caption": "Abhishek, scoreboard pe humari team ka naam galat likha hai.",
+      "line": "रोहन, स्कोरबोर्ड पे हमारी टीम का नाम ग़लत लिखा है।",
+      "caption": "Rohan, scoreboard pe humari team ka naam galat likha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.1,
@@ -47,8 +47,8 @@
       "move": "push_in"
     },
     {
-      "line": "टीम अभिषेक और विद्या।",
-      "caption": "Team Abhishek aur Vidya.",
+      "line": "टीम रोहन और विद्या।",
+      "caption": "Team Rohan aur Vidya.",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 2.6,
@@ -155,8 +155,8 @@
       "min_s": 3.0
     },
     {
-      "line": "ठीक हो गया। अब लिखा है टीम विधि और अभिषेक।",
-      "caption": "Theek ho gaya. Ab likha hai Team Vidhi aur Abhishek.",
+      "line": "ठीक हो गया। अब लिखा है टीम साक्षी और रोहन।",
+      "caption": "Theek ho gaya. Ab likha hai Team Sakshi aur Rohan.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -205,5 +205,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Sakshi",
+      "साक्षी"
+    ]
+  }
 }

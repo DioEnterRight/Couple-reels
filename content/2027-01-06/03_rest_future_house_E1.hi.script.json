@@ -8,8 +8,8 @@
   "title": "Humara ghar",
   "beats": [
     {
-      "line": "अभिषेक, हमारा घर कैसा होगा?",
-      "caption": "Abhishek, humara ghar kaisa hoga?",
+      "line": "तुषार, हमारा घर कैसा होगा?",
+      "caption": "Tushar, humara ghar kaisa hoga?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Valentine week ka score",
   "beats": [
     {
-      "line": "अभिषेक, सात दिन ख़त्म। स्कोर सुनोगे?",
-      "caption": "Abhishek, saat din khatam. Score sunoge?",
+      "line": "मयंक, सात दिन ख़त्म। स्कोर सुनोगे?",
+      "caption": "Mayank, saat din khatam. Score sunoge?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -196,8 +196,8 @@
       }
     },
     {
-      "line": "अभिषेक और विधि को कितने नंबर दोगे? कमेंट करो!",
-      "caption": "Abhishek aur Vidhi ko kitne number doge? Comment karo!",
+      "line": "मयंक और तान्या को कितने नंबर दोगे? कमेंट करो!",
+      "caption": "Mayank aur Tanya ko kitne number doge? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -244,5 +244,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

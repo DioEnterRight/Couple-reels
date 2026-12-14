@@ -8,8 +8,8 @@
   "title": "Bus ya auto",
   "beats": [
     {
-      "line": "विधि, ऑटो ले लें? बस का कोई पता नहीं।",
-      "caption": "Vidhi, auto le lein? Bus ka koi pata nahi.",
+      "line": "अनन्या, ऑटो ले लें? बस का कोई पता नहीं।",
+      "caption": "Ananya, auto le lein? Bus ka koi pata nahi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

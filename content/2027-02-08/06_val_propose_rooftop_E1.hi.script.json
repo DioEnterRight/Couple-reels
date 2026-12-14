@@ -8,8 +8,8 @@
   "title": "Will you be my Valentine?",
   "beats": [
     {
-      "line": "अभिषेक, ये सब तुमने किया? कैंडल्स, गुलाब, लाइट्स?",
-      "caption": "Abhishek, ye sab tumne kiya? Candles, gulab, lights?",
+      "line": "गौरव, ये सब तुमने किया? कैंडल्स, गुलाब, लाइट्स?",
+      "caption": "Gaurav, ye sab tumne kiya? Candles, gulab, lights?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -100,8 +100,8 @@
       "react": true
     },
     {
-      "line": "विधि, क्या तुम हमेशा मेरी वैलेंटाइन बनोगी?",
-      "caption": "Vidhi, kya tum hamesha meri Valentine banogi?",
+      "line": "श्रुति, क्या तुम हमेशा मेरी वैलेंटाइन बनोगी?",
+      "caption": "Shruti, kya tum hamesha meri Valentine banogi?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -213,5 +213,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Shruti",
+      "श्रुति"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Happy Birthday Jinesh!",
   "beats": [
     {
-      "line": "विधि, पता है आज किसका बर्थडे है?",
-      "caption": "Vidhi, pata hai aaj kiska birthday hai?",
+      "line": "रिया, पता है आज किसका बर्थडे है?",
+      "caption": "Riya, pata hai aaj kiska birthday hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -207,5 +207,15 @@
   },
   "look": "C1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  },
   "music_mood": "party_night"
 }

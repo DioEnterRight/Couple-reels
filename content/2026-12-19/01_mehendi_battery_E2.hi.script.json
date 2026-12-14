@@ -8,8 +8,8 @@
   "title": "Phone ki battery",
   "beats": [
     {
-      "line": "अभिषेक, मेरा फ़ोन बंद हो गया। बैटरी ख़त्म।",
-      "caption": "Abhishek, mera phone band ho gaya. Battery khatam.",
+      "line": "अर्जुन, मेरा फ़ोन बंद हो गया। बैटरी ख़त्म।",
+      "caption": "Arjun, mera phone band ho gaya. Battery khatam.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -199,5 +199,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Arjun",
+      "अर्जुन"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

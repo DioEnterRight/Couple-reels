@@ -8,8 +8,8 @@
   "title": "Anniversary bhool gaye?",
   "beats": [
     {
-      "line": "अभिषेक, आज क्या दिन है?",
-      "caption": "Abhishek, aaj kya din hai?",
+      "line": "साहिल, आज क्या दिन है?",
+      "caption": "Sahil, aaj kya din hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -203,5 +203,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

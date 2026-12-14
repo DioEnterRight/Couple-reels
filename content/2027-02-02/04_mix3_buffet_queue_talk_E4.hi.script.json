@@ -8,8 +8,8 @@
   "title": "Line mein gossip",
   "beats": [
     {
-      "line": "विधि, बुफ़े की लाइन में आंटीज़ क्या बात कर रही हैं?",
-      "caption": "Vidhi, buffet ki line mein aunties kya baat kar rahi hain?",
+      "line": "दिया, बुफ़े की लाइन में आंटीज़ क्या बात कर रही हैं?",
+      "caption": "Diya, buffet ki line mein aunties kya baat kar rahi hain?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Manav",
+      "मानव"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

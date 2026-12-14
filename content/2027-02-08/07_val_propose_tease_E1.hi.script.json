@@ -5,11 +5,11 @@
   "series": "valentine:val_propose_tease",
   "post_date": "2027-02-08",
   "video_id": "2027-02-08-val_propose_tease-E1",
-  "title": "Kal Vidhi ki baari",
+  "title": "Kal Priya ki baari",
   "beats": [
     {
-      "line": "अभिषेक, कल चॉकलेट डे है। कल मेरी बारी।",
-      "caption": "Abhishek, kal Chocolate Day hai. Kal meri baari.",
+      "line": "यश, कल चॉकलेट डे है। कल मेरी बारी।",
+      "caption": "Yash, kal Chocolate Day hai. Kal meri baari.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -226,5 +226,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

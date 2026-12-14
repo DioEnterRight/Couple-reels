@@ -8,8 +8,8 @@
   "title": "Kal Kiss Day hai",
   "beats": [
     {
-      "line": "अभिषेक, कल किस डे है।",
-      "caption": "Abhishek, kal Kiss Day hai.",
+      "line": "वरुण, कल किस डे है।",
+      "caption": "Varun, kal Kiss Day hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -210,5 +210,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Ananya",
+      "अनन्या"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Santa ko chitthi",
   "beats": [
     {
-      "line": "विधि, तुमने सांता को चिट्ठी लिखी थी? मुझे मिल गई।",
-      "caption": "Vidhi, tumne Santa ko chitthi likhi thi? Mujhe mil gayi.",
+      "line": "मुस्कान, तुमने सांता को चिट्ठी लिखी थी? मुझे मिल गई।",
+      "caption": "Muskan, tumne Santa ko chitthi likhi thi? Mujhe mil gayi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -50,8 +50,8 @@
       "move": "push_in"
     },
     {
-      "line": "हाँ। पहली विश। अभिषेक कम सोता रहे।",
-      "caption": "Haan. Pehli wish. Abhishek kam sota rahe.",
+      "line": "हाँ। पहली विश। प्रणव कम सोता रहे।",
+      "caption": "Haan. Pehli wish. Pranav kam sota rahe.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
       "seconds": 3.8,
@@ -86,8 +86,8 @@
       "react": true
     },
     {
-      "line": "दूसरी विश। अभिषेक चाय अच्छी बनाए।",
-      "caption": "Doosri wish. Abhishek chai achhi banaye.",
+      "line": "दूसरी विश। प्रणव चाय अच्छी बनाए।",
+      "caption": "Doosri wish. Pranav chai achhi banaye.",
       "speaker": "abhishek",
       "shot": "close_abhishek",
       "seconds": 3.8,
@@ -136,8 +136,8 @@
       "move": "handheld"
     },
     {
-      "line": "तीसरी विश। अभिषेक हमेशा साथ रहे।",
-      "caption": "Teesri wish. Abhishek hamesha saath rahe.",
+      "line": "तीसरी विश। प्रणव हमेशा साथ रहे।",
+      "caption": "Teesri wish. Pranav hamesha saath rahe.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -223,5 +223,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "X1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Muskan",
+      "मुस्कान"
+    ]
+  }
 }

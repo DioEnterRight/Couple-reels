@@ -8,8 +8,8 @@
   "title": "Stage se utarte hue",
   "beats": [
     {
-      "line": "अभिषेक, तुम स्टेज से उतरते हुए गिर कैसे गए?",
-      "caption": "Abhishek, tum stage se utarte hue gir kaise gaye?",
+      "line": "नील, तुम स्टेज से उतरते हुए गिर कैसे गए?",
+      "caption": "Neel, tum stage se utarte hue gir kaise gaye?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -204,5 +204,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Neel",
+      "नील"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Pahaad ki hawa",
   "beats": [
     {
-      "line": "अभिषेक, धीरे चलो। ऊपर हवा कम होती है।",
-      "caption": "Abhishek, dheere chalo. Upar hawa kam hoti hai.",
+      "line": "आदित्य, धीरे चलो। ऊपर हवा कम होती है।",
+      "caption": "Aditya, dheere chalo. Upar hawa kam hoti hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "W1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Aditya",
+      "आदित्य"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  }
 }

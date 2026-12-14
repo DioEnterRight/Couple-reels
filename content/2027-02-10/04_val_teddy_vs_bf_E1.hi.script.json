@@ -8,8 +8,8 @@
   "title": "Teddy ya boyfriend?",
   "beats": [
     {
-      "line": "विधि, लड़कियों को टेडी इतना पसंद क्यों है?",
-      "caption": "Vidhi, ladkiyon ko teddy itna pasand kyun hai?",
+      "line": "कोमल, लड़कियों को टेडी इतना पसंद क्यों है?",
+      "caption": "Komal, ladkiyon ko teddy itna pasand kyun hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -248,5 +248,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

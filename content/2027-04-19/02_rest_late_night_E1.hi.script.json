@@ -8,8 +8,8 @@
   "title": "Raat ka khana",
   "beats": [
     {
-      "line": "अभिषेक, रेस्टोरेंट बंद होने वाला है।",
-      "caption": "Abhishek, restaurant band hone wala hai.",
+      "line": "तुषार, रेस्टोरेंट बंद होने वाला है।",
+      "caption": "Tushar, restaurant band hone wala hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -190,5 +190,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C4",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Tushar",
+      "तुषार"
+    ],
+    "vidhi": [
+      "Kavya",
+      "काव्या"
+    ]
+  }
 }

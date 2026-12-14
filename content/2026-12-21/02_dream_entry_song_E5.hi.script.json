@@ -8,8 +8,8 @@
   "title": "Entry ka gaana",
   "beats": [
     {
-      "line": "अभिषेक, मेरी एंट्री पे कौन-सा गाना बजेगा?",
-      "caption": "Abhishek, meri entry pe kaunsa gaana bajega?",
+      "line": "मयंक, मेरी एंट्री पे कौन-सा गाना बजेगा?",
+      "caption": "Mayank, meri entry pe kaunsa gaana bajega?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Mayank",
+      "मयंक"
+    ],
+    "vidhi": [
+      "Aarohi",
+      "आरोही"
+    ]
+  }
 }

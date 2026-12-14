@@ -8,8 +8,8 @@
   "title": "Horror movie",
   "beats": [
     {
-      "line": "विधि, तुम हॉरर मूवी से डरती नहीं हो?",
-      "caption": "Vidhi, tum horror movie se darti nahi ho?",
+      "line": "स्नेहा, तुम हॉरर मूवी से डरती नहीं हो?",
+      "caption": "Sneha, tum horror movie se darti nahi ho?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -189,5 +189,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

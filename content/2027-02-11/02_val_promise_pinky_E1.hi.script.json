@@ -8,8 +8,8 @@
   "title": "Pinky promise",
   "beats": [
     {
-      "line": "अभिषेक, पिंकी प्रॉमिस करो। कभी झूठ नहीं बोलोगे।",
-      "caption": "Abhishek, pinky promise karo. Kabhi jhooth nahi bologe.",
+      "line": "हर्ष, पिंकी प्रॉमिस करो। कभी झूठ नहीं बोलोगे।",
+      "caption": "Harsh, pinky promise karo. Kabhi jhooth nahi bologe.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -220,5 +220,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Simran",
+      "सिमरन"
+    ]
+  }
 }

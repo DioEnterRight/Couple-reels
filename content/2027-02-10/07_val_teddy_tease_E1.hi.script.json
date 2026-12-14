@@ -8,8 +8,8 @@
   "title": "Sau promise ka jar",
   "beats": [
     {
-      "line": "अभिषेक, कल प्रॉमिस डे है। कल सिर्फ़ सच बोलना।",
-      "caption": "Abhishek, kal Promise Day hai. Kal sirf sach bolna.",
+      "line": "साहिल, कल प्रॉमिस डे है। कल सिर्फ़ सच बोलना।",
+      "caption": "Sahil, kal Promise Day hai. Kal sirf sach bolna.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -117,8 +117,8 @@
       "react": true
     },
     {
-      "line": "अभिषेक!",
-      "caption": "Abhishek!",
+      "line": "साहिल!",
+      "caption": "Sahil!",
       "speaker": "vidhi",
       "shot": "close_vidhi",
       "seconds": 1.8,
@@ -228,5 +228,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  }
 }

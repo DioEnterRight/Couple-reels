@@ -8,8 +8,8 @@
   "title": "Cufflink gaayab",
   "beats": [
     {
-      "line": "विधि, मेरा एक कफ़लिंक खो गया।",
-      "caption": "Vidhi, mera ek cufflink kho gaya.",
+      "line": "रितिका, मेरा एक कफ़लिंक खो गया।",
+      "caption": "Ritika, mera ek cufflink kho gaya.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.1,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  }
 }

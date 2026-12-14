@@ -8,8 +8,8 @@
   "title": "Spoiler mat do",
   "beats": [
     {
-      "line": "अभिषेक, तुमने ये मूवी पहले देखी है?",
-      "caption": "Abhishek, tumne ye movie pehle dekhi hai?",
+      "line": "आयुष, तुमने ये मूवी पहले देखी है?",
+      "caption": "Ayush, tumne ye movie pehle dekhi hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.6,
@@ -205,5 +205,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ayush",
+      "आयुष"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

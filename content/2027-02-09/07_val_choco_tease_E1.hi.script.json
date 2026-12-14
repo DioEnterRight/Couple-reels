@@ -8,8 +8,8 @@
   "title": "Mujhse bada teddy",
   "beats": [
     {
-      "line": "अभिषेक, कल टेडी डे है। बस इतना बोलूँगी। बड़ा।",
-      "caption": "Abhishek, kal Teddy Day hai. Bas itna bolungi. Bada.",
+      "line": "कार्तिक, कल टेडी डे है। बस इतना बोलूँगी। बड़ा।",
+      "caption": "Kartik, kal Teddy Day hai. Bas itna bolungi. Bada.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -228,5 +228,15 @@
     "abhishek": "couple_sway"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  }
 }

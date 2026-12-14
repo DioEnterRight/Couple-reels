@@ -8,8 +8,8 @@
   "title": "Dosto ko dikhana",
   "beats": [
     {
-      "line": "अभिषेक, तुम हमेशा अपने दोस्तों को मेरी फ़ोटो क्यों दिखाते हो?",
-      "caption": "Abhishek, tum hamesha apne dosto ko meri photo kyun dikhate ho?",
+      "line": "ऋषभ, तुम हमेशा अपने दोस्तों को मेरी फ़ोटो क्यों दिखाते हो?",
+      "caption": "Rishabh, tum hamesha apne dosto ko meri photo kyun dikhate ho?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C7",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Simran",
+      "सिमरन"
+    ]
+  }
 }

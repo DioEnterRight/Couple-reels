@@ -8,8 +8,8 @@
   "title": "Mocktail ka naam",
   "beats": [
     {
-      "line": "विधि, इस मॉकटेल का नाम लव पोशन है।",
-      "caption": "Vidhi, is mocktail ka naam Love Potion hai.",
+      "line": "पायल, इस मॉकटेल का नाम लव पोशन है।",
+      "caption": "Payal, is mocktail ka naam Love Potion hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

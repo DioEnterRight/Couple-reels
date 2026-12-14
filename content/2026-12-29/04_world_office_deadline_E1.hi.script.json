@@ -8,8 +8,8 @@
   "title": "Deadline aaj",
   "beats": [
     {
-      "line": "अभिषेक, रिपोर्ट आज शाम तक देनी है!",
-      "caption": "Abhishek, report aaj shaam tak deni hai!",
+      "line": "प्रणव, रिपोर्ट आज शाम तक देनी है!",
+      "caption": "Pranav, report aaj shaam tak deni hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -196,5 +196,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "O1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

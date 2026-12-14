@@ -8,8 +8,8 @@
   "title": "Bhaiya ki tareef",
   "beats": [
     {
-      "line": "अभिषेक, भैया बोल रहे हैं, ये मुझ पे बहुत जँच रहा है।",
-      "caption": "Abhishek, bhaiya bol rahe hain, ye mujh pe bahut jach raha hai.",
+      "line": "विकास, भैया बोल रहे हैं, ये मुझ पे बहुत जँच रहा है।",
+      "caption": "Vikas, bhaiya bol rahe hain, ye mujh pe bahut jach raha hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

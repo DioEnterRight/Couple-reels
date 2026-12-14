@@ -8,8 +8,8 @@
   "title": "Meri eidi kahan hai?",
   "beats": [
     {
-      "line": "अभिषेक, ईद मुबारक! अब मेरी ईदी दो।",
-      "caption": "Abhishek, Eid Mubarak! Ab meri eidi do.",
+      "line": "ईशान, ईद मुबारक! अब मेरी ईदी दो।",
+      "caption": "Ishaan, Eid Mubarak! Ab meri eidi do.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -230,5 +230,15 @@
   },
   "look": "D1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Khushi",
+      "ख़ुशी"
+    ]
+  },
   "music_mood": "eid_soft"
 }

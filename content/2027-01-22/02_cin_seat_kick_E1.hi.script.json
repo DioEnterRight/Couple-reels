@@ -8,8 +8,8 @@
   "title": "Peeche se kick",
   "beats": [
     {
-      "line": "विधि, पीछे से कोई मेरी सीट पे लात मार रहा है।",
-      "caption": "Vidhi, peeche se koi meri seat pe laat maar raha hai.",
+      "line": "पल्लवी, पीछे से कोई मेरी सीट पे लात मार रहा है।",
+      "caption": "Pallavi, peeche se koi meri seat pe laat maar raha hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -187,5 +187,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

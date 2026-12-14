@@ -8,8 +8,8 @@
   "title": "Buri aadat jalao",
   "beats": [
     {
-      "line": "अभिषेक, आज होलिका दहन है। एक बुरी आदत आग में डालो।",
-      "caption": "Abhishek, aaj Holika Dahan hai. Ek buri aadat aag mein daalo.",
+      "line": "साहिल, आज होलिका दहन है। एक बुरी आदत आग में डालो।",
+      "caption": "Sahil, aaj Holika Dahan hai. Ek buri aadat aag mein daalo.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.3,
@@ -267,5 +267,15 @@
   },
   "look": "F1",
   "ad": true,
+  "names": {
+    "abhishek": [
+      "Sahil",
+      "साहिल"
+    ],
+    "vidhi": [
+      "Meera",
+      "मीरा"
+    ]
+  },
   "music_mood": "holi_masti"
 }

@@ -8,8 +8,8 @@
   "title": "Haath mein kya hai?",
   "beats": [
     {
-      "line": "अभिषेक, आँख बंद करो। हाथ में क्या है, बताओ।",
-      "caption": "Abhishek, aankh band karo. Haath mein kya hai, batao.",
+      "line": "यश, आँख बंद करो। हाथ में क्या है, बताओ।",
+      "caption": "Yash, aankh band karo. Haath mein kya hai, batao.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -211,5 +211,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

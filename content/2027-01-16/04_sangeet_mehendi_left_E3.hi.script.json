@@ -8,8 +8,8 @@
   "title": "Mehendi baaki hai",
   "beats": [
     {
-      "line": "विधि, संगीत में भी मेहंदी का रंग दिख रहा है।",
-      "caption": "Vidhi, sangeet mein bhi mehendi ka rang dikh raha hai.",
+      "line": "अंजलि, संगीत में भी मेहंदी का रंग दिख रहा है।",
+      "caption": "Anjali, sangeet mein bhi mehendi ka rang dikh raha hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -221,5 +221,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Anjali",
+      "अंजलि"
+    ]
+  }
 }

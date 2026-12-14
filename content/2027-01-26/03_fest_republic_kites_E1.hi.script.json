@@ -8,8 +8,8 @@
   "title": "Teen rang ki patang",
   "beats": [
     {
-      "line": "अभिषेक, देखो, तीन रंग की पतंग!",
-      "caption": "Abhishek, dekho, teen rang ki patang!",
+      "line": "ईशान, देखो, तीन रंग की पतंग!",
+      "caption": "Ishaan, dekho, teen rang ki patang!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -199,5 +199,15 @@
   },
   "look": "R1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Ishaan",
+      "ईशान"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  },
   "music_mood": "patriotic"
 }

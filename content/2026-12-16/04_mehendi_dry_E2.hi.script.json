@@ -8,8 +8,8 @@
   "title": "Mehendi sukhne tak",
   "beats": [
     {
-      "line": "अभिषेक, मेहंदी सूख रही है। मैं कुछ नहीं छू सकती।",
-      "caption": "Abhishek, mehendi sukh rahi hai. Main kuch nahi chhu sakti.",
+      "line": "कबीर, मेहंदी सूख रही है। मैं कुछ नहीं छू सकती।",
+      "caption": "Kabir, mehendi sukh rahi hai. Main kuch nahi chhu sakti.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -241,5 +241,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kabir",
+      "कबीर"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

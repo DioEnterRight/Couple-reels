@@ -8,8 +8,8 @@
   "title": "Har baar mummy!",
   "beats": [
     {
-      "line": "विधि, आज की रात कितनी प्यारी है।",
-      "caption": "Vidhi, aaj ki raat kitni pyaari hai.",
+      "line": "कोमल, आज की रात कितनी प्यारी है।",
+      "caption": "Komal, aaj ki raat kitni pyaari hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -68,8 +68,8 @@
       "min_s": 2.6
     },
     {
-      "line": "अभिषेक…",
-      "caption": "Abhishek...",
+      "line": "यश…",
+      "caption": "Yash...",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -89,8 +89,8 @@
       "min_s": 2.6
     },
     {
-      "line": "विधि…",
-      "caption": "Vidhi...",
+      "line": "कोमल…",
+      "caption": "Komal...",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -228,8 +228,8 @@
       "min_s": 3.0
     },
     {
-      "line": "मम्मी बोल रही हैं, अभिषेक को नमस्ते बोलो।",
-      "caption": "Mummy bol rahi hain, Abhishek ko namaste bolo.",
+      "line": "मम्मी बोल रही हैं, यश को नमस्ते बोलो।",
+      "caption": "Mummy bol rahi hain, Yash ko namaste bolo.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -257,5 +257,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

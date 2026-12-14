@@ -8,8 +8,8 @@
   "title": "Pehla dance",
   "beats": [
     {
-      "line": "विधि, शादी में हमारा फ़र्स्ट डांस कैसा होगा?",
-      "caption": "Vidhi, shaadi mein humara first dance kaisa hoga?",
+      "line": "ईशा, शादी में हमारा फ़र्स्ट डांस कैसा होगा?",
+      "caption": "Isha, shaadi mein humara first dance kaisa hoga?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Isha",
+      "ईशा"
+    ]
+  }
 }

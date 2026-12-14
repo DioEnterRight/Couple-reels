@@ -8,8 +8,8 @@
   "title": "Dulhe ke dost",
   "beats": [
     {
-      "line": "विधि, दूल्हे के दोस्त मुझे अपने ग्रुप में नाचने को बोल रहे हैं।",
-      "caption": "Vidhi, dulhe ke dost mujhe apne group mein naachne ko bol rahe hain.",
+      "line": "स्नेहा, दूल्हे के दोस्त मुझे अपने ग्रुप में नाचने को बोल रहे हैं।",
+      "caption": "Sneha, dulhe ke dost mujhe apne group mein naachne ko bol rahe hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 5.5,
@@ -167,5 +167,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Sneha",
+      "स्नेहा"
+    ]
+  }
 }

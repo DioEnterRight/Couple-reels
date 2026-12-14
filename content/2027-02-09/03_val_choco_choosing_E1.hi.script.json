@@ -8,8 +8,8 @@
   "title": "Aadha ghanta, ek chocolate",
   "beats": [
     {
-      "line": "विधि, आधा घंटा हो गया। एक चॉकलेट चुननी है।",
-      "caption": "Vidhi, aadha ghanta ho gaya. Ek chocolate chunni hai.",
+      "line": "सोनल, आधा घंटा हो गया। एक चॉकलेट चुननी है।",
+      "caption": "Sonal, aadha ghanta ho gaya. Ek chocolate chunni hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -209,5 +209,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Sameer",
+      "समीर"
+    ],
+    "vidhi": [
+      "Sonal",
+      "सोनल"
+    ]
+  }
 }

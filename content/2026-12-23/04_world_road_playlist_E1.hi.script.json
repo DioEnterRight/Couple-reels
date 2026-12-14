@@ -8,8 +8,8 @@
   "title": "Humara gaana",
   "beats": [
     {
-      "line": "अभिषेक, गाना मैं चलाऊँगी। तुम्हारी प्लेलिस्ट में सिर्फ़ पुराने गाने हैं।",
-      "caption": "Abhishek, gaana main chalaungi. Tumhari playlist mein sirf purane gaane hain.",
+      "line": "वरुण, गाना मैं चलाऊँगी। तुम्हारी प्लेलिस्ट में सिर्फ़ पुराने गाने हैं।",
+      "caption": "Varun, gaana main chalaungi. Tumhari playlist mein sirf purane gaane hain.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 6.1,
@@ -190,5 +190,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Diya",
+      "दिया"
+    ]
+  }
 }

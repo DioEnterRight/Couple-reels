@@ -8,8 +8,8 @@
   "title": "Phone ki light",
   "beats": [
     {
-      "line": "अभिषेक, आगे वाला अंकल फ़ोन क्यों चला रहा है?",
-      "caption": "Abhishek, aage wala uncle phone kyun chala raha hai?",
+      "line": "हर्ष, आगे वाला अंकल फ़ोन क्यों चला रहा है?",
+      "caption": "Harsh, aage wala uncle phone kyun chala raha hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -203,5 +203,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C5",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Harsh",
+      "हर्ष"
+    ],
+    "vidhi": [
+      "Simran",
+      "सिमरन"
+    ]
+  }
 }

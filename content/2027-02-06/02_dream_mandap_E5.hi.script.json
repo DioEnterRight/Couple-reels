@@ -8,8 +8,8 @@
   "title": "Mandap ke saat phere",
   "beats": [
     {
-      "line": "अभिषेक, सोचो। मंडप, हवन, और हम।",
-      "caption": "Abhishek, socho. Mandap, havan, aur hum.",
+      "line": "विकास, सोचो। मंडप, हवन, और हम।",
+      "caption": "Vikas, socho. Mandap, havan, aur hum.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Priya",
+      "प्रिया"
+    ]
+  }
 }

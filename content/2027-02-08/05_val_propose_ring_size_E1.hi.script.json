@@ -8,8 +8,8 @@
   "title": "Ring ka size",
   "beats": [
     {
-      "line": "विधि, अपना हाथ दो। बस ऐसे ही।",
-      "caption": "Vidhi, apna haath do. Bas aise hi.",
+      "line": "नेहा, अपना हाथ दो। बस ऐसे ही।",
+      "caption": "Neha, apna haath do. Bas aise hi.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.3,
@@ -202,5 +202,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Neha",
+      "नेहा"
+    ]
+  }
 }

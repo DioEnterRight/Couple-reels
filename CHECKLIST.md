@@ -51,6 +51,7 @@
   scene; tested against a mock of the API (Google is not reachable from the build sandbox)
 - ✅ Offline fallback Kokoro (used for the sample reels) · 🟡 edge-tts fallback
 - ✅ Roman-Hinglish subtitles on every line, hook / reveal / CTA cards, page end card, -14 LUFS, spec check
+- ✅ New names in every reel (owner, 15 Dec 2026): same two characters, a new pair of names each reel (`content.names_for`)
 - ✅ Screen template (owner, 15 Dec 2026): eyes on the upper third, subtitles 1-3 words in the middle band, cards above
   the heads or under the subtitle, nothing under Instagram's buttons (top 11 %, bottom 17 %, sides 14 %)
 - ✅ Order pitch on 1 reel in 4 (owner, 14 Dec 2026: was every reel; the night's 4th): spoken by Vidhi or Abhishek + the "DM ORDER" card (`data/brand.json`)

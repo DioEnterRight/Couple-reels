@@ -8,8 +8,8 @@
   "title": "Cheekh kisne maari",
   "beats": [
     {
-      "line": "विधि, अभी पूरे हॉल में सबसे ज़ोर से चीख़ किसने मारी?",
-      "caption": "Vidhi, abhi poore hall mein sabse zor se cheekh kisne maari?",
+      "line": "अदिति, अभी पूरे हॉल में सबसे ज़ोर से चीख़ किसने मारी?",
+      "caption": "Aditi, abhi poore hall mein sabse zor se cheekh kisne maari?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.6,
@@ -209,5 +209,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C7",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Dev",
+      "देव"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

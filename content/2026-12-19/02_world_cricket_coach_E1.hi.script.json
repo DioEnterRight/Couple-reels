@@ -5,11 +5,11 @@
   "series": "bfgf:world_cricket_coach",
   "post_date": "2026-12-19",
   "video_id": "2026-12-19-world_cricket_coach-E1",
-  "title": "Coach Vidhi",
+  "title": "Coach Komal",
   "beats": [
     {
-      "line": "अभिषेक, बैट ऐसे नहीं पकड़ते। मैं सिखाती हूँ।",
-      "caption": "Abhishek, bat aise nahi pakadte. Main sikhati hoon.",
+      "line": "वरुण, बैट ऐसे नहीं पकड़ते। मैं सिखाती हूँ।",
+      "caption": "Varun, bat aise nahi pakadte. Main sikhati hoon.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -22,7 +22,7 @@
         "abhishek": "idle"
       },
       "card": "hook",
-      "card_text": "Coach Vidhi",
+      "card_text": "Coach Komal",
       "set": "cricket_ground",
       "move": "crash_zoom",
       "fx": [
@@ -171,5 +171,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Varun",
+      "वरुण"
+    ],
+    "vidhi": [
+      "Komal",
+      "कोमल"
+    ]
+  }
 }

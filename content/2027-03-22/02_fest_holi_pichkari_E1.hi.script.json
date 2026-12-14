@@ -8,8 +8,8 @@
   "title": "Pichkari ki ladai",
   "beats": [
     {
-      "line": "अभिषेक, हाथ ऊपर! पिचकारी भरी हुई है!",
-      "caption": "Abhishek, haath upar! Pichkari bhari hui hai!",
+      "line": "ऋषभ, हाथ ऊपर! पिचकारी भरी हुई है!",
+      "caption": "Rishabh, haath upar! Pichkari bhari hui hai!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -212,5 +212,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "H1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Rishabh",
+      "ऋषभ"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

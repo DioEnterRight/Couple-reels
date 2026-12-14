@@ -8,8 +8,8 @@
   "title": "Saans phool gayi",
   "beats": [
     {
-      "line": "विधि, बस पाँच मिनट और। फिर मैं रुक जाऊँगा।",
-      "caption": "Vidhi, bas paanch minute aur. Phir main ruk jaunga.",
+      "line": "निशा, बस पाँच मिनट और। फिर मैं रुक जाऊँगा।",
+      "caption": "Nisha, bas paanch minute aur. Phir main ruk jaunga.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.3,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Nisha",
+      "निशा"
+    ]
+  }
 }

@@ -8,8 +8,8 @@
   "title": "Dosto ka prank",
   "beats": [
     {
-      "line": "अभिषेक, दूल्हे के दोस्त उसका फ़ोन क्यों ले गए?",
-      "caption": "Abhishek, dulhe ke dost uska phone kyun le gaye?",
+      "line": "राहुल, दूल्हे के दोस्त उसका फ़ोन क्यों ले गए?",
+      "caption": "Rahul, dulhe ke dost uska phone kyun le gaye?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -218,5 +218,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Rahul",
+      "राहुल"
+    ],
+    "vidhi": [
+      "Kriti",
+      "कृति"
+    ]
+  }
 }

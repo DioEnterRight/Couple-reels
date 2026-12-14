@@ -8,8 +8,8 @@
   "title": "Size ka panga",
   "beats": [
     {
-      "line": "विधि, ट्रायल रूम से आवाज़ क्यों आ रही है?",
-      "caption": "Vidhi, trial room se awaaz kyun aa rahi hai?",
+      "line": "अदिति, ट्रायल रूम से आवाज़ क्यों आ रही है?",
+      "caption": "Aditi, trial room se awaaz kyun aa rahi hai?",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -184,5 +184,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "C2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Aditi",
+      "अदिति"
+    ]
+  }
 }

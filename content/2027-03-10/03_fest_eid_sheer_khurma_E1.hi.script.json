@@ -8,8 +8,8 @@
   "title": "Teesri katori",
   "beats": [
     {
-      "line": "अभिषेक, ये शीर ख़ुरमा की तीसरी कटोरी है।",
-      "caption": "Abhishek, ye sheer khurma ki teesri katori hai.",
+      "line": "रोहन, ये शीर ख़ुरमा की तीसरी कटोरी है।",
+      "caption": "Rohan, ye sheer khurma ki teesri katori hai.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.9,
@@ -214,5 +214,15 @@
   },
   "look": "D1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Rohan",
+      "रोहन"
+    ],
+    "vidhi": [
+      "Ritika",
+      "रितिका"
+    ]
+  },
   "music_mood": "eid_soft"
 }

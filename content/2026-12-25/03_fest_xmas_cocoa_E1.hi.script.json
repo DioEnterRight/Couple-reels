@@ -8,8 +8,8 @@
   "title": "Hot chocolate wali sardi",
   "beats": [
     {
-      "line": "अभिषेक, सर्दी, क्रिसमस और हॉट चॉकलेट। परफेक्ट।",
-      "caption": "Abhishek, sardi, Christmas aur hot chocolate. Perfect.",
+      "line": "विकास, सर्दी, क्रिसमस और हॉट चॉकलेट। परफेक्ट।",
+      "caption": "Vikas, sardi, Christmas aur hot chocolate. Perfect.",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.4,
@@ -213,5 +213,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "X1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Vikas",
+      "विकास"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

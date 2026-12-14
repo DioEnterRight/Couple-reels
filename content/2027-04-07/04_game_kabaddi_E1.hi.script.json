@@ -8,8 +8,8 @@
   "title": "Kabaddi",
   "beats": [
     {
-      "line": "विधि, मैं कबड्डी में रेड पे जा रहा हूँ।",
-      "caption": "Vidhi, main kabaddi mein raid pe ja raha hoon.",
+      "line": "रिया, मैं कबड्डी में रेड पे जा रहा हूँ।",
+      "caption": "Riya, main kabaddi mein raid pe ja raha hoon.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.4,
@@ -189,5 +189,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Riya",
+      "रिया"
+    ]
+  }
 }

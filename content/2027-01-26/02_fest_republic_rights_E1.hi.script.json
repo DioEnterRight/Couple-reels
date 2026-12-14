@@ -8,8 +8,8 @@
   "title": "Adhikar aur kartavya",
   "beats": [
     {
-      "line": "अभिषेक, आज संविधान का दिन है। मेरे अधिकार पता हैं?",
-      "caption": "Abhishek, aaj samvidhan ka din hai. Mere adhikar pata hain?",
+      "line": "अंकित, आज संविधान का दिन है। मेरे अधिकार पता हैं?",
+      "caption": "Ankit, aaj samvidhan ka din hai. Mere adhikar pata hain?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.9,
@@ -229,5 +229,15 @@
   },
   "look": "R1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  },
   "music_mood": "patriotic"
 }

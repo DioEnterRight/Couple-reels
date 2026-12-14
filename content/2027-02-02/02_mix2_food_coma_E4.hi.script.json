@@ -8,8 +8,8 @@
   "title": "Khana kha ke neend",
   "beats": [
     {
-      "line": "विधि, लंच के बाद मेरी आँखें बंद हो रही हैं।",
-      "caption": "Vidhi, lunch ke baad meri aankhein band ho rahi hain.",
+      "line": "मेघा, लंच के बाद मेरी आँखें बंद हो रही हैं।",
+      "caption": "Megha, lunch ke baad meri aankhein band ho rahi hain.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Karan",
+      "करण"
+    ],
+    "vidhi": [
+      "Megha",
+      "मेघा"
+    ]
+  }
 }

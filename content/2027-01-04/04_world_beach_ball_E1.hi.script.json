@@ -8,8 +8,8 @@
   "title": "Beach ball match",
   "beats": [
     {
-      "line": "विधि, बीच बॉल मैच? हारने वाला आज डिनर देगा।",
-      "caption": "Vidhi, beach ball match? Haarne wala aaj dinner dega.",
+      "line": "पल्लवी, बीच बॉल मैच? हारने वाला आज डिनर देगा।",
+      "caption": "Pallavi, beach ball match? Haarne wala aaj dinner dega.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -193,5 +193,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "B1",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kunal",
+      "कुणाल"
+    ],
+    "vidhi": [
+      "Pallavi",
+      "पल्लवी"
+    ]
+  }
 }

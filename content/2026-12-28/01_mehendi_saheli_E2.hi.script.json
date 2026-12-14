@@ -8,8 +8,8 @@
   "title": "Dulhan ki saheli",
   "beats": [
     {
-      "line": "विधि, दुल्हन की सहेली मुझसे डांस के लिए पूछ रही है।",
-      "caption": "Vidhi, dulhan ki saheli mujhse dance ke liye pooch rahi hai.",
+      "line": "पायल, दुल्हन की सहेली मुझसे डांस के लिए पूछ रही है।",
+      "caption": "Payal, dulhan ki saheli mujhse dance ke liye pooch rahi hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.8,
@@ -183,5 +183,15 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Yash",
+      "यश"
+    ],
+    "vidhi": [
+      "Payal",
+      "पायल"
+    ]
+  }
 }

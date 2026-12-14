@@ -8,8 +8,8 @@
   "title": "Doosra naya saal!",
   "beats": [
     {
-      "line": "अभिषेक, हैप्पी गुड़ी पाडवा! हैप्पी उगादी! नया साल मुबारक!",
-      "caption": "Abhishek, Happy Gudi Padwa! Happy Ugadi! Naya saal Mubarak!",
+      "line": "प्रणव, हैप्पी गुड़ी पाडवा! हैप्पी उगादी! नया साल मुबारक!",
+      "caption": "Pranav, Happy Gudi Padwa! Happy Ugadi! Naya saal Mubarak!",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 5.6,
@@ -212,5 +212,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "F1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Pranav",
+      "प्रणव"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  }
 }

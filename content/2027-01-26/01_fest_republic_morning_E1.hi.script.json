@@ -8,8 +8,8 @@
   "title": "Jai Hind!",
   "beats": [
     {
-      "line": "हैप्पी रिपब्लिक डे, विधि!",
-      "caption": "Happy Republic Day, Vidhi!",
+      "line": "हैप्पी रिपब्लिक डे, नैना!",
+      "caption": "Happy Republic Day, Naina!",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.8,
@@ -199,5 +199,15 @@
   },
   "look": "R1",
   "ad": false,
+  "names": {
+    "abhishek": [
+      "Aman",
+      "अमन"
+    ],
+    "vidhi": [
+      "Naina",
+      "नैना"
+    ]
+  },
   "music_mood": "patriotic"
 }

@@ -8,8 +8,8 @@
   "title": "Number saat",
   "beats": [
     {
-      "line": "अभिषेक, मेरा जर्सी नंबर सात क्यों है, पता है?",
-      "caption": "Abhishek, mera jersey number saat kyun hai, pata hai?",
+      "line": "निखिल, मेरा जर्सी नंबर सात क्यों है, पता है?",
+      "caption": "Nikhil, mera jersey number saat kyun hai, pata hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 4.4,
@@ -168,5 +168,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "S1",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Nikhil",
+      "निखिल"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }

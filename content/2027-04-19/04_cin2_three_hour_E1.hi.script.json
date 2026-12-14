@@ -8,8 +8,8 @@
   "title": "Teen ghante ki movie",
   "beats": [
     {
-      "line": "विधि, मूवी तीन घंटे की है।",
-      "caption": "Vidhi, movie teen ghante ki hai.",
+      "line": "तन्वी, मूवी तीन घंटे की है।",
+      "caption": "Tanvi, movie teen ghante ki hai.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 2.6,
@@ -196,5 +196,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C6",
-  "ad": true
+  "ad": true,
+  "names": {
+    "abhishek": [
+      "Kartik",
+      "कार्तिक"
+    ],
+    "vidhi": [
+      "Tanvi",
+      "तन्वी"
+    ]
+  }
 }

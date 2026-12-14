@@ -8,8 +8,8 @@
   "title": "Subah ka propose",
   "beats": [
     {
-      "line": "विधि, एक सवाल पूछना है। बहुत सीरियस।",
-      "caption": "Vidhi, ek sawaal poochna hai. Bahut serious.",
+      "line": "तान्या, एक सवाल पूछना है। बहुत सीरियस।",
+      "caption": "Tanya, ek sawaal poochna hai. Bahut serious.",
       "speaker": "abhishek",
       "shot": "two_shot",
       "seconds": 4.1,
@@ -199,5 +199,15 @@
     "abhishek": "duet_heart@abhishek"
   },
   "look": "V2",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Ankit",
+      "अंकित"
+    ],
+    "vidhi": [
+      "Tanya",
+      "तान्या"
+    ]
+  }
 }

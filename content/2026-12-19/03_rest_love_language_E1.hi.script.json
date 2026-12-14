@@ -8,8 +8,8 @@
   "title": "Pyaar ki bhasha",
   "beats": [
     {
-      "line": "अभिषेक, तुम्हारी लव लैंग्वेज क्या है?",
-      "caption": "Abhishek, tumhari love language kya hai?",
+      "line": "गौरव, तुम्हारी लव लैंग्वेज क्या है?",
+      "caption": "Gaurav, tumhari love language kya hai?",
       "speaker": "vidhi",
       "shot": "two_shot",
       "seconds": 3.8,
@@ -203,5 +203,15 @@
     "abhishek": "couple_sway"
   },
   "look": "C3",
-  "ad": false
+  "ad": false,
+  "names": {
+    "abhishek": [
+      "Gaurav",
+      "गौरव"
+    ],
+    "vidhi": [
+      "Pooja",
+      "पूजा"
+    ]
+  }
 }
