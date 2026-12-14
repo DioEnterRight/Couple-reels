@@ -1,0 +1,19 @@
+# Read-only: prints how the page and its last reels are doing (followers, views, reach, shares, saves, watch time).
+# Actions -> page insights -> Run workflow. Posts and changes nothing.
+name: page insights
+on:
+  workflow_dispatch:
+    inputs:
+      reels: {description: "how many recent reels", required: false, default: "60"}
+permissions:
+  contents: read
+jobs:
+  insights:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 .claude/skills/couple-reels/tools/insights.py "${{ inputs.reels }}"
