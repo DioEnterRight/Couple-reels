@@ -226,11 +226,13 @@ def check_script(path):
     pit = [i for i, b in enumerate(beats, 1) if b.get("card") == "pitch"]
     if pit and pit != [len(beats)]:
         r.err("the order pitch (card pitch) must be the LAST beat, and only one")
+    if s.get("ad") is False and pit:
+        r.err("a reel with \"ad\": false has no order pitch")
     body = beats[:-1] if pit else beats                  # the story before the pitch
     btn = [i for i, b in enumerate(body, 1) if b.get("button")]
     if btn and (btn != [len(body)] or len(body) < 2 or body[-2].get("card") != "cta"):
         r.err("a button beat must be the last story beat, right after the CTA beat")
-    end_s = 1.2 if (btn or pit) else 2.5
+    end_s = 1.2 if (btn or pit) else 2.5 if s.get("ad", True) else 1.0     # no ad: no end card
     est = total + end_s
     hi = 50 if pit else 45                               # the spoken order pitch adds its ~4 s after the story
     if not 25 <= est <= hi:

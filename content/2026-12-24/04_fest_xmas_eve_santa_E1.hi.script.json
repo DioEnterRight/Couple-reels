@@ -233,5 +233,6 @@
     "vidhi": "duet_heart@vidhi",
     "abhishek": "duet_heart@abhishek"
   },
-  "look": "X1"
+  "look": "X1",
+  "ad": true
 }

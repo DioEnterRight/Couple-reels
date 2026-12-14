@@ -41,13 +41,16 @@ GAZE = {"vidhi": "look_right", "abhishek": "look_left"}     # eyes toward the pa
 END_CARD_S = 2.5          # trailing end card (wide pull-out); 1.2 s when a `button` gag already carries the card
 END_CARD_BUTTON_S = 1.2
 END_CARD_PITCH_S = 1.2    # the spoken order pitch (card "pitch", content.pitch) already carries the end card
+END_TAIL_S = 1.0          # a reel without the ad (script "ad": false, 3 in 4 from 15 Dec 2026): a breath, no card
 OTHER = {"vidhi": "abhishek", "abhishek": "vidhi"}
 
 
 def end_card_s(script):
     if any(b.get("card") == "pitch" for b in script["beats"]):
         return END_CARD_PITCH_S
-    return END_CARD_BUTTON_S if any(b.get("button") for b in script["beats"]) else END_CARD_S
+    if any(b.get("button") for b in script["beats"]):
+        return END_CARD_BUTTON_S
+    return END_CARD_S if script.get("ad", True) else END_TAIL_S
 
 
 def react_cut(i, b, times, words):
@@ -397,8 +400,9 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
     pi = next((i for i, b in enumerate(script["beats"]) if b.get("card") == "pitch"), None)
     bi = next((i for i, b in enumerate(script["beats"]) if b.get("button")), None)
     start = (times[pi][0] + 0.15) if pi is not None else (times[bi][0] + 0.3) if bi is not None else (times[-1][1] + 0.2)
-    overlays.append({"kind": "end_card", "start": round(start, 3), "end": seconds,
-                     "lines": brand["end_card_hi" if dev else "end_card"], "style": brand.get("end_card_style", [])})
+    if script.get("ad", True):                    # owner, 14 Dec 2026: the DM ORDER card only on a reel with the ad
+        overlays.append({"kind": "end_card", "start": round(start, 3), "end": seconds,
+                         "lines": brand["end_card_hi" if dev else "end_card"], "style": brand.get("end_card_style", [])})
 
     crowd = script.get("crowd", {})
     for k, (key, kind) in enumerate(dict.fromkeys(beat_sets)):

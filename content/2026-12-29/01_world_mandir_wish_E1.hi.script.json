@@ -98,7 +98,7 @@
       "caption": "Ki tum hamesha aise hi muskurati raho.",
       "speaker": "abhishek",
       "shot": "two_shot",
-      "seconds": 3.4,
+      "seconds": 3.5,
       "expr": {
         "abhishek": "love",
         "vidhi": "smile"
@@ -119,7 +119,7 @@
       "caption": "Bhagwan se tum sabse pehle kya maangte ho? Comment karo!",
       "speaker": "vidhi",
       "shot": "two_shot",
-      "seconds": 4.9,
+      "seconds": 5.0,
       "expr": {
         "vidhi": "happy",
         "abhishek": "love"
@@ -152,28 +152,6 @@
       },
       "move": "slow_push",
       "button": true
-    },
-    {
-      "line": "अपनी कहानी भी ऐसी वीडियो में, आपके नाम के साथ। डीएम करो।",
-      "caption": "Apni kahani bhi aisi video mein, aapke naam ke saath. DM karo.",
-      "speaker": "vidhi",
-      "shot": "close_vidhi",
-      "seconds": 5.4,
-      "expr": {
-        "vidhi": "happy",
-        "abhishek": "smile"
-      },
-      "motion": {
-        "vidhi": "namaste",
-        "abhishek": "namaste"
-      },
-      "card": "pitch",
-      "move": "slow_push",
-      "min_s": 2.6,
-      "hold": {
-        "vidhi": null,
-        "abhishek": null
-      }
     }
   ],
   "crowd": {
@@ -188,5 +166,6 @@
     "abhishek": "namaste"
   },
   "look": "F1",
+  "ad": false,
   "music_mood": "devotional"
 }

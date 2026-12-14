@@ -73,8 +73,18 @@ def btn(who, rom, dev, ex="laugh", ox="smile", **kw):
     return S(who, rom, dev, ex, ox, tag="button", button=True, lo=1.8, **kw)
 
 
+AD_EVERY = 4                       # owner, 14 Dec 2026: the "DM ORDER" pitch on 1 reel in 4, not on every reel
+AD_FROM = dt.date(2026, 12, 15)    # 14 Dec and before were rendered with it on every reel
+
+
+def has_ad(day, k):
+    """does reel k of `day` close on the order pitch? 1 in 4 from 15 Dec: the night's 4th (01:00), on a 7-reel festival
+    night the 4th too. The other 3 end on their own last line (the CTA question or the button gag) - no ad, no card."""
+    return day < AD_FROM or k % AD_EVERY == 0
+
+
 def pitch(video_id, gentle=False):
-    """the order pitch that closes EVERY reel (data/brand.json pitch): one of them says it to the viewer, pointing at
+    """the order pitch that closes 1 reel in 4 (has_ad; data/brand.json pitch): one of them says it to the viewer, pointing at
     the lens, hands free; the end card with the DM line is on screen from this beat. Quiet / devotional reels get a
     soft line with folded hands."""
     cfg = load("brand")["pitch"]
@@ -612,10 +622,11 @@ def direct(raw, first_set):
     return out
 
 
-def finalize(beats):
-    """the voice-fit window (retime.py cuts the dead air after the voice exists): 25 s minimum incl. the end card"""
+def finalize(beats, ad=True):
+    """the voice-fit window (retime.py cuts the dead air after the voice exists): 25 s minimum incl. the end card
+    (no end card on a reel without the ad: a 1 s breath, make_plan.END_TAIL_S)"""
     total = sum(b["seconds"] for b in beats)
-    end_s = 1.2 if any(b.get("button") or b.get("card") == "pitch" for b in beats) else 2.5
+    end_s = 1.2 if any(b.get("button") or b.get("card") == "pitch" for b in beats) else 2.5 if ad else 1.0
     lo_total = 25.2 - end_s
     if total > 49.7 - end_s:                         # story <= 45 s + the ~4 s order pitch
         raise ValueError("%.1f s of beats: too long for a 45 s reel - cut a line" % total)
@@ -719,14 +730,17 @@ def build(key, day, k=1):
     for b in raw:
         last_set = b.get("set") or last_set
     sacred = last_set in SACRED_SETS
-    raw.append(pitch("%s-%s-%d" % (day.isoformat(), key, k), gentle=quiet or sacred))
-    beats = finalize(direct(raw, first))
+    ad = has_ad(day, k)
+    if ad:
+        raw.append(pitch("%s-%s-%d" % (day.isoformat(), key, k), gentle=quiet or sacred))
+    beats = finalize(direct(raw, first), ad)
     last = first
     for b in beats:
         last = b.get("set") or last
     expr_fill(beats, random.Random("ep-%s-%s" % (key, day)))
     s = script(key, outfit, day, k, title, beats, look=look, end_fx=next((r.get("fx") for r in raw if r.get("card") == "cta"), raw[-1].get("fx")), seated_end=seated_set(last))
     s["series"] = "%s:%s" % (kind, key)
+    s["ad"] = ad                                       # the order pitch + DM card at the end (1 reel in 4)
     if occ and occ.get("music"):                       # a festival day's own music mood (patriotic, reflective...)
         s["music_mood"] = occ["music"]
     return devotional(s)
@@ -902,6 +916,8 @@ SHARE_LINES = ["Apne partner ko bhejo 😂", "Tag karo apni jodi ko 👀", "Part
                "Uss dost ko bhejo jo bilkul aisa hai 😂", "Tag karo jisko ye dikhana zaroori hai 👀", "Send karo, dekhte hain kya bolte hain 😌"]
 CLOSE_LINES = ["Aisi video aapke naam se? DM \"ORDER\" {page} 💌", "Roz naya scene. Follow {page} 🎬",
                "Apni shaadi ki aisi video? DM \"ORDER\" {page} 💌", "Follow {page} for daily Abhishek & Vidhi 🎬"]
+FOLLOW_LINES = ["Roz naya scene. Follow {page} 🎬", "Follow {page} for daily Abhishek & Vidhi 🎬",
+                "Har raat naya scene. Follow {page} 🌙", "Abhishek & Vidhi ki agli nok-jhok kal raat. Follow {page} 💛"]
 
 
 def _short(t, n=58):
@@ -926,7 +942,7 @@ def post_caption(s):
       Her: "<her line>" <emoji>
       <the reel's question> 👇     <- one easy question to answer in the comments
       <a share / tag line>          <- sends and tags are what push a reel to new people (rotates)
-      <order or follow line>        <- rotates
+      <order or follow line>        <- rotates; the order line only on a reel with the ad (s["ad"], 1 in 4)
       <5 hashtags>
     Festival reels open with the day's greeting."""
     brand = load("brand")
@@ -956,7 +972,9 @@ def post_caption(s):
     share = SHARE_LINES[seed % len(SHARE_LINES)]
     if "tag karo" in q.lower():                                         # the question already asks for a tag: ask for a send
         share = [x for x in SHARE_LINES if "tag" not in x.lower()][seed % 4]
-    close = CLOSE_LINES[(seed // 7) % len(CLOSE_LINES)].format(page=brand["page"])
+    lines = {True: [x for x in CLOSE_LINES if "ORDER" in x], False: FOLLOW_LINES}.get(s.get("ad"), CLOSE_LINES)
+    #        the ad reel's caption carries the order line, the other 3 a follow line (no "ad" key: before 15 Dec)
+    close = lines[(seed // 7) % len(lines)].format(page=brand["page"])
     body = "%s 👇\n%s" % (q, share) if q else share
     return "%s\n\n%s\n\n%s\n\n%s" % (head, body, close, " ".join(tags))
 

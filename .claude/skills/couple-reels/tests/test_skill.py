@@ -1075,8 +1075,11 @@ def wide_world_pack():
 
 
 @test
-def order_pitch_closes_every_reel():
-    """Dec 2026 (owner): every reel ends with the order pitch - one of them SAYS it to the viewer (pointing at the lens,
+def order_pitch_closes_one_reel_in_four():
+    """owner, 14 Dec 2026: the "DM ORDER" ad was on every reel - people swipe away and don't follow a page of ads. From
+    15 Dec it closes 1 reel in 4 (the night's 4th, 01:00); the other 3 end on their own last line: no pitch, no card,
+    a 1 s breath, a follow line (never "ORDER") in the caption.
+    The ad (Dec 2026, owner): one of them SAYS the order pitch to the viewer (pointing at the lens,
     hands free) while the card shows "Apni shaadi ki aisi video chahiye? / Aapke naam ke saath! / DM "ORDER"
     @FlatFrameDocs / Custom videos for your wedding or with your names" at the bottom (faces free, no subtitle on it);
     quiet days and the mandir get the soft line with folded hands; the voice is Devanagari, the card Roman"""
@@ -1090,9 +1093,10 @@ def order_pitch_closes_every_reel():
                      ("val_rose_kickoff", datetime.date(2027, 2, 7)), ("fest_good_friday", datetime.date(2027, 3, 26))):
         if key not in content.EPISODES:
             continue
-        s = content.build(key, day, 1)
+        s = content.build(key, day, 4)
         last = s["beats"][-1]
-        assert last["card"] == "pitch" and sum(b.get("card") == "pitch" for b in s["beats"]) == 1, key
+        assert s["ad"] and last["card"] == "pitch" and sum(b.get("card") == "pitch" for b in s["beats"]) == 1, key
+        assert 'DM "ORDER"' in content.post_caption(s), key                # the ad reel's caption carries the order line
         assert not validate.LATIN.search(last["line"]) and "DM" in last["caption"], last
         assert last["hold"] == {"vidhi": None, "abhishek": None}
         speakers.add(last["speaker"])
@@ -1102,13 +1106,30 @@ def order_pitch_closes_every_reel():
         caps = [o for o in p["overlays"] if o["kind"] == "caption"]
         assert end["lines"] == brand["end_card"] and end["style"] and caps[-1]["end"] <= end["start"], key
         assert p["seconds"] - end["start"] > 2.5, key                   # the card stays up through the pitch
-    gentle = content.build("world_mandir_aarti", content.WORLD_FROM, 1)["beats"][-1]
+    gentle = content.build("world_mandir_aarti", content.WORLD_FROM, 4)["beats"][-1]
     assert set(gentle["motion"].values()) == {"namaste"} and "shaadi" not in gentle["caption"].lower()
     lines = [x["rom"] for x in brand["pitch"]["lines"]]
     assert all("DM" in x for x in lines) and {x["who"] for x in brand["pitch"]["lines"]} == {"vidhi", "abhishek"}
     keys = [k for k in content.ORDER[:60]]
-    who = {content.build(k, datetime.date(2026, 12, 20), 1)["beats"][-1]["speaker"] for k in keys}
+    who = {content.build(k, datetime.date(2026, 12, 20), 4)["beats"][-1]["speaker"] for k in keys}
     assert who == {"vidhi", "abhishek"}                                 # both say it, reel by reel
+    for k in range(1, 4):                                               # the other 3: no ad anywhere
+        D = datetime.date(2026, 12, 20)
+        s = content.build(content.plan_day(D)[k - 1], D, k)
+        assert s["ad"] is False and not any(b.get("card") == "pitch" for b in s["beats"]), k
+        assert s["beats"][-1].get("card") == "cta" or s["beats"][-1].get("button"), k     # ends on its own question / gag
+        assert script_rc(s)[0] == 0, (k, script_rc(s)[1])
+        p = make_plan.build(s, fixed=True)
+        assert not [o for o in p["overlays"] if o["kind"] == "end_card"] and 25 <= p["seconds"] <= 45, k
+        assert make_plan.end_card_s(s) in (make_plan.END_TAIL_S, make_plan.END_CARD_BUTTON_S)
+        cap = content.post_caption(s)
+        assert "ORDER" not in cap and "DM" not in cap and "Follow @FlatFrameDocs" in cap, cap
+    d = content.AD_FROM                                                 # 1 in 4, every night, festival nights too
+    for _ in range(120):
+        n = len(content.plan_day(d))
+        assert [k for k in range(1, n + 1) if content.has_ad(d, k)] == list(range(4, n + 1, 4)), d
+        d += datetime.timedelta(days=1)
+    assert all(content.has_ad(datetime.date(2026, 12, 14), k) for k in range(1, 5))      # tonight: rendered with it
     img = finish.draw_overlay({"lang": "hi", "screen_script": "roman"},
                               {"kind": "end_card", "lines": brand["end_card"], "style": brand["end_card_style"]}, 1080, 1920)
     box = img.getbbox()

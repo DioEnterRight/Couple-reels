@@ -1,5 +1,5 @@
 {
-  "_doc": "The Instagram page and the couple. Every reel ends on the order pitch: one character SAYS a pitch line (pitch.lines, picked per reel) while end_card shows on screen (end_card_style: size / colour / icon per line). Change the handle or the wording here.",
+  "_doc": "The Instagram page and the couple. 1 reel in 4 (the night's 4th; owner, 14 Dec 2026 - it was every reel) ends on the order pitch: one character SAYS a pitch line (pitch.lines, picked per reel) while end_card shows on screen (end_card_style: size / colour / icon per line). Change the handle or the wording here.",
   "page": "@FlatFrameDocs",
   "couple": "Abhishek & Vidhi",
   "end_card": [
@@ -34,7 +34,7 @@
     "Custom videos for your wedding or with your names"
   ],
   "pitch": {
-    "_doc": "the spoken order pitch at the end of EVERY reel (owner, Dec 2026): one line, said to the viewer, picked per reel from `lines` (who says it + the Roman Hinglish line; the voice gets Devanagari from the lexicon). Quiet / devotional reels (Good Friday, the home mandir) use the softer `gentle` lines.",
+    "_doc": "the spoken order pitch at the end of 1 reel in 4 (content.has_ad; owner, Dec 2026, every reel until 14 Dec): one line, said to the viewer, picked per reel from `lines` (who says it + the Roman Hinglish line; the voice gets Devanagari from the lexicon). Quiet / devotional reels (Good Friday, the home mandir) use the softer `gentle` lines.",
     "lines": [
       {
         "who": "vidhi",

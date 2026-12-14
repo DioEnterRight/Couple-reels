@@ -23,7 +23,7 @@ license, no copyright claims. Turn it off: `data/music.json` `"enabled": false`.
 Every night 4 reels, taking turns: **shaadi gossip** episodes (the aunty's question, "khana kab khulega?", the same-lehenga
 emergency, the uncle's one dance step, the late dulha, the photographer...) and **bf/gf** episodes (first message,
 late replies, "ek bite doge?", who says sorry, rapid fire, pahaad ya beach...). Every reel: a hook card in 2 s, a
-punchline, a sweet beat or a dance/reveal, a question for the comments, and then the **order pitch**: Vidhi or
+punchline, a sweet beat or a dance/reveal, a question for the comments. **1 reel in 4** (the night's 4th, 01:00; until 14 Dec every reel) then ends on the **order pitch**: Vidhi or
 Abhishek says it to the viewer ("Apni shaadi ki aisi video chahiye? Aapke naam ke saath! DM karo, ORDER.") while the
 card shows "Apni shaadi ki aisi video chahiye? · Aapke naam ke saath! · DM "ORDER" @FlatFrameDocs · Custom videos for
 your wedding or with your names" (wording in `data/brand.json`; quiet days and the mandir get a soft line). **525 episodes** + **Valentine's Week** (55 reels + 1 spare, 7-14 Feb 2027,
