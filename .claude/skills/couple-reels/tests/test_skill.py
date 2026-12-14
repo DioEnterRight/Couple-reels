@@ -243,17 +243,19 @@ def workflows_tick_posts_and_renders():
     clock = open(os.path.join(root, "clock.yml")).read()
     assert "/ 900 + 1) * 900" in clock and "post.yml/dispatches" in clock and "clock.yml/dispatches" in clock and "select(.id <" in clock
     assert "END=$(( $(date +%s) + 19200 ))" in clock                         # every 15 min + each slot, hops < 6 h
-    times = "21:30 21:53 22:16 22:40 23:03 23:26 23:50 00:13 00:36 01:00"      # owner, 9 Dec 2026: 10 a night, 9:30 PM - 1 AM
-    for f in ("post.yml", "clock.yml"):
-        assert 'POST_TIMES: "%s"' % times in open(os.path.join(root, f)).read(), f
+    times = "21:30 22:40 23:50 01:00"                     # owner, 14 Dec 2026: 4 a night, 9:30 PM - 1 AM
+    wide = "21:30 22:05 22:40 23:15 23:50 00:25 01:00"    # a festival week with more reels (Valentine's Week: 7)
+    assert 'POST_TIMES: "%s"' % times in open(os.path.join(root, "post.yml")).read()
+    assert 'POST_TIMES: "%s"' % wide in open(os.path.join(root, "clock.yml")).read()   # the clock wakes for both
     import tick
-    assert " ".join(tick.POST_TIMES) == times
+    assert " ".join(tick.POST_TIMES) == times and " ".join(tick.WIDE_TIMES).startswith(wide)
     for f in os.listdir(root):                    # 7 Dec 2026: the kick died on HTTP 403 without this permission
         w = open(os.path.join(root, f)).read()
         if "workflow run" in w or "/dispatches" in w:
             assert re.search(r"^permissions:(\n  .*)*\n  actions: write", w, re.M), f + " starts workflows: needs actions: write"
     import content
-    assert content.reels_on(datetime.date(2026, 12, 20)) == 10 and len(tick.POST_TIMES) == 10
+    assert content.reels_on(datetime.date(2026, 12, 20)) == 4 and len(tick.POST_TIMES) == 4
+    assert content.reels_on(datetime.date(2027, 2, 8)) == 7                                # Valentine's Week keeps its 7
     assert all(x in content.POST_TIMES for x in times.split()), times
 
 
@@ -672,7 +674,8 @@ def episode_library_all_valid():
 
 @test
 def festivals_seven_a_day_and_order_resumes():
-    """Valentine's Week and the festival days keep 10 a day: their episodes in their slots, the order in the rest"""
+    """festival days: their episodes squeezed into the night's 4 slots in their order (greeting first), the regular
+    order in the rest; a day with more festival episodes than 4 (Valentine's Week: 7) posts them all"""
     import content
     D = datetime.date
     val = [D(2027, 2, 7) + datetime.timedelta(days=k) for k in range(8)]
@@ -680,12 +683,14 @@ def festivals_seven_a_day_and_order_resumes():
     for d in val:
         assert len(content.SPECIAL[d]) == 7 and all(k.startswith(("val_", "fest_")) for _, k, _ in content.SPECIAL[d])
     assert content.plan_day(D(2027, 2, 7))[:7] == [k for _, k, _ in content.SPECIAL[D(2027, 2, 7)]]
-    assert content.day_start(D(2027, 2, 15)) - content.day_start(D(2027, 2, 6)) == 10 + 8 * 3   # Feb 7-14: 3 regular a day
+    assert content.day_start(D(2027, 2, 15)) - content.day_start(D(2027, 2, 6)) == 4       # Feb 7-14: no regular reel
     for d in sorted(content.SPECIAL):
         p = content.plan_day(d)
-        assert len(p) == 10 and len(set(p)) == 10, (d, p)
         n = len(content.SPECIAL[d])
-        assert content.day_start(d + datetime.timedelta(days=1)) - content.day_start(d) == 10 - n, d   # paused, not skipped
+        assert len(p) == max(4, n) and len(set(p)) == len(p), (d, p)
+        fest = [k for k in p if k in content.OCCASION]
+        assert fest == [k for _, k, _ in sorted(content.SPECIAL[d])], (d, p)              # all of them, in their order
+        assert content.day_start(d + datetime.timedelta(days=1)) - content.day_start(d) == max(0, 4 - n), d   # paused
     keys = [k for o in content.load("festivals")["occasions"] for k in o["episodes"]]
     assert len(keys) == len(set(keys)) and all(k in content.EPISODES for k in keys)
     assert not any(k.startswith(("val_", "fest_")) for k in content.ORDER)
@@ -1213,7 +1218,7 @@ def tick_brain_scenarios():
     """tools/tick.py decides from facts only: post when due, catch up, never twice, render missing, skip the broken"""
     import tick
     D, IST = datetime.date(2026, 12, 9), tick.IST
-    reels = ["%02d_r%d" % (i, i) for i in range(1, 11)]          # 10 a day (owner, 8 Dec 2026)
+    reels = ["%02d_r%d" % (i, i) for i in range(1, 5)]           # 4 a night (owner, 14 Dec 2026)
 
     def at(h, m):                                                           # a moment of the 9 Dec posting day: before noon = after midnight
         return datetime.datetime(2026, 12, 9, h, m, tzinfo=IST) + datetime.timedelta(days=1 if h < 12 else 0)
@@ -1221,37 +1226,38 @@ def tick_brain_scenarios():
     def z(h, m):                                                            # an asset time (UTC) from India time
         return at(h, m).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    def day(names, date=D, busy=False):
-        return tick.Day(date, reels, {n: {"id": i, "updated_at": t} for i, (n, t) in enumerate(names)}, busy)
+    def day(names, date=D, busy=False, rs=None):
+        return tick.Day(date, rs or reels, {n: {"id": i, "updated_at": t} for i, (n, t) in enumerate(names)}, busy)
     allmp4 = [(r + ".mp4", z(15, 0)) for r in reels]
     tmr = day(allmp4, D + datetime.timedelta(days=1))
-    # 0. a posting day runs noon to noon (owner, 9 Dec 2026: night posting 9:30 PM - 1 AM)
+    # 0. a posting day runs noon to noon (owner, 9 Dec 2026: night posting 9:30 PM - 1 AM); 4 slots, 7 on a festival week
     assert tick.post_day(at(0, 30)) == D and tick.post_day(at(23, 0)) == D and tick.post_day(at(12, 0)) == D
     assert tick.post_day(at(11, 59)) == D and tick.post_day(at(12, 0) + datetime.timedelta(days=1)) == D + datetime.timedelta(days=1)
-    assert tick.due_at(D, "08_r8") == at(0, 13) and tick.due_at(D, "01_r1") == at(21, 30)
+    assert tick.due_at(D, "01_r1", 4) == at(21, 30) and tick.due_at(D, "04_r4", 4) == at(1, 0)
+    assert tick.due_at(D, "02_r2", 7) == at(22, 5) and tick.due_at(D, "07_r7", 7) == at(1, 0)
     # 1. on time: reel 1 at 21:30, not at 21:28
     assert tick.decide(at(21, 28), day(allmp4), tmr)["post"] is None
     assert tick.decide(at(21, 30), day(allmp4), tmr)["post"]["reel"] == "01_r1"
     # 2. never twice, next one waits for its slot
     one = allmp4 + [("posted-01.json", z(21, 31))]
-    assert tick.decide(at(21, 45), day(one), tmr)["post"] is None
-    assert tick.decide(at(21, 53), day(one), tmr)["post"]["reel"] == "02_r2"
+    assert tick.decide(at(22, 0), day(one), tmr)["post"] is None
+    assert tick.decide(at(22, 40), day(one), tmr)["post"]["reel"] == "02_r2"
     # 3. a late start catches up one by one, 14 min apart
-    assert tick.decide(at(22, 30), day(one), tmr)["post"]["reel"] == "02_r2"
-    two = one + [("posted-02.json", z(22, 31))]
-    assert tick.decide(at(22, 40), day(two), tmr)["post"] is None
-    assert tick.decide(at(22, 46), day(two), tmr)["post"]["reel"] == "03_r3"
+    assert tick.decide(at(23, 30), day(one), tmr)["post"]["reel"] == "02_r2"
+    two = one + [("posted-02.json", z(23, 31))]
+    assert tick.decide(at(23, 40), day(two), tmr)["post"] is None
+    assert tick.decide(at(23, 50), day(two), tmr)["post"]["reel"] == "03_r3"
     # 4. only 21:15 - 01:30
     assert tick.decide(at(1, 40), day(allmp4), tmr)["post"] is None and tick.decide(at(21, 0), day(allmp4), tmr)["post"] is None
     # 5. missing reels: one render request for all of them, counted; a running render = wait; 3 tries = skipped
     act = tick.decide(at(20, 0), day([]), tmr)
-    assert len(act["renders"]) == 1 and act["renders"][0]["reel"] == "" and len(act["marks"]) == 10
+    assert len(act["renders"]) == 1 and act["renders"][0]["reel"] == "" and len(act["marks"]) == 4
     assert tick.decide(at(20, 0), day([], busy=True), tmr)["renders"] == []
     assert tick.decide(at(20, 0), day([("rendertry-01-1.json", z(19, 57))]), tmr)["renders"] == []      # just asked
     tried = allmp4[1:] + [("rendertry-01-%d.json" % k, z(15, 0)) for k in (1, 2, 3)]
     act = tick.decide(at(20, 5), day(tried), tmr)
     assert any(m[1] == "broken-01.json" for m in act["marks"]) and act["renders"] == []
-    assert tick.decide(at(21, 53), day(tried + [("broken-01.json", z(20, 5))]), tmr)["post"]["reel"] == "02_r2"
+    assert tick.decide(at(22, 40), day(tried + [("broken-01.json", z(20, 5))]), tmr)["post"]["reel"] == "02_r2"
     # 6. tomorrow's batch only from 14:05 (Gemini's new day)
     empty_tmr = day([], D + datetime.timedelta(days=1))
     assert tick.decide(at(13, 0), day(allmp4), empty_tmr)["renders"] == []
@@ -1262,22 +1268,25 @@ def tick_brain_scenarios():
     act = tick.decide(at(21, 40), day(f2), tmr)
     assert act["post"] is None and act["deletes"] == [(D, "01_r1.mp4")]
     f4 = f2 + [("rerender-01.json", z(21, 41))] + [("postfail-01-%d.json" % k, z(21, 42 + k)) for k in (3, 4)]
-    act = tick.decide(at(21, 53), day(f4), tmr)
+    act = tick.decide(at(22, 40), day(f4), tmr)
     assert any(m[1] == "broken-01.json" for m in act["marks"]) and act["post"]["reel"] == "02_r2"
     # 8. a backup-voice reel is re-voiced once with Gemini, only with time to spare
-    ev = allmp4 + [("07_r7_voice_local.json", z(15, 0)), ("06_r6_voice_edge.json", z(15, 0))]
+    ev = allmp4 + [("04_r4_voice_local.json", z(15, 0)), ("03_r3_voice_edge.json", z(15, 0))]
     act = tick.decide(at(20, 0), day(ev), tmr)
-    assert [x["reel"] for x in act["renders"]] == ["06"] and act["renders"][0]["force"]
-    act = tick.decide(at(22, 30), day(ev + [("revoice-06.json", z(20, 0))]), tmr)
-    assert [x["reel"] for x in act["renders"]] == ["07"]
-    assert tick.decide(at(22, 40), day(ev + [("revoice-06.json", z(20, 0))]), tmr)["renders"] == []   # 23:50 too close
-    assert tick.decide(at(20, 0), day(ev + [("07_r7_voice_gemini.json", z(16, 0)), ("revoice-06.json", z(17, 0))]), tmr)["renders"] == []
-    # 9. after midnight it is still the same night: reel 8 at 00:13, the last one (10) at 01:00
-    seven = allmp4 + [("posted-%02d.json" % k, z(21, 30 + 3 * k)) for k in range(1, 8)]
-    assert tick.decide(at(0, 13), day(seven), tmr)["post"]["reel"] == "08_r8"
-    nine = allmp4 + [("posted-%02d.json" % k, z(21, 30 + 3 * k)) for k in range(1, 10)]
-    assert tick.decide(at(0, 55), day(nine), tmr)["post"] is None
-    assert tick.decide(at(1, 0), day(nine), tmr)["post"]["reel"] == "10_r10"
+    assert [x["reel"] for x in act["renders"]] == ["03"] and act["renders"][0]["force"]
+    act = tick.decide(at(23, 40), day(ev + [("revoice-03.json", z(20, 0))]), tmr)
+    assert [x["reel"] for x in act["renders"]] == ["04"]
+    assert tick.decide(at(23, 50), day(ev + [("revoice-03.json", z(20, 0))]), tmr)["renders"] == []   # 01:00 too close
+    assert tick.decide(at(20, 0), day(ev + [("04_r4_voice_gemini.json", z(16, 0)), ("revoice-03.json", z(17, 0))]), tmr)["renders"] == []
+    # 9. after midnight it is still the same night: the last one (4) at 01:00
+    three = allmp4 + [("posted-01.json", z(21, 31)), ("posted-02.json", z(22, 41)), ("posted-03.json", z(23, 51))]
+    assert tick.decide(at(0, 55), day(three), tmr)["post"] is None
+    assert tick.decide(at(1, 0), day(three), tmr)["post"]["reel"] == "04_r4"
+    # 10. a festival night with 7 reels runs on the wide schedule, 35 min apart
+    seven = ["%02d_r%d" % (i, i) for i in range(1, 8)]
+    mp7 = [(r + ".mp4", z(15, 0)) for r in seven] + [("posted-01.json", z(21, 31))]
+    assert tick.decide(at(22, 0), day(mp7, rs=seven), tmr)["post"] is None
+    assert tick.decide(at(22, 5), day(mp7, rs=seven), tmr)["post"]["reel"] == "02_r2"
 
 
 @test

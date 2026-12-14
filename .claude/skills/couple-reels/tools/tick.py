@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The bot's brain: 10 reels posted every day, whatever GitHub does (owner, 8 Dec 2026: "daily 7 reels, final fix";
-the same evening: "daily 10 reels now"; 9 Dec: "posting at night time 9:30pm to 1am").
+the same evening: "daily 10 reels now"; 9 Dec: "posting at night time 9:30pm to 1am"; 14 Dec: "post 4 a day, not 10").
 
 post.yml runs this every 10 minutes (GitHub cron) and clock.yml runs it again at each slot time (on the dot). Every run
 looks at the facts (the Release "reels-<date>" of today and tomorrow, the render runs still going) and does whatever
@@ -34,7 +34,9 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-POST_TIMES = os.environ.get("POST_TIMES", "21:30 21:53 22:16 22:40 23:03 23:26 23:50 00:13 00:36 01:00").split()
+POST_TIMES = os.environ.get("POST_TIMES", "21:30 22:40 23:50 01:00").split()                # owner, 14 Dec 2026: 4 a night
+# a night with more reels than that (a festival week: Valentine's Week has 7 a day) uses these, 35 min apart
+WIDE_TIMES = os.environ.get("POST_TIMES_WIDE", "21:30 22:05 22:40 23:15 23:50 00:25 01:00 01:10 01:20 01:25").split()
 WINDOW = ("21:15", "01:30")          # owner, 9 Dec 2026: night, 9:30 PM - 1 AM; late ones catch up until 01:30, then dropped
 DAY_TURN = "12:00"                   # a posting day D runs from D 12:00 to D+1 12:00: the slots after midnight (00:13 ..
                                      # 01:00) are the end of the evening before, posted from D's release
@@ -67,9 +69,11 @@ def slot_of(reel):
     return int(reel[:2])
 
 
-def due_at(day, reel):
+def due_at(day, reel, count=0):
+    """when reel NN of a posting day goes out; count = the day's reels (more than POST_TIMES: the wide schedule)"""
     n = slot_of(reel)
-    return at_slot(day, POST_TIMES[min(n, len(POST_TIMES)) - 1])
+    times = POST_TIMES if count <= len(POST_TIMES) else WIDE_TIMES
+    return at_slot(day, times[min(n, len(times)) - 1])
 
 
 def parse_time(s):
@@ -142,7 +146,7 @@ def decide(now, today, tomorrow):
             for r in day.reels:
                 if day.done(r) or not day.rendered(r) or day.voice(r) in (None, "gemini") or day.has("revoice-%s.json" % r[:2]):
                     continue
-                if due_at(day.date, r) - now < dt.timedelta(minutes=UPGRADE_LEAD_MIN):
+                if due_at(day.date, r, len(day.reels)) - now < dt.timedelta(minutes=UPGRADE_LEAD_MIN):
                     continue
                 act["renders"].append({"day": day.date, "reel": r[:2], "force": True, "why": "re-voice %s (%s)" % (r, day.voice(r))})
                 act["marks"].append((day.date, "revoice-%s.json" % r[:2], {"reel": r, "was": day.voice(r)}))
@@ -157,7 +161,7 @@ def decide(now, today, tomorrow):
         if today.done(r):
             continue
         nn = r[:2]
-        due = due_at(today.date, r)
+        due = due_at(today.date, r, len(today.reels))
         if now < due - dt.timedelta(seconds=60):
             act["notes"].append("next post: %s at %s IST" % (r, due.strftime("%H:%M")))
             break

@@ -31,8 +31,9 @@ import hinglish  # noqa: E402
 START = dt.date(2026, 12, 4)
 # reels a day, from a date on. A change never skips or repeats an episode: the posting order runs on from where the
 # day before stopped. Post times (India): .github/workflows/post.yml.
-PER_DAY = [(START, 2), (dt.date(2026, 12, 6), 7), (dt.date(2026, 12, 9), 10)]      # owner, 8 Dec 2026: 10 a day
-POST_TIMES = "21:30, 21:53, 22:16, 22:40, 23:03, 23:26, 23:50, 00:13, 00:36 and 01:00"      # owner, 9 Dec 2026: night
+PER_DAY = [(START, 2), (dt.date(2026, 12, 6), 7), (dt.date(2026, 12, 9), 10),      # owner, 8 Dec 2026: 10 a day
+           (dt.date(2026, 12, 14), 4)]                                                # owner, 14 Dec 2026: 4 a night
+POST_TIMES = "21:30, 22:40, 23:50 and 01:00 (a festival week with more reels: every 35 min)"   # owner, 14 Dec 2026
 # reels of the order posted on top of a day's plan (owner, 8 Dec 2026: the 7 rendered for 9 Dec went out that evening,
 # 5 min apart - their release is now "early-2026-12-09"). The order goes on after them: nothing repeats, nothing is skipped.
 EARLY = {dt.date(2026, 12, 8): 7}
@@ -796,8 +797,27 @@ def regular_on(day):
 
 
 def reels_on(day):
-    """how many reels go out that day: the regular rate, or more if a festival day lists more episodes"""
-    return max(regular_on(day), max((x[0] for x in SPECIAL.get(day, [])), default=0))
+    """how many reels go out that day: the regular rate, or more if a festival day lists more episodes than that"""
+    return max(regular_on(day), len(SPECIAL.get(day, [])))
+
+
+def fest_slots(day):
+    """{slot: festival episode} for the day. The festival plans were written for 7 slots a day; a shorter day keeps
+    their order and spread (first / middle / last of the night) squeezed into its own slots"""
+    sp = sorted(SPECIAL.get(day, []))
+    n = reels_on(day)
+    if not sp:
+        return {}
+    if n >= 7 and max(s for s, _, _ in sp) <= n:
+        return {s: k for s, k, _ in sp}
+    slots, prev = [], 0
+    for s, _, _ in sp:
+        x = max(prev + 1, 1 + int(round((s - 1) * (n - 1) / 6.0)))
+        slots.append(x)
+        prev = x
+    for i in range(len(slots) - 1, -1, -1):                  # never past the day's last slot
+        slots[i] = min(slots[i], n - (len(slots) - 1 - i))
+    return {x: k for x, (_, k, _) in zip(slots, sp)}
 
 
 def regular_used(day):
@@ -830,7 +850,7 @@ def plan_day(day, per_day=None):
     i = day_start(day)
     if per_day:
         return [ORDER[(i + n) % len(ORDER)] for n in range(per_day)]
-    fest = {slot: key for slot, key, _ in SPECIAL.get(day, [])}
+    fest = fest_slots(day)
     out, r = [], 0
     for slot in range(1, reels_on(day) + 1):
         if slot in fest:

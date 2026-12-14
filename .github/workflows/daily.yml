@@ -23,7 +23,7 @@ permissions:
   actions: read
 env:
   T: .claude/skills/couple-reels/tools
-  POST_TIMES: "21:30 21:53 22:16 22:40 23:03 23:26 23:50 00:13 00:36 01:00"      # India time, reel 01 .. 10 (same as post.yml)
+  POST_TIMES: "21:30 22:40 23:50 01:00"      # India time, reel 01 .. 04 (same as post.yml)
 jobs:
   list:
     runs-on: ubuntu-24.04
