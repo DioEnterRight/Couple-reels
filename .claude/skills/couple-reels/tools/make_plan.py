@@ -138,6 +138,60 @@ def caption_times(text, ws):
     return _spread(toks, ws)
 
 
+CHUNK_WORDS, CHUNK_CHARS, CHUNK_MIN_S = 3, 18, 0.25
+
+
+def caption_chunks(text, times, start, end):
+    """one spoken line's subtitle as short pieces shown one after another (owner, 15 Dec 2026, the screen template:
+    1-3 words at a time, one line, in the middle band under the faces - the eye reads it without leaving the faces).
+    A piece is <= 3 words and <= 18 letters and ends at a comma / full stop / question mark. With word timings each
+    piece shows from its first word to the next piece's first word (the first from the beat's start, the last to its
+    end); a piece shorter than 0.25 s joins the next. Without timings the beat is shared by letter count.
+    -> [(text, start, end, word times of the piece or None)]"""
+    toks = text.split()
+    if not toks:
+        return []
+    phrases, cur = [], []
+    for j, w in enumerate(toks):                  # cut at the punctuation first ...
+        cur.append(j)
+        if w[-1] in ",.?!;:\u2026":
+            phrases.append(cur)
+            cur = []
+    if cur:
+        phrases.append(cur)
+    groups = []
+    for ph in phrases:                            # ... then a long phrase into even pieces (4 words: 2 + 2, not 3 + 1)
+        n = -(-len(ph) // CHUNK_WORDS)
+        while True:
+            parts = [ph[len(ph) * q // n: len(ph) * (q + 1) // n] for q in range(n)]
+            if n >= len(ph) or all(len(" ".join(toks[j] for j in g)) <= CHUNK_CHARS for g in parts):
+                break
+            n += 1
+        groups += parts
+    if times and len(times) == len(toks):
+        cuts = [start] + [max(start, min(end, times[g[0]][0])) for g in groups[1:]] + [end]
+    else:
+        tot = float(sum(len(toks[j]) + 1 for g in groups for j in g))
+        acc, cuts = 0.0, [start]
+        for g in groups[:-1]:
+            acc += sum(len(toks[j]) + 1 for j in g)
+            cuts.append(start + (end - start) * acc / tot)
+        cuts.append(end)
+        times = None
+    k = 0
+    while k < len(groups) - 1:                    # too short to read: joins the next piece
+        if cuts[k + 1] - cuts[k] < CHUNK_MIN_S:
+            groups[k] = groups[k] + groups.pop(k + 1)
+            cuts.pop(k + 1)
+        else:
+            k += 1
+    if len(groups) > 1 and cuts[-1] - cuts[-2] < CHUNK_MIN_S:   # a too-short last piece joins the one before
+        groups[-2] = groups[-2] + groups.pop()
+        cuts.pop(-2)
+    return [(" ".join(toks[j] for j in g), round(cuts[k], 3), round(cuts[k + 1], 3),
+             [times[j] for j in g] if times else None) for k, g in enumerate(groups)]
+
+
 def beat_times(script, words, fixed=False):
     """[(start, end)] per beat. Default: real word timings win over the model's estimates. fixed=True keeps every beat
     at its script `seconds` (the voice is placed inside its beat) so the English and Hindi versions share ONE picture:
@@ -392,11 +446,12 @@ def build(script, words=None, voice=None, music=None, screen_script=None, captio
         elif k not in (None, "none", "pitch"):
             raise PlanError("beat %d card %r: cards are hook / question / reveal / cta / pitch" % (i + 1, k))
         if captions and b.get("caption") and k != "pitch":          # the pitch: the end card shows it, no subtitle
-            cap = {"kind": "caption", "start": round(times[i][0], 3), "end": round(times[i][1], 3), "text": b["caption"]}
             ct = caption_times(b["caption"], [w for w in (words or []) if w.get("beat") == i])
-            if ct:
-                cap["times"] = ct                      # finish.py lights the word being spoken (word-by-word subtitle)
-            overlays.append(cap)
+            for text, c0, c1, tt in caption_chunks(b["caption"], ct, times[i][0], times[i][1]):
+                cap = {"kind": "caption", "start": c0, "end": c1, "text": text, "beat": i}
+                if tt:
+                    cap["times"] = tt                  # finish.py lights the word being spoken (word-by-word subtitle)
+                overlays.append(cap)
     pi = next((i for i, b in enumerate(script["beats"]) if b.get("card") == "pitch"), None)
     bi = next((i for i, b in enumerate(script["beats"]) if b.get("button")), None)
     start = (times[pi][0] + 0.15) if pi is not None else (times[bi][0] + 0.3) if bi is not None else (times[-1][1] + 0.2)

@@ -4,7 +4,9 @@
 
 - Text is drawn with Pillow + libraqm, so Devanagari (matras, conjuncts) shapes correctly; Blender cannot do that.
   Fonts: assets/fonts (Poppins for English / Roman, Hind for Devanagari; both SIL OFL).
-- Every overlay stays inside the safe zone (data/render.json) - the bottom 20 % belongs to the Reels/Shorts UI.
+- Every overlay stays inside the safe zone (data/render.json): not in the top 11 %, the bottom 17 % or the side 14 %
+  (Instagram's buttons). Screen template (owner, 15 Dec 2026): the subtitle in the middle band right under the faces
+  (from 52 %), cards in the box above the heads (12-21 %) or below the subtitle (60-77 %), eyes on the upper third.
 - Audio: music is ducked under the voice (sidechain), then the mix is normalised to -14 LUFS. No voice and no music
   -> a silent track (platforms expect one). Use only original or licensed music.
 - One picture, two languages: plans built with make_plan.py --fixed-timing share the frames; this tool checks the
@@ -143,24 +145,35 @@ def end_card_block(img, plan, lines, styles, cx, bottom, max_w):
     return y
 
 CAP_STROKE, CAP_GAP, CAP_PAD = 6, 12, 34
+CAP_SIZE = 62               # short pieces (make_plan.caption_chunks), one line: bigger than the old 54
+
+
+def cap_font(plan, text, width):
+    """the subtitle font: 62 px, a step smaller (down to 50) when a piece would not fit on one line"""
+    probe = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
+    for size in (CAP_SIZE, 58, 54, 50):
+        fnt = font(plan, size, False)
+        if len(wrap(probe, text, fnt, width)) == 1:
+            return fnt
+    return fnt
 
 
 def caption_states(plan, o, W, H):
-    """Word-by-word subtitle (reel style): the same bottom-anchored panel as the plain caption, but the word being
+    """Word-by-word subtitle (reel style): the same panel in the middle band as the plain caption, but the word being
     spoken is gold and the rest white. o["times"] = [[start, end]] per on-screen word (make_plan.caption_times).
     Returns ((x, y), [(RGBA crop, seconds)]): one crop per word state, every crop the same size, seconds add up to the
-    overlay's length. Layout (wrap, panel, bottom anchor) matches the plain caption, so nothing jumps between states."""
+    overlay's length. Layout (font, wrap, panel, top anchor) matches the plain caption, so nothing jumps between states."""
     sz = load("render")["safe_zone"]
-    x0, x1, y1 = sz["x"][0] * W, sz["x"][1] * W, sz["y"][1] * H
+    x0, x1 = sz["x"][0] * W, sz["x"][1] * W
     cx = W / 2
-    fnt = font(plan, 54, False)
+    fnt = cap_font(plan, o["text"], (x1 - x0) - 80 - 60)
     probe = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
     rows = []
     for ln in wrap(probe, o["text"], fnt, (x1 - x0) - 80 - 60):
         rows.append((ln.split(), probe.textbbox((0, 0), ln, font=fnt, stroke_width=CAP_STROKE)))
     h = sum(b[3] - b[1] for _, b in rows) + CAP_GAP * (len(rows) - 1)
     w = max(b[2] - b[0] for _, b in rows)
-    top = y1 - 70 - h
+    top = load("render")["template"]["subtitle_top"] * H          # the middle band, under the faces (grows down)
     ox, oy = int(cx - w / 2 - CAP_PAD) - 4, int(top - CAP_PAD) - 4
     cw, ch = int(w + 2 * CAP_PAD) + 9, int(h + 2 * CAP_PAD) + 9
     n_words = sum(len(r[0]) for r in rows)
@@ -220,21 +233,19 @@ def draw_overlay(plan, o, W, H):
     x0, x1 = sz["x"][0] * W, sz["x"][1] * W
     y0, y1 = sz["y"][0] * H, sz["y"][1] * H
     max_w = (x1 - x0) - 80
+    tp = load("render")["template"]
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     cx = W / 2
     k = o["kind"]
     if k == "title":
         text_block(img, [(o["text"], font(plan, 74))], cx, y0 + 30, max_w, stroke=8)
-    elif k == "caption":                     # subtitle of the spoken line: bottom-anchored, 1-3 lines, soft panel
-        fnt = font(plan, 54, False)
-        d = ImageDraw.Draw(img)
-        n = len(wrap(d, o["text"], fnt, max_w - 60))
-        hh = d.textbbox((0, 0), "Hg", font=fnt, stroke_width=6)
-        top = y1 - 70 - n * (hh[3] - hh[1]) - 12 * (n - 1)
+    elif k == "caption":                     # subtitle piece (1-3 words): the middle band under the faces
+        fnt = cap_font(plan, o["text"], max_w - 60)
+        top = tp["subtitle_top"] * H
         text_block(img, [(o["text"], fnt)], cx, top, max_w - 60, stroke=6, gap=12, panel=((12, 8, 14, 120), None))
     elif k == "end_card":
         if o.get("style"):                   # the order pitch card (data/brand.json end_card_style)
-            end_card_block(img, plan, o["lines"], o["style"], cx, y1 - 30, max_w)
+            end_card_block(img, plan, o["lines"], o["style"], cx, tp["text_low"][1] * H, max_w)     # the box below
         else:
             f1, f2 = font(plan, 60), font(plan, 40, False)
             text_block(img, [(o["lines"][0], f1)] + [(t, f2) for t in o["lines"][1:]], cx, y0 + 10, max_w,
@@ -242,14 +253,14 @@ def draw_overlay(plan, o, W, H):
     elif k in ("hook", "question"):          # the scroll-stopper: big, bold, at the very top of the safe zone (above the heads)
         text_block(img, [(o["text"], font(plan, 90))], cx, y0 + 10, max_w, fill=(255, 214, 63) if k == "hook" else (255, 255, 255), stroke=10, gap=8)
     elif k == "reveal":
-        text_block(img, [(o["text"], font(plan, 64))], cx, y0 + 60, max_w, fill=(255, 255, 255), stroke=7,
-                   panel=((180, 20, 60, 200), (255, 214, 63, 255)))
-    elif k == "cta":                         # bottom-anchored ABOVE the (up to 3-line) subtitle, never on top of it
+        text_block(img, [(o["text"], font(plan, 64))], cx, tp["text_high"][0] * H + 20, max_w, fill=(255, 255, 255), stroke=7,
+                   panel=((180, 20, 60, 200), (255, 214, 63, 255)))      # the box above the heads
+    elif k == "cta":                         # the box below the subtitle (60-77 %): bottom-anchored at 77 %
         fnt = font(plan, 60)
         d = ImageDraw.Draw(img)
         n = len(wrap(d, o["text"], fnt, max_w))
         hh = d.textbbox((0, 0), "Hg", font=fnt)
-        top = y1 - 420 - n * (hh[3] - hh[1]) - 14 * (n - 1)
+        top = tp["text_low"][1] * H - 40 - n * (hh[3] - hh[1]) - 14 * (n - 1)
         text_block(img, [(o["text"], fnt)], cx, top, max_w, fill=(24, 16, 22), stroke=0,
                    panel=((255, 214, 63, 235), (255, 255, 255, 255)))
     elif k == "countdown":

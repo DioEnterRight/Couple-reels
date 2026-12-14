@@ -8,14 +8,27 @@
   "max_seconds": 50,
   "safe_zone": {
     "x": [
-      0.08,
-      0.92
+      0.14,
+      0.86
     ],
     "y": [
-      0.12,
-      0.8
+      0.11,
+      0.83
     ],
-    "_doc": "titles and captions stay inside; the bottom 20 % is covered by Reels/Shorts UI"
+    "_doc": "owner, 15 Dec 2026 (screen template): nothing that matters in the top 11 %, the bottom 17 % or the side 14 % - Instagram's header, caption / username and like-comment-share buttons sit there"
+  },
+  "template": {
+    "_doc": "where everything goes on the 9:16 screen (owner, 15 Dec 2026, the 'everything has a space on screen' template): eyes on the upper-third line (tools/camera.py framings); the subtitle starts in the middle band right under the faces; text cards in the box above the heads or the box below the subtitle",
+    "eyes": 0.34,
+    "subtitle_top": 0.52,
+    "text_high": [
+      0.12,
+      0.21
+    ],
+    "text_low": [
+      0.6,
+      0.77
+    ]
   },
   "loudness_lufs": -14,
   "music_duck_db": 18,

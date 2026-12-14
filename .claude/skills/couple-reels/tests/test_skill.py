@@ -188,7 +188,10 @@ def plan_shows_roman_hinglish():
     p = make_plan.build(hi(), fixed=True)
     assert p["screen_script"] == "roman" and 25 <= p["seconds"] <= 45
     caps = [o for o in p["overlays"] if o["kind"] == "caption"]
-    assert len(caps) == len(hi()["beats"]), len(caps)
+    assert {o["beat"] for o in caps} == set(range(len(hi()["beats"]))), caps          # every line, in short pieces
+    for i, bt in enumerate(hi()["beats"]):
+        mine = [o for o in caps if o["beat"] == i]
+        assert " ".join(o["text"] for o in mine) == bt["caption"], (i, mine)
     for o in p["overlays"]:
         txt = " ".join([o.get("text", "")] + o.get("lines", []) + o.get("wear", []) + o.get("avoid", []))
         assert not validate.DEV.search(txt), (o["kind"], txt)
@@ -1072,6 +1075,85 @@ def wide_world_pack():
         for b in sc["beats"]:
             assert not b.get("duet") and "hearts" not in (b.get("fx") or []) and b.get("trans") != "whip", e["key"]
             assert not set((b.get("motion") or {}).values()) & set(content.LOUD_MOVES), e["key"]
+
+
+@test
+def screen_template_everything_has_a_space():
+    """owner, 15 Dec 2026 (a reel: "everything has a space on screen" - watch this and implement): Instagram covers the
+    top 11 %, the bottom 17 % and the side 14 % with its buttons, so nothing that matters goes there; the eyes sit on
+    the upper-third line; the subtitle shows 1-3 words at a time in the middle band right under the faces; text cards
+    go in the box above the heads (12-21 %) or the box under the subtitle (60-77 %)"""
+    import camera
+    import content
+    import finish
+    import stage3d
+    r = load("render")
+    assert r["safe_zone"]["x"] == [0.14, 0.86] and r["safe_zone"]["y"] == [0.11, 0.83]
+    tp = r["template"]
+    assert tp["eyes"] == 0.34 and tp["subtitle_top"] == 0.52 and tp["text_high"] == [0.12, 0.21] and tp["text_low"] == [0.6, 0.77]
+
+    def eyes(name, t, seated=False):
+        sh = {"name": name, "start": 0.0, "end": 3.0, "move": "slow_push"}
+        if seated:
+            sh["seated_dz"] = camera.SEATED_DZ
+        rg = camera.rig_at(sh, t)
+        cam = stage3d.Cam.look(rg["pos"], rg["look"], rg["lens"], 1080, 1920)
+        out = {}
+        for w, (x, z) in camera.EYES.items():
+            u, v, _ = cam.project((x, 0.0, z - (camera.SEATED_DZ if seated else 0.0)))
+            if 0 <= u <= 1080:                                    # a face out of the picture does not count
+                out[w] = v / 1920
+        return out
+    for seated in (False, True):
+        for t in (0.0, 3.0):
+            for who in ("vidhi", "abhishek"):                     # a close-up: that face's eyes on the third line
+                assert 0.31 <= eyes("close_" + who, t, seated)[who] <= 0.36, (who, seated, t)
+            for name in ("two_shot", "medium", "fg_frame"):       # both faces up top, eyes around the third line
+                e = eyes(name, t, seated)
+                assert all(0.24 <= v <= 0.42 for v in e.values()), (name, seated, e)
+            for name in camera.FRAMES:                           # no face ever sits in the subtitle band
+                if name == "insert" or (seated and name not in camera.SEATED):
+                    continue
+                e = eyes(name, t, seated)
+                assert all(not (0.47 <= v <= 0.62) for v in e.values()), (name, seated, e)
+    for seated in (False, True):                                  # a push / zoom keeps both faces off the side strips
+        for name in ("two_shot", "medium", "fg_frame", "low_hero", "high_angle"):   # and the eyes near the third line
+            for mv in ("crash_zoom", "push_in", "pull_out", "slow_push", "orbit"):
+                sh = {"name": name, "start": 0.0, "end": 3.0, "move": mv}
+                if seated:
+                    sh["seated_dz"] = camera.SEATED_DZ
+                for t in (0.0, 1.5, 3.0):
+                    rg = camera.rig_at(sh, t)
+                    cam = stage3d.Cam.look(rg["pos"], rg["look"], rg["lens"], 1080, 1920)
+                    for x, z in camera.EYES.values():
+                        u, v, _ = cam.project((x, 0.0, z - (camera.SEATED_DZ if seated else 0.0)))
+                        assert 0.18 <= u / 1080 <= 0.82 and 0.22 <= v / 1920 <= 0.45, (name, mv, seated, t, u / 1080, v / 1920)
+    plan = {"lang": "hi", "screen_script": "roman"}
+
+    def box(o):
+        b = finish.draw_overlay(plan, o, 1080, 1920).getchannel("A").getbbox()
+        return b[0] / 1080, b[1] / 1920, b[2] / 1080, b[3] / 1920
+    D = datetime.date(2026, 12, 20)
+    for k, key in enumerate(content.plan_day(D), 1):
+        s = content.build(key, D, k)
+        for b in s["beats"]:
+            for text, c0, c1, _ in make_plan.caption_chunks(b.get("caption", ""), None, 0.0, b["seconds"]):
+                x0, y0, x1, y1 = box({"kind": "caption", "text": text})
+                assert 0.49 <= y0 and y1 <= 0.60 and 0.14 <= x0 and x1 <= 0.86, (text, y0, y1)   # one line, the band
+                assert len(text.split()) <= 6 and c1 - c0 >= 0.2, text
+    ws = [[0.2 + 0.31 * i, 0.45 + 0.31 * i] for i in range(9)]
+    ch = make_plan.caption_chunks("Abhishek, aaj main umpire hoon. Mera faisla final.", ws[:8], 0.0, 3.2)
+    assert [c[0] for c in ch] == ["Abhishek,", "aaj main", "umpire hoon.", "Mera faisla final."], ch
+    assert ch[0][1] == 0.0 and ch[-1][2] == 3.2 and all(a[2] == b[1] for a, b in zip(ch, ch[1:]))
+    assert ch[2][3] == ws[3:5]                                    # each piece keeps its own word times
+    for t in ("Comment: aunty ka sawaal?", "Tumhari shaadi wali aunty ka favourite sawaal? Comment karo!"):
+        x0, y0, x1, y1 = box({"kind": "cta", "text": t})
+        assert 0.58 <= y0 and y1 <= 0.775 and 0.14 <= x0 and x1 <= 0.86, (t, y0, y1)
+    br = load("brand")
+    x0, y0, x1, y1 = box({"kind": "end_card", "lines": br["end_card"], "style": br["end_card_style"]})
+    assert 0.52 <= y0 and y1 <= 0.775 and 0.135 <= x0 and x1 <= 0.865, (x0, y0, x1, y1)
+    x0, y0, x1, y1 = box({"kind": "reveal", "text": "Shaadi ki date fix!"})
+    assert 0.11 <= y0 and y1 <= 0.22, (y0, y1)
 
 
 @test

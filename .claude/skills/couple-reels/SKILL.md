@@ -16,7 +16,11 @@ reference for your job. Code enforces the rules; a model only writes `script.jso
    `data/looks.json`) and, for the casual sets, `look` (C1 / C2 - `data/sets.json`). The outfit always follows the set
    (code-checked per shot); naming clothes of another outfit fails `validate.py`. E5 (red saree) only in dream scenes.
 3. **No animals** anywhere: words (English, Hindi, Hinglish), crowd cards, props, décor, sets.
-4. **Spec:** 1080x1920, 30 fps, 25-45 s, safe zone, -14 LUFS (`data/render.json`).
+4. **Spec:** 1080x1920, 30 fps, 25-45 s, safe zone, -14 LUFS (`data/render.json`). **Screen template** (owner, 15 Dec
+   2026, `render.json` "template"): nothing in the top 11 % / bottom 17 % / side 14 % (Instagram's buttons); eyes on the
+   upper-third line (`camera.py` framings; pushes and zooms keep them there and keep both faces off the sides); the
+   subtitle 1-3 words at a time (`make_plan.caption_chunks`) in the middle band under the faces (52 %); cards in the box
+   above the heads (12-21 %) or under the subtitle (60-77 %: the comment card, the order card).
 5. **Hindi/Hinglish only.** `line` = what is spoken, Devanagari (English words as said: डांस, आउटफ़िट; numbers in words).
    `caption` = the same line as a Roman-Hinglish subtitle (every spoken line). Title / card text: Roman Hinglish.
    Names: Abhishek / अभिषेक, Vidhi / विधि (code-checked, incl. the subtitle showing a name the voice says).

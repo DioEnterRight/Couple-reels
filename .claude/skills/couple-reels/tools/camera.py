@@ -10,7 +10,7 @@ framings (shot):
   wide          full bodies + lots of set                                          (lens 20)
   two_shot      the couple head to toe, filling the frame (default)                (lens 26)
   medium        waist up, both faces big                                           (lens 35)
-  close_vidhi / close_abhishek   one face + shoulders                                (lens 55)
+  close_vidhi / close_abhishek   one face + shoulders, eyes on the upper third       (lens 66)
   low_hero      camera near the floor looking up - power, swagger, hooks          (lens 22)
   high_angle    looking down on them - playful, "drone" feel                       (lens 24)
   fg_frame      two-shot through out-of-focus foreground props (flowers, glasses) (lens 30)
@@ -48,13 +48,18 @@ TRANS = {"cut": "hard cut", "whip": "whip-pan blur across the cut", "flash": "wh
 
 # where the couple is: Abhishek x = -0.42, Vidhi x = +0.42, y = 0. New look (Dec 2026, ~7 heads): Abhishek 1.78 m, face
 # centre 1.66 m; Vidhi 1.62 m, face centre 1.49 m. Frame height = dist * 24 / lens.
+# Screen template (owner, 15 Dec 2026, data/render.json "template"): the eyes sit on the upper-third line (~34 % from
+# the top) in every framing where the faces are big; nothing that matters sits in the top 11 % / bottom 17 % / the
+# side 14 % (Instagram's buttons); the middle band under the faces (51 %+) is for the subtitle, so no face goes below
+# ~48 % (EYES, test: faces_on_the_upper_third).
+EYES = {"abhishek": (-0.42, 1.66), "vidhi": (0.42, 1.49)}       # (x, eye height m) standing; seated: - SEATED_DZ
 FRAMES = {   # dist (m from the couple), cam height (m), look-at (x, y, z), lens (mm 24 mm sensor), f-stop
-    "establishing": {"dist": 11.0, "h": 3.4, "look": (0.0, 2.0, 1.3), "lens": 20.0, "fstop": 11.0},
+    "establishing": {"dist": 11.0, "h": 3.4, "look": (0.0, 2.0, 0.3), "lens": 20.0, "fstop": 11.0},   # faces above the subtitle
     "wide":         {"dist": 6.8, "h": 1.5, "look": (0.0, 0.0, 1.05), "lens": 20.0, "fstop": 8.0},
     "two_shot":     {"dist": 3.5, "h": 1.05, "look": (0.0, 0.0, 0.97), "lens": 26.0, "fstop": 4.0},   # heads clear of the hook title
     "medium":       {"dist": 2.8, "h": 1.35, "look": (0.0, 0.0, 1.2), "lens": 32.0, "fstop": 2.8},     # thighs up, both faces
-    "close_vidhi": {"dist": 2.5, "h": 1.5, "look": (0.42, 0.0, 1.45), "lens": 72.0, "fstop": 2.0},      # head + shoulders,
-    "close_abhishek":  {"dist": 2.5, "h": 1.66, "look": (-0.42, 0.0, 1.61), "lens": 72.0, "fstop": 2.0},  # headroom kept
+    "close_vidhi": {"dist": 2.5, "h": 1.5, "look": (0.42, 0.0, 1.345), "lens": 66.0, "fstop": 2.0},     # head + shoulders,
+    "close_abhishek":  {"dist": 2.5, "h": 1.66, "look": (-0.42, 0.0, 1.515), "lens": 66.0, "fstop": 2.0}, # eyes at 34 %, chin 48 %
     "low_hero":     {"dist": 2.9, "h": 0.32, "look": (0.0, 0.0, 1.05), "lens": 22.0, "fstop": 4.0},
     "high_angle":   {"dist": 3.0, "h": 3.4, "look": (0.0, 0.0, 0.55), "lens": 24.0, "fstop": 4.0},
     "fg_frame":     {"dist": 4.2, "h": 1.05, "look": (0.0, 0.0, 0.9), "lens": 30.0, "fstop": 2.4},
@@ -64,8 +69,8 @@ SEATED_DZ = 0.40          # seated couple (restaurant booth, cinema seats): thei
 SEATED = {
     "two_shot":     {"dist": 3.4, "h": 1.3, "look": (0.0, 0.0, 0.74), "lens": 26.0},
     "medium":       {"dist": 2.7, "h": 1.95, "look": (0.0, -0.2, 0.72), "lens": 26.0},     # over the table, looking down
-    "close_vidhi": {"dist": 2.4, "h": 1.08, "look": (0.42, 0.0, 1.02), "lens": 64.0},
-    "close_abhishek":  {"dist": 2.4, "h": 1.24, "look": (-0.42, 0.0, 1.18), "lens": 64.0},
+    "close_vidhi": {"dist": 2.4, "h": 1.08, "look": (0.42, 0.0, 0.931), "lens": 58.0},       # eyes at 34 % (template)
+    "close_abhishek":  {"dist": 2.4, "h": 1.24, "look": (-0.42, 0.0, 1.101), "lens": 58.0},
     "low_hero":     {"dist": 2.7, "h": 0.95, "look": (0.0, 0.0, 0.9), "lens": 24.0},
     "high_angle":   {"dist": 2.8, "h": 2.6, "look": (0.0, 0.0, 0.6), "lens": 26.0},
     "fg_frame":     {"dist": 3.6, "h": 1.25, "look": (0.0, 0.0, 0.8), "lens": 30.0},
@@ -103,12 +108,30 @@ def framing(sh):
     return pos, look, f["lens"], f["fstop"]
 
 
+SENSOR_H = 24.0
+PAIR_W = 2 * 0.42 / 0.60    # a two-face picture is at least this wide (m): the faces (x = +-0.42) at 20 % / 80 %
+FACE_SHOTS = ("two_shot", "medium", "close_vidhi", "close_abhishek", "low_hero", "high_angle", "fg_frame")
+
+
+def eye_line(sh):
+    """the eye height (m) the screen template keeps on the third line: that face in a close-up, the couple's middle in
+    a two-shot; None where the faces are small or absent (wide, establishing, insert, set views)"""
+    name = sh.get("name")
+    if name not in FACE_SHOTS:
+        return None
+    dz = SEATED_DZ if sh.get("seated_dz") else 0.0
+    if name.startswith("close_"):
+        return EYES[name[6:]][1] - dz
+    return sum(z for _, z in EYES.values()) / len(EYES) - dz
+
+
 def rig_at(sh, t):
     """shot + absolute time -> camera: pos, look, lens, fstop, focus (m), roll (deg), shake (x, y frame fractions)"""
     dur = max(1e-3, sh["end"] - sh["start"])
     tt = t - sh["start"]
     k = ease(tt / dur)
     pos, look, lens, fstop = framing(sh)
+    f_lens = lens
     px, py, pz = pos
     lx, ly, lz = look
     roll, sx, sy = 0.0, 0.0, 0.0
@@ -176,6 +199,16 @@ def rig_at(sh, t):
     elif mv == "rack_focus":
         dolly(0.04 * k)
         focus_k = k
+    if sh.get("name") in FACE_SHOTS and not sh["name"].startswith("close_") and not sh.get("frame", {}).get("look"):
+        wide_m = math.hypot(px - lx, py - ly) * SENSOR_H / lens * 9 / 16     # picture width at the couple (m)
+        if wide_m < PAIR_W:               # both faces stay off the side strips (the template's 14 %): a push or a
+            lens *= wide_m / PAIR_W       # zoom that would crowd them out widens the lens instead
+    eye = eye_line(sh)
+    if eye is not None:                    # a push / zoom grows the picture round its centre and lifts the faces up
+        d0 = math.hypot(pos[0] - look[0], pos[1] - look[1])          # toward the top edge: aim up with it, so the
+        m = (d0 / max(1e-3, math.hypot(px - lx, py - ly))) * (lens / f_lens)   # eyes stay on the third line
+        if m > 1.01:
+            lz = eye - (eye - lz) / m
     focus = math.hypot(px - lx, py - ly)
     if mv == "rack_focus" or sh.get("name") == "fg_frame":
         near = sh.get("fg_dist", 1.0)
