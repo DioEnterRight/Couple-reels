@@ -40,7 +40,7 @@ Draw the body in the A-pose, centred, feet ~60 px from the bottom, head ~120 px 
 | `blush` (optional) | soft pink cheeks |
 Tip: draw ONE mouth, duplicate the layer, change only the shape — same position, same line weight.
 
-All people are drawn by code in one style (approved 8 Dec 2026): an Indian 2D cartoon, natural ~7-heads bodies, ink
+All people are drawn by code in one style (the owner's character sheet, 26 Dec 2026): an Indian 2D cartoon, ~6 heads tall, copied from the owner's sheet, ink
 outline + one cel-shade crescent per shape: `art/toon/kit.py`
 (the style), `vidhi.py`, `abhishek.py`, `crowd.py`. Edit and run `python3 art/toon/build_all.py` - never hand-edit the PNGs.
 

@@ -14,14 +14,14 @@
       "identity": {
         "fictional": true,
         "height_m": 1.62,
-        "skin_hex": "#EDBD9C",
-        "skin_shadow_hex": "#D09D7E",
-        "hair_hex": "#2A1B16",
-        "eye_hex": "#6A4426",
-        "lip_hex": "#cf6f7c",
-        "hairstyle": "glossy chin-length bob with side-swept bangs (base and most looks, with a clip / bow / headband / flower / hat per look); C2 soft bun, E3 retro bouffant, E4 low bun with gajra, E5 bridal bun",
-        "face_notes": "round face, big light-brown eyes with lashes, small nose, rosy cheeks, small gold hoops; no marks",
-        "body_notes": "new look (approved 8 Dec 2026): Indian 2D cartoon, ~7 heads tall, slim, natural proportions (art/toon/vidhi.py)"
+        "skin_hex": "#F5AA6D",
+        "skin_shadow_hex": "#C67949",
+        "hair_hex": "#38221D",
+        "eye_hex": "#74421F",
+        "lip_hex": "#ee8063",
+        "hairstyle": "glossy dark-brown chin-length bob swept from a side parting (base and most looks, with a clip / bow / headband / flower / hat per look); C2 soft bun, E3 retro bouffant, E4 low bun with gajra, E5 bridal bun",
+        "face_notes": "heart-shaped face, big brown eyes with winged lashes, small nose, soft blush strokes, coral lips, small gold drop earrings, head a few degrees tilted; no marks",
+        "body_notes": "the owner's character sheet of 26 Dec 2026 (art/toon/reference/couple.png), copied same to same: Indian 2D cartoon, ~6 heads tall, slim (art/toon/vidhi.py)"
       }
     },
     "abhishek": {
@@ -32,14 +32,14 @@
       "identity": {
         "fictional": true,
         "height_m": 1.78,
-        "skin_hex": "#C99070",
-        "skin_shadow_hex": "#AA7457",
-        "hair_hex": "#16110F",
-        "eye_hex": "#3B2618",
+        "skin_hex": "#E79961",
+        "skin_shadow_hex": "#B86C3E",
+        "hair_hex": "#1B191A",
+        "eye_hex": "#6B3D22",
         "lip_hex": "#a8665f",
-        "hairstyle": "short textured quiff (base and most looks); V1 + E5 neat side part, E3 pompadour, E4 powder-blue safa, X1 Santa hat, W1 beanie",
-        "face_notes": "round face, clean-shaven, rounded rectangular dark glasses, easy closed smile, fabric-strap watch on the left wrist",
-        "body_notes": "new look (approved 8 Dec 2026): Indian 2D cartoon, ~7 heads tall, natural proportions, broader shoulders than Vidhi (art/toon/abhishek.py)"
+        "hairstyle": "big swept wavy black quiff (base and most looks); V1 + E5 neat side part, E3 pompadour, E4 powder-blue safa, X1 Santa hat, W1 beanie",
+        "face_notes": "long oval face, clean-shaven, thick straight brows, dark rounded rectangular glasses, easy closed smile, leather-strap watch on the left wrist",
+        "body_notes": "the owner's character sheet of 26 Dec 2026 (art/toon/reference/couple.png), copied same to same: ~6 heads tall, broader shoulders than Vidhi (art/toon/abhishek.py)"
       }
     }
   },

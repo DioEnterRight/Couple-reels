@@ -46,34 +46,34 @@ TRANS = {"cut": "hard cut", "whip": "whip-pan blur across the cut", "flash": "wh
          "zoom": "zoom-punch blur into the new shot", "spin": "spin blur (roll) across the cut",
          "blur": "soft dream blur dissolve"}
 
-# where the couple is: Abhishek x = -0.42, Vidhi x = +0.42, y = 0. New look (Dec 2026, ~7 heads): Abhishek 1.78 m, face
-# centre 1.66 m; Vidhi 1.62 m, face centre 1.49 m. Frame height = dist * 24 / lens.
+# where the couple is: Abhishek x = -0.42, Vidhi x = +0.42, y = 0. The owner's sheet (26 Dec 2026, ~6 heads): Abhishek 1.78 m,
+# eyes at 1.59 m; Vidhi 1.62 m, eyes at 1.45 m. Frame height = dist * 24 / lens.
 # Screen template (owner, 15 Dec 2026, data/render.json "template"): the eyes sit on the upper-third line (~34 % from
 # the top) in every framing where the faces are big; nothing that matters sits in the top 11 % / bottom 17 % / the
 # side 14 % (Instagram's buttons); the middle band under the faces (51 %+) is for the subtitle, so no face goes below
 # ~48 % (EYES, test: faces_on_the_upper_third).
-EYES = {"abhishek": (-0.42, 1.66), "vidhi": (0.42, 1.49)}       # (x, eye height m) standing; seated: - SEATED_DZ
+EYES = {"abhishek": (-0.42, 1.591), "vidhi": (0.42, 1.45)}       # (x, eye height m) standing; seated: - SEATED_DZ
 FRAMES = {   # dist (m from the couple), cam height (m), look-at (x, y, z), lens (mm 24 mm sensor), f-stop
     "establishing": {"dist": 11.0, "h": 3.4, "look": (0.0, 2.0, 0.3), "lens": 20.0, "fstop": 11.0},   # faces above the subtitle
     "wide":         {"dist": 6.8, "h": 1.5, "look": (0.0, 0.0, 1.05), "lens": 20.0, "fstop": 8.0},
-    "two_shot":     {"dist": 3.5, "h": 1.05, "look": (0.0, 0.0, 0.97), "lens": 26.0, "fstop": 4.0},   # heads clear of the hook title
-    "medium":       {"dist": 2.8, "h": 1.35, "look": (0.0, 0.0, 1.2), "lens": 32.0, "fstop": 2.8},     # thighs up, both faces
-    "close_vidhi": {"dist": 2.5, "h": 1.5, "look": (0.42, 0.0, 1.345), "lens": 66.0, "fstop": 2.0},     # head + shoulders,
-    "close_abhishek":  {"dist": 2.5, "h": 1.66, "look": (-0.42, 0.0, 1.515), "lens": 66.0, "fstop": 2.0}, # eyes at 34 %, chin 48 %
-    "low_hero":     {"dist": 2.9, "h": 0.32, "look": (0.0, 0.0, 1.05), "lens": 22.0, "fstop": 4.0},
-    "high_angle":   {"dist": 3.0, "h": 3.4, "look": (0.0, 0.0, 0.55), "lens": 24.0, "fstop": 4.0},
-    "fg_frame":     {"dist": 4.2, "h": 1.05, "look": (0.0, 0.0, 0.9), "lens": 30.0, "fstop": 2.4},
+    "two_shot":     {"dist": 3.5, "h": 1.05, "look": (0.0, 0.0, 0.915), "lens": 26.0, "fstop": 4.0},   # heads clear of the hook title
+    "medium":       {"dist": 2.8, "h": 1.35, "look": (0.0, 0.0, 1.145), "lens": 32.0, "fstop": 2.8},     # thighs up, both faces
+    "close_vidhi": {"dist": 2.5, "h": 1.46, "look": (0.42, 0.0, 1.305), "lens": 66.0, "fstop": 2.0},     # head + shoulders,
+    "close_abhishek":  {"dist": 2.5, "h": 1.591, "look": (-0.42, 0.0, 1.446), "lens": 66.0, "fstop": 2.0}, # eyes at 34 %, chin 48 %
+    "low_hero":     {"dist": 2.9, "h": 0.32, "look": (0.0, 0.0, 0.995), "lens": 22.0, "fstop": 4.0},
+    "high_angle":   {"dist": 3.0, "h": 3.4, "look": (0.0, 0.0, 0.495), "lens": 24.0, "fstop": 4.0},
+    "fg_frame":     {"dist": 4.2, "h": 1.05, "look": (0.0, 0.0, 0.845), "lens": 30.0, "fstop": 2.4},
     "insert":       {"dist": 1.3, "h": 1.2, "look": (0.0, 0.0, 0.8), "lens": 50.0, "fstop": 2.0},
 }
 SEATED_DZ = 0.40          # seated couple (restaurant booth, cinema seats): their own framings, over the table
 SEATED = {
-    "two_shot":     {"dist": 3.4, "h": 1.3, "look": (0.0, 0.0, 0.74), "lens": 26.0},
-    "medium":       {"dist": 2.7, "h": 1.95, "look": (0.0, -0.2, 0.72), "lens": 26.0},     # over the table, looking down
-    "close_vidhi": {"dist": 2.4, "h": 1.08, "look": (0.42, 0.0, 0.931), "lens": 58.0},       # eyes at 34 % (template)
-    "close_abhishek":  {"dist": 2.4, "h": 1.24, "look": (-0.42, 0.0, 1.101), "lens": 58.0},
-    "low_hero":     {"dist": 2.7, "h": 0.95, "look": (0.0, 0.0, 0.9), "lens": 24.0},
-    "high_angle":   {"dist": 2.8, "h": 2.6, "look": (0.0, 0.0, 0.6), "lens": 26.0},
-    "fg_frame":     {"dist": 3.6, "h": 1.25, "look": (0.0, 0.0, 0.8), "lens": 30.0},
+    "two_shot":     {"dist": 3.4, "h": 1.3, "look": (0.0, 0.0, 0.685), "lens": 26.0},
+    "medium":       {"dist": 2.7, "h": 1.95, "look": (0.0, -0.2, 0.665), "lens": 26.0},     # over the table, looking down
+    "close_vidhi": {"dist": 2.4, "h": 1.04, "look": (0.42, 0.0, 0.891), "lens": 58.0},       # eyes at 34 % (template)
+    "close_abhishek":  {"dist": 2.4, "h": 1.171, "look": (-0.42, 0.0, 1.032), "lens": 58.0},
+    "low_hero":     {"dist": 2.7, "h": 0.95, "look": (0.0, 0.0, 0.845), "lens": 24.0},
+    "high_angle":   {"dist": 2.8, "h": 2.6, "look": (0.0, 0.0, 0.545), "lens": 26.0},
+    "fg_frame":     {"dist": 3.6, "h": 1.25, "look": (0.0, 0.0, 0.745), "lens": 30.0},
     "wide":         {"dist": 6.0, "h": 1.7, "look": (0.0, 0.0, 0.8), "lens": 20.0},
 }
 

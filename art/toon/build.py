@@ -15,8 +15,8 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 
 def sole_y(b):
-    u = b.u
-    return max(b.j["an_l"][1], b.j["an_r"][1]) + (3.9 if b.male else 3.1) * u
+    """the floor under the shoes (drawing units)"""
+    return b.q(0, b.g["floor"])[1]
 
 
 def _clear(folder):
@@ -54,7 +54,7 @@ def main(who, mod, args):
         return
     out = os.path.join(REPO, "assets", "characters", who)
     b = mod.B
-    jj = {"canvas": [K.W, K.H], "joints": b.joints_px(sole_y(b)), "style": "toon-7-heads", "source": "art/toon/%s.py" % who}
+    jj = {"canvas": [K.W, K.H], "joints": b.joints_px(sole_y(b)), "style": "toon-sheet-2026-12-26", "source": "art/toon/%s.py" % who}
     with open(os.path.join(out, "joints.json"), "w") as fh:
         json.dump(jj, fh, indent=2)
     bdir = os.path.join(out, "base")

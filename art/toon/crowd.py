@@ -23,7 +23,7 @@ from kit import darker, lighter  # noqa: E402
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 OUT = os.path.join(REPO, "assets", "crowd")
 CARD_H = 1280
-SKINS = [("#EBC6AB", "#D3AA8E"), ("#D6A387", "#BC8A6E"), ("#C48D6E", "#A97458"), ("#B98063", "#9E684D"), ("#A26C4F", "#87563C"), ("#8C5B40", "#72472F")]
+SKINS = [("#F6C197", "#D4966C"), ("#F0AC78", "#C98350"), ("#E39A64", "#B87243"), ("#D08A58", "#A5643A"), ("#B97546", "#91532D"), ("#9C5F38", "#784323")]
 HAIRS = ["#1E1A1A", "#2A2322", "#3B2B24", "#4A3326"]
 GREYS = ["#8C8A88", "#B5B2AE", "#6E6A68"]
 IRIS = ["#4a2c18", "#3b2618", "#5a3a22", "#2e1d12"]
@@ -176,7 +176,7 @@ def guest(sex, outfit, c, ex, i, eid, rnd):
             f["acc"] = ("clip", ex["accent"])
         lay, hide = V.dress(f, b)
         if ex.get("bindi"):
-            jh.append('<circle cx="0" cy="-30" r="5" fill="%s"/>' % ex["bindi"])
+            jh.append('<circle cx="4" cy="-48" r="4.5" fill="%s"/>' % ex["bindi"])
     if jh:
         lay["jewellery_head"] = lay.get("jewellery_head", "") + b.head("".join(jh))
     L.update(lay)

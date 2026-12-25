@@ -1,5 +1,6 @@
-"""Abhishek in the new look (kit.py): fictional, 1.78 m, warm-brown skin, rounded rectangular glasses, short textured
-quiff, easy smile, a fabric-strap watch on his left wrist. Hair changes per look; face and body never do.
+"""Abhishek, copied from the owner's character sheet (reference/couple.png, 26 Dec 2026): fictional, 1.78 m, warm-brown
+skin, dark rounded rectangular glasses, big swept wavy quiff, easy closed smile, a leather-strap watch on his left
+wrist. C1 is the sheet's outfit; hair styling and clothes change per look, face and body never do.
 
   python3 art/toon/abhishek.py [LOOK ...]     # -> assets/characters/abhishek/{joints.json, base/, outfits/<look>/}
 """
@@ -12,11 +13,11 @@ import heads as Hd  # noqa: E402
 import wear as Wr  # noqa: E402
 from kit import INK, P, circ, d_, darker, flower, heart, line, part, pattern, poly, lerp  # noqa: E402
 
-B = K.Body(True, 1000.0, "#C99070", "#AB7256", "#16110F", "#0b0807", "#463630", "#4a2c18")
+B = K.Body(True, 1000.0, "#e79961", "#b86c3e", "#1b191a", "#0d0b0c", "#443d3f", "#6b3d22")
 
 # top: shirt | tee | sweatshirt | sweater | jersey | blazer | kurta | bandhgala | puffer | track     (colours: fill, shade, dark)
 LOOKS = {
-    "C1": {"top": "shirt", "col": ("#a9d3f2", "#86b7de", "#5f93bd"), "sleeve": "rolled", "bottom": "pants", "pants": ("#d9c3a0", "#bfa57f"), "cuffs": True,
+    "C1": {"top": "shirt", "col": ("#a1cbf0", "#769fca", "#537292"), "sleeve": "rolled", "bottom": "pants", "pants": ("#e9bd87", "#bb935f"),
            "shoes": ("sneakers", ("#ffffff", "#e3e3e3", "#cfcfcf"))},
     "C2": {"top": "shirt", "col": ("#933330", "#74231f", "#5e1b18"), "sleeve": "short", "bottom": "jeans", "pants": ("#33446a", "#26334f"),
            "shoes": ("loafers", ("#b88a5e", "#946a44", "#7a5434"))},
@@ -76,33 +77,39 @@ LOOKS = {
 def torso(f, b=None):
     b = b or B
     j, u = b.j, b.u
+    w = u * 1.38                                  # widths at the collar
     nx, ny = j["neck"]
     rx, ry = j["root"]
     col, sh, dk = f["col"]
+    ink = K.ink_of(col)
     kind = f["top"]
     o = [Wr.neck(b)]
     box = (rx - 14 * u, ny - 3 * u, rx + 14 * u, ry + 20 * u)
     if kind in ("shirt", "tee", "sweatshirt", "sweater", "jersey", "track"):
-        hem_off = {"shirt": 2.6, "tee": 2.2, "sweatshirt": 2.0, "sweater": 2.0, "jersey": 2.0, "track": 1.6}[kind]
+        hem_off = {"shirt": 1.9, "tee": 2.2, "sweatshirt": 2.0, "sweater": 2.0, "jersey": 2.0, "track": 1.6}[kind]
         if f.get("tucked"):
             hem_off = -7.4
-        body, hem = Wr.m_body(b, hem_off, puff=0.25 if kind in ("sweater", "sweatshirt", "track") else 0.0)
-        o.append(part([body], col, sh, cs=1.1 * u, light=(-0.8, -0.4)))
+        body, hem = Wr.m_body(b, hem_off, puff=0.25 if kind in ("sweater", "sweatshirt", "track") else 0.0,
+                               tail=48 if kind == "shirt" and not f.get("tucked") else 0)
+        o.append(part([body], col, None) + Wr.body_folds(b, body, sh, kind in ("sweater", "sweatshirt")))
         if f.get("print"):
             o.append(pattern([body], f["print"], 5.2 * u, box, f.get("print_cols", ["#ffffff", "#ffd166"]), 3))
         if kind == "shirt":
-            o.append(line("M %s L %s" % (P(nx + 0.15 * u, ny + 2.4 * u), P(rx + 0.3 * u, hem + 1.2 * u)), dk, 4))
-            n = 5 if not f.get("tucked") else 4
-            o.append(Wr.buttons([lerp((nx + 0.7 * u, ny + 3.8 * u), (rx + 0.9 * u, hem - 1 * u), i / (n - 1)) for i in range(n)], 0.33 * u, "#efe1d2"))
-            o.append(Wr.shirt_collar(b, col, sh))
+            bot = b.py(hem)
+            o.append(Wr.shirt_collar(b, col, sh, closed=f.get("neck") == "tie"))
+            o.append(b.ln("M276 %d Q273 372 273.5 390 L275 %.1f" % (346 if f.get("neck") == "tie" else 362, bot - 1), ink, 4))
+            ys = [y for y in (380, 464, 548, 631, 714) if y < bot - 20]
+            for y in ys:
+                x_, y_ = b.q(286.5, y)
+                o.append('<circle cx="%.2f" cy="%.2f" r="%.2f" fill="#fbfaf8" stroke="%s" stroke-width="%.2f"/>' % (x_, y_, 5 * b.px, ink, 2.6 * b.px))
             if f.get("neck") == "tie":
                 o.append(Wr.neckwear(b, "tie", f["tie"]))
         elif kind == "tee":
-            o.append(line("M %s Q %s %s" % (P(nx - 1.9 * u, ny - 0.5 * u), P(nx, ny + 1.4 * u), P(nx + 1.9 * u, ny - 0.5 * u)), dk, 0.5 * u))
+            o.append(line("M %s Q %s %s" % (P(nx - 1.9 * w, ny - 0.5 * u), P(nx, ny + 1.4 * u), P(nx + 1.9 * w, ny - 0.5 * u)), dk, 0.5 * u))
         elif kind in ("sweatshirt", "sweater"):
             o.append(Wr.knit_rib([body], box, hem - 2.2 * u, 2.6 * u, dk if kind == "sweater" else sh))
-            o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.1 * u, ny - 0.8 * u), P(nx, ny + 1.0 * u), P(nx + 2.1 * u, ny - 0.8 * u),
-                                                             P(nx + 2.3 * u, ny + 0.4 * u), P(nx, ny + 2.4 * u), P(nx - 2.3 * u, ny + 0.4 * u)))], dk if kind == "sweater" else sh, None, 3))
+            o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.1 * w, ny - 0.8 * u), P(nx, ny + 1.0 * u), P(nx + 2.1 * w, ny - 0.8 * u),
+                                                             P(nx + 2.3 * w, ny + 0.4 * u), P(nx, ny + 2.4 * u), P(nx - 2.3 * w, ny + 0.4 * u)))], dk if kind == "sweater" else sh, None, 3))
             if f.get("motif") == "heart":
                 o.append(heart(rx + 0.2 * u, ny + 10 * u, 3.4 * u, "#d42a44", 3.5))
             elif f.get("motif") == "tree":
@@ -115,19 +122,19 @@ def torso(f, b=None):
         elif kind == "jersey":
             o.append(K.clipped([body], '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"/><rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"/>' % (
                 rx + 4.6 * u, ny, 4 * u, 40 * u, f["panel"], rx - 8.6 * u, ny, 4 * u, 40 * u, f["panel"])))
-            o.append(part([d_("M %s Q %s %s Q %s %s Z" % (P(nx - 2.2 * u, ny - 0.8 * u), P(nx, ny + 2.6 * u), P(nx + 2.2 * u, ny - 0.8 * u),
-                                                       P(nx, ny + 1.2 * u), P(nx - 2.2 * u, ny - 0.8 * u)))], f["panel"], None, 3))
+            o.append(part([d_("M %s Q %s %s Q %s %s Z" % (P(nx - 2.2 * w, ny - 0.8 * u), P(nx, ny + 2.6 * u), P(nx + 2.2 * w, ny - 0.8 * u),
+                                                       P(nx, ny + 1.2 * u), P(nx - 2.2 * w, ny - 0.8 * u)))], f["panel"], None, 3))
             o.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="bold" font-size="%.1f" fill="#ffffff" '
                      'stroke="%s" stroke-width="2">%s</text>' % (nx, ny + 11 * u, 6 * u, f["panel"], f["number"]))
         elif kind == "track":
-            o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.4 * u, ny - 1.8 * u), P(nx, ny - 1.0 * u), P(nx + 2.4 * u, ny - 1.8 * u),
-                                                             P(nx + 2.6 * u, ny + 0.6 * u), P(nx, ny + 1.4 * u), P(nx - 2.6 * u, ny + 0.6 * u)))], col, sh, 3, 0.2 * u))
+            o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.4 * w, ny - 1.3 * u), P(nx, ny - 0.3 * u), P(nx + 2.4 * w, ny - 1.3 * u),
+                                                             P(nx + 2.6 * w, ny + 0.6 * u), P(nx, ny + 1.4 * u), P(nx - 2.6 * w, ny + 0.6 * u)))], col, sh, 3, 0.2 * u))
             o.append(line("M %s L %s" % (P(nx, ny + 1.2 * u), P(rx, hem + 0.4 * u)), "#d8d8e0", 0.35 * u) + line("M %s L %s" % (P(nx, ny + 1.2 * u), P(rx, hem + 0.4 * u)), INK, 1.6))
             o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" rx="2" fill="#d8d8e0" stroke="%s" stroke-width="2"/>' % (nx - 0.4 * u, ny + 1.6 * u, 0.8 * u, 1.5 * u, INK))
             o.append(Wr.knit_rib([body], box, hem - 1.6 * u, 2.2 * u, dk))
     elif kind == "blazer":
         body, hem = Wr.m_body(b, 1.6)
-        o.append(part([body], col, sh, cs=1.1 * u, light=(-0.8, -0.4)))
+        o.append(part([body], col, None) + Wr.body_folds(b, body, sh))
         if f.get("velvet"):
             o.append(K.clipped([body], '<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="#ffffff" opacity="0.07"/>' % (rx - 3 * u, ny + 8 * u, 4 * u, 8 * u)))
         if f.get("print"):
@@ -137,9 +144,9 @@ def torso(f, b=None):
         o.append(Wr.lapels(b, darker(col, 0.06), f.get("lapel", "notch"), satin=f.get("satin"), inner=inner, inner_sh=inner_sh,
                            collar_shirt=ik in ("shirt", "open")))
         if ik == "open":
-            o.append('<path d="M %s L %s L %s Z" fill="%s"/>' % (P(nx - 1.1 * u, ny + 0.4 * u), P(nx + 1.1 * u, ny + 0.4 * u), P(nx, ny + 2.6 * u), b.skin))
+            o.append('<path d="M %s L %s L %s Z" fill="%s"/>' % (P(nx - 1.45 * w, ny - 0.75 * u), P(nx + 1.45 * w, ny - 0.75 * u), P(nx, ny + 1.5 * u), b.skin))
         elif ik == "tee":
-            o.append(line("M %s Q %s %s" % (P(nx - 1.9 * u, ny - 0.4 * u), P(nx, ny + 1.3 * u), P(nx + 1.9 * u, ny - 0.4 * u)), darker(inner, 0.4) if inner != "#1f1c22" else "#3a3540", 0.4 * u))
+            o.append(line("M %s Q %s %s" % (P(nx - 1.9 * w, ny - 0.4 * u), P(nx, ny + 1.3 * u), P(nx + 1.9 * w, ny - 0.4 * u)), darker(inner, 0.4) if inner != "#1f1c22" else "#3a3540", 0.4 * u))
         if f.get("neck"):
             o.append(Wr.neckwear(b, f["neck"], f.get("tie", "#15131a")))
         o.append(Wr.buttons([(rx - 2.0 * u, ry - 6 * u), (rx - 2.0 * u, ry - 3 * u)], 0.42 * u, "#2b2420" if col != "#1c1a22" else "#34313c"))
@@ -155,7 +162,7 @@ def torso(f, b=None):
     elif kind in ("kurta", "bandhgala"):
         long_ = 17.0 if kind == "kurta" else 10.5
         body, hem = Wr.m_body(b, long_, flare=1.4 if kind == "kurta" else 0.6)
-        o.append(part([body], col, sh, cs=1.1 * u, light=(-0.8, -0.4)))
+        o.append(part([body], col, None) + Wr.body_folds(b, body, sh))
         if f.get("splats"):
             o.append(pattern([body], "splats", 4.4 * u, box, ["#ff3e8a", "#ffd23f", "#2ec4b6", "#3a86ff", "#8338ec", "#fb5607"], 9))
         if f.get("buttis"):
@@ -181,20 +188,20 @@ def torso(f, b=None):
         if f.get("waistcoat"):
             wc, wsh, wt = f["waistcoat"]
             wb, wh = Wr.m_body(b, 1.0)
-            vee = K.path_of([("M", [(nx - 2.1 * u, ny - 0.4 * u)]), ("L", [(nx, ny + 7 * u)]), ("L", [(nx + 2.1 * u, ny - 0.4 * u)]), ("L", [(nx + 9 * u, ny - 2 * u)]),
+            vee = K.path_of([("M", [(nx - 2.1 * w, ny - 0.4 * u)]), ("L", [(nx, ny + 7 * u)]), ("L", [(nx + 2.1 * w, ny - 0.4 * u)]), ("L", [(nx + 9 * u, ny - 2 * u)]),
                              ("L", [(nx + 9 * u, wh + 4 * u)]), ("L", [(nx - 9 * u, wh + 4 * u)]), ("L", [(nx - 9 * u, ny - 2 * u)])])
             wbody = K.clipped([vee], part([wb], wc, wsh, cs=1.0 * u))
             o.append(wbody + K.clipped([vee], K.clipped([wb], pattern([wb], "buttis", 2.8 * u, box, [wt], 4))))
-            o.append(line("M %s L %s L %s" % (P(nx - 2.1 * u, ny - 0.4 * u), P(nx, ny + 7 * u), P(nx + 2.1 * u, ny - 0.4 * u)), INK, 3))
+            o.append(line("M %s L %s L %s" % (P(nx - 2.1 * w, ny - 0.4 * u), P(nx, ny + 7 * u), P(nx + 2.1 * w, ny - 0.4 * u)), INK, 3))
             o.append(line("M %s L %s" % (P(nx, ny + 7 * u), P(rx, wh)), wsh, 3) + Wr.buttons([(nx + 0.6 * u, ny + (8.4 + 2.3 * i) * u) for i in range(4)], 0.3 * u, wt))
             o.append(Wr.mandarin(b, f["col"][0]))
     elif kind == "puffer":
         body, hem = Wr.m_body(b, 3.0, puff=1.0)
-        o.append(part([body], col, sh, cs=1.2 * u, light=(-0.8, -0.4)))
+        o.append(part([body], col, None) + Wr.body_folds(b, body, sh))
         o.append(Wr.quilt([body], box, 3.4 * u, dk))
-        o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.8 * u, ny - 3.0 * u), P(nx, ny - 2.2 * u), P(nx + 2.8 * u, ny - 3.0 * u),
-                                                         P(nx + 3.2 * u, ny + 0.8 * u), P(nx, ny + 1.8 * u), P(nx - 3.2 * u, ny + 0.8 * u)))], col, sh, 3.5, 0.3 * u))
-        o.append(line("M %s L %s" % (P(nx, ny - 2.4 * u), P(rx, hem + 0.4 * u)), f["zip"], 0.45 * u) + line("M %s L %s" % (P(nx, ny - 2.4 * u), P(rx, hem + 0.4 * u)), INK, 1.5))
+        o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.8 * w, ny - 1.7 * u), P(nx, ny - 0.8 * u), P(nx + 2.8 * w, ny - 1.7 * u),
+                                                         P(nx + 3.2 * w, ny + 0.8 * u), P(nx, ny + 1.8 * u), P(nx - 3.2 * w, ny + 0.8 * u)))], col, sh, 3.5, 0.3 * u))
+        o.append(line("M %s L %s" % (P(nx, ny - 0.8 * u), P(rx, hem + 0.4 * u)), f["zip"], 0.45 * u) + line("M %s L %s" % (P(nx, ny - 0.8 * u), P(rx, hem + 0.4 * u)), INK, 1.5))
     if f.get("lanyard"):
         o.append(Wr.necklace(b, "lanyard", f["lanyard"]))
     return "".join(o)
@@ -210,7 +217,8 @@ def dress(f, b):
     L = {}
     pants, psh = f["pants"]
     L.update(Wr.legs(b, f["bottom"], pants, psh, {"stripe": f.get("stripe"), "stripe2": f.get("stripe2"), "cuffs": f.get("cuffs"),
-                                                  "belt": f.get("belt")}))
+                                                  "belt": f.get("belt"), "print": "splats" if f.get("splats") else None,
+                                                  "print_cols": ["#ff3e8a", "#ffd23f", "#2ec4b6", "#8338ec", "#fb5607"]}))
     kind, cols = f["shoes"][0], f["shoes"][1]
     L.update(Wr.shoes(b, kind, cols, f["shoes"][2] if len(f["shoes"]) > 2 else None))
     L["torso"] = torso(f, b)
@@ -227,17 +235,14 @@ def dress(f, b):
     if f["top"] == "blazer" and f.get("print"):
         for k in ("l", "r"):
             j = b.j
-            L["upper_arm_" + k] += pattern(K.limb(j["sh_" + k], j["el_" + k], 2.55 * u, 2.25 * u), f["print"], 5.6 * u,
+            L["upper_arm_" + k] += pattern([Wr.sleeve_shape(b, k)], f["print"], 5.6 * u,
                                            Wr._box(j["sh_" + k], j["el_" + k], 4 * u), f["print_cols"], 41 if k == "l" else 42)
+            L["forearm_" + k] += pattern([Wr.fore_shape(b, k)], f["print"], 5.6 * u, Wr._box(j["el_" + k], j["wr_" + k], 4 * u), f["print_cols"], 43 if k == "l" else 44)
     if f.get("splats"):
         for k in ("l", "r"):
             j = b.j
-            L["upper_arm_" + k] += pattern(K.limb(j["sh_" + k], j["el_" + k], 2.55 * u, 2.25 * u), "splats", 4.4 * u, Wr._box(j["sh_" + k], j["el_" + k], 4 * u),
+            L["upper_arm_" + k] += pattern([Wr.sleeve_shape(b, k)], "splats", 4.4 * u, Wr._box(j["sh_" + k], j["el_" + k], 4 * u),
                                            ["#ff3e8a", "#ffd23f", "#2ec4b6", "#3a86ff"], 51 if k == "l" else 52)
-            L["thigh_" + k] += pattern(K.limb(j["hip_" + k], j["kn_" + k], 3.9 * u, 3.1 * u), "splats", 4.4 * u, Wr._box(j["hip_" + k], j["kn_" + k], 5 * u),
-                                       ["#ff3e8a", "#ffd23f", "#2ec4b6", "#8338ec"], 53 if k == "l" else 54)
-            L["shin_" + k] += pattern(K.limb(j["kn_" + k], j["an_" + k], 3.1 * u, 2.9 * u), "splats", 4.4 * u, Wr._box(j["kn_" + k], j["an_" + k], 5 * u),
-                                      ["#ff3e8a", "#ffd23f", "#2ec4b6", "#fb5607"], 55 if k == "l" else 56)
     if f.get("stole"):
         L["dupatta"] = Wr.dupatta(b, "stole", f["stole"][0], f["stole"][2], cols3=f["stole"])
     if f.get("mala"):

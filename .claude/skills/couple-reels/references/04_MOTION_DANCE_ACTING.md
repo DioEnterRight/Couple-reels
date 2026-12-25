@@ -46,7 +46,7 @@ mouth closes in pauses). With the narrator speaking, mouths keep the expression.
 
 
 ## New look (8 Dec 2026): how hands find the face and each other
-The bodies are ~7 heads tall now, so the chibi-era arm angles no longer land. `tools/motions.py` has:
+The bodies are ~6 heads tall, so the chibi-era arm angles no longer land. `tools/motions.py` has:
 - `SPOTS` (mouth, chin, nose, cheek, eyes, brow, forehead, ear, heart, chest) in units of the body height, and
   `reach(spot, elbow, dx, dz, us, fs)` - 2-bone IK that returns the arm directions putting the hand on a spot.
 - `to_spot(p, side, spot, k)` - blends an arm from rest onto a spot. A hand to the own FACE brings the elbow forward

@@ -130,7 +130,7 @@ def compose(rig, pose, face, ppm=380, size=(900, 1000)):
         cx, cz, ba, sx, sy = part_xform(rig, pose, wb, p)
         im = _img(os.path.join(folder, p["file"]))
         k = ppm * rig["metres_per_px"]
-        im = im.resize((max(1, int(im.width * k * sx)), max(1, int(im.height * k * sy))), Image.LANCZOS)
+        im = im.resize((max(1, int(im.width * k * sx)), max(1, int(im.height * k * sy))), Image.HAMMING)
         im = im.rotate(ba, resample=Image.BICUBIC, expand=True)
         X = W / 2 + cx * ppm
         Y = ground - cz * ppm

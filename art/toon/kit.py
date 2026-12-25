@@ -1,16 +1,20 @@
-"""New-look kit (style A, approved by the owner on 8 Dec 2026): Indian 2D cartoon, natural ~7-heads-tall bodies,
-ink outline around every shape, one cel-shade crescent on the side away from the light, thin inner lines.
+"""Character kit, built to the owner's character sheet of 26 Dec 2026 (reference/couple.png, "replicate same to same"):
+Indian 2D cartoon, ~6 heads tall, thin outlines tinted by the colour they surround (navy on blue, brown on skin),
+sharp cel-shade folds. Everything that is hard to write by hand (hair, sneakers, relaxed hands) is traced from the sheet
+(trace.py -> traced.json); the rest is drawn in SHEET PIXELS (Body.q / Body.sheet) so it can be laid over the sheet.
 
 Everything is drawn by code as SVG and exported as the rig's layers: full 2048 x 4096 canvas, front view, relaxed
 A-pose, one PNG per part (tools/prep_assets.py crops them and writes rig.json). abhishek.py / vidhi.py hold the
 characters and their wardrobe, crowd.py the guests. Never mirror the art.
 
-Drawing units: the floor is y = 0 under the pelvis (x = 0), up is -y, T = height to the top of the hair (Abhishek
-1000, Vidhi 910 - 1.78 m and 1.62 m at the same scale), u = T / 100. The canvas maps a unit to S pixels.
+Drawing units: x = 0 under the pelvis, up is -y, the top of the hair is y = -T (Abhishek 1000, Vidhi 910 - 1.78 m and
+1.62 m at the same scale), u = T / 100. The canvas maps a unit to S pixels.
 """
 import io
+import json
 import math
 import os
+import re
 
 import cairosvg
 from PIL import Image
@@ -18,7 +22,9 @@ from PIL import Image
 W, H, CX, FY, S = 2048, 4096, 1024, 3990, 3.4
 INK = "#3a241d"
 OW = 6.0
+OK_ = 0.46                   # outline scale: the sheet's thin line (OW and every width passed to part() are old units)
 _id = [0]
+TRACED = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "traced.json")))
 
 
 # ------------------------------------------------------------------ svg primitives
@@ -71,12 +77,94 @@ def hexrgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
+def mix(a, b, k):
+    return "#%02x%02x%02x" % tuple(int(x + (y - x) * k) for x, y in zip(hexrgb(a), hexrgb(b)))
+
+
 def darker(h, k=0.15):
     return "#%02x%02x%02x" % tuple(max(0, int(c * (1 - k))) for c in hexrgb(h))
 
 
 def lighter(h, k=0.25):
     return "#%02x%02x%02x" % tuple(min(255, int(c + (255 - c) * k)) for c in hexrgb(h))
+
+
+def ink_of(fill):
+    """the outline colour for a fill, as on the sheet: light blue -> navy, skin -> dark brown, white -> warm brown"""
+    if not fill or not fill.startswith("#"):
+        return INK
+    c = hexrgb(fill)
+    mx, mn = max(c), min(c)
+    if mx < 70:
+        return darker(fill, 0.6)
+    if mx - mn < 26:                                      # white / grey
+        return "#43352a" if mx > 170 else darker(fill, 0.62)
+    top = 74 if c[0] == mx else 60
+    top *= 0.55 + 0.45 * mx / 255
+    return "#%02x%02x%02x" % tuple(int(top * (v / mx) ** 1.2) for v in c)
+
+
+def traced(name, roles):
+    """a traced drawing (sheet pixels): roles = [(level, colour)] back to front"""
+    return "".join('<path d="%s" fill="%s" fill-rule="evenodd"/>' % (TRACED[name][r], c) for r, c in roles if TRACED[name].get(r))
+
+
+_XY = re.compile(r"(-?\d+\.?\d*) (-?\d+\.?\d*)")
+
+
+def warp(d, f):
+    """move every point of a traced path through f(x, y)"""
+    return _XY.sub(lambda m: "%.2f %.2f" % f(float(m.group(1)), float(m.group(2))), d)
+
+
+def flow(pts, start=True):
+    """a smooth open curve through the points (sheet-pixel text)"""
+    o = ["M%.2f %.2f" % pts[0]] if start else ["L%.2f %.2f" % pts[0]]
+    for i in range(len(pts) - 1):
+        p0, p1, p2, p3 = pts[max(0, i - 1)], pts[i], pts[i + 1], pts[min(len(pts) - 1, i + 2)]
+        o.append("C%.2f %.2f %.2f %.2f %.2f %.2f" % (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6, p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6, *p2))
+    return "".join(o)
+
+
+def sleeve(a, b, prof, side, t_in=0.30):
+    """(closed limb, its inked edge): the outer edge from the top of the shoulder cap and the inner edge below the armpit
+    (t_in) - the rest of the cap flows into the body without a line. prof = [(t, outer half width, inner half width)]"""
+    sx = 1 if side == "l" else -1
+    full = [(t, i_ if sx > 0 else o_, o_ if sx > 0 else i_) for t, o_, i_ in prof]
+    out, inn = [], []
+    r = prof[0][1]
+    for k in range(12, 80, 11):                              # the shoulder cap, from its top outward
+        out.append((a[0] + sx * r * math.sin(math.radians(k)), a[1] - r * math.cos(math.radians(k))))
+    for t, o_, i_ in prof:
+        x, y = lerp(a, b, t)
+        if t > 0:
+            out.append((x + sx * o_, y))
+        if t >= t_in:
+            inn.append((x - sx * i_, y))
+    return tube(a, b, full), [d_(flow(out)), d_(flow(inn))] if len(inn) > 1 else [d_(flow(out))]
+
+
+def tube(a, b, prof, cap_a=True, cap_b=False):
+    """a limb with a real contour: prof = [(t, half width toward -x, half width toward +x)] along a -> b"""
+    L = []
+    R = []
+    for t, wl, wr in prof:
+        x, y = lerp(a, b, t)
+        L.append((x - wl, y))
+        R.append((x + wr, y))
+
+    def run(p):
+        o = []
+        for i in range(len(p) - 1):
+            p0, p1, p2, p3 = p[max(0, i - 1)], p[i], p[i + 1], p[min(len(p) - 1, i + 2)]
+            o.append("C %s %s %s" % (P(p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6),
+                                     P(p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6), P(*p2)))
+        return " ".join(o)
+
+    def cap(p, q, up):
+        r = abs(q[0] - p[0]) / 2
+        return "A %.1f %.1f 0 0 1 %s" % (r, r, P(*q)) if up else "L %s" % P(*q)
+    return d_("M %s %s %s %s %s Z" % (P(*L[0]), cap(L[0], R[0], cap_a), run(R), cap(R[-1], L[-1], cap_b), run(L[::-1])))
 
 
 def seg(a, b, r1, r2):
@@ -105,14 +193,17 @@ def wedge(c, r, a0, a1):
     return '<path d="M %s L %s A %.1f %.1f 0 %d 1 %s Z"/>' % (P(*c), P(*p0), r, r, 1 if (a1 - a0) % 360 > 180 else 0, P(*p1))
 
 
-def part(shapes, fill, shade=None, ow=OW, cs=11, light=(-0.7, -0.7), outline=None, opacity=1.0, shade_shapes=None):
+def part(shapes, fill, shade=None, ow=OW, cs=11, light=(-0.7, -0.7), outline=None, opacity=1.0, shade_shapes=None, ink=None):
     """ink outline around the union (or only around `outline`), colour on top, then a cel-shade crescent on the side
     away from the light. outline = the shapes that get ink (an open joint cap flows into the part above it);
     shade_shapes = where the crescent may fall (default: all)."""
+    ink = ink or ink_of(fill)
+    ow = ow * OK_
+    cs = cs * 0.55
     s = "".join(shapes)
     o = s if outline is None else "".join(outline)
-    out = ('<g fill="%s" stroke="%s" stroke-width="%.1f" stroke-linejoin="round">%s</g><g fill="%s">%s</g>'
-           % (INK, INK, ow * 2, o, fill, s))
+    out = ('<g fill="%s" stroke="%s" stroke-width="%.1f" stroke-linejoin="round" stroke-linecap="round">%s</g><g fill="%s">%s</g>'
+           % (ink if outline is None else "none", ink, ow * 2, o, fill, s))
     if shade:
         ss = s if shade_shapes is None else "".join(shade_shapes)
         cid = nid("cp")
@@ -238,194 +329,55 @@ def zigzag(shapes, box, y, h, col, n=14, w=3.0):
     return clipped(shapes, line("M " + " L ".join(P(*p) for p in pts), col, w))
 
 
-# ------------------------------------------------------------------ face parts (head units: face ~160 wide)
-def eye(x, y, w, h, iris, mood="open", girl=False, side=1):
-    look = {"look_l": (8, 1), "look_r": (-8, 1)}.get(mood, (0, 0))
-    if mood == "happy":
-        o = line("M %s Q %s %s" % (P(x - w / 2, y + 6), P(x, y - h * 0.95), P(x + w / 2, y + 6)), INK, 8.5 if girl else 7.5)
-        if girl:
-            o += line("M %s q %s %s" % (P(x + side * w / 2, y + 6), P(side * 6, 0), P(side * 11, -9)), INK, 4.5)
-        return o
-    if mood == "closed":
-        o = line("M %s Q %s %s" % (P(x - w / 2, y + 2), P(x, y + h * 0.42), P(x + w / 2, y + 2)), INK, 8 if girl else 7)
-        if girl:
-            o += "".join(line("M %s l %s" % (P(x + t * w, y + 2 + h * 0.42 * (1 - 4 * t * t)), P(t * 10, 9)), INK, 3.5) for t in (-0.25, 0, 0.25))
-            o += line("M %s q %s %s" % (P(x + side * w / 2, y + 2), P(side * 7, 2), P(side * 12, -7)), INK, 4.5)
-        return o
-    m = {"look_l": "open", "look_r": "open"}.get(mood, mood)
-    extra = m if m in ("soft", "down", "sparkle", "teary") else None       # open-eye variants (Dec 2026 expression set)
-    if extra:
-        m = "open"
-    top = h * {"half": 0.52, "wide": 1.12}.get(m, 0.92) * (0.74 if extra == "down" else 1.0)
-    bot = h * (0.74 if m == "wide" else 0.64) * (0.42 if extra == "soft" else 1.0)
-    if extra == "down":
-        look = (0, 7)
-    ix, iy = x + look[0], y + look[1] + (6 if m == "half" else 1) - (4 if extra == "soft" else 0)
-    cid = nid("e")
-    shape = "M %s C %s %s %s C %s %s %s Z" % (
-        P(x - w / 2, y + 2), P(x - w * 0.26, y - top), P(x + w * 0.3, y - top), P(x + w / 2, y + 1),
-        P(x + w * 0.28, y + bot), P(x - w * 0.26, y + bot), P(x - w / 2, y + 2))
-    ir = h * (0.44 if m == "wide" else 0.5) * (1.1 if extra in ("sparkle", "teary") else 1.0)
-    gid = nid("g")
-    o = ['<radialGradient id="%s" cx="50%%" cy="70%%" r="60%%"><stop offset="0" stop-color="%s"/><stop offset="0.55" stop-color="%s"/>'
-         '<stop offset="1" stop-color="#2b170d"/></radialGradient>' % (gid, lighter(iris, 0.45), iris),
-         '<clipPath id="%s"><path d="%s"/></clipPath><path d="%s" fill="#fffdf8"/>' % (cid, shape, shape),
-         '<g clip-path="url(#%s)">' % cid,
-         '<circle cx="%.1f" cy="%.1f" r="%.1f" fill="url(#%s)"/>' % (ix, iy, ir, gid),
-         '<circle cx="%.1f" cy="%.1f" r="%.1f" fill="#120a07"/>' % (ix, iy, ir * 0.46),
-         '<path d="%s" fill="none" stroke="#5a3a2a" stroke-opacity="0.25" stroke-width="%.1f" transform="translate(0,-%.1f)"/>' % (shape, h * 0.3, h * 0.06),
-         '<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="#fff"/>' % (ix + ir * 0.32, iy - ir * 0.36, ir * 0.3, ir * 0.26),
-         '<circle cx="%.1f" cy="%.1f" r="%.1f" fill="#fff" fill-opacity="0.85"/>' % (ix - ir * 0.34, iy + ir * 0.4, ir * 0.12),
-         ]
-    if extra == "sparkle":
-        o.append('<path d="M %.1f %.1f l 2.6 6 l 6 2.6 l -6 2.6 l -2.6 6 l -2.6 -6 l -6 -2.6 l 6 -2.6 z" fill="#fff"/>' % (ix - ir * 0.3, iy - ir * 0.55))
-        o.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="#fff" fill-opacity="0.9"/>' % (ix + ir * 0.45, iy + ir * 0.35, ir * 0.16))
-    if extra == "teary":
-        o.append('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="#cfeaff" fill-opacity="0.85"/>' % (x, y + bot * 0.78, w * 0.4, bot * 0.3))
-        o.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="#fff"/>' % (ix - ir * 0.2, iy + ir * 0.5, ir * 0.2))
-    o.append('</g>')
-    if extra == "soft":
-        o.append(line("M %s Q %s %s" % (P(x - w * 0.36, y + bot + 2), P(x, y + bot - 5), P(x + w * 0.36, y + bot + 2)), INK, 4.5))
-    if extra == "teary":
-        tx = x + side * w * 0.42
-        o.append('<path d="M %.1f %.1f q -6 10 0 14 q 6 -4 0 -14 z" fill="#9fd3ff" stroke="%s" stroke-width="2.5"/>' % (tx, y + bot + 1, INK))
-    upper = "M %s C %s %s %s" % (P(x - w / 2 - 2, y + 4), P(x - w * 0.26, y - top - 1), P(x + w * 0.3, y - top - 1), P(x + w / 2 + 3, y + 2))
-    o.append(line(upper, INK, 8.5 if girl else 6.5))
-    if m == "half":
-        o.append(line("M %s Q %s %s" % (P(x - w / 2, y - top + 8), P(x, y - top - 6), P(x + w / 2, y - top + 6)), "#8a5a46", 3, 'opacity="0.5"'))
-    if girl:
-        ox, oy = x + side * (w / 2 + 1), y + 1
-        o.append(line("M %s Q %s %s" % (P(ox, oy), P(ox + side * 8, oy - 2), P(ox + side * 13, oy - 10)), INK, 4.5))
-        o.append(line("M %s Q %s %s" % (P(ox - side * 7, oy - top * 0.45), P(ox + side * 1, oy - top * 0.6), P(ox + side * 5, oy - top * 0.85)), INK, 4))
-    return "".join(o)
-
-
-def brow(x, y, w, tilt, thick, color, side=1, arch=8):
-    inner = (x - side * w / 2, y + tilt)
-    outer = (x + side * w / 2, y - tilt * 0.3 + 5)
-    mid = (x - side * w * 0.05, y - arch)
-    return '<path d="M %s Q %s %s Q %s %s Z" fill="%s"/>' % (P(*inner), P(*mid), P(*outer), P(mid[0], mid[1] + thick), P(*inner), color)
-
-
-BROWS = {"neutral": (-3, 0, -3, 0), "up": (-6, -12, -6, -12), "sad": (-13, -4, -13, -4), "angry": (12, 4, 12, 4), "playful": (-2, 0, -7, -11),
-         "frown": (6, 3, 6, 3), "soft": (-8, -7, -8, -7)}
-# per kind: (tilt, lift) for the viewer-left brow, then the viewer-right brow
-
-
-def _open_mouth(x, y, w, top, bot, teeth=True, tongue=True, smile=0.0, tongue_up=False, lip=None):
-    """open mouth: upper edge from corner to corner (smile lifts the corners), round lower edge"""
-    cy = y - smile
-    d = "M %s C %s %s %s C %s %s %s Z" % (P(x - w / 2, cy), P(x - w / 4, y - top), P(x + w / 4, y - top), P(x + w / 2, cy),
-                                         P(x + w * 0.36, y + bot * 1.32), P(x - w * 0.36, y + bot * 1.32), P(x - w / 2, cy))
-    inner = ""
-    if teeth:
-        inner += '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="#fffaf2"/>' % (x - w / 2, y - top - 4, w, min(9.0, top + bot * 0.4) + 4)
-    if tongue:
-        ty = y + bot * (0.55 if tongue_up else 0.95)
-        inner += '<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="#e0817c"/>' % (x, ty, w * 0.3, max(5.0, bot * 0.42))
-    cid = nid("m")
-    o = '<path d="%s" fill="#6b2622"/><clipPath id="%s"><path d="%s"/></clipPath><g clip-path="url(#%s)">%s</g>' % (d, cid, d, cid, inner)
-    o += '<path d="%s" fill="none" stroke="%s" stroke-width="4.5" stroke-linejoin="round"/>' % (d, INK)
-    if lip:
-        o += line("M %s Q %s %s" % (P(x - w * 0.3, y + bot * 1.0 + 4), P(x, y + bot * 1.0 + 9), P(x + w * 0.3, y + bot * 1.0 + 4)), lip, 4.5, 'opacity="0.8"')
-    return o
-
-
-def mouth(x, y, kind, lip=None):
-    o = []
-    if kind == "smile":
-        o.append(line("M %s Q %s %s" % (P(x - 22, y - 3), P(x, y + 13), P(x + 22, y - 3)), INK, 4.5))
-        if lip:
-            o.append('<path d="M %s Q %s %s Q %s %s Z" fill="%s"/>' % (P(x - 12, y + 9), P(x, y + 20), P(x + 12, y + 9), P(x, y + 12), P(x - 12, y + 9), lip))
-    elif kind == "small":            # a tiny held-in smile (shy)
-        o.append(line("M %s Q %s %s" % (P(x - 11, y + 3), P(x, y + 11), P(x + 11, y + 3)), INK, 4.5))
-    elif kind == "wavy":             # lips pressed, trembling (moved, about to cry-smile)
-        o.append(line("M %s q 6 -7 12 0 q 6 7 12 0 q 6 -7 12 0" % P(x - 18, y + 6), INK, 4.5))
-    elif kind == "X":
-        o.append(line("M %s Q %s %s" % (P(x - 16, y + 2), P(x, y + 8), P(x + 16, y + 2)), INK, 4.5))
-        if lip:
-            o.append('<path d="M %s Q %s %s Q %s %s Z" fill="%s"/>' % (P(x - 10, y + 8), P(x, y + 17), P(x + 10, y + 8), P(x, y + 10), P(x - 10, y + 8), lip))
-    elif kind == "A":
-        o.append(line("M %s Q %s %s" % (P(x - 17, y + 4), P(x, y + 6), P(x + 17, y + 4)), INK, 5.5))
-        if lip:
-            o.append('<path d="M %s Q %s %s Q %s %s Z" fill="%s"/>' % (P(x - 11, y + 8), P(x, y + 16), P(x + 11, y + 8), P(x, y + 10), P(x - 11, y + 8), lip))
-    elif kind == "B":
-        o.append(_open_mouth(x, y + 4, 38, 2, 9, True, False, 1, lip=lip))
-    elif kind == "C":
-        o.append(_open_mouth(x, y + 2, 38, 5, 18, True, True, 0, lip=lip))
-    elif kind == "D":
-        o.append(_open_mouth(x, y, 44, 8, 30, True, True, 0, lip=lip))
-    elif kind == "E":
-        o.append(_open_mouth(x, y + 2, 30, 9, 22, False, True, -3, lip=lip))
-    elif kind == "F":
-        o.append(_open_mouth(x, y + 6, 18, 6, 9, False, False, -4))
-        o.append('<ellipse cx="%.1f" cy="%.1f" rx="15" ry="13" fill="none" stroke="%s" stroke-width="4" opacity="0.8"/>' % (x, y + 8, lip or "#9a5a50"))
-    elif kind == "G":
-        o.append(_open_mouth(x, y + 4, 36, 3, 6, True, False, 0))
-        o.append(line("M %s Q %s %s" % (P(x - 14, y + 12), P(x, y + 16), P(x + 14, y + 12)), lip or "#9a5a50", 4.5))
-    elif kind == "H":
-        o.append(_open_mouth(x, y + 2, 36, 6, 20, True, True, 0, tongue_up=True, lip=lip))
-    elif kind == "laugh":
-        o.append(_open_mouth(x, y - 4, 56, 0, 36, True, True, 8))
-    elif kind == "smirk":
-        o.append(line("M %s Q %s %s" % (P(x - 18, y + 4), P(x + 6, y + 10), P(x + 24, y - 6)), INK, 4.5))
-        o.append(line("M %s Q %s %s" % (P(x + 21, y - 10), P(x + 27, y - 6), P(x + 27, y)), INK, 3))
-        if lip:
-            o.append('<path d="M %s Q %s %s Q %s %s Z" fill="%s"/>' % (P(x - 8, y + 12), P(x + 4, y + 20), P(x + 14, y + 10), P(x + 4, y + 14), P(x - 8, y + 12), lip))
-    elif kind == "grin":
-        o.append('<path d="M %s Q %s %s Q %s %s Z" fill="#6b2622" stroke="%s" stroke-width="4.5" stroke-linejoin="round"/>' % (
-            P(x - 30, y - 6), P(x, y - 1), P(x + 30, y - 6), P(x, y + 38), P(x - 30, y - 6), INK))
-        o.append('<path d="M %s Q %s %s L %s Q %s %s Z" fill="#fff"/>' % (P(x - 24, y - 4), P(x, y), P(x + 24, y - 4), P(x + 19, y + 7), P(x, y + 10), P(x - 19, y + 7)))
-        o.append('<path d="M %s Q %s %s Q %s %s Z" fill="#e0817c"/>' % (P(x - 13, y + 28), P(x, y + 17), P(x + 13, y + 28), P(x, y + 33), P(x - 13, y + 28)))
-    elif kind == "o":
-        o.append('<ellipse cx="%.1f" cy="%.1f" rx="12" ry="17" fill="#6b2622" stroke="%s" stroke-width="4.5"/>' % (x, y + 8, INK))
-    elif kind == "pout":
-        o.append(line("M %s Q %s %s" % (P(x - 15, y + 10), P(x, y - 3), P(x + 15, y + 10)), INK, 4.5))
-        if lip:
-            o.append('<path d="M %s Q %s %s Q %s %s Z" fill="%s"/>' % (P(x - 9, y + 13), P(x, y + 21), P(x + 9, y + 13), P(x, y + 15), P(x - 9, y + 13), lip))
-    return "".join(o)
-
-
 EYES = ["open", "half", "closed", "happy", "wide", "look_l", "look_r", "wink", "soft", "down", "sparkle", "teary"]
 MOUTHS = ["X", "A", "B", "C", "D", "E", "F", "G", "H", "smile", "grin", "laugh", "o", "pout", "smirk", "small", "wavy"]
 
 
 # ------------------------------------------------------------------ hands (hand units: hanging down +y from the wrist, thumb on -x)
+PALM = "M -25 -12 C -27 10 -39 32 -41 60 C -42 82 -40 96 -34 106 C -14 116 18 114 36 102 C 41 86 41 60 37 40 C 33 20 26 8 25 -12 Z"
+
+
 def _hand_geometry(shape):
-    if shape == "relax":
-        palm = "M -40 -8 C -46 30 -50 74 -46 108 C -28 122 26 122 46 106 C 50 72 48 30 42 -8 Z"
-        fingers = [((-31, 104), (-36, 162), 12.5, 11), ((-10, 112), (-12, 176), 13, 11.5), ((11, 110), (10, 170), 12.5, 11), ((30, 100), (30, 152), 11, 10)]
-        thumb = [((-36, 34), (-56, 84), 16, 14), ((-56, 84), (-46, 120), 14, 12)]
-        return palm, fingers, thumb, ["M -26 132 q 12 7 24 0", "M -2 140 q 12 7 24 0", "M 20 132 q 10 6 20 0"]
-    if shape == "palm":
-        palm = "M -42 -6 C -56 30 -60 70 -52 100 C -30 120 32 120 54 98 C 62 66 56 28 44 -6 Z"
-        fingers = [((-36, 98), (-48, 140), 13, 12), ((-12, 108), (-16, 156), 13.5, 12.5), ((12, 108), (14, 152), 13, 12), ((34, 96), (44, 134), 11.5, 10.5)]
-        thumb = [((40, 30), (72, 70), 16, 14), ((72, 70), (78, 104), 14, 12)]
-        return palm, fingers, thumb, ["M -40 70 C -10 58 20 58 44 66", "M -38 50 C -14 40 10 42 30 50", "M 30 20 C 8 40 4 70 10 96"]
+    """(palm path, fingers [(root, tip, r root, r tip)], thumb segments, ink creases, thumb lies on top of the fingers).
+    Slim fingers that taper, a narrow wrist - the build of the sheet's hand. The thumb is on -x."""
+    if shape == "palm":            # the open palm, turned up to the listener: index finger and thumb on +x
+        return ("M -25 -2 C -28 16 -40 36 -42 62 C -43 84 -40 96 -34 104 C -14 114 16 114 36 104 C 42 90 42 70 38 44 C 34 22 26 10 25 -2 C 24 -13 14 -17 0 -17 C -14 -17 -24 -13 -25 -2 Z",
+                [((-31, 94), (-47, 146), 9.5, 7.5), ((-12, 103), (-20, 168), 10.8, 8.4), ((9, 104), (11, 172), 11, 8.6), ((28, 98), (40, 156), 10.8, 8.4)],
+                [((28, 34), (62, 66), 14, 11.5), ((62, 66), (76, 102), 11.5, 8.5)], [], False)
     if shape == "point":
-        palm = "M -40 -8 C -46 26 -48 64 -44 94 C -26 108 26 108 44 92 C 48 62 48 26 42 -8 Z"
-        fingers = [((-30, 92), (-34, 200), 12.5, 10.5), ((-6, 100), (-6, 120), 13, 13), ((14, 98), (14, 116), 12.5, 12.5), ((32, 90), (32, 106), 11, 11)]
-        thumb = [((-36, 34), (-30, 80), 16, 14), ((-30, 80), (0, 96), 14, 12)]
-        return palm, fingers, thumb, ["M -18 116 L 40 112"]
-    if shape == "aim":
-        palm = "M -42 -8 C -48 26 -50 66 -46 96 C -28 112 28 112 46 94 C 50 62 48 26 42 -8 Z"
-        fingers = [((-12, 96), (-14, 128), 18, 20), ((10, 100), (10, 120), 13.5, 13.5), ((28, 96), (28, 114), 12, 12), ((-34, 90), (-34, 106), 11, 11)]
-        thumb = [((-40, 36), (-40, 80), 16, 14), ((-40, 80), (-30, 104), 14, 12.5)]
-        return palm, fingers, thumb, ["M -2 108 L 40 104", "M -23 140 a 9 7 0 1 0 18 0 a 9 7 0 1 0 -18 0"]
-    if shape == "fist":
-        palm = "M -42 -8 C -48 26 -50 66 -46 96 C -28 112 28 112 46 94 C 50 62 48 26 42 -8 Z"
-        fingers = [((-30, 96), (-30, 118), 13, 13), ((-9, 102), (-9, 124), 13.5, 13.5), ((12, 100), (12, 122), 13, 13), ((31, 92), (31, 112), 11.5, 11.5)]
-        thumb = [((-38, 36), (-34, 84), 16, 14), ((-34, 84), (4, 100), 14, 12.5)]
-        return palm, fingers, thumb, ["M -40 108 L 40 104", "M -20 96 l 0 22", "M 2 100 l 0 22", "M 22 98 l 0 20"]
+        return (PALM, [((-25, 94), (-30, 192), 11.5, 8.2), ((-4, 102), (-3, 119), 11.5, 11), ((14, 100), (15, 116), 11.2, 10.8), ((30, 93), (31, 107), 9.8, 9.5)],
+                [((-27, 36), (-38, 74), 14, 12), ((-38, 74), (-8, 100), 12, 9.5)], [], True)
+    if shape in ("fist", "aim"):
+        return (PALM, [((-27, 94), (-27, 113), 11.5, 11.5), ((-7, 101), (-7, 120), 11.8, 11.5), ((13, 100), (13, 118), 11.4, 11.2), ((30, 93), (31, 109), 10, 9.8)],
+                [((-27, 38), (-39, 78), 14, 12.5), ((-39, 78), (0, 104), 12.5, 10)], [], True)
     if shape == "namaste":            # flat hand from the side, fingers together
-        palm = "M -30 -8 C -36 30 -38 80 -34 112 C -20 124 20 124 32 110 C 36 78 36 30 30 -8 Z"
-        fingers = [((-16, 108), (-18, 200), 15, 12), ((10, 108), (8, 196), 15, 12)]
-        thumb = [((-28, 30), (-40, 84), 14, 12)]
-        return palm, fingers, thumb, ["M -4 120 L -5 196"]
-    palm = "M -40 -8 C -46 30 -52 76 -50 116 C -30 128 30 128 52 112 C 54 74 50 30 42 -8 Z"
-    fingers = [((-34, 112), (-38, 196), 12.5, 10), ((-11, 120), (-11, 222), 13, 10.5), ((12, 118), (15, 210), 12.5, 10), ((33, 108), (40, 180), 11, 9)]
-    thumb = [((-36, 34), (-62, 92), 16, 14), ((-62, 92), (-54, 134), 14, 11.5)]
-    return palm, fingers, thumb, []
+        return ("M -21 -12 C -24 16 -31 44 -31 76 C -31 94 -30 104 -28 112 C -14 120 12 120 26 110 C 29 92 28 60 26 40 C 24 20 21 6 21 -12 Z",
+                [((-16, 108), (-14, 192), 12, 8.8), ((4, 110), (3, 200), 12.5, 9), ((16, 106), (14, 186), 10.5, 8.5)], [((-24, 40), (-34, 78), 12, 10.5), ((-34, 78), (-30, 112), 10.5, 8.5)], [], False)
+    return (PALM, [((-27, 98), (-42, 172), 11.2, 8.2), ((-8, 105), (-12, 190), 11.6, 8.6), ((12, 104), (17, 182), 11.2, 8.4), ((30, 95), (44, 156), 9.8, 7.6)],
+            [((-26, 34), (-58, 68), 14, 12), ((-58, 68), (-74, 106), 12, 8.8)], [], False)
+
+
+def relaxed_hand(w, ang, k, skin, shade, side, bangles=(), mehendi=False, kalava=False):
+    """the hanging hand of the character sheet (traced): his when k is his size, hers otherwise"""
+    male = k > 0.4
+    name, (wx, wy), rest = ("boy_hand", (101, 785), 4.0) if male else ("girl_hand", (614.5, 795), 10.6)
+    kk = k / (0.44 if male else 0.36) * (0.6547 if male else 0.6565)
+    ink = ink_of(skin)
+    s = traced(name, [("shape", ink), ("shade", shade), ("base", skin)])
+    s += '<path d="M%.1f %.1f L%.1f %.1f L%.1f %.1f L%.1f %.1f Z" fill="%s"/>' % ((wx - 15.5, wy - 9, wx + 15, wy - 9, wx + 15.5, wy + 3, wx - 15.5, wy + 3, skin) if male else
+                                                                                  (wx - 11.5, wy - 13, wx + 11.5, wy - 13, wx + 11, wy + 3, wx - 12, wy + 3, skin))      # no line across the wrist
+    if mehendi:
+        m = "#8a3414"
+        s += '<g fill="none" stroke="%s" stroke-width="1.6"><circle cx="617" cy="846" r="8.5"/><path d="M 603 824 Q 617 832 632 822"/></g><circle cx="617" cy="846" r="3.6" fill="%s"/>' % (m, m)
+        s += "".join('<circle cx="%.1f" cy="%.1f" r="1.7" fill="%s"/>' % (617 + math.cos(a) * 12, 846 + math.sin(a) * 12, m) for a in [i * math.pi / 4 for i in range(8)])
+    for i, (col, rx, h) in enumerate(bangles):
+        s += '<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" stroke="%s" stroke-width="1.2"/>' % (wx, wy - 9 + i * h * 0.55, rx * 0.40, h * 0.30, col, ink_of(col))
+    if kalava:
+        s += '<ellipse cx="%.1f" cy="%.1f" rx="19" ry="4" fill="#c8102e" stroke="%s" stroke-width="1.4"/>' % (wx, wy - 3, INK)
+    # traced from the viewer's left hand (thumb toward +x); the other hand is its mirror image
+    a = -(ang if side == "r" else -ang) - rest
+    return '<g transform="translate(%.2f %.2f) scale(%.4f %.4f) rotate(%.2f) translate(%.2f %.2f)">%s</g>' % (
+        w[0], w[1], kk * (1 if side == "r" else -1), kk, a, -wx, -wy, s)
 
 
 HAND_SHAPES = ("relax", "palm", "point", "fist", "aim", "namaste")
@@ -434,78 +386,110 @@ HAND_SHAPES = ("relax", "palm", "point", "fist", "aim", "namaste")
 def hand(w, ang, k, skin, shade, shape="open", side="l", bangles=(), mehendi=False, ring=None, nails=None, kalava=False, width=0.85):
     """a cartoon hand at wrist w pointing along ang (fk degrees, 0 = down), k = size; side l/r = whose hand (the thumb
     sits on the body side). bangles = [(colour, half-width, height)]"""
-    palm, fingers, thumb, marks = _hand_geometry(shape)
-    shapes = [d_(palm)]
-    for a_, b_, ra, rb in thumb + fingers:
-        shapes += limb(a_, b_, ra, rb)
-    s = [part(shapes, skin, shade, 5.0 / k, 7, (0.6, -0.8))]
-    ink = 3.2 / k
+    if shape == "relax":
+        return relaxed_hand(w, ang, k, skin, shade, side, bangles, mehendi, kalava)
+    palm, fingers, thumb, marks, over = _hand_geometry(shape)
+    if shape == "palm" and side:
+        skin_ = mix(skin, "#ffd9b0", 0.28)
+    else:
+        skin_ = skin
+    hink = ink_of(skin)
+    lw = 4.6                                            # hand units: the outline of the sheet at this size
+
+    def solid(shapes):
+        q = "".join(shapes)
+        cid = nid("hd")
+        return ('<g fill="%s" stroke="%s" stroke-width="%.1f" stroke-linejoin="round">%s</g><g fill="%s">%s</g><clipPath id="%s">%s</clipPath><g clip-path="url(#%s)">'
+                '<g fill="none" stroke="%s" stroke-width="9" transform="translate(4,-3)" opacity="0.0">%s</g></g>' % (hink, hink, lw * 2, q, skin_, q, cid, q, cid, shade, q))
+
+    def cr(d, w=3.0, col=hink, op=1.0):
+        return '<path d="%s" fill="none" stroke="%s" stroke-width="%.1f" stroke-linecap="round" stroke-linejoin="round" opacity="%.2f"/>' % (d, col, w, op)
+    th = []
+    for a_, b_, ra, rb in thumb:
+        th += limb(a_, b_, ra, rb)
+    fg = []
+    for a_, b_, ra, rb in fingers:
+        fg += limb(a_, b_, ra, rb)
+    s = [solid([d_(palm)] + fg + ([] if over else th))]
+    # shade: under the knuckles' far side and along the little finger
+    far = -1 if shape == "palm" else 1
+    s.append(clipped([d_(palm)], '<path d="M %d -14 C %d 20 %d 60 %d 112 L %d 112 C %d 60 %d 20 %d -14 Z" fill="%s" opacity="0.75"/>' % (
+        far * 21, far * 26, far * 34, far * 31, far * 46, far * 46, far * 44, far * 30, shade)))
+    for (a_, b_, ra, _), (a2, b2, r2, _) in zip(fingers[:-1], fingers[1:]):       # a tapering line between two fingers
+        x0, y0 = (a_[0] + ra + a2[0] - r2) / 2, max(a_[1], a2[1])
+        if shape in ("open", "palm"):
+            x1, y1 = x0, y0 + 13
+            s.append(cr("M %.1f %.1f L %.1f %.1f" % (x0, y0 - 10, x1, y1), 3.0))
+        else:
+            y1 = min(b_[1], b2[1]) + (0 if shape == "namaste" else 6)
+            s.append(cr("M %.1f %.1f L %.1f %.1f" % (x0, y0 - (6 if shape == "namaste" else 14), (b_[0] + b2[0]) / 2 + (1 if shape != "namaste" else 0), y1), 3.2))
+    if shape in ("fist", "aim", "point"):
+        s.append(cr("M %s Q 18 90 38 82" % ("-30 92 Q 0 98 2 96" if shape != "point" else "-8 95 Q 4 97 6 96"), 3, shade, 0.9))
     if shape == "open":
-        for (a_, b_, _, _), (a2, b2, _, _) in zip(fingers[:-1], fingers[1:]):
-            s.append(line("M %s L %s" % (P((a_[0] + a2[0]) / 2, max(a_[1], a2[1]) + 18), P((b_[0] + b2[0]) / 2, min(b_[1], b2[1]) - 6)), INK, ink))
-        s.append(line("M -24 70 C -28 96 -36 116 -45 128", INK, ink))
-    elif shape in ("relax", "palm"):
-        for (a_, b_, _, _), (a2, b2, _, _) in zip(fingers[:-1], fingers[1:]):
-            s.append(line("M %s L %s" % (P((a_[0] + a2[0]) / 2, max(a_[1], a2[1]) + 14), P((b_[0] + b2[0]) / 2, min(b_[1], b2[1]) - 2)), INK, ink * 0.9))
-        if shape == "relax":
-            s.append(line("M -26 66 C -30 88 -36 104 -42 114", INK, ink))
-    for m_ in marks:
-        s.append(line(m_, INK if shape in ("fist", "point", "aim", "namaste") else shade, ink * (1.0 if shape in ("fist", "point", "aim") else 0.85),
-                      'opacity="0.85"'))
-    if shape in ("open", "relax", "point"):
-        for i, (a_, b_, ra, rb) in enumerate(fingers):
-            if shape == "point" and i:
-                continue
-            nx_, ny_ = lerp(a_, b_, 0.9)
-            s.append('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" opacity="%.2f"/>' % (nx_, ny_, rb * 0.6, rb * 0.8, nails or "#ffffff", 0.8 if nails else 0.35))
+        s.append(cr("M -24 62 C -30 78 -40 86 -50 90", 3.2))
+        s.append("".join('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" opacity="0.65" transform="rotate(%.1f %.1f %.1f)"/>' % (
+            lerp(a_, b_, 0.94)[0], lerp(a_, b_, 0.94)[1], rb * 0.55, rb * 0.85, nails or mix(skin, "#ffffff", 0.5), math.degrees(math.atan2(a_[0] - b_[0], b_[1] - a_[1])),
+            *lerp(a_, b_, 0.94)) for a_, b_, _, rb in fingers))
     if shape == "palm":
-        s.append('<path d="%s" fill="#ffffff" opacity="0.18"/>' % palm)
-    if mehendi and shape in ("open", "palm", "relax", "namaste"):
-        m = "#9a3f1a"
-        s.append('<g fill="none" stroke="%s" stroke-width="%.1f"><circle cx="2" cy="58" r="24"/><path d="M -36 16 C -12 26 14 26 38 14"/></g><circle cx="2" cy="58" r="10" fill="%s"/>'
-                 % (m, ink * 0.9, m) + "".join('<circle cx="%.1f" cy="%.1f" r="5" fill="%s"/>' % (2 + math.cos(a) * 36, 58 + math.sin(a) * 36, m)
-                                               for a in [i * math.pi / 4 for i in range(8)])
-                 + "".join('<circle cx="%.1f" cy="%.1f" r="7" fill="%s"/>' % (b_[0], b_[1] - 6, m) for _, b_, _, _ in fingers))
+        s.append(cr("M 34 40 C 12 48 2 72 8 98", 3, shade) + cr("M -36 70 C -14 62 6 64 26 74", 2.8, shade) + cr("M -34 86 C -14 78 6 80 28 90", 2.8, shade))
+        s.append(cr("M 30 58 C 36 70 44 78 54 84", 3.2))
+        s.append("".join(cr("M %.1f %.1f q 5 3 10 0" % (lerp(a_, b_, 0.5)[0] - 5, lerp(a_, b_, 0.5)[1]), 2, shade) for a_, b_, _, _ in fingers))
+    if shape == "namaste":
+        s.append(cr("M -20 66 C -22 84 -24 98 -26 108", 3.2))
+    if shape == "aim":                                    # the index finger comes straight at the camera
+        s.append(solid([circ((-19, 116), 17)]) + '<circle cx="-19" cy="118" r="11.5" fill="%s" opacity="0.9"/>' % mix(skin, "#ffffff", 0.16) +
+                 cr("M -27 108 Q -19 101 -11 108", 2.6, shade))
+    if over:
+        s.append(solid(th if shape != "aim" else limb(*thumb[0]) + limb(thumb[1][0], (-10, 90), 12.5, 10)))
+        s.append(clipped([d_(palm)], '<path d="M -27 14 L -10 20 L -16 62 L -40 60 Z" fill="%s"/>' % skin))      # the thumb grows out of the palm
+        s.append(cr("M -12 30 C -13 48 -20 62 -24 72" if shape != "aim" else "M -12 30 C -13 46 -20 58 -23 66", 3.0))
+        if shape != "aim":
+            x, y = thumb[1][1]
+            s.append('<ellipse cx="%.1f" cy="%.1f" rx="7" ry="4.6" fill="%s" opacity="0.6" transform="rotate(32 %.1f %.1f)"/>' % (x - 1, y - 1, nails or mix(skin, "#ffffff", 0.5), x, y))
+    if shape != "palm":                                   # (the palm is always bent at the wrist: its heel keeps the line)
+        s.append('<rect x="%.1f" y="-19" width="%.1f" height="13" fill="%s"/>' % ((-19.5, 39, skin_) if shape == "namaste" else (-23.5, 47, skin_)))      # no line across the wrist
+    ink = 3.2 / k * 0.6
+    if mehendi and shape in ("open", "palm", "namaste"):
+        m = "#8a3414"
+        s.append('<g fill="none" stroke="%s" stroke-width="3"><circle cx="0" cy="58" r="17"/><path d="M -26 14 C -10 24 10 24 27 12"/></g><circle cx="0" cy="58" r="7" fill="%s"/>'
+                 % (m, m) + "".join('<circle cx="%.1f" cy="%.1f" r="3.6" fill="%s"/>' % (math.cos(a) * 25, 58 + math.sin(a) * 25, m) for a in [i * math.pi / 4 for i in range(8)])
+                 + "".join('<circle cx="%.1f" cy="%.1f" r="5" fill="%s"/>' % (b_[0], b_[1] - 4, m) for _, b_, _, _ in fingers))
     if ring:
         rx_, ry_ = lerp(fingers[min(2, len(fingers) - 1)][0], fingers[min(2, len(fingers) - 1)][1], 0.3)
         s.append('<rect x="%.1f" y="%.1f" width="30" height="10" rx="5" fill="%s" stroke="%s" stroke-width="3"/>' % (rx_ - 15, ry_ - 5, ring, INK))
     for i, (col, rx, h) in enumerate(bangles):
-        s.append('<ellipse cx="0" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" stroke="%s" stroke-width="%.1f"/>' % (-18 + i * h * 1.05, rx, h * 0.55, col, INK, 2.2 / k))
+        s.append('<ellipse cx="0" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" stroke="%s" stroke-width="%.1f"/>' % (-16 + i * h * 1.0, rx * 0.68, h * 0.52, col, ink_of(col), 2.2))
     if kalava:
-        s.append('<ellipse cx="0" cy="-12" rx="46" ry="8" fill="#c8102e" stroke="%s" stroke-width="3"/>' % INK)
+        s.append('<ellipse cx="0" cy="-12" rx="30" ry="7" fill="#c8102e" stroke="%s" stroke-width="2.4"/>' % INK)
     a = -math.degrees(math.atan2(math.sin(math.radians(ang)), math.cos(math.radians(ang))))
-    sx = k * width * (1 if side == "l" else -1)
+    sx = k * (0.96 if k > 0.4 else 0.88) * (1 if side == "l" else -1)
     return '<g transform="translate(%.1f %.1f) rotate(%.2f) scale(%.3f %.3f)">%s</g>' % (w[0], w[1], a, sx, k, "".join(s))
 
 
-# ------------------------------------------------------------------ skeleton (from the approved mockups, toon5.py)
-A_POSE = {"ua_l": 12, "fa_l": 7, "ua_r": -12, "fa_r": -7, "th_l": 3, "sh_l": 0, "th_r": -3, "sh_r": 0}
+# ------------------------------------------------------------------ skeleton (measured on the character sheet)
+SHEET = {  # sheet pixels: (centre x, floor y, px of the drawn height), joints for the character's RIGHT side (viewer's left)
+    True: {"cx": 274.0, "floor": 1503.5, "k": 0.6547, "base": 31.0, "neck": (276, 302), "root_y": 770, "sh": (129, 377), "el": (116, 585), "wr": (101, 785),
+           "hip": (212, 770), "kn": (198, 1108), "an": (183, 1430), "head": (271.2, 181.0), "hu": 0.7806, "tilt": 0.0, "wz": 14.0},
+    False: {"cx": 760.0, "floor": 1503.5, "k": 0.6565, "base": 26.4, "neck": (761, 402), "root_y": 775, "sh": (657, 456), "el": (645, 632), "wr": (614.5, 795),
+            "hip": (704, 775), "kn": (691, 1098), "an": (685, 1432), "head": (753.0, 300.2), "hu": 0.827, "tilt": -6.0, "wz": 9.74}}
 
 
-def skeleton(T, male, pose=None):
-    """joints of the standing A-pose, ~7 heads: head 0.14 T, shoulders at the neck + 0.017 T, wrists near the crotch"""
-    pose = dict(A_POSE, **(pose or {}))
-    top = -T
-    r_y = top + (0.49 if male else 0.48) * T
-    root = (0.0, r_y)
-    neck = (0.0, top + (0.15 if male else 0.152) * T)
-    j = {"root": root, "neck": neck, "T": T, "male": male, "top": (0.0, top)}
-    sw = (0.095 if male else 0.08) * T
-    dy = 0.017 * T
-    j["sh_l"], j["sh_r"] = (neck[0] + sw, neck[1] + dy), (neck[0] - sw, neck[1] + dy)
-    ua, fa = (0.16 * T, 0.14 * T) if male else (0.155 * T, 0.135 * T)
-    for s in ("l", "r"):
-        j["el_" + s] = fk(j["sh_" + s], pose["ua_" + s], ua)
-        j["wr_" + s] = fk(j["el_" + s], pose["fa_" + s], fa)
-        j["fa_" + s] = pose["fa_" + s]
-    hw = (0.05 if male else 0.055) * T
-    th, sh_ = (0.22 * T, 0.22 * T) if male else (0.235 * T, 0.225 * T)
+def skeleton(T, male):
+    """joints of the standing pose of the sheet, scaled to the height T"""
+    g = SHEET[male]
+    f = T / (1000.0 if male else 910.0)
+
+    def q(x, y):
+        return ((x - g["cx"]) * g["k"] * f, ((y - g["floor"]) * g["k"] - g["base"]) * f)
+    j = {"root": q(g["cx"], g["root_y"]), "neck": q(*g["neck"]), "T": T, "male": male, "top": (0.0, -T)}
+    for key in ("sh", "el", "wr", "hip", "kn", "an"):
+        x, y = q(*g[key])
+        j[key + "_r"], j[key + "_l"] = (x, y), (-x, y)
     for s, sx in (("l", 1), ("r", -1)):
-        j["hip_" + s] = (sx * hw, r_y)
-        j["kn_" + s] = fk(j["hip_" + s], pose["th_" + s], th)
-        j["an_" + s] = fk(j["kn_" + s], pose["sh_" + s], sh_)
-    j["head_k"] = 0.14 * T / (300 if male else 266)
-    j["head"] = fk(neck, 180, (0.028 if male else 0.013) * T + 100 * j["head_k"])
+        e, w = j["el_" + s], j["wr_" + s]
+        j["fa_" + s] = math.degrees(math.atan2(w[0] - e[0], w[1] - e[1]))
+    j["head"] = q(*g["head"])
+    j["head_k"] = g["hu"] * g["k"] * f
     return j
 
 
@@ -517,15 +501,55 @@ class Body:
         self.skin, self.skin_sh = skin, skin_sh
         self.hair, self.hair_sh, self.hair_hi = hair, hair_sh, hair_hi
         self.iris, self.lip = iris, lip
+        self.g = SHEET[male]
+        self.f = T / (1000.0 if male else 910.0)
         self.j = skeleton(T, male)
+        self.wz = self.g["wz"]                                 # natural waist: u above the pelvis joint
         u = self.u
-        self.R_ARM = (1.9 * u, 1.55 * u, 1.15 * u) if male else (1.45 * u, 1.12 * u, 0.85 * u)
-        self.R_LEG = (3.7 * u, 2.7 * u, 2.25 * u) if male else (2.6 * u, 1.8 * u, 1.15 * u)
-        self.hk = hk or (0.46 if male else 0.37) * T / (1000 if male else 910)
+        self.px = self.g["k"] * self.f                         # one sheet pixel in drawing units
+        self.R_ARM = (1.95 * u, 1.98 * u, 1.24 * u) if male else (1.72 * u, 1.42 * u, 1.03 * u)
+        self.R_LEG = (3.8 * u, 2.65 * u, 2.3 * u) if male else (3.7 * u, 2.3 * u, 1.45 * u)
+        self.hk = hk or (0.44 if male else 0.36) * self.f
+
+    def q(self, x, y):
+        """a point of the character sheet (pixels) in drawing units"""
+        g = self.g
+        return ((x - g["cx"]) * self.px, ((y - g["floor"]) * g["k"] - g["base"]) * self.f)
+
+    def sheet(self, inner):
+        """svg written in sheet pixels, placed on this body"""
+        x, y = self.q(0, 0)
+        return '<g transform="translate(%.3f,%.3f) scale(%.5f)">%s</g>' % (x, y, self.px, inner)
+
+    def conv(self, d, m=False):
+        """a path written in sheet pixels ("x y" pairs, absolute commands) in drawing units; m = mirrored to the other side"""
+        c2 = 2 * self.g["cx"]
+        return warp(d, lambda x, y: self.q(c2 - x if m else x, y))
+
+    def path(self, d, m=False):
+        return d_(self.conv(d, m))
+
+    def ln(self, d, col, w, m=False, op=1.0):
+        """a line in sheet pixels (path and width)"""
+        return '<path d="%s" fill="none" stroke="%s" stroke-width="%.2f" stroke-linecap="round" stroke-linejoin="round" opacity="%.2f"/>' % (self.conv(d, m), col, w * self.px, op)
+
+    def fold(self, d, col, m=False, op=1.0):
+        return '<path d="%s" fill="%s" opacity="%.2f"/>' % (self.conv(d, m), col, op)
+
+    def py(self, y):
+        """drawing units -> sheet pixel row"""
+        g = self.g
+        return (y / self.f + g["base"]) / g["k"] + g["floor"]
+
+    def face(self, inner):
+        """svg written on the 5x close-up of the face (x0 = 160, y0 = 10 for him; 630, 145 for her)"""
+        x0, y0 = (160, 10) if self.male else (630, 145)
+        return self.sheet('<g transform="translate(%d,%d) scale(0.2)">%s</g>' % (x0, y0, inner))
 
     def head(self, inner, extra=""):
+        """hats, earrings, beards ... in head units (the face is ~160 wide, centred on 0,0)"""
         hx, hy = self.j["head"]
-        return '<g transform="translate(%.1f,%.1f) scale(%.4f)">%s</g>%s' % (hx, hy, self.j["head_k"], inner, extra)
+        return '<g transform="translate(%.1f,%.1f) scale(%.4f) rotate(%.1f)">%s</g>%s' % (hx, hy, self.j["head_k"], self.g["tilt"], inner, extra)
 
     def joints_px(self, sole_y):
         def c(p):

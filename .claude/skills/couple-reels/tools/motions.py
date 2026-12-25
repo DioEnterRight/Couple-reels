@@ -80,12 +80,25 @@ def leg(p, side, thigh, shin):
     return p
 
 
-# NEW LOOK (Dec 2026, ~7-heads-tall bodies): spots on the face and body in units of the character's height, from the
-# neck joint: x = outward toward the reaching arm's side, z = up. Both characters share them (their proportions differ
-# by a few %), so reach() lands the hand on the lips / chin / brow on either rig - the chibi-era angles no longer did.
-BODY = {"shoulder": (0.0875, -0.017), "upper": 0.158, "fore": 0.138, "hand": 0.038}
-SPOTS = {"mouth": (0.0, 0.038), "chin": (0.0, 0.025), "nose": (0.0, 0.05), "cheek": (0.028, 0.052), "eyes": (0.0, 0.068),
-         "brow": (0.012, 0.09), "forehead": (0.0, 0.115), "ear": (0.042, 0.07), "heart": (-0.025, -0.075), "chest": (0.0, -0.065)}
+# Spots on the face and body in units of the character's height, from the neck joint: x = outward toward the reaching
+# arm's side, z = up. Measured on the owner's character sheet (26 Dec 2026, art/toon/reference/couple.png), one table per
+# body - their heads and arms differ enough that a shared table missed the lips by a finger's width. pose_at() picks the
+# table of the rig it poses (rest_angles carries "who"); BODY / SPOTS are the current one.
+BODIES = {
+    "abhishek": ({"shoulder": (0.0986, -0.0507), "upper": 0.1408, "fore": 0.1355, "hand": 0.042},
+                 {"mouth": (0.0, 0.0466), "chin": (0.0, 0.020), "nose": (0.0, 0.0555), "cheek": (0.029, 0.058), "eyes": (0.0, 0.082), "brow": (0.012, 0.101),
+                  "forehead": (0.0, 0.119), "ear": (0.052, 0.071), "heart": (-0.025, -0.093), "chest": (0.0, -0.086)}),
+    "vidhi": ({"shoulder": (0.0769, -0.0401), "upper": 0.1311, "fore": 0.1232, "hand": 0.044},
+              {"mouth": (0.0, 0.0409), "chin": (0.0, 0.0165), "nose": (0.0, 0.0515), "cheek": (0.027, 0.059), "eyes": (0.0, 0.0767), "brow": (0.012, 0.099),
+               "forehead": (0.0, 0.119), "ear": (0.050, 0.071), "heart": (-0.022, -0.077), "chest": (0.0, -0.071)})}
+BODY, SPOTS = dict(BODIES["abhishek"][0]), dict(BODIES["abhishek"][1])
+
+
+def use_body(who):
+    """the body the next reach() calls are for"""
+    b, sp = BODIES.get(who) or BODIES["abhishek"]
+    BODY.update(b)
+    SPOTS.update(sp)
 
 
 FACE_SPOTS = ("mouth", "chin", "nose", "cheek", "eyes", "brow", "forehead", "ear")
@@ -106,7 +119,10 @@ def reach(spot, elbow="down", dx=0.0, dz=0.0, us=1.0, fs=1.0):
     alpha = math.degrees(math.acos(max(-1.0, min(1.0, (a * a + L * L - b * b) / (2 * a * L)))))
     c1, c2 = phi + alpha, phi - alpha
     z1, z2 = math.sin(math.radians(c1)), math.sin(math.radians(c2))
-    up = (c1 if z1 <= z2 else c2) if elbow == "down" else (c2 if z1 <= z2 else c1)
+    if elbow == "down":
+        up = c1 if z1 <= z2 else c2
+    else:                                              # raised: the elbow that points out to the side, never across the face
+        up = c1 if math.cos(math.radians(c1)) >= math.cos(math.radians(c2)) else c2
     while up > 90:                                     # continuous with the rest pose (-84): never wrapped past straight up
         up -= 360
     ex, ez = sx + a * math.cos(math.radians(up)), sz + a * math.sin(math.radians(up))
@@ -150,7 +166,8 @@ def ease(x):
 def rest_angles(rig):
     """the rig's drawn rest directions in the same mirrored body frame (from its joints in metres)"""
     J = rig["joints"]
-    out = {}
+    out = {"who": rig.get("who")}
+    use_body(out["who"])
     for limb, names in (("arm", ("shoulder", "elbow", "wrist")), ("leg", ("hip", "knee", "ankle"))):
         for s in "lr":
             a, b, c = (J["%s_%s" % (n, s)] for n in names)
@@ -1234,6 +1251,8 @@ def blend(a, b, k):
 def pose_at(track, t, bpm=110, seed=0.0, fade=0.3, rest=None):
     """track = [{start, motion}...] sorted -> flat bone deltas for this rig (`rest` = rest_angles(rig)).
     Cross-fades `fade` s into each new motion, then adds follow-through (skirt and dupatta lag the hips / torso)."""
+    if rest and rest.get("who"):
+        use_body(rest["who"])
     def seg_pose(seg, tt):
         sd = seed + 1.37 * seg["start"]                 # every line / listening stretch gestures a little differently
         if seg.get("beats") and seg["motion"] in BEAT_MOTIONS:

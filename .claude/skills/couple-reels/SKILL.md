@@ -1,6 +1,6 @@
 ---
 name: couple-reels
-description: Makes the 9:16 Hinglish couple reels of Abhishek and Vidhi (fictional couple) for the Instagram page @FlatFrameDocs - their own Indian 2D cartoon characters (natural ~7-heads bodies, cut-out rigs) (locked faces, one locked outfit per look) acting and dancing in 3D drawn sets (restaurant, cinema, boutique for bf/gf date stories; a storybook wedding palace with guests for shaadi-gossip episodes), Hinglish voice + Roman-Hinglish subtitles, 25-45 s, 1080x1920 @ 30 fps, auto-posted to Instagram. Use for ANY work on these reels - new episodes or dialogue, captions and hashtags, dances or expressions, rendering, covers, posting, character art, sets, props, guests - even if the request only says "make today's post", "new couple talk", "shaadi gossip reel" or "more episodes".
+description: Makes the 9:16 Hinglish couple reels of Abhishek and Vidhi (fictional couple) for the Instagram page @FlatFrameDocs - their own Indian 2D cartoon characters (~6 heads tall, copied from the owner's sheet, cut-out rigs) (locked faces, one locked outfit per look) acting and dancing in 3D drawn sets (restaurant, cinema, boutique for bf/gf date stories; a storybook wedding palace with guests for shaadi-gossip episodes), Hinglish voice + Roman-Hinglish subtitles, 25-45 s, 1080x1920 @ 30 fps, auto-posted to Instagram. Use for ANY work on these reels - new episodes or dialogue, captions and hashtags, dances or expressions, rendering, covers, posting, character art, sets, props, guests - even if the request only says "make today's post", "new couple talk", "shaadi gossip reel" or "more episodes".
 ---
 
 # Abhishek & Vidhi couple reels — head skill
@@ -114,7 +114,7 @@ camera, map, laptop, mug, file, ladle, thali, aarti thali, modak plate, pillow, 
 turn with the hand, `rotate`); 28 person moments (`motions.py`: bat_swing, bowl, kick_ball, fan_cheer, type_laptop,
 stir_cook, taste, aarti, pray, yawn_stretch, phone_call, selfie, shiver, throw_snowball, hike, steer, ride_bike,
 shuffle_cards, check_watch, wipe_sweat, point_far, shield_eyes, rub_hands, sip, eat_bite, sleepy_nod, pillow_fight,
-cheer_jump - hands land on the lips / chin / brow / ear through motions.reach(), the 2-bone IK on the new ~7-heads body);
+cheer_jump - hands land on the lips / chin / brow / ear through motions.reach(), the 2-bone IK on the new body of the owner's sheet);
 74 episodes (`data/episodes/n*.txt`, `world_*`) woven into the order from `content.WORLD_FROM`. Rules: generic only (no
 league, team, brand, ship line or real place - "pahaad", "barf wale pahaad"), the mandir is always respectful (the
 humour is about the couple, never the murti, puja or prasad; `content.devotional()` keeps the mandir reels gentle -

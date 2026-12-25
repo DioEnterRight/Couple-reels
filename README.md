@@ -1,7 +1,7 @@
 # Abhishek & Vidhi — couple reels for @FlatFrameDocs
 
 9:16 (1080x1920, 30 fps, 25-45 s) animated Hinglish reels about a fictional couple, **Abhishek & Vidhi**: bf/gf banter
-on dates and gossip at the weddings they go to as guests. Their own Indian 2D cartoon characters (natural ~7-heads bodies, cut-out rigs) (same face and body in
+on dates and gossip at the weddings they go to as guests. Their own Indian 2D cartoon characters (~6 heads tall, copied from the owner's sheet, cut-out rigs) (same face and body in
 every reel, one locked outfit per look) act and dance in 3D drawn sets — a restaurant, a cinema and a boutique for
 date life, a storybook wedding palace with well-dressed guests for the shaadi episodes. Voice = Hinglish (Gemini Flash
 TTS), every spoken line subtitled in Roman Hinglish (1-3 words at a time, in the middle under the faces; eyes on the upper third, nothing under Instagram's buttons), page end card. Original background music made in code per reel

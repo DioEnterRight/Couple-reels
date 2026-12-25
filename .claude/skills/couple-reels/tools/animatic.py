@@ -23,6 +23,7 @@ from preview2d import face_choice, hands_drawn, part_shown, part_xform, rot, wor
 
 _PART = {}
 _PART_BYTES = [0]
+ROT = Image.BILINEAR                 # like HAMMING above: bicubic overshoot drew pale rings where two parts overlap
 PART_BUDGET = 900 * 1024 * 1024        # scaled-part cache budget (close-ups make big parts; never run out of memory)
 
 
@@ -51,7 +52,7 @@ def part_img(path, k, sx=1.0, sy=1.0):
             _PART[(path, None)] = Image.open(path).convert("RGBA")
             _PART_BYTES[0] += _PART[(path, None)].width * _PART[(path, None)].height * 4
         im = _PART[(path, None)]
-        _PART[key] = im.resize((max(1, int(im.width * kk)), max(1, int(im.height * kk))), Image.LANCZOS if kk < 1 else Image.BICUBIC)
+        _PART[key] = im.resize((max(1, int(im.width * kk)), max(1, int(im.height * kk))), Image.HAMMING if kk < 1 else Image.BICUBIC)   # no Lanczos: its ringing drew pale rings at the joints
         _PART_BYTES[0] += _PART[key].width * _PART[key].height * 4
     return _PART[key]
 
@@ -130,9 +131,9 @@ def compose_at(rig, pose, face, ppm, W, H, fx, fy, held=None):
             im = im.resize((max(1, int(im.width * abs(flip))), im.height), Image.BILINEAR)
             if flip < 0:
                 im = im.transpose(Image.FLIP_LEFT_RIGHT)
-            im = im.rotate(ba * (1 if flip > 0 else -1), resample=Image.BICUBIC, expand=True)
+            im = im.rotate(ba * (1 if flip > 0 else -1), resample=ROT, expand=True)
         else:
-            im = im.rotate(ba, resample=Image.BICUBIC, expand=True)
+            im = im.rotate(ba, resample=ROT, expand=True)
         layer.alpha_composite(im, (int(round(X - im.width / 2)), int(round(Y - im.height / 2))))
     if hold_at:                                     # the hand part was not drawn (off-screen): the prop still is
         draw_prop()

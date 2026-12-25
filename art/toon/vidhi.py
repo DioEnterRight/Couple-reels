@@ -1,5 +1,6 @@
-"""Vidhi in the new look (kit.py): fictional, 1.62 m, fair-warm skin, big light-brown eyes with lashes, a glossy
-chin-length bob with side-swept bangs, small gold hoops. Hair styling changes per look; face and body never do.
+"""Vidhi, copied from the owner's character sheet (reference/couple.png, 26 Dec 2026): fictional, 1.62 m, warm tan skin,
+big brown eyes with winged lashes, a glossy dark-brown bob swept from a side parting, a pink clip, small gold drops,
+soft pink lips. C1 is the sheet's outfit; hair styling and clothes change per look, face and body never do.
 
   python3 art/toon/vidhi.py [LOOK ...]     # -> assets/characters/vidhi/{joints.json, base/, outfits/<look>/}
 """
@@ -12,14 +13,14 @@ import heads as Hd  # noqa: E402
 import wear as Wr  # noqa: E402
 from kit import INK, P, d_, darker, heart, line, part, pattern, poly, lerp  # noqa: E402
 
-B = K.Body(False, 910.0, "#EDBD9C", "#D9A283", "#2A1B16", "#1c120e", "#6b4436", "#8f5a2e", lip="#e77f86")
+B = K.Body(False, 910.0, "#f5aa6d", "#c67949", "#38221d", "#1c120e", "#5d3831", "#74421f", lip="#ee8063")
 GOLD = "#d9a431"
 RAIN = ["#ff4d8d", "#ff7a3d", "#ffc93c", "#2bb3a5", "#7b5cff"]
 SPLAT = ["#ff3e8a", "#ffd23f", "#2ec4b6", "#3a86ff", "#8338ec", "#fb5607"]
 
 LOOKS = {
-    "C1": {"top": "top", "neck": "round", "col": ("#ffffff", "#e9e6e1", "#cfcac2"), "sleeve": "cap", "crop": True, "bottom": "jeans",
-           "bcol": ("#5b82c4", "#46699f"), "shoes": ("sneakers", ("#ffffff", "#e3e3e3", "#cfcfcf")), "acc": ("clip", "#ff8fb1")},
+    "C1": {"top": "top", "neck": "round", "col": ("#fef3e5", "#e0cdbb", "#b39c86"), "sleeve": "cap", "crop": True, "bottom": "jeans",
+           "bcol": ("#5a7cb9", "#405d93"), "shoes": ("sneakers", ("#ffffff", "#e3e3e3", "#cfcfcf")), "acc": ("clip", "#f88d9f")},
     "C2": {"top": "top", "neck": "sweetheart", "col": ("#ff7f6a", "#e9634f", "#c94c3a"), "sleeve": "short", "bottom": "wide", "bcol": ("#f7f4ee", "#e0dbd0"),
            "shoes": ("flats", ("#e8c4a6", "#cfa684", "#b88f6c")), "hair": "soft_bun"},
     # new casual looks (owner, 12 Dec 2026: "add new outfits") - the date-life reels rotate C1-C7
@@ -93,9 +94,10 @@ LOOKS = {
 def torso(f, b=None):
     b = b or B
     j, u = b.j, b.u
+    w = u * 1.3                                   # widths at the collar
     nx, ny = j["neck"]
     rx, ry = j["root"]
-    wy = ry - 13 * u
+    wy = ry - b.wz * u
     col, sh, dk = f["col"]
     kind = f["top"]
     o = [Wr.neck(b)]
@@ -103,9 +105,9 @@ def torso(f, b=None):
     hem = None
     neck_kind = f.get("neck", "round")
     if kind == "blouse":
-        hem = wy - 3 * u
+        hem = wy - 4 * u
     elif f.get("crop"):
-        hem = wy - 1.4 * u
+        hem = wy + 0.1 * u
     elif kind == "sweater":
         hem = ry - 3 * u
     elif kind == "kurti":
@@ -122,25 +124,23 @@ def torso(f, b=None):
         neck_kind = "v"
     if kind in ("sweater",):
         neck_kind = "crew"
-    if hem is not None and hem < wy:              # midriff (blouse / crop top)
-        o.append(part([poly([(rx - 4.7 * u, hem - 1 * u), (rx + 4.7 * u, hem - 1 * u), (rx + 4.9 * u, wy - 0.5 * u), (rx - 4.9 * u, wy - 0.5 * u)])],
-                      b.skin, b.skin_sh, 0.1, 0.3 * u, outline=[line("M %s L %s M %s L %s" % (P(rx - 4.7 * u, hem - 1 * u), P(rx - 4.9 * u, wy - 0.5 * u),
-                                                                                                P(rx + 4.7 * u, hem - 1 * u), P(rx + 4.9 * u, wy - 0.5 * u)), INK, 6)]))
-        o.append('<ellipse cx="%.1f" cy="%.1f" rx="%.1f" ry="%.1f" fill="%s" opacity="0.7"/>' % (rx, (hem + wy) / 2, 0.25 * u, 0.4 * u, b.skin_sh))
+    if hem is not None and hem < wy:              # midriff (blouse)
+        o.append(part([b.path("M696 570 L696 612 L692 646 L828 646 L824 612 L824 570 Z")], b.skin, None, outline=[b.path("M696 570 L696 612 L692 646"), b.path("M828 646 L824 612 L824 570")]))
+        o.append(b.fold("M760 622 Q764 628 760 634 Q756 628 760 622 Z", b.skin_sh))
     puff = {"puffer": 0.9, "sweater": 0.25, "track": 0.3, "blazer": 0.3}.get(kind, 0.0)
     flare = {"kurti": 1.6, "sweater": 0.4, "blazer": 0.6, "puffer": 0.4, "track": 0.3}.get(kind, 0.0)
-    body, bottom = Wr.f_body(b, neck_kind, hem, flare, puff)
+    body, bottom = Wr.f_body(b, neck_kind, hem, flare, puff, bare=f.get("sleeve") == "none")
     if kind == "blazer":                           # the blouse under it first
         ib, _ = Wr.f_body(b, "round", wy + 1 * u, 0, 0)
         o.append(part([ib], f["inner"][0], f["inner"][1], cs=0.8 * u))
-    o.append(part([body], col, sh, cs=1.0 * u, light=(-0.8, -0.4)))
+    o.append(part([body], col, None) + Wr.body_folds(b, body, sh))
     if f.get("top_print"):
         o.append(pattern([body], f["top_print"], (3.4 if f["top_print"] != "bigflowers" else 4.4) * u, box, f["top_print_cols"], 3))
     if f.get("sequins"):
         o.append(pattern([body], "sequins", 1.6 * u, box, ["#fff3c4", "#f7dc7a", "#ffffff"], 6))
     if kind == "sweater":
-        o.append(Wr.knit_rib([body], box, bottom - 2 * u, 2.4 * u, dk))
-        o.append(line("M %s Q %s %s" % (P(nx - 1.4 * u, ny + 0.2 * u), P(nx, ny + 1.2 * u), P(nx + 1.4 * u, ny + 0.2 * u)), dk, 0.6 * u))
+        o.append(Wr.knit_rib([body], box, bottom - 2 * u, 3.4 * u, dk))
+        o.append(b.ln("M725 418 Q760 441 795 418", dk, 8))
         if f.get("motif") == "heart":
             o.append(heart(rx, ny + 9 * u, 3.0 * u, "#d42a44", 3))
         elif f.get("motif") == "snow":
@@ -150,7 +150,7 @@ def torso(f, b=None):
     elif kind == "jersey":
         o.append(K.clipped([body], '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"/><rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"/>' % (
             rx + 3 * u, ny, 3 * u, 30 * u, f["panel"], rx - 6 * u, ny, 3 * u, 30 * u, f["panel"])))
-        o.append(line("M %s L %s L %s" % (P(nx - 1.9 * u, ny - 1.0 * u), P(nx, ny + 4.5 * u), P(nx + 1.9 * u, ny - 1.0 * u)), f["panel"], 0.6 * u))
+        o.append(b.ln("M715 423 L760 481 L805 423", f["panel"], 7))
         o.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="bold" font-size="%.1f" fill="#ffffff" '
                  'stroke="%s" stroke-width="2">%s</text>' % (nx, ny + 12 * u, 5.2 * u, f["panel"], f["number"]))
     elif kind == "kurti":
@@ -160,19 +160,19 @@ def torso(f, b=None):
         o.append(line("M %s L %s" % (P(nx, ny + 2.6 * u), P(nx, ny + 7 * u)), dk, 2.5))
     elif kind == "anarkali":
         o.append(K.clipped([body], '<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"/>' % (rx - 14 * u, bottom - 1.2 * u, 28 * u, 1.6 * u, f["cuff"])))
-        o.append(line("M %s Q %s %s" % (P(nx - 1.8 * u, ny + 0.4 * u), P(nx, ny + 3.2 * u), P(nx + 1.8 * u, ny + 0.4 * u)), f["cuff"], 0.5 * u))
+        o.append(line("M %s Q %s %s" % (P(nx - 1.8 * w, ny + 0.4 * u), P(nx, ny + 3.2 * u), P(nx + 1.8 * w, ny + 0.4 * u)), f["cuff"], 0.5 * u))
     elif kind == "blazer":
         o.append(Wr.lapels(b, darker(col, 0.06), "notch", bottom=wy - 1 * u, inner=None, gap=1.2))
         o.append(Wr.buttons([(rx - 1.6 * u, wy + 1.5 * u)], 0.4 * u, "#c9ced8"))
     elif kind == "puffer":
         o.append(Wr.quilt([body], box, 3.0 * u, dk))
-        o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.6 * u, ny - 2.6 * u), P(nx, ny - 2.0 * u), P(nx + 2.6 * u, ny - 2.6 * u),
-                                                         P(nx + 3.0 * u, ny + 0.8 * u), P(nx, ny + 1.8 * u), P(nx - 3.0 * u, ny + 0.8 * u)))], f["collar"], darker(f["collar"], 0.1), 3.5, 0.3 * u))
+        o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.6 * w, ny - 1.2 * u), P(nx, ny - 0.4 * u), P(nx + 2.6 * w, ny - 1.2 * u),
+                                                         P(nx + 3.0 * w, ny + 0.8 * u), P(nx, ny + 1.8 * u), P(nx - 3.0 * w, ny + 0.8 * u)))], f["collar"], darker(f["collar"], 0.1), 3.5, 0.3 * u))
         o.append(line("M %s L %s" % (P(nx, ny + 1.6 * u), P(rx, bottom + 0.4 * u)), "#d8d8e0", 0.35 * u) + line("M %s L %s" % (P(nx, ny + 1.6 * u), P(rx, bottom + 0.4 * u)), INK, 1.5))
     elif kind == "track":
-        o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.2 * u, ny - 1.6 * u), P(nx, ny - 0.8 * u), P(nx + 2.2 * u, ny - 1.6 * u),
-                                                         P(nx + 2.4 * u, ny + 0.6 * u), P(nx, ny + 1.4 * u), P(nx - 2.4 * u, ny + 0.6 * u)))], col, sh, 3, 0.2 * u))
-        o.append('<path d="M %s Q %s %s Z" fill="#ffffff"/>' % (P(nx - 1.0 * u, ny + 0.9 * u), P(nx, ny + 3.0 * u), P(nx + 1.0 * u, ny + 0.9 * u)))
+        o.append(part([d_("M %s Q %s %s L %s Q %s %s Z" % (P(nx - 2.2 * w, ny - 1.0 * u), P(nx, ny - 0.1 * u), P(nx + 2.2 * w, ny - 1.0 * u),
+                                                         P(nx + 2.4 * w, ny + 0.6 * u), P(nx, ny + 1.4 * u), P(nx - 2.4 * w, ny + 0.6 * u)))], col, sh, 3, 0.2 * u))
+        o.append('<path d="M %s Q %s %s Z" fill="#ffffff"/>' % (P(nx - 1.0 * w, ny + 0.9 * u), P(nx, ny + 3.0 * u), P(nx + 1.0 * w, ny + 0.9 * u)))
         o.append(line("M %s L %s" % (P(nx, ny + 2.6 * u), P(rx, bottom + 0.4 * u)), "#e6e6ee", 0.35 * u) + line("M %s L %s" % (P(nx, ny + 2.6 * u), P(rx, bottom + 0.4 * u)), INK, 1.5))
         o.append(Wr.knit_rib([body], box, bottom - 1.8 * u, 2.2 * u, dk))
     if f.get("belt"):
@@ -202,21 +202,20 @@ def dress(f, b):
     """every outfit layer for spec f on body b (also used for the guests, crowd.py)"""
     j, u = b.j, b.u
     rx, ry = j["root"]
-    wy = ry - 13 * u
+    wy = ry - b.wz * u
     L, hide = {}, []
     bot = f["bottom"]
     bc, bsh = f["bcol"]
     if bot in ("midi", "lehenga", "saree", "anarkali"):
         L.update(Wr.legs(b, "skin", None, None))
         top = wy - 1.5 * u if bot == "anarkali" else None
-        L["pelvis"] = Wr.pelvis(b, bc, bsh, b.R_LEG[0], top=wy)
+        L["pelvis"] = Wr.pelvis(b, bc, bsh, 57 * b.px, top=wy)
         L["skirt"], _ = Wr.skirt(b, bot, bc, bsh, border=f.get("border"), print_=f.get("b_print"), print_cols=f.get("b_print_cols"),
                                  sequins=f.get("b_sequins"), pleats=f.get("pleats"), gota=f.get("gota"), top=top)
         if bot != "midi":
             hide = ["thigh_l", "thigh_r", "shin_l", "shin_r"]
     else:
         L.update(Wr.legs(b, {"pants": "pants"}.get(bot, bot), bc, bsh, {"stripe": f.get("stripe"), "print": f.get("b_print"), "print_cols": SPLAT}))
-        L["pelvis"] = Wr.pelvis(b, bc, bsh, {"jeans": 3.1, "wide": 3.4, "churidar": 2.9, "joggers": 3.2, "cargo": 3.3, "pants": 3.1}[bot] * u, top=wy)
     kind, cols = f["shoes"][0], f["shoes"][1]
     L.update(Wr.shoes(b, kind, cols, f["shoes"][2] if len(f["shoes"]) > 2 else None))
     L["torso"] = torso(f, b)
@@ -260,7 +259,7 @@ def _tricolour():
     b, j, u = B, B.j, B.u
     sl = j["sh_l"]
     rx, ry = j["root"]
-    wy = ry - 13 * u
+    wy = ry - b.wz * u
     sash = K.path_of([("M", [(sl[0] - 1.6 * u, sl[1] - 1.6 * u)]), ("L", [(sl[0] + 2.4 * u, sl[1] + 0.6 * u)]), ("L", [(rx - 3 * u, wy + 4 * u)]),
                       ("L", [(rx - 7.4 * u, wy + 1.6 * u)])])
     tail = K.path_of([("M", [(sl[0] + 1.2 * u, sl[1])]), ("L", [(sl[0] + 3.8 * u, sl[1] + 1 * u)]), ("L", [(sl[0] + 4.6 * u, wy + 14 * u)]),
@@ -284,7 +283,7 @@ def base():
     L = Hd.face_layers(B, True)
     back, front = Hd.v_hair(B, "bob")
     L["hair_back"], L["hair_front"] = back, front
-    L.update(Wr.hands(B, bangles_r=[(GOLD, 46, 8)]))
+    L.update(Wr.hands(B))
     return L
 
 

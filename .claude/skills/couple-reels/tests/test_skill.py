@@ -1125,6 +1125,48 @@ def new_names_in_every_reel():
 
 
 @test
+def characters_match_the_owners_sheet():
+    """owner, 26 Dec 2026: "replicate same to same characters in my attached image". The C1 rigs, standing in the sheet's
+    pose, laid over art/toon/reference/couple.png: nearly every pixel agrees; every face part exists for both; a hand
+    sent to the mouth lands on the mouth of either body"""
+    import numpy as np
+    from PIL import Image
+    import motions
+    import preview2d
+    ref = Image.open(os.path.join(REPO, "art", "toon", "reference", "couple.png")).convert("RGBA")
+    chars = load("characters")["parts"]["face_slots"]
+    for who, cx, box, limit in (("abhishek", 274.0, (60, 15, 490, 1510), 0.12), ("vidhi", 760.0, (580, 150, 940, 1510), 0.12)):
+        rig = read_json(os.path.join(REPO, "assets", "characters", who, "build", "C1", "rig.json"))
+        for slot, names in chars.items():
+            assert set(names) <= set(rig["face"][slot]), (who, slot)
+        px = (1503.5 - (23 if who == "abhishek" else 158)) / rig["height_m"]           # sheet pixels per metre
+        im = Image.new("RGBA", ref.size, (255, 255, 255, 255))
+        for p in rig["parts"]:
+            n = p["name"]
+            if (p["slot"] and n not in ("eyes_open", "brows_neutral", "mouth_smile")) or (n.startswith("hand_") and not n.endswith("_relax")) or n == "blush":
+                continue
+            a = Image.open(os.path.join(REPO, "assets", "characters", who, "build", "C1", p["file"])).convert("RGBA")
+            a = a.resize((max(1, round(p["w"] * px)), max(1, round(p["h"] * px))), Image.HAMMING)
+            im.alpha_composite(a, (round(cx + p["cx"] * px - a.width / 2), round(1503.5 - (p["cz"] + rig["pelvis_height_m"]) * px - a.height / 2)))
+        base = Image.new("RGBA", ref.size, (255, 255, 255, 255))
+        base.alpha_composite(ref)
+        x = np.asarray(base.convert("RGB").crop(box).resize((box[2] // 4, 360), Image.BOX), int)
+        y = np.asarray(im.convert("RGB").crop(box).resize((box[2] // 4, 360), Image.BOX), int)
+        off = float((np.abs(x - y).sum(2) > 110).mean())
+        assert off < limit, "%s differs from the sheet in %.1f %% of the picture" % (who, 100 * off)
+        rest = motions.rest_angles(rig)
+        up, fo = motions.reach("mouth", "up")
+        pose = motions.zero()
+        pose["abs"] = {"arm_r": [up, fo]}
+        pose = motions.resolve(pose, rest)
+        wb = preview2d.world_bones(rig, pose)
+        hand = next(p for p in rig["parts"] if p["name"] == "hand_r_relax")
+        hx, hz = preview2d.part_xform(rig, pose, wb, hand)[:2]
+        m = next(p for p in rig["parts"] if p["name"] == "mouth_smile")
+        assert math.hypot(hx - m["cx"], hz - rig["pelvis_height_m"] - m["cz"]) < 0.06, (who, hx, hz, m["cx"], m["cz"])
+
+
+@test
 def screen_template_everything_has_a_space():
     """owner, 15 Dec 2026 (a reel: "everything has a space on screen" - watch this and implement): Instagram covers the
     top 11 %, the bottom 17 % and the side 14 % with its buttons, so nothing that matters goes there; the eyes sit on
