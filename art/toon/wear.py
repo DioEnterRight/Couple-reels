@@ -513,7 +513,7 @@ def arms(b, sleeve, col=None, sh=None, cuff=None, stripe=None, print_=None, prin
                 else:
                     art += clipped([s_], b.fold("M680 490 Q678 560 664 640 L676 640 L692 500 Z M640 600 Q650 614 664 614 L664 630 Q650 622 640 600 Z", sh, mir))
                 ua += g % art
-                ua += b.ln("M122 349 Q136 388 153 428" if m else "M684 430 Q694 450 688 480", darker(sh, 0.28) if not sheer else darker(col, 0.3), 2.6, mir)
+                ua += clipped([s_], b.ln("M122 349 Q136 388 153 428" if m else "M684 430 Q694 450 688 480", darker(sh, 0.28) if not sheer else darker(col, 0.3), 2.6, mir))   # never past the sleeve: it moves with the arm
                 t = {"elbow": 0.12, "threeq": 0.55, "rolled": 0.20, "long": 0.95}[sleeve]
                 end = lerp(el, wr, t)
                 pf = _upto(cl_f, t, px)
